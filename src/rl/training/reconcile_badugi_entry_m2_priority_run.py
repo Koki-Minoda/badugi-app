@@ -9,7 +9,7 @@ from pathlib import Path
 from rl.training.badugi_starting_ranges import all_starting_score_keys
 from rl.training.entry_m2_sampling_contract import TOTAL_INITIAL_HANDS
 from rl.training.plan_badugi_entry_m2_priority_screen import (
-    TARGETS_SHA256, build_design, load_priority_targets, verify_selected_schedule,
+    build_design, campaign_for_targets, load_priority_targets, verify_selected_schedule,
 )
 from rl.training.summarize_badugi_entry_m2_gaps import verify_row_against_selected
 from rl.training.summarize_badugi_entry_m2_priority_attempts import summarize_priority_attempts
@@ -56,14 +56,16 @@ def load_collection_inputs(plan_path: Path, expected_plan_sha: str) -> tuple[dic
     folder = plan_path.parent
     plan = json.loads(_read_sealed(folder, plan_path.name, expected_plan_sha))
     if (plan.get("schema") != PLAN_SCHEMA or plan.get("status") != "FROZEN_BEFORE_COLLECTION" or
-            plan.get("stage") != "PRIORITY_ENTRY_OPPORTUNITY_SAFETY_ONLY" or
-            plan.get("targetsSha256") != TARGETS_SHA256 or plan.get("plannedAttempts") != 4_900):
-        raise ValueError("M2 priority plan is not a frozen 4,900-attempt safety collection")
+            plan.get("stage") != "PRIORITY_ENTRY_OPPORTUNITY_SAFETY_ONLY"):
+        raise ValueError("M2 priority plan is not a frozen safety collection")
 
+    campaign = campaign_for_targets(plan.get("targetsSha256"))
+    if plan.get("plannedAttempts") != campaign.attempts:
+        raise ValueError("M2 priority collection attempt budget differs from the registered campaign")
     targets_file = plan["targetsFile"]
-    _read_sealed(folder, targets_file, TARGETS_SHA256)
-    targets = load_priority_targets(folder / targets_file)
-    design = build_design(targets)
+    _read_sealed(folder, targets_file, campaign.targets_sha256)
+    targets = load_priority_targets(folder / targets_file, campaign)
+    design = build_design(targets, campaign)
     stored_design = json.loads(_read_sealed(folder, plan["designFile"], plan["designSha256"]))
     if stored_design != design:
         raise ValueError("M2 priority stored allocation differs from the reference design")
@@ -78,7 +80,7 @@ def load_collection_inputs(plan_path: Path, expected_plan_sha: str) -> tuple[dic
             recount.get("designSha256") != plan["designSha256"] or
             any(not _is_sha256(plan.get(field)) or recount.get(field) != plan[field]
                 for field in screen_inputs) or
-            recount.get("acceptedAttempts") != 4_900):
+            recount.get("acceptedAttempts") != campaign.attempts):
         raise ValueError("M2 priority screen recount does not bind the selected allocation")
     return plan, targets, selected
 
@@ -95,7 +97,7 @@ def reconcile_priority_run(plan_path: Path, expected_plan_sha: str,
             result.get("selectedSha256") != plan["selectedSha256"] or
             result.get("codeGitSha") != plan.get("codeGitSha") or
             not _is_sha256(plan.get("modelSha256")) or result.get("modelSha256") != plan["modelSha256"] or
-            result.get("completedAttempts") != 4_900 or
+            result.get("completedAttempts") != plan["plannedAttempts"] or
             type(result.get("heroOnnxCalls")) is not int or result["heroOnnxCalls"] <= 0 or
             type(result.get("fallbackCalls")) is not int or result["fallbackCalls"] != 0 or
             type(latency) not in (int, float) or not math.isfinite(latency) or
@@ -129,7 +131,7 @@ def reconcile_priority_run(plan_path: Path, expected_plan_sha: str,
         "completedAttempts": len(rows),
         "conditions": summarize_priority_attempts(targets, rows, cutoff),
         "provenance": {
-            "planSha256": expected_plan_sha, "targetsSha256": TARGETS_SHA256,
+            "planSha256": expected_plan_sha, "targetsSha256": plan["targetsSha256"],
             "selectedSha256": plan["selectedSha256"], "rowsSha256": result["rowsSha256"],
             "screenRecountSha256": plan["screenRecountSha256"], "resultSha256": expected_result_sha,
         },

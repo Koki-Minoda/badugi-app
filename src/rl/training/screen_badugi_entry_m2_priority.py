@@ -10,7 +10,7 @@ from rl.training.collect_badugi_entry_m2_draft import ROOT, sha256
 from rl.training.collect_badugi_entry_m2_priority import (
     mark_started, verify_ci_receipt, verify_reservation_receipt,
 )
-from rl.training.plan_badugi_entry_m2_priority_screen import TARGETS_SHA256, build_design, load_priority_targets
+from rl.training.plan_badugi_entry_m2_priority_screen import build_design, campaign_for_targets, load_priority_targets
 from rl.training.reconcile_badugi_entry_m2_priority_run import _read_sealed
 from rl.training.recount_badugi_entry_m2_priority_screen import SCREEN_PLAN_SCHEMA, SCREEN_RESULT_SCHEMA
 
@@ -27,7 +27,6 @@ def preflight_screen(plan_path: Path, plan_sha: str, reservation_audit_sha: str)
     plan = json.loads(_read_sealed(folder, plan_path.name, plan_sha))
     if (plan.get("schema") != SCREEN_PLAN_SCHEMA or plan.get("status") != "FROZEN_BEFORE_SCREEN" or
             plan.get("stage") != "PRIORITY_HERO_OPENING_CARDS_ONLY" or
-            plan.get("targetsSha256") != TARGETS_SHA256 or
             plan.get("runFolder") != str(folder.resolve()) or
             plan.get("traceFile") != TRACE_FILE or plan.get("selectedFile") != SELECTED_FILE or
             plan.get("resultFile") != RESULT_FILE or
@@ -44,8 +43,9 @@ def preflight_screen(plan_path: Path, plan_sha: str, reservation_audit_sha: str)
             sha256(WORKER) != plan.get("screenWorkerSha256")):
         raise ValueError("M2 priority screen requires the frozen clean checkout and code hashes")
 
-    _read_sealed(folder, plan["targetsFile"], TARGETS_SHA256)
-    design = build_design(load_priority_targets(folder / plan["targetsFile"]))
+    campaign = campaign_for_targets(plan.get("targetsSha256"))
+    _read_sealed(folder, plan["targetsFile"], campaign.targets_sha256)
+    design = build_design(load_priority_targets(folder / plan["targetsFile"], campaign), campaign)
     stored = json.loads(_read_sealed(folder, plan["designFile"], plan["designSha256"]))
     if stored != design:
         raise ValueError("M2 priority screen allocation differs from the reference design")

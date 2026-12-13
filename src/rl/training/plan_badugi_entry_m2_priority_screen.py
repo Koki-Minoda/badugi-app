@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+from dataclasses import dataclass
 import hashlib
 import json
 import math
@@ -17,44 +18,76 @@ from rl.training.summarize_badugi_entry_m2_gaps import (
 
 
 TARGETS_SHA256 = "f0af25a5eabf23a314fd97ea2882f50712ea9927a3e632afffe71208b4fc7bfd"
-ACCEPTED_PER_PROFILE = 20
-ACCEPTED_PER_QUEUE = ACCEPTED_PER_PROFILE * len(PROFILES)
 FIRST_HAND_DEALER = 0
 HAND_DESIGN = {
-    # Hand class: (collector stratum, exact catalog frequency, preview cap).
-    "three_card_A6T": ("A6T_boundary", 636, 60_000),
-    "two_card_A2_to_A6": ("A2_A6_two_card", 15_280, 2_500),
-    "four_card_T_to_K": ("T_K_four_card", 14_136, 2_800),
+    # Hand class: (collector stratum, exact catalog frequency).
+    "three_card_A6T": ("A6T_boundary", 636),
+    "two_card_A2_to_A6": ("A2_A6_two_card", 15_280),
+    "four_card_T_to_K": ("T_K_four_card", 14_136),
 }
 
 
-def load_priority_targets(path: Path) -> list[dict]:
+@dataclass(frozen=True)
+class PriorityCampaign:
+    targets_sha256: str
+    condition_count: int
+    queue_count: int
+    accepts_per_profile: int
+    preview_caps: tuple[int, ...]
+    reserved_deals: int
+
+    @property
+    def accepts_per_queue(self) -> int:
+        return self.accepts_per_profile * len(PROFILES)
+
+    @property
+    def attempts(self) -> int:
+        return self.queue_count * self.accepts_per_queue
+
+
+LEGACY_CAMPAIGN = PriorityCampaign(TARGETS_SHA256, 62, 49, 20, (60_000, 2_500, 2_800), 1_391_100)
+HIGH_PRICE_CAMPAIGN = PriorityCampaign(
+    "39d5583c3d1bc27a1873566eb55c84a17f6959713cc496df2ad8e1afcf020f78",
+    8, 8, 100, (244_855, 10_155, 10_980), 553_115,
+)
+
+
+def campaign_for_targets(targets_sha256: object) -> PriorityCampaign:
+    for campaign in (LEGACY_CAMPAIGN, HIGH_PRICE_CAMPAIGN):
+        if targets_sha256 == campaign.targets_sha256:
+            return campaign
+    raise ValueError("M2 priority targets do not belong to a registered campaign")
+
+
+def load_priority_targets(path: Path, campaign: PriorityCampaign = LEGACY_CAMPAIGN) -> list[dict]:
     content = path.read_bytes()
-    if hashlib.sha256(content).hexdigest() != TARGETS_SHA256:
+    if hashlib.sha256(content).hexdigest() != campaign.targets_sha256:
         raise ValueError("M2 priority target original SHA changed")
     targets = json.loads(content)["targets"]
-    if len(targets) != 62 or len({cell_key(target) for target in targets}) != 62:
-        raise ValueError("M2 priority target original does not contain 62 unique conditions")
+    if (len(targets) != campaign.condition_count or
+            len({cell_key(target) for target in targets}) != campaign.condition_count):
+        raise ValueError("M2 priority target original does not contain the required unique conditions")
     return targets
 
 
-def _shortage_probability(cap: int, probability: float) -> float:
+def _shortage_probability(cap: int, probability: float, accepts: int = LEGACY_CAMPAIGN.accepts_per_queue) -> float:
     """Pointwise binomial probability of fewer than the planned accepts."""
-    if cap < ACCEPTED_PER_QUEUE:
+    if cap < accepts:
         return 1.0
     mass = math.exp(cap * math.log1p(-probability))
     total = mass
-    for hits in range(1, ACCEPTED_PER_QUEUE):
+    for hits in range(1, accepts):
         mass *= (cap - hits + 1) * probability / (hits * (1 - probability))
         total += mass
     return total
 
 
-def build_design(targets: list[dict]) -> dict:
+def build_design(targets: list[dict], campaign: PriorityCampaign = LEGACY_CAMPAIGN) -> dict:
     blocks = {(target["mode"], target["physicalSeats"], target["activeSeats"],
                target["openingPosition"], target["handClass"])
               for target in targets}
     queues = []
+    caps = dict(zip(HAND_DESIGN, campaign.preview_caps, strict=True))
     offset = 0
     union_bound = 0.0
     for mode, physical, occupied, position, hand in sorted(blocks):
@@ -62,30 +95,31 @@ def build_design(targets: list[dict]) -> dict:
         if (group not in GROUPS or type(position) is not int or not 0 <= position < occupied or
                 hand not in HAND_DESIGN):
             raise ValueError("M2 priority target has an invalid predeal block")
-        opening_stratum, catalog_count, cap = HAND_DESIGN[hand]
-        shortage = _shortage_probability(cap, catalog_count / TOTAL_INITIAL_HANDS)
+        opening_stratum, catalog_count = HAND_DESIGN[hand]
+        cap = caps[hand]
+        shortage = _shortage_probability(cap, catalog_count / TOTAL_INITIAL_HANDS, campaign.accepts_per_queue)
         queues.append({
             "queueIndex": len(queues), "group": list(group), "openingPosition": position,
             "expectedOpeningDealerSeat": FIRST_HAND_DEALER,
             "heroSeat": opening_order(FIRST_HAND_DEALER, occupied, physical)[position],
             "handClass": hand, "stratum": opening_stratum,
-            "reservedOffset": offset, "maxPreviews": cap, "requiredAccepts": ACCEPTED_PER_QUEUE,
+            "reservedOffset": offset, "maxPreviews": cap, "requiredAccepts": campaign.accepts_per_queue,
         })
         offset += cap
         union_bound += shortage
-    if len(queues) != 49 or offset != 1_391_100:
+    if len(queues) != campaign.queue_count or offset != campaign.reserved_deals:
         raise ValueError("M2 priority design differs from planned queue count or budget")
     return {
         "schema": "mgx-d03-entry-m2-priority-screen-design/v2",
         "status": "DESIGN_ONLY_NO_SEEDS",
-        "targetsSha256": TARGETS_SHA256,
+        "targetsSha256": campaign.targets_sha256,
         "maxReservedDeals": offset,
-        "plannedCompletedAttempts": len(queues) * ACCEPTED_PER_QUEUE,
-        "acceptedPerProfilePerQueue": ACCEPTED_PER_PROFILE,
+        "plannedCompletedAttempts": campaign.attempts,
+        "acceptedPerProfilePerQueue": campaign.accepts_per_profile,
         "profilesInAcceptanceOrder": list(PROFILES),
         "binomialPlanningUnionBound": union_bound,
         "queues": queues,
-        "rule": "First 100 own-card matches per queue; after each match assign the next "
+        "rule": f"First {campaign.accepts_per_queue} own-card matches per queue; after each match assign the next "
                 "profile in a fixed cycle. Mark shortage at the cap. "
                 "Reserve and exclude full queue suffixes even after an early stop.",
         "limits": "Independent uniform initial deals approximation only; "
@@ -137,7 +171,8 @@ def main() -> None:
     parser.add_argument("--targets", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    design = build_design(load_priority_targets(args.targets))
+    campaign = campaign_for_targets(hashlib.sha256(args.targets.read_bytes()).hexdigest())
+    design = build_design(load_priority_targets(args.targets, campaign), campaign)
     with args.output.open("x") as out:
         json.dump(design, out, indent=2)
         out.write("\n")

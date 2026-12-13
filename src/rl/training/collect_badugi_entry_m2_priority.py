@@ -14,13 +14,14 @@ from rl.training.reconcile_badugi_entry_m2_priority_run import (
     RESULT_SCHEMA, _is_sha256, _read_sealed, bind_completed_attempt, load_collection_inputs,
 )
 from rl.training.validate_badugi_controller_v2_draft import OnnxAgent
+from rl.training.plan_badugi_entry_m2_priority_screen import LEGACY_CAMPAIGN, campaign_for_targets
 
 
 START_MARKER = "priority-collection-started.json"
 ROWS_FILE = "priority-collection-rows.jsonl"
 RESULT_FILE = "priority-collection-result.json"
-ATTEMPTS = 4_900
-RESERVED_DEALS = 1_391_100
+ATTEMPTS = LEGACY_CAMPAIGN.attempts
+RESERVED_DEALS = LEGACY_CAMPAIGN.reserved_deals
 REQUIRED_QA = frozenset({
     "backend", "cash-playability-qa", "chinese-qa", "core5-device-qa (android)",
     "core5-device-qa (desktop)", "core5-qa", "dependency-security", "dramaha-qa",
@@ -30,9 +31,10 @@ REQUIRED_QA = frozenset({
 
 
 def verify_reservation_receipt(plan: dict, receipt: dict) -> None:
+    campaign = campaign_for_targets(plan.get("targetsSha256", LEGACY_CAMPAIGN.targets_sha256))
     if (receipt.get("schema") != AUDIT_SCHEMA or
             receipt.get("status") != "PASS_NO_RESERVATION_COLLISION" or
-            receipt.get("fullReservedDeals") != RESERVED_DEALS or
+            receipt.get("fullReservedDeals") != campaign.reserved_deals or
             any(type(receipt.get(key)) is not int or receipt[key] != 0 for key in
                 ("recordedSeedCollisions", "historicalScreenCollisions", "distinctCollisions")) or
             any(not _is_sha256(plan.get(key)) or receipt.get(key) != plan[key] for key in
@@ -58,7 +60,7 @@ def preflight(plan_path: Path, plan_sha: str) -> tuple[dict, list, Path]:
     run_folder = Path(plan["runFolder"])
     if (plan.get("rowsFile") != ROWS_FILE or plan.get("resultFile") != RESULT_FILE or
             not run_folder.is_absolute() or run_folder != folder.resolve() or
-            len(selected) != ATTEMPTS or plan.get("handsPerSession") != 1 or
+            len(selected) != plan["plannedAttempts"] or plan.get("handsPerSession") != 1 or
             type(plan.get("controllerDeadlineSeconds")) is not int or
             not 1 <= plan["controllerDeadlineSeconds"] <= 30 or
             type(plan.get("inferenceDeadlineMs")) is not int or

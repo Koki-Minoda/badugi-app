@@ -9,7 +9,7 @@ import numpy as np
 
 from rl.training.entry_m2_sampling_contract import PROFILES, best_badugi, parse_cards, stratum
 from rl.training.plan_badugi_entry_m2_priority_screen import (
-    TARGETS_SHA256, build_design, load_priority_targets, verify_selected_schedule,
+    build_design, campaign_for_targets, load_priority_targets, verify_selected_schedule,
 )
 from rl.training.reconcile_badugi_entry_m2_priority_run import RECOUNT_SCHEMA, _read_sealed
 
@@ -84,11 +84,11 @@ def recount_screen(plan_path: Path, plan_sha: str, result_sha: str) -> dict:
     folder = plan_path.parent
     plan = json.loads(_read_sealed(folder, plan_path.name, plan_sha))
     if (plan.get("schema") != SCREEN_PLAN_SCHEMA or plan.get("status") != "FROZEN_BEFORE_SCREEN" or
-            plan.get("stage") != "PRIORITY_HERO_OPENING_CARDS_ONLY" or
-            plan.get("targetsSha256") != TARGETS_SHA256):
+            plan.get("stage") != "PRIORITY_HERO_OPENING_CARDS_ONLY"):
         raise ValueError("M2 priority screen requires a frozen hero-only plan")
-    _read_sealed(folder, plan["targetsFile"], TARGETS_SHA256)
-    design = build_design(load_priority_targets(folder / plan["targetsFile"]))
+    campaign = campaign_for_targets(plan.get("targetsSha256"))
+    _read_sealed(folder, plan["targetsFile"], campaign.targets_sha256)
+    design = build_design(load_priority_targets(folder / plan["targetsFile"], campaign), campaign)
     stored = json.loads(_read_sealed(folder, plan["designFile"], plan["designSha256"]))
     if stored != design:
         raise ValueError("M2 priority screen allocation differs from the reference design")

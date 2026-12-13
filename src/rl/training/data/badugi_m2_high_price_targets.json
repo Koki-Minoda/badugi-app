@@ -1,0 +1,76 @@
+{
+  "targets": [
+    {
+      "mode": "cash",
+      "physicalSeats": 6,
+      "activeSeats": 6,
+      "openingPosition": 3,
+      "priceBand": "above_one_BB",
+      "priorRaiseCountCapped": 2,
+      "handClass": "four_card_T_to_K"
+    },
+    {
+      "mode": "cash",
+      "physicalSeats": 6,
+      "activeSeats": 6,
+      "openingPosition": 3,
+      "priceBand": "above_one_BB",
+      "priorRaiseCountCapped": 2,
+      "handClass": "two_card_A2_to_A6"
+    },
+    {
+      "mode": "cash",
+      "physicalSeats": 6,
+      "activeSeats": 6,
+      "openingPosition": 4,
+      "priceBand": "above_one_BB",
+      "priorRaiseCountCapped": 2,
+      "handClass": "four_card_T_to_K"
+    },
+    {
+      "mode": "cash",
+      "physicalSeats": 6,
+      "activeSeats": 6,
+      "openingPosition": 4,
+      "priceBand": "above_one_BB",
+      "priorRaiseCountCapped": 2,
+      "handClass": "three_card_A6T"
+    },
+    {
+      "mode": "cash",
+      "physicalSeats": 6,
+      "activeSeats": 6,
+      "openingPosition": 4,
+      "priceBand": "above_one_BB",
+      "priorRaiseCountCapped": 2,
+      "handClass": "two_card_A2_to_A6"
+    },
+    {
+      "mode": "mtt",
+      "physicalSeats": 6,
+      "activeSeats": 6,
+      "openingPosition": 2,
+      "priceBand": "above_one_BB",
+      "priorRaiseCountCapped": 2,
+      "handClass": "four_card_T_to_K"
+    },
+    {
+      "mode": "mtt",
+      "physicalSeats": 6,
+      "activeSeats": 6,
+      "openingPosition": 2,
+      "priceBand": "above_one_BB",
+      "priorRaiseCountCapped": 2,
+      "handClass": "three_card_A6T"
+    },
+    {
+      "mode": "mtt",
+      "physicalSeats": 6,
+      "activeSeats": 6,
+      "openingPosition": 2,
+      "priceBand": "above_one_BB",
+      "priorRaiseCountCapped": 2,
+      "handClass": "two_card_A2_to_A6"
+    }
+  ]
+}

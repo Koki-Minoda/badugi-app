@@ -11,6 +11,8 @@ from rl.training.collect_badugi_entry_m2_priority import (
     mark_started, verify_ci_receipt, verify_reservation_receipt,
 )
 
+from rl.training.plan_badugi_entry_m2_priority_screen import HIGH_PRICE_CAMPAIGN, LEGACY_CAMPAIGN
+
 
 class EntryM2PriorityRunnerTests(unittest.TestCase):
     def test_ci_receipt_requires_required_jobs_for_exact_head(self):
@@ -37,6 +39,20 @@ class EntryM2PriorityRunnerTests(unittest.TestCase):
                        {"seedHistorySha256": "d" * 64}):
             with self.subTest(change=change), self.assertRaises(ValueError):
                 verify_reservation_receipt(plan, {**receipt, **change})
+
+    def test_high_price_reservation_cannot_reuse_the_old_budget(self):
+        plan = {"targetsSha256": HIGH_PRICE_CAMPAIGN.targets_sha256,
+                "screenPlanSha256": "a" * 64, "seedHistorySha256": "b" * 64,
+                "screenedDeckResiduesSha256": "c" * 64}
+        receipt = {**plan, "schema": AUDIT_SCHEMA, "status": "PASS_NO_RESERVATION_COLLISION",
+                   "fullReservedDeals": HIGH_PRICE_CAMPAIGN.reserved_deals,
+                   "recordedSeedCollisions": 0, "historicalScreenCollisions": 0,
+                   "distinctCollisions": 0}
+        verify_reservation_receipt(plan, receipt)
+        with self.assertRaisesRegex(ValueError, "does not cover"):
+            verify_reservation_receipt(plan, {**receipt, "fullReservedDeals": LEGACY_CAMPAIGN.reserved_deals})
+        with self.assertRaisesRegex(ValueError, "does not cover"):
+            verify_reservation_receipt({**plan, "targetsSha256": LEGACY_CAMPAIGN.targets_sha256}, receipt)
 
     def test_started_marker_and_raw_remnant_each_block_a_new_attempt(self):
         with tempfile.TemporaryDirectory() as temporary:

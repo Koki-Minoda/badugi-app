@@ -1,3 +1,4 @@
+from dataclasses import replace
 from pathlib import Path
 import json
 import tempfile
@@ -5,6 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from rl.training import reconcile_badugi_entry_m2_priority_run as reconciliation
+from rl.training.plan_badugi_entry_m2_priority_screen import LEGACY_CAMPAIGN
 
 
 class EntryM2PriorityReconciliationTests(unittest.TestCase):
@@ -62,7 +64,8 @@ class EntryM2PriorityReconciliationTests(unittest.TestCase):
                 "heroOnnxCalls": 123, "fallbackCalls": 0, "maxInferenceMs": 31,
                 "completedAttempts": 4_900, "rowsSha256": reconciliation._digest(raw),
             })
-            with (patch.object(reconciliation, "TARGETS_SHA256", targets_sha),
+            campaign = replace(LEGACY_CAMPAIGN, targets_sha256=targets_sha)
+            with (patch.object(reconciliation, "campaign_for_targets", return_value=campaign),
                   patch.object(reconciliation, "load_priority_targets", return_value=[]),
                   patch.object(reconciliation, "build_design", return_value={}),
                   patch.object(reconciliation, "verify_selected_schedule")):

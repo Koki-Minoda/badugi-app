@@ -8,7 +8,7 @@ import numpy as np
 
 from rl.training.collect_badugi_entry_m2_draft import load_residue_index
 from rl.training.entry_m2_sampling_contract import DECK_MODULUS
-from rl.training.plan_badugi_entry_m2_priority_screen import TARGETS_SHA256, build_design, load_priority_targets
+from rl.training.plan_badugi_entry_m2_priority_screen import TARGETS_SHA256, build_design, campaign_for_targets, load_priority_targets
 from rl.training.reconcile_badugi_entry_m2_priority_run import _is_sha256, _read_sealed
 from rl.training.recount_badugi_entry_m2_priority_screen import SCREEN_PLAN_SCHEMA
 
@@ -48,8 +48,7 @@ def audit_reservation(plan_path: Path, plan_sha: str, history_sha: str) -> dict:
     folder = plan_path.parent
     plan = json.loads(_read_sealed(folder, plan_path.name, plan_sha))
     if (plan.get("schema") != SCREEN_PLAN_SCHEMA or plan.get("status") != "FROZEN_BEFORE_SCREEN" or
-            plan.get("stage") != "PRIORITY_HERO_OPENING_CARDS_ONLY" or
-            plan.get("targetsSha256") != TARGETS_SHA256 or plan.get("seedHistorySha256") != history_sha):
+            plan.get("stage") != "PRIORITY_HERO_OPENING_CARDS_ONLY" or plan.get("seedHistorySha256") != history_sha):
         raise ValueError("M2 priority reservation is not a frozen plan linked to seed history")
     history = json.loads(_read_sealed(folder, plan["seedHistoryFile"], history_sha))
     if (history.get("schema") != HISTORY_SCHEMA or
@@ -60,8 +59,9 @@ def audit_reservation(plan_path: Path, plan_sha: str, history_sha: str) -> dict:
         raise ValueError("M2 historical source scope remains unresolved")
     _read_sealed(folder, history["sourceInventoryFile"], history["sourceInventorySha256"])
 
-    _read_sealed(folder, plan["targetsFile"], TARGETS_SHA256)
-    design = build_design(load_priority_targets(folder / plan["targetsFile"]))
+    campaign = campaign_for_targets(plan.get("targetsSha256"))
+    _read_sealed(folder, plan["targetsFile"], campaign.targets_sha256)
+    design = build_design(load_priority_targets(folder / plan["targetsFile"], campaign), campaign)
     if json.loads(_read_sealed(folder, plan["designFile"], plan["designSha256"])) != design:
         raise ValueError("M2 priority reservation allocation differs from the reference design")
     schedule_raw = _read_sealed(folder, plan["scheduleFile"], plan["scheduleSha256"])

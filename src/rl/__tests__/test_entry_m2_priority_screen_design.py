@@ -1,8 +1,10 @@
+from pathlib import Path
 import unittest
 
 from rl.training.entry_m2_sampling_contract import PROFILES
 from rl.training.plan_badugi_entry_m2_priority_screen import (
-    _shortage_probability, verify_selected_schedule,
+    HIGH_PRICE_CAMPAIGN, LEGACY_CAMPAIGN, _shortage_probability, build_design, campaign_for_targets,
+    load_priority_targets, verify_selected_schedule,
 )
 
 
@@ -39,3 +41,19 @@ class EntryM2PriorityScreenTests(unittest.TestCase):
         self.assertEqual(_shortage_probability(99, 0.1), 1.0)
         p_rare = 636 / 270_725
         self.assertTrue(0 < _shortage_probability(60_000, p_rare) < 0.001)
+
+    def test_reviewed_high_price_campaign_keeps_every_queue_and_budget(self):
+        targets = Path(__file__).parents[1] / "training" / "data" / "badugi_m2_high_price_targets.json"
+        campaign = campaign_for_targets(HIGH_PRICE_CAMPAIGN.targets_sha256)
+        design = build_design(load_priority_targets(targets, campaign), campaign)
+        self.assertEqual(design["plannedCompletedAttempts"], 4_000)
+        self.assertEqual(design["maxReservedDeals"], 553_115)
+        self.assertEqual(len(design["queues"]), 8)
+        self.assertEqual(design["acceptedPerProfilePerQueue"], 100)
+        self.assertEqual({row["requiredAccepts"] for row in design["queues"]}, {500})
+        self.assertLessEqual(design["binomialPlanningUnionBound"], .005)
+        self.assertEqual(LEGACY_CAMPAIGN.attempts, 4_900)
+        with self.assertRaises(ValueError):
+            load_priority_targets(targets, LEGACY_CAMPAIGN)
+        with self.assertRaises(ValueError):
+            campaign_for_targets("0" * 64)

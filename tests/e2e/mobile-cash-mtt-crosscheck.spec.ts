@@ -8,6 +8,7 @@ import {
   selectGameVariantFromSelector,
   enterTitleIfPresent,
 } from "./authHelper";
+import { cashOutToSelector } from "./helpers/core5LifecycleE2EHelper";
 import {
   waitForE2EDriver,
   playOneHandProgression,
@@ -83,21 +84,13 @@ async function playHand(page: Page, info: TestInfo) {
   expect(result.status).toBe("PASS");
   mark(info, "hand-complete", result);
 }
-async function cashToMenu(page: Page) {
-  await page.getByTestId("hand-result-cash-out").click();
-  await page
-    .getByRole("dialog", { name: "Cash out result" })
-    .getByRole("button", { name: "ゲーム選択", exact: true })
-    .click();
-  await expect(page.getByTestId("menu-ring")).toBeVisible();
-}
 async function pause(page: Page) {
   if (await page.getByTestId("hand-result-overlay").isVisible()) {
     await page.getByTestId("hand-result-next-hand").click();
     await expect(page.getByTestId("hand-result-overlay")).toBeHidden();
   }
-  await page.getByLabel("対局メニュー", { exact: true }).click();
-  await page.getByRole("button", { name: "大会を中断", exact: true }).click();
+  await page.getByLabel(/^(対局メニュー|Table menu)$/).click();
+  await page.getByRole("button", { name: /^(大会を中断|Pause tournament)$/ }).click();
   await expect(page.getByTestId("menu-ring")).toBeVisible();
 }
 async function startFixture(page: Page, variant: string, info: TestInfo) {
@@ -164,7 +157,7 @@ test("Cash Badeucey to Badugi MTT through the tournament hub", async ({
   try {
     await checkTable(page, BADEUCEY, "cash", info);
     await playHand(page, info);
-    await cashToMenu(page);
+    await cashOutToSelector(page);
     await page.getByTestId("menu-tournament").click();
     await page.getByTestId("tournament-stage-store").click();
     await page.getByTestId("tournament-start").click();
@@ -210,7 +203,7 @@ for (const scenario of ["boundary", "bet", "draw", "reload", "reverse"]) {
       const afterCash = await saved(page);
       mark(info, "saved-after-cash", afterCash);
       expect(afterCash.tournamentState).toEqual(before.tournamentState);
-      await cashToMenu(page);
+      await cashOutToSelector(page);
       if (scenario === "reload") {
         await page.reload();
         await enterTitleIfPresent(page);

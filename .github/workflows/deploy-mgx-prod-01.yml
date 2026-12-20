@@ -339,10 +339,11 @@ jobs:
       - run: npm ci --legacy-peer-deps
       - run: python -m pip install -e './backend[test]'
       - run: npx playwright install --with-deps chromium webkit
-      - name: WebKit tournament and opponent portrait regressions
+      - name: Mobile tournament, portraits and Cash/MTT transitions
         run: >-
           bash scripts/ci/run-with-backend.sh bash -c
-          'npm run test:tournament:webkit && npx playwright test --config playwright.portraits.config.js'
+          'npm run test:tournament:webkit && npx playwright test --config playwright.portraits.config.js &&
+          npx playwright test --config playwright.mobile-crosscheck.config.js'
       - name: Upload opponent portrait evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -360,6 +361,7 @@ jobs:
             test-results/
             reports/ui/iphone-safari-tournament-landscape-controls.json
             reports/screenshots/iphone-safari-tournament-landscape-controls/
+            reports/mobile-cash-mtt/
           if-no-files-found: ignore
           retention-days: 14
 

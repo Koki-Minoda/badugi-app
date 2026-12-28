@@ -5,7 +5,7 @@ import { buildTournamentConfigFromStage } from '../src/config/tournamentStages.j
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
-const url = process.env.MGX_APP_URL ?? 'https://mgx-poker.com/game';
+const url = process.env.MGX_APP_URL ?? 'http://127.0.0.1:3000/dev/';
 const browser = await chromium.launch({ headless: true });
 try {
   const context = await browser.newContext();

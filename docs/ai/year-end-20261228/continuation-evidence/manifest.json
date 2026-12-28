@@ -55,8 +55,13 @@
     },
     {
       "file": "followup-review.md",
-      "bytes": 7432,
-      "sha256": "f3c240fd5018e6b33826566f5690146664f9acc13028c9aa43864bcf4b617262"
+      "bytes": 7428,
+      "sha256": "81c347ac0caa4c00f8972b6f185712e3d108f34541b5e4346a6c1e5586cbda0e"
+    },
+    {
+      "file": "followup-review.md.gz",
+      "bytes": 3585,
+      "sha256": "dd87820ebdd3f1297754aa736588022770e78f61cceadcb0321890327f40ba50"
     },
     {
       "file": "local-workflow-progress.json",
@@ -95,8 +100,18 @@
     },
     {
       "file": "provider-source-evidence.txt",
-      "bytes": 18955,
-      "sha256": "b3392cbda3118fa3791966db5706d2b02f9681da5b72a685c043d89e92dd4168"
+      "bytes": 18945,
+      "sha256": "e78c34493844a0d1f4502746a14a7fd3180b128359c07a23fda3c39bc358640d"
+    },
+    {
+      "file": "provider-source-evidence.txt.gz",
+      "bytes": 5651,
+      "sha256": "448cf03488e3f2c80a0c0f73c60570c4695c03d3779f769aa8f86068138664d1"
+    },
+    {
+      "file": "raw-evidence-publication.json",
+      "bytes": 1944,
+      "sha256": "905ef1cb0e547e4fcd21388d55e7e0f1a67fbbc288504167249cece0d2fb05b3"
     },
     {
       "file": "receipt.json",
@@ -105,8 +120,13 @@
     },
     {
       "file": "review.md",
-      "bytes": 5482,
-      "sha256": "ef0c5d14036dafd28d3ad77e3867aca3a05f902ee7533ade605b008f6c6d8848"
+      "bytes": 5456,
+      "sha256": "eacbf7ad60b87308905a033229b60cfa9915f3daa25a149086940e420b75fb9c"
+    },
+    {
+      "file": "review.md.gz",
+      "bytes": 2665,
+      "sha256": "8c943a8255c70725779c58fc194f8e5c22197e8524347ec462464981029cce5d"
     },
     {
       "file": "runtime-compatibility.json",
@@ -115,8 +135,8 @@
     },
     {
       "file": "security-doc-provenance.patch",
-      "bytes": 2877,
-      "sha256": "64c9d212e05f81b4206a636700b024330bde7d0d2584a393bff2adb03d3eafe2"
+      "bytes": 2871,
+      "sha256": "f9e8530e4dc0500986e083ad1e41b1972388ff7036d42658c60d6f9c74f25785"
     }
   ]
 }

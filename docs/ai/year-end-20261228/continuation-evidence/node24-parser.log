@@ -1,0 +1,11 @@
+✔ HTML parsing tolerates consecutive low surrogates in documents and fragments (11.547541ms)
+✔ the supported Node runtime keeps jsdom CommonJS parsing compatible with parse5 (224.228375ms)
+✔ selector parsing completes all four upstream quadratic regression cases within a bounded process (77.138834ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 346.443125

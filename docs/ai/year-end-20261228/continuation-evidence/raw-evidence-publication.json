@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-28T04:00:48.510354+00:00",
+  "originalProviderReceipts": "Refer to decompressed originals; CLI body receipts may exclude the final newline added when saving Markdown. Display copies are normalized derivatives.",
+  "records": [
+    {
+      "displayFile": "review.md",
+      "displaySha256": "eacbf7ad60b87308905a033229b60cfa9915f3daa25a149086940e420b75fb9c",
+      "originalArchive": "review.md.gz",
+      "originalBytes": 5482,
+      "originalSha256": "ef0c5d14036dafd28d3ad77e3867aca3a05f902ee7533ade605b008f6c6d8848",
+      "derivation": "Only trailing whitespace and extra final blank lines normalized for Git display; original bytes preserved in gzip. No findings or source logic changed."
+    },
+    {
+      "displayFile": "followup-review.md",
+      "displaySha256": "81c347ac0caa4c00f8972b6f185712e3d108f34541b5e4346a6c1e5586cbda0e",
+      "originalArchive": "followup-review.md.gz",
+      "originalBytes": 7432,
+      "originalSha256": "f3c240fd5018e6b33826566f5690146664f9acc13028c9aa43864bcf4b617262",
+      "derivation": "Only trailing whitespace and extra final blank lines normalized for Git display; original bytes preserved in gzip. No findings or source logic changed."
+    },
+    {
+      "displayFile": "provider-source-evidence.txt",
+      "displaySha256": "e78c34493844a0d1f4502746a14a7fd3180b128359c07a23fda3c39bc358640d",
+      "originalArchive": "provider-source-evidence.txt.gz",
+      "originalBytes": 18955,
+      "originalSha256": "b3392cbda3118fa3791966db5706d2b02f9681da5b72a685c043d89e92dd4168",
+      "derivation": "Only trailing whitespace and extra final blank lines normalized for Git display; original bytes preserved in gzip. No findings or source logic changed."
+    }
+  ],
+  "initialCheckpointWhitespaceCheck": "Reported raw Markdown hard-break spaces/source line-label blank spaces and patch context spaces; normalized display copies, raw originals retained. No product test failure."
+}

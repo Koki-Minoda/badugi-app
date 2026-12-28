@@ -2,8 +2,8 @@
 
 ## 独立コードレビュー
 
-**Target SHA:** c598f93c（base: main43959429）  
-**Review範囲:** 6ファイル（package.json / package-lock.json / scripts/ci/parser-dependency-security.test.mjs / src/rl/\_\_tests\_\_/drawObservationSchema.test.js / src/rl/drawObservationSchema.js / セキュリティドキュメント）  
+**Target SHA:** c598f93c（base: main43959429）
+**Review範囲:** 6ファイル（package.json / package-lock.json / scripts/ci/parser-dependency-security.test.mjs / src/rl/\_\_tests\_\_/drawObservationSchema.test.js / src/rl/drawObservationSchema.js / セキュリティドキュメント）
 **実行:** テスト・ビルド・ツール類は一切実行していない。コード静的読解のみ。
 
 ---
@@ -13,10 +13,10 @@
 #### F-01 ｜ MEDIUM（条件付きブロック）｜ `package.json` / `package-lock.json`
 **parse5 8.x ESM-only と Node 22 `require(esm)` の互換性**
 
-`"overrides": {"parse5": "8.1.1"}` は jsdom の推移的な `require('parse5')` にも適用される。parse5 v8 が ESM-only の場合、jsdom 内部の CommonJS `require()` は Node 22.12.0 未満では `ERR_REQUIRE_ESM` を投げる。  
+`"overrides": {"parse5": "8.1.1"}` は jsdom の推移的な `require('parse5')` にも適用される。parse5 v8 が ESM-only の場合、jsdom 内部の CommonJS `require()` は Node 22.12.0 未満では `ERR_REQUIRE_ESM` を投げる。
 
-- `require(esm)` unflagged は Node 22.12.0（2024-12 stable）以降が必要。CI が Node 22.11.x 以前に固定されている場合はランタイム破壊。  
-- `parser-dependency-security.test.mjs` の第2テスト（jsdom CJS互換性）は設計上この問題を検出できるが、**テスト通過は本レビューで確認していない**。  
+- `require(esm)` unflagged は Node 22.12.0（2024-12 stable）以降が必要。CI が Node 22.11.x 以前に固定されている場合はランタイム破壊。
+- `parser-dependency-security.test.mjs` の第2テスト（jsdom CJS互換性）は設計上この問題を検出できるが、**テスト通過は本レビューで確認していない**。
 - `entities: 9.0.0` の engines フィールドが `">=20.19.0"` と特定パッチ以上を要求している点も、CI Node バージョンの確認を要する。
 
 **修正必要条件:** CI が使用する Node 22 の具体バージョンが 22.12.0 以上であること、かつ parse5 8.1.1 の `exports` マップで `"require"` 条件が提供されていることを package.json または CI ログで明示する。第2テストが CI で GREEN であることを確認する。
@@ -57,9 +57,9 @@
 
 ### 不明点
 
-- jsdom が依存している parse5 の内部 `require()` パスが override でオーバーライドされるか（jsdom が parse5 を bundle しているか外部依存か）未確認。  
-- `DeuceToSevenSingleDrawEngine` の `applyForcedBets` の戻り値フィールド構造（コントローラ未提示）。  
-- CI の Node 22 具体バージョン（22.12.0 以上か否か）未確認。  
+- jsdom が依存している parse5 の内部 `require()` パスが override でオーバーライドされるか（jsdom が parse5 を bundle しているか外部依存か）未確認。
+- `DeuceToSevenSingleDrawEngine` の `applyForcedBets` の戻り値フィールド構造（コントローラ未提示）。
+- CI の Node 22 具体バージョン（22.12.0 以上か否か）未確認。
 - セキュリティドキュメントの内容は diff に含まれず未審査。
 
 ---
@@ -73,10 +73,10 @@
 | Low | 2（F-02, F-03） |
 | Info | 2（F-04, F-05） |
 
-**残Gate（本レビューで実施不可）:**  
-- CI パイプライン実行・テストグリーン確認  
-- parse5 8.1.1 の `package.json` exports マップ目視確認  
-- jsdom の parse5 依存解決経路の実機確認  
-- コントローラ / エンジンソースとの `metadata.potAmount` 仕様整合確認  
+**残Gate（本レビューで実施不可）:**
+- CI パイプライン実行・テストグリーン確認
+- parse5 8.1.1 の `package.json` exports マップ目視確認
+- jsdom の parse5 依存解決経路の実機確認
+- コントローラ / エンジンソースとの `metadata.potAmount` 仕様整合確認
 
 本レビューは仕様選択・実機動作・本番リリース承認を行うものではない。

@@ -130,7 +130,7 @@ Read-only extraction; no QA rerun or source edit.
   356:         hand,
   357:       };
   358:     });
-  359: 
+  359:
   360:     return createTableState({
   361:       handId: ctx.handId,
   362:       gameId: this.id,
@@ -211,7 +211,7 @@ Read-only extraction; no QA rerun or source edit.
   556:     const { players, pots, committed } = settleCurrentBets(next);
   557:     next.players = players;
   558:     next.pots = pots;
-  559: 
+  559:
   560:     const nextDrawRound = (next.drawRoundIndex ?? 0) + 1;
   561:     next.metadata = {
   562:       ...(next.metadata ?? {}),
@@ -220,16 +220,16 @@ Read-only extraction; no QA rerun or source edit.
   565:       lastCommittedToPot: committed,
   566:       potAmount: pots.reduce((sum, pot) => sum + Math.max(0, pot.amount ?? 0), 0),
   567:     };
-  568: 
+  568:
   569:     if (nextDrawRound > this.maxDrawRounds) {
   570:       return this.resolveShowdown(next).state;
   571:     }
-  572: 
+  572:
   573:     return this.transitionToDraw(next, nextDrawRound);
 
 === src/games/draw/DeuceToSevenSingleDrawEngine.js lines 1-20; git blob 2d6ec0d2e9c085d964853cb9fef775e8930cde41 ===
     1: import { DeuceToSevenTripleDrawEngine } from "./DeuceToSevenTripleDrawEngine.js";
-    2: 
+    2:
     3: export class DeuceToSevenSingleDrawEngine extends DeuceToSevenTripleDrawEngine {
     4:   constructor({ deckManager = null } = {}) {
     5:     super({
@@ -246,7 +246,7 @@ Read-only extraction; no QA rerun or source edit.
    16:     });
    17:   }
    18: }
-   19: 
+   19:
    20: export default DeuceToSevenSingleDrawEngine;
 
 === src/games/draw/DeuceToSevenTripleDrawController.js lines 233-238; git blob fac47fdd1ef25bc71d759ba5fcc7778b53f44592 ===
@@ -300,7 +300,7 @@ Read-only extraction; no QA rerun or source edit.
   695:     const targetSeat = typeof seatIndex === "number" ? seatIndex : engineState?.actingPlayerIndex;
   696:     const player = engineState?.players?.[targetSeat];
   697:     if (!player?.isCPU) return null;
-  698: 
+  698:
   699:     const tierId = options?.tierConfig?.id ?? "standard";
   700:     const phase = String(engineState?.street ?? "BET").toUpperCase();
   701:     const legalActionsRaw = deriveLegalActions(engineState ?? {}, targetSeat);
@@ -397,12 +397,12 @@ Read-only extraction; no QA rerun or source edit.
    27:     const state = engine.applyForcedBets(raw);
    28:     const payload = buildDrawObservationPayload({ state, seatIndex: 0, variantId });
    29:     const vector = buildDrawObservationVector(payload);
-   30: 
+   30:
    31:     expect(state.pots).toEqual([]);
    32:     expect(state.players.map((player) => player.bet)).toEqual([1, 2]);
    33:     expect(payload.features.pot).toBe(3);
    34:     expect(vector[24]).toBeCloseTo(3 / (99 * 6));
-   35: 
+   35:
    36:     const snapshotPayload = buildDrawObservationPayload({
    37:       state: { ...state, pot: 3 },
    38:       seatIndex: 0,
@@ -416,4 +416,3 @@ Read-only extraction; no QA rerun or source edit.
    46:     });
    47:     expect(collectedPayload.features.pot).toBe(11);
    48:   });
-

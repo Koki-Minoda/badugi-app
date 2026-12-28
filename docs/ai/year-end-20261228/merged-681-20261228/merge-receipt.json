@@ -1,0 +1,37 @@
+{
+  "recorded_at_utc": "2026-12-28T11:12:27.976Z",
+  "repository": "Koki-Minoda/badugi-app",
+  "pr": 681,
+  "expected_head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+  "merge_result": {
+    "sha": "db9153a95e150a6fccb86037a982032bd942e0fd",
+    "merged": true,
+    "message": "Pull Request successfully merged"
+  },
+  "actual_main_commit": {
+    "sha": "db9153a95e150a6fccb86037a982032bd942e0fd",
+    "tree": "506e2f81502ddd613ed44507006ae66635142ed0",
+    "parents": [
+      "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "5cefb5e0205063f6ad04119f22d1be9cc7054de2"
+    ]
+  },
+  "pr_qa": {
+    "run_id": 52259102181,
+    "qa_success": 18,
+    "deploy": "skipped, PR event"
+  },
+  "main_push_run": {
+    "id": 52282762595,
+    "status": "in_progress; not certified"
+  },
+  "production_authority": {
+    "source": "Human CEO current-conversation answer",
+    "answer_verbatim": "進めて良い",
+    "scope": "verified normal maintenance through existing automatic production deployment; no gate waiver"
+  },
+  "merged_this_task": 1,
+  "formal_model_adoptions": 0,
+  "physical_iPhone_resolution": "UNVERIFIED",
+  "branch_deleted": false
+}

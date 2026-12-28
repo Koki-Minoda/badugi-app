@@ -1,0 +1,22 @@
+{
+  "observed_at_utc": "2026-12-28T08:50:32.884975+00:00",
+  "run_id": 52259102181,
+  "quality_job_id": 161608323871,
+  "run_head_sha": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+  "actual_checkout_sha": "59f24fda08256bce40fd970ff83ba4046e39cf1b",
+  "actual_checkout_ref": "refs/pull/681/merge",
+  "base_main_at_checkout": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "checkout_parents": [
+    "43959429993f9d6cc7a1c6369b1b185a37852d55",
+    "5cefb5e0205063f6ad04119f22d1be9cc7054de2"
+  ],
+  "head_tree": "506e2f81502ddd613ed44507006ae66635142ed0",
+  "checkout_tree": "506e2f81502ddd613ed44507006ae66635142ed0",
+  "tree_identical": true,
+  "evidence": "quality completed log + GitHub git commit objects",
+  "limitations": [
+    "head commit, PR merge checkout commit, future main merge and public release are distinct",
+    "tree identity is source identity only, not quality/production certification"
+  ],
+  "watcher_mutations": 0
+}

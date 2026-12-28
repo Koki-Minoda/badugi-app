@@ -1,0 +1,25 @@
+{
+  "target": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+  "base": "db9153a95e150a6fccb86037a982032bd942e0fd",
+  "started_at_utc": "2026-12-28T11:16:29.191336+00:00",
+  "provider": "existing Claude CLI subscription OAuth",
+  "requested_model": "claude-sonnet-4-6",
+  "tools": [],
+  "mcp_servers": {},
+  "input_sha256": "263873ccf841d1f4846d56f3577baf162cd7c2584d1fa371787b157fc85d20b3",
+  "input_chars": 30139,
+  "QA_CI_or_browser_runs_by_QM": 0,
+  "exit_code": 0,
+  "is_error": false,
+  "models": [
+    "claude-haiku-4-5-20251001",
+    "claude-sonnet-4-6"
+  ],
+  "raw_result_utf8_sha256": "b07f0592c26a35f1c805548e899d8f8556b5087ba1eb4691855791f1f5f45f1f",
+  "rendered_markdown_sha256": "80af90a350b3ecd99f6a19477af36b73b0097d0ec5fd7cd9ecb38b9a63071c8f",
+  "rendered_markdown_bytes": 4999,
+  "render_transform": "JSON decoded result UTF-8 plus one LF; no normalization",
+  "completed_at_utc": "2026-12-28T11:17:49.745266+00:00",
+  "head_after": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+  "status_after": ""
+}

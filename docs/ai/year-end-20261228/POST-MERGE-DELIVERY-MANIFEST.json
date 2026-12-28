@@ -1,0 +1,104 @@
+{
+  "prepared_at_utc": "2026-12-28T11:30:33.474430+00:00",
+  "scope": "post681 merge metadata, final PR681 CI and PR430 local/independent review; main deploy still pending",
+  "raw_private_published": false,
+  "files": [
+    {
+      "path": "merged-681-20261228/merge-receipt.json",
+      "bytes": 1144,
+      "sha256": "6cf7423fa85044a992cb18eef9dc6fb577cad1e713ba70e84aaa41a64b6b6bea"
+    },
+    {
+      "path": "merged-681-20261228/open-pr-snapshot-after-681.json",
+      "bytes": 289840,
+      "sha256": "d92b74d70f2644a9af8504175dafe0f68a57950c1d33aa6c9c3a3c0b785b74ac"
+    },
+    {
+      "path": "integration-681-20261228/ci-final/WATCH-SUMMARY.md",
+      "bytes": 1972,
+      "sha256": "7d0d562535cf3d7e4ae87fcf2c6278943cc07ab77b9ed134bca7c1f0262df0d6"
+    },
+    {
+      "path": "integration-681-20261228/ci-final/CI-WATCH-MANIFEST.json",
+      "bytes": 2472,
+      "sha256": "ad8ef871738cf1e01bddf0249d89071b9d32f99bf2e742959c58bd085e1b9009"
+    },
+    {
+      "path": "integration-681-20261228/ci-final/selected-success-log-receipts.json",
+      "bytes": 1740,
+      "sha256": "a374e6b5825324509559fcfd6e06397d2d75c6d5d444c3897543b1081ad0c9a8"
+    },
+    {
+      "path": "integration-681-20261228/ci-final/checkout-source-binding.json",
+      "bytes": 936,
+      "sha256": "df9c316809d9b9e897962577b00105539389d6767e0b928f7e45d39133012d66"
+    },
+    {
+      "path": "integration-681-20261228/ci-final/job-161608323959-success-curated.log",
+      "bytes": 322,
+      "sha256": "43bbc47bc2b6352d159920a3f2a0f7ba79399229b4e9060b5321d979f96f025d"
+    },
+    {
+      "path": "integration-681-20261228/ci-final/job-161608324452-success-curated.log",
+      "bytes": 476,
+      "sha256": "3397f4ed50635bd460ec6fd91e8d7456fdaf2098c9421472ce4449ca7e006873"
+    },
+    {
+      "path": "integration-681-20261228/ci-final/job-161608324249-success-curated.log",
+      "bytes": 476,
+      "sha256": "fb41feca15a8272498c51b8941a207216f6d67f5f33bbc930147ce8cdc9edcbc"
+    },
+    {
+      "path": "integration-430-20261228/REVIEW-PACKET.md",
+      "bytes": 6924,
+      "sha256": "bb15ac538043843125b635855c1a9e68b30d358be3bcf448bdd568ff097ff8dc"
+    },
+    {
+      "path": "integration-430-20261228/candidate-manifest.json",
+      "bytes": 2601,
+      "sha256": "7060a4e0d61b84be6bfd3f73556e9905f6cdaf14f907de57aafd391df819986b"
+    },
+    {
+      "path": "integration-430-20261228/prechecks.json",
+      "bytes": 7931,
+      "sha256": "0a7001b5d4aba87bd88092ee54cfbdec18d5340dff2c81da39a86488d0592a32"
+    },
+    {
+      "path": "integration-430-20261228/receipt.json",
+      "bytes": 3510,
+      "sha256": "13b22489503370449df6244359c2d444baa147052d857aaa9ba75487ae7df968"
+    },
+    {
+      "path": "integration-430-20261228/qm/QM-FINAL-REVIEW.md",
+      "bytes": 7552,
+      "sha256": "7e1168f7ef44ddf6dfbebf9b606e4189ecdea6e6c9ff7ba44c994bebf56e0d0c"
+    },
+    {
+      "path": "integration-430-20261228/qm/provider-final-review.md",
+      "bytes": 4999,
+      "sha256": "80af90a350b3ecd99f6a19477af36b73b0097d0ec5fd7cd9ecb38b9a63071c8f"
+    },
+    {
+      "path": "integration-430-20261228/qm/provider-final-receipt.json",
+      "bytes": 1014,
+      "sha256": "a4ff24dd20663da290b82fc742bed111d08587b98bd1c7bf25a3e8ba774365a6"
+    },
+    {
+      "path": "integration-430-20261228/qm/four-blob-source-rebind.json",
+      "bytes": 1460,
+      "sha256": "746378b9ac48b103efae6e23198c308b54fbb78c7f4fb9b47430eb8db980fc55"
+    },
+    {
+      "path": "integration-430-20261228/qm/four-file.diff.gz",
+      "bytes": 2357,
+      "sha256": "bb5628b7dbd56fff70bb6b96b4648c19a6a372ed0c58fee85b6a8115874e009a",
+      "decoded_original_sha256": "1d36ab91ecdf643104c8e5be926ea00252cbd98488d83f5b12a29819c7187c13",
+      "original_representation": "unified diff; compressed to preserve context-line spaces without whitespace-check suppression"
+    },
+    {
+      "path": "integration-430-20261228/qm/same-head-qa-readonly-summary.json",
+      "bytes": 4564,
+      "sha256": "8b2052674a70cd87f633490af7e9b5793bc4c0d8b29edbb8444160a77a2ba52b"
+    }
+  ]
+}

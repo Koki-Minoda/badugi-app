@@ -1,0 +1,73 @@
+{
+  "created_at_utc": "2026-12-28T09:53:20.318419+00:00",
+  "run_id": 52259102181,
+  "head_sha": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+  "event": "pull_request",
+  "attempt": 1,
+  "status": "completed",
+  "conclusion": "success",
+  "qa_count": 18,
+  "qa_all_success": true,
+  "deploy_conclusion": "skipped",
+  "snapshot_count": 112,
+  "watcher_mutations": 0,
+  "source_identity_only_checkout_tree_identical": true,
+  "files": {
+    "watch_ci.py": {
+      "bytes": 6005,
+      "sha256": "a9f611c3f6dd02cf6bde43cdf580ec3b250700434e587dca40b9db6c7fed424a"
+    },
+    "run-identity.json": {
+      "bytes": 1278,
+      "sha256": "06e64603e963f1b149fcaffc89d2ba1657e65daf0b07180879baad8035edc943"
+    },
+    "latest.json": {
+      "bytes": 71308,
+      "sha256": "f1ac1fe19433c5994c37a628cf34460a6446c4d99ea371327e510a4c98e08311"
+    },
+    "stop-summary.json": {
+      "bytes": 71367,
+      "sha256": "2e28a47e4c18f16dc4c21103233277cb9a2c67bb79793bcf9d36602f6f1b3a89"
+    },
+    "stop-artifact-metadata.json": {
+      "bytes": 5801,
+      "sha256": "652212742003c4edfbcbce7ca8fd912fe649bee42396da3256fb8fef739a6291"
+    },
+    "quality-success-curated.log": {
+      "bytes": 916,
+      "sha256": "ce06fc1c9a4510a3a2ce643fa09fb071da4704369b0738bf0a746156e4a1cd3c"
+    },
+    "quality-success-receipt.json": {
+      "bytes": 520,
+      "sha256": "c0df111d4771646e0e2dd8e03d770af40fba9118d2b4d7f6115cb9cc87937f97"
+    },
+    "checkout-curated.log": {
+      "bytes": 532,
+      "sha256": "bfd3c42ea660a852d12a4a2076a914c8288a39d669400cbcb21ff5b41e0dc75d"
+    },
+    "checkout-source-binding.json": {
+      "bytes": 936,
+      "sha256": "df9c316809d9b9e897962577b00105539389d6767e0b928f7e45d39133012d66"
+    },
+    "selected-success-log-receipts.json": {
+      "bytes": 1740,
+      "sha256": "a374e6b5825324509559fcfd6e06397d2d75c6d5d444c3897543b1081ad0c9a8"
+    },
+    "WATCH-SUMMARY.md": {
+      "bytes": 1972,
+      "sha256": "7d0d562535cf3d7e4ae87fcf2c6278943cc07ab77b9ed134bca7c1f0262df0d6"
+    },
+    "job-161608323959-success-curated.log": {
+      "bytes": 322,
+      "sha256": "43bbc47bc2b6352d159920a3f2a0f7ba79399229b4e9060b5321d979f96f025d"
+    },
+    "job-161608324249-success-curated.log": {
+      "bytes": 476,
+      "sha256": "fb41feca15a8272498c51b8941a207216f6d67f5f33bbc930147ce8cdc9edcbc"
+    },
+    "job-161608324452-success-curated.log": {
+      "bytes": 476,
+      "sha256": "3397f4ed50635bd460ec6fd91e8d7456fdaf2098c9421472ce4449ca7e006873"
+    }
+  }
+}

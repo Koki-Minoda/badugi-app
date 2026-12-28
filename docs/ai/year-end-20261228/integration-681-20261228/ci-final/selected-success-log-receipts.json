@@ -1,0 +1,39 @@
+{
+  "observed_at_utc": "2026-12-28T09:53:20.317606+00:00",
+  "logs": [
+    {
+      "job_id": 161608323959,
+      "name": "mobile-webkit-qa",
+      "head_sha": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+      "conclusion": "success",
+      "completed_at_utc": "2026-12-28T09:08:16Z",
+      "raw_relative_path": "private-raw/job-161608323959-success.log",
+      "raw_bytes": 392695,
+      "raw_sha256": "26b378dd56a04a41896f044d49aa96e2e4fd92d62b8b439a53e21b91b65cc701",
+      "curated_sha256": "43bbc47bc2b6352d159920a3f2a0f7ba79399229b4e9060b5321d979f96f025d"
+    },
+    {
+      "job_id": 161608324249,
+      "name": "core5-device-qa (desktop)",
+      "head_sha": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+      "conclusion": "success",
+      "completed_at_utc": "2026-12-28T09:51:58Z",
+      "raw_relative_path": "private-raw/job-161608324249-success.log",
+      "raw_bytes": 1495570,
+      "raw_sha256": "bc79eaa781c537317621ac5e55769da83a6b5a3abd42b9bcd9de36af83c8651c",
+      "curated_sha256": "fb41feca15a8272498c51b8941a207216f6d67f5f33bbc930147ce8cdc9edcbc"
+    },
+    {
+      "job_id": 161608324452,
+      "name": "core5-device-qa (android)",
+      "head_sha": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+      "conclusion": "success",
+      "completed_at_utc": "2026-12-28T09:50:04Z",
+      "raw_relative_path": "private-raw/job-161608324452-success.log",
+      "raw_bytes": 1540472,
+      "raw_sha256": "31727cb075a87d7ef560148126e641322093b765afe13938546773448308df11",
+      "curated_sha256": "3397f4ed50635bd460ec6fd91e8d7456fdaf2098c9421472ce4449ca7e006873"
+    }
+  ],
+  "scope": "Selected remote completed-job logs. Raw remains internal. No physical touch, model strategy strength, production deployment certification."
+}

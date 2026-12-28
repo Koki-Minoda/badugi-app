@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-28T11:15:30.154204+00:00",
+  "worktree": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr430-final-main-20261228",
+  "worktreeGitDir": "/Users/koki/Documents/Codex/Projects/badugi-app/.git/worktrees/mgx-pr430-final-main-20261228",
+  "commonGitDir": "/Users/koki/Documents/Codex/Projects/badugi-app/.git",
+  "isolation": "Dedicated worktree HEAD/index; shared canonical object/ref store. No tracked edits to other checkouts.",
+  "branch": "codex/mgx-mtt-start-latency-20261121",
+  "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+  "tree": "694097c944244d41fae70449f1bca6f96437e611",
+  "parents": [
+    "a514eabbd414d40205c7733af7efa3cf89ce1723",
+    "db9153a95e150a6fccb86037a982032bd942e0fd"
+  ],
+  "mainBase": "db9153a95e150a6fccb86037a982032bd942e0fd",
+  "history": "Original branch d5 normally fast-forwarded to preserved a514, then ordinary no-ff merge of actual main. No conflicts, rebase or force.",
+  "fourFileBlobs": [
+    {
+      "path": "scripts/measure-mtt-start-latency.mjs",
+      "headBlob": "ab3e67e6b4714271081d5212ce8b1cbf531dcea3",
+      "dd9Blob": "ab3e67e6b4714271081d5212ce8b1cbf531dcea3",
+      "exactMatch": true
+    },
+    {
+      "path": "src/ui/App.jsx",
+      "headBlob": "585b791075567e5d2380d5d596d33b9f4072fa1a",
+      "dd9Blob": "585b791075567e5d2380d5d596d33b9f4072fa1a",
+      "exactMatch": true
+    },
+    {
+      "path": "src/ui/utils/__tests__/npcAutoActionTiming.test.js",
+      "headBlob": "1c14b0606226aa6dfa6b719602db6d5cc52d1120",
+      "dd9Blob": "1c14b0606226aa6dfa6b719602db6d5cc52d1120",
+      "exactMatch": true
+    },
+    {
+      "path": "src/ui/utils/npcAutoActionTiming.js",
+      "headBlob": "9ad99b35ceb1a72682fb7e66a0a517d4e73a08c1",
+      "dd9Blob": "9ad99b35ceb1a72682fb7e66a0a517d4e73a08c1",
+      "exactMatch": true
+    }
+  ],
+  "allOtherTreePathsEqualMain": true,
+  "heldPot": [
+    {
+      "path": "src/rl/__tests__/drawObservationSchema.test.js",
+      "headBlob": "2b3248fe3fd6184b773fa8eb24e859d0e4cf0ad5",
+      "mainBlob": "2b3248fe3fd6184b773fa8eb24e859d0e4cf0ad5"
+    },
+    {
+      "path": "src/rl/drawObservationSchema.js",
+      "headBlob": "4155534e70a711ce5894fc871e12a4770b7e0d0d",
+      "mainBlob": "4155534e70a711ce5894fc871e12a4770b7e0d0d"
+    }
+  ],
+  "heldModelDifference": 0,
+  "localOriginalBranchUpdated": true,
+  "remoteOriginalPRHeadAtStart": "d5e2e55c18bc12f0ab5aa93b7c656954144f799c",
+  "remoteUpdatePerformed": false,
+  "a514PrepBranchHeadNow": "a514eabbd414d40205c7733af7efa3cf89ce1723",
+  "existingDd9PrepHeadNow": "dd9c8522707c8515cf8715721a2f9bf3ec4773d8",
+  "trackedChanges": ""
+}

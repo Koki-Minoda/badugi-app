@@ -1,0 +1,108 @@
+{
+  "at": "2026-12-28T11:17:41.446606+00:00",
+  "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+  "mainBase": "db9153a95e150a6fccb86037a982032bd942e0fd",
+  "localCheckStepsExit0": 13,
+  "trackedChanges": "",
+  "mainDiffFiles": 4,
+  "heldPotModelDifference": 0,
+  "remotePRHeadLastObserved": "d5e2e55c18bc12f0ab5aa93b7c656954144f799c",
+  "pushPRreadyCIMergeDeployment": "NOT_PERFORMED_BY_DEVELOPER",
+  "sameHeadIndependentReview": "PENDING_ROOT",
+  "sameHeadRemoteCI": "NOT_RUN",
+  "physicalFingerActions": 0,
+  "files": [
+    {
+      "name": "REVIEW-PACKET.md",
+      "sha256": "bb15ac538043843125b635855c1a9e68b30d358be3bcf448bdd568ff097ff8dc"
+    },
+    {
+      "name": "build.log",
+      "sha256": "b1404bf255e1467588ad517fc37efd836e1f5bbfb221f953523917bae7cf1234"
+    },
+    {
+      "name": "candidate-manifest.json",
+      "sha256": "7060a4e0d61b84be6bfd3f73556e9905f6cdaf14f907de57aafd391df819986b"
+    },
+    {
+      "name": "diff-check.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "final-state.json",
+      "sha256": "c9149bd1fe20ba65cc1fae583a542ef293a692944327f94a2a3e663b165161b2"
+    },
+    {
+      "name": "full-audit.log",
+      "sha256": "e865927553e8098f3619ad0209a756674e0d6a3d2e3e27db53ce003b2bb3f922"
+    },
+    {
+      "name": "install.log",
+      "sha256": "f1151f0cfef66f09757afa39d622f29097bf384406ad7b3ad183ccfa379c9c75"
+    },
+    {
+      "name": "lint.log",
+      "sha256": "7c8f75941e2a833a5daddaf0ececa0c86b32dc6b6988661b0f888a94844c03f8"
+    },
+    {
+      "name": "local-build-release.json",
+      "sha256": "c107bcb1427a8ee26af5c54cafabd9026e169a7c34b9291163cceb526e9ebc8d"
+    },
+    {
+      "name": "main-four-file.diff",
+      "sha256": "a15209876a6fae292cc0917494fdd620db6f21f4ff341e306f12b30b6b38da17"
+    },
+    {
+      "name": "measure-syntax.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "onnx-build.log",
+      "sha256": "d936db8a066a52d3d514bf7a34a7c32ff1c745734029bdc8cead8a04ac52bedc"
+    },
+    {
+      "name": "parser.log",
+      "sha256": "b040e5ca78a3c09822d73ff84587b89f0b5647ba53cbb86258d27d9aa0810565"
+    },
+    {
+      "name": "prechecks.json",
+      "sha256": "0a7001b5d4aba87bd88092ee54cfbdec18d5340dff2c81da39a86488d0592a32"
+    },
+    {
+      "name": "production-audit.log",
+      "sha256": "70d27d1476cdf20c410664354e70f8ba5e8fc959c9ce1a3630c4402f69a18378"
+    },
+    {
+      "name": "remote-pr-after-checks.json",
+      "sha256": "c9c5b5450fa5fd013a745ba9d4c486c44434825963464a8e8b896217943338a9"
+    },
+    {
+      "name": "rollback-timer-only.diff",
+      "sha256": "18189419c72bea038a69af895f156ef124a1109113e20a15216a36009c0e5c62"
+    },
+    {
+      "name": "run-checks.py",
+      "sha256": "75a52cdf74bf5fd837ef54441926430aeb64447bafb4029d8ede7fca3ef7cb7d"
+    },
+    {
+      "name": "runtime.log",
+      "sha256": "b36f7c4d8fb16d88a0a85cf2795a20c609a2f0db7a037dbe37caf5e02fff801e"
+    },
+    {
+      "name": "safety.log",
+      "sha256": "398dbb85a7c1294b06cf2885c17f2df66dbbd49951a0ec98746953a99cac3d35"
+    },
+    {
+      "name": "starting-state.json",
+      "sha256": "f5995467e7e9f2bdec7767d4fdae554951660cd67c37ecd449b444a035fcdbc2"
+    },
+    {
+      "name": "tier1.log",
+      "sha256": "652b267f7a8715f9855105382905ac58f5757646e2ef16ff97942eec72996918"
+    },
+    {
+      "name": "timer-unit.log",
+      "sha256": "a2af8a450342b72635f47cc2e469ad9ab9c878c235b9b947893e4a4e2211a9fe"
+    }
+  ]
+}

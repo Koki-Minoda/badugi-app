@@ -1,5 +1,8 @@
 # ENISHI-LAB 年内PR収束・役員改善実行報告 — 2026-12-28
 
+> 最新の統合・配備段階は [実行進捗](MERGE-PROGRESS-20261228.md) を参照。下記の取得値は各時点の履歴。
+
+
 **最新現況: 17:22:32 JST** — [current-state overlay](CURRENT-STATE-20261228T082232Z.md)を優先。#284 Draft/HOLD、#681 CI未合格。以下の旧取得値は履歴として保持。
 
 Status: CANDIDATE。Codex実行担当の集計。既存ClaudeのChief本文は別の限定要約と独立内容レビューを参照。これは12/28着手成果であり、12/31最終報告・Gate-7 Final Acceptanceではない。

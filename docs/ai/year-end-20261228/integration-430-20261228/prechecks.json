@@ -1,0 +1,202 @@
+[
+  {
+    "step": "runtime",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.npm/_npx/52027bd8fc0022aa/node_modules/node/bin/node",
+      "--version"
+    ],
+    "startedAt": "2026-12-28T11:14:45.846250+00:00",
+    "finishedAt": "2026-12-28T11:14:45.943863+00:00",
+    "durationSeconds": 0.097,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/runtime.log",
+    "sha256": "b36f7c4d8fb16d88a0a85cf2795a20c609a2f0db7a037dbe37caf5e02fff801e"
+  },
+  {
+    "step": "install",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.local/share/mise/installs/node/24.18.0/bin/npm",
+      "ci",
+      "--offline",
+      "--legacy-peer-deps",
+      "--no-audit"
+    ],
+    "startedAt": "2026-12-28T11:14:45.950270+00:00",
+    "finishedAt": "2026-12-28T11:14:47.742244+00:00",
+    "durationSeconds": 1.792,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/install.log",
+    "sha256": "f1151f0cfef66f09757afa39d622f29097bf384406ad7b3ad183ccfa379c9c75"
+  },
+  {
+    "step": "timer-unit",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr430-final-main-20261228/node_modules/.bin/vitest",
+      "run",
+      "--project=tier1",
+      "src/ui/utils/__tests__/npcAutoActionTiming.test.js"
+    ],
+    "startedAt": "2026-12-28T11:14:47.749212+00:00",
+    "finishedAt": "2026-12-28T11:14:48.410063+00:00",
+    "durationSeconds": 0.661,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/timer-unit.log",
+    "sha256": "a2af8a450342b72635f47cc2e469ad9ab9c878c235b9b947893e4a4e2211a9fe"
+  },
+  {
+    "step": "lint",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.local/share/mise/installs/node/24.18.0/bin/npm",
+      "run",
+      "lint"
+    ],
+    "startedAt": "2026-12-28T11:14:48.416497+00:00",
+    "finishedAt": "2026-12-28T11:14:51.955985+00:00",
+    "durationSeconds": 3.539,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/lint.log",
+    "sha256": "7c8f75941e2a833a5daddaf0ececa0c86b32dc6b6988661b0f888a94844c03f8"
+  },
+  {
+    "step": "build",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.local/share/mise/installs/node/24.18.0/bin/npm",
+      "run",
+      "build"
+    ],
+    "startedAt": "2026-12-28T11:14:51.963605+00:00",
+    "finishedAt": "2026-12-28T11:14:54.766391+00:00",
+    "durationSeconds": 2.803,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/build.log",
+    "sha256": "b1404bf255e1467588ad517fc37efd836e1f5bbfb221f953523917bae7cf1234"
+  },
+  {
+    "step": "onnx-build",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.local/share/mise/installs/node/24.18.0/bin/npm",
+      "run",
+      "test:build:onnx"
+    ],
+    "startedAt": "2026-12-28T11:14:54.773994+00:00",
+    "finishedAt": "2026-12-28T11:14:54.905943+00:00",
+    "durationSeconds": 0.132,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/onnx-build.log",
+    "sha256": "d936db8a066a52d3d514bf7a34a7c32ff1c745734029bdc8cead8a04ac52bedc"
+  },
+  {
+    "step": "tier1",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.local/share/mise/installs/node/24.18.0/bin/npm",
+      "run",
+      "test:tier1"
+    ],
+    "startedAt": "2026-12-28T11:14:54.912013+00:00",
+    "finishedAt": "2026-12-28T11:15:17.838957+00:00",
+    "durationSeconds": 22.927,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/tier1.log",
+    "sha256": "652b267f7a8715f9855105382905ac58f5757646e2ef16ff97942eec72996918"
+  },
+  {
+    "step": "safety",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.local/share/mise/installs/node/24.18.0/bin/npm",
+      "run",
+      "test:mgx:safety"
+    ],
+    "startedAt": "2026-12-28T11:15:17.846004+00:00",
+    "finishedAt": "2026-12-28T11:15:33.161825+00:00",
+    "durationSeconds": 15.316,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/safety.log",
+    "sha256": "398dbb85a7c1294b06cf2885c17f2df66dbbd49951a0ec98746953a99cac3d35"
+  },
+  {
+    "step": "parser",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.npm/_npx/52027bd8fc0022aa/node_modules/node/bin/node",
+      "--test",
+      "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr430-final-main-20261228/scripts/ci/css-dependency-security.test.mjs",
+      "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr430-final-main-20261228/scripts/ci/dependency-security.test.mjs",
+      "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr430-final-main-20261228/scripts/ci/parser-dependency-security.test.mjs"
+    ],
+    "startedAt": "2026-12-28T11:15:33.168121+00:00",
+    "finishedAt": "2026-12-28T11:15:33.984478+00:00",
+    "durationSeconds": 0.816,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/parser.log",
+    "sha256": "b040e5ca78a3c09822d73ff84587b89f0b5647ba53cbb86258d27d9aa0810565"
+  },
+  {
+    "step": "production-audit",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.npm/_npx/52027bd8fc0022aa/node_modules/node/bin/node",
+      "scripts/ci/audit-package-lock.mjs",
+      "--omit-dev"
+    ],
+    "startedAt": "2026-12-28T11:15:33.990941+00:00",
+    "finishedAt": "2026-12-28T11:15:34.546741+00:00",
+    "durationSeconds": 0.556,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/production-audit.log",
+    "sha256": "70d27d1476cdf20c410664354e70f8ba5e8fc959c9ce1a3630c4402f69a18378"
+  },
+  {
+    "step": "full-audit",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.npm/_npx/52027bd8fc0022aa/node_modules/node/bin/node",
+      "scripts/ci/audit-package-lock.mjs"
+    ],
+    "startedAt": "2026-12-28T11:15:34.552987+00:00",
+    "finishedAt": "2026-12-28T11:15:35.468488+00:00",
+    "durationSeconds": 0.916,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/full-audit.log",
+    "sha256": "e865927553e8098f3619ad0209a756674e0d6a3d2e3e27db53ce003b2bb3f922"
+  },
+  {
+    "step": "measure-syntax",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "/Users/koki/.npm/_npx/52027bd8fc0022aa/node_modules/node/bin/node",
+      "--check",
+      "scripts/measure-mtt-start-latency.mjs"
+    ],
+    "startedAt": "2026-12-28T11:15:35.475490+00:00",
+    "finishedAt": "2026-12-28T11:15:35.513355+00:00",
+    "durationSeconds": 0.038,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/measure-syntax.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "step": "diff-check",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "command": [
+      "git",
+      "diff",
+      "--check",
+      "db9153a95e150a6fccb86037a982032bd942e0fd",
+      "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0"
+    ],
+    "startedAt": "2026-12-28T11:15:35.519969+00:00",
+    "finishedAt": "2026-12-28T11:15:35.539752+00:00",
+    "durationSeconds": 0.02,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/430/final-main/diff-check.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

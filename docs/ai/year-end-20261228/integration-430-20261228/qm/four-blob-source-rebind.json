@@ -1,0 +1,32 @@
+{
+  "at_utc": "2026-12-28T11:15:36.412006+00:00",
+  "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+  "base": "db9153a95e150a6fccb86037a982032bd942e0fd",
+  "prior_timer_head": "dd9c8522707c8515cf8715721a2f9bf3ec4773d8",
+  "parents": [
+    "a514eabbd414d40205c7733af7efa3cf89ce1723",
+    "db9153a95e150a6fccb86037a982032bd942e0fd"
+  ],
+  "four_blob_map": {
+    "scripts/measure-mtt-start-latency.mjs": {
+      "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0": "ab3e67e6b4714271081d5212ce8b1cbf531dcea3",
+      "dd9c8522707c8515cf8715721a2f9bf3ec4773d8": "ab3e67e6b4714271081d5212ce8b1cbf531dcea3"
+    },
+    "src/ui/App.jsx": {
+      "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0": "585b791075567e5d2380d5d596d33b9f4072fa1a",
+      "dd9c8522707c8515cf8715721a2f9bf3ec4773d8": "585b791075567e5d2380d5d596d33b9f4072fa1a"
+    },
+    "src/ui/utils/__tests__/npcAutoActionTiming.test.js": {
+      "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0": "1c14b0606226aa6dfa6b719602db6d5cc52d1120",
+      "dd9c8522707c8515cf8715721a2f9bf3ec4773d8": "1c14b0606226aa6dfa6b719602db6d5cc52d1120"
+    },
+    "src/ui/utils/npcAutoActionTiming.js": {
+      "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0": "9ad99b35ceb1a72682fb7e66a0a517d4e73a08c1",
+      "dd9c8522707c8515cf8715721a2f9bf3ec4773d8": "9ad99b35ceb1a72682fb7e66a0a517d4e73a08c1"
+    }
+  },
+  "App_entire_source_equals_base_after_reversing_exact_two_edits": true,
+  "remaining_tree_diff": "",
+  "git_status": "",
+  "new_QA_by_QM": 0
+}

@@ -220,3 +220,38 @@ for (const scenario of ["boundary", "bet", "draw", "reload", "reverse"]) {
     }
   });
 }
+
+test("mode selection hitbox stays stable under a stationary edge pointer", async ({ page }, info) => {
+  const session = await openAuthenticatedGame(page, `${APP_URL}?variant=badugi&mode=cash`);
+  try {
+    await page.goto(new URL("/dev/menu", APP_URL).href);
+    const button = page.getByTestId("menu-ring");
+    await expect(button).toBeVisible();
+    await page.mouse.move(1, 1);
+    await expect.poll(() => button.evaluate(element => getComputedStyle(element).transform)).toBe("none");
+    const initial = await button.boundingBox();
+    expect(initial).toBeTruthy();
+    const point = { x: initial!.x + initial!.width * 0.85, y: initial!.y + initial!.height - 1.5 };
+    await page.mouse.move(point.x, point.y);
+    const samples = await button.evaluate(element => new Promise<Array<{ x: number; y: number; width: number; height: number; hover: boolean }>>(resolve => {
+      const rows: Array<{ x: number; y: number; width: number; height: number; hover: boolean }> = [];
+      function sample() {
+        const rect = element.getBoundingClientRect();
+        rows.push({ x: rect.x, y: rect.y, width: rect.width, height: rect.height, hover: element.matches(":hover") });
+        if (rows.length < 30) requestAnimationFrame(sample);
+        else resolve(rows);
+      }
+      requestAnimationFrame(sample);
+    }));
+    mark(info, "mode-selection-hitbox", { initial, point, samples });
+    const largestShift = Math.max(...samples.flatMap(rect => [
+      Math.abs(rect.x - initial!.x), Math.abs(rect.y - initial!.y),
+      Math.abs(rect.width - initial!.width), Math.abs(rect.height - initial!.height),
+    ]));
+    expect(largestShift).toBeLessThanOrEqual(0.1);
+    await button.click();
+    await expect(page).toHaveURL(/\/games\?mode=cash$/);
+  } finally {
+    await deleteAuthenticatedSession(page, session);
+  }
+});

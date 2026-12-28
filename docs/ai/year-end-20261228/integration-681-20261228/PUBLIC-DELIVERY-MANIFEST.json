@@ -1,0 +1,83 @@
+{
+  "created_at_utc": "2026-12-28T08:47:19.012743+00:00",
+  "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+  "scope": "curated local QA and independent source review; remote CI/release separate",
+  "private_raw_published": false,
+  "files": [
+    {
+      "path": "qm/QM-FINAL-REVIEW.md",
+      "bytes": 8820,
+      "sha256": "859af1250c5ea20f7e68fac6a5892109855fb0ab21db2efb5e2aba904ad043ef"
+    },
+    {
+      "path": "qm/provider-final-review.md",
+      "bytes": 5464,
+      "sha256": "22824819d6d0088d7d549cfb0924d660c6b0c1fb1ab5fdd064173deae7cf4f58"
+    },
+    {
+      "path": "qm/provider-final-receipt.json",
+      "bytes": 802,
+      "sha256": "028f58f70e56a7d66d726cf4a52359dd460475c60253625d7026ad3dedd9c442"
+    },
+    {
+      "path": "qm/provider-output-representation-receipt.json",
+      "bytes": 2317,
+      "sha256": "415a95c64a7e5262ce19d638024e52ba748b6e59f724ba81bcd1c87faf536449"
+    },
+    {
+      "path": "qm/six-blob-source-map.json",
+      "bytes": 2011,
+      "sha256": "532fed7521073a16f361dd53a77aec0814ba7253139d7e01d9b32716a6abead5"
+    },
+    {
+      "path": "qm/six-file.diff",
+      "bytes": 15214,
+      "sha256": "a8008974d0e8e1279cd263e64927a5f4f74361ba2fdad9e3d8044795b406512e"
+    },
+    {
+      "path": "qm/same-head-qa-readonly-summary.json",
+      "bytes": 3047,
+      "sha256": "846771589a9a1684bae1d4f4be02b00fae68305c4af9b22e07117a6d7db1f847"
+    },
+    {
+      "path": "qm/production-scope-readonly-check.json",
+      "bytes": 266,
+      "sha256": "d386aee0a1b910bf67493063600642b0c65a653868202ba43d15372cc298682b"
+    },
+    {
+      "path": "qa/prechecks.json",
+      "bytes": 4844,
+      "sha256": "a131d7d31386a2e9fdb037d33de91dbeefeda62ef5c67dbe313707978166c3dd"
+    },
+    {
+      "path": "qa/browser-local/FINAL-BINDING.md",
+      "bytes": 3148,
+      "sha256": "0498355fe4da4111caf93e55b55672dedf4897d045099d879e7ad08c2629248d"
+    },
+    {
+      "path": "qa/browser-local/final-browser-summary.json",
+      "bytes": 1475,
+      "sha256": "1530312ae1e6c8fb4909ba2dc85869f0079769c9046718b107e37c6850acf01e"
+    },
+    {
+      "path": "qa/browser-local/geometry-results.json",
+      "bytes": 555,
+      "sha256": "615d6bacca0c00a3c36740a9227473cde7d0b6bc643444f6b1e22b21702bd7e0"
+    },
+    {
+      "path": "qa/browser-local/served-sha-observations.json",
+      "bytes": 1319,
+      "sha256": "36a9daefcfa80a47c356b593d0d30fd7c5451762afa5e7cf6797295010eff700"
+    },
+    {
+      "path": "qa/browser-local/source-binding.json",
+      "bytes": 737,
+      "sha256": "a89380d3ed031ae64746aa26131ec76d8fccb441346710be941654be8e0450c7"
+    },
+    {
+      "path": "qa/browser-local/stronger-regression-delta.patch",
+      "bytes": 1298,
+      "sha256": "4aaeaa5468ba88aede5a0ea75b5af4dbbe03ca96a8b679dfbdbb0401654dcd4e"
+    }
+  ]
+}

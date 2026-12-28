@@ -1,0 +1,41 @@
+{
+  "at_utc": "2026-12-28T08:40:25.683785+00:00",
+  "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+  "base": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "prior_candidate": "c52e787f9847b024900a821354f2f8b7a07f3b3a",
+  "six_blob_map": {
+    "docs/security/2026-12-28-development-parser-advisories.md": {
+      "5cefb5e0205063f6ad04119f22d1be9cc7054de2": "757f3e1bbee654e59cb5ca3c1b7de58aa54e49f7",
+      "c52e787f9847b024900a821354f2f8b7a07f3b3a": "757f3e1bbee654e59cb5ca3c1b7de58aa54e49f7"
+    },
+    "package-lock.json": {
+      "5cefb5e0205063f6ad04119f22d1be9cc7054de2": "fc48cedd152fae5156db5ce58db27b27427f91bb",
+      "c52e787f9847b024900a821354f2f8b7a07f3b3a": "fc48cedd152fae5156db5ce58db27b27427f91bb"
+    },
+    "package.json": {
+      "5cefb5e0205063f6ad04119f22d1be9cc7054de2": "93d2b845d1a259e0f22a726ffb35fba3e8f41472",
+      "c52e787f9847b024900a821354f2f8b7a07f3b3a": "93d2b845d1a259e0f22a726ffb35fba3e8f41472"
+    },
+    "scripts/ci/parser-dependency-security.test.mjs": {
+      "5cefb5e0205063f6ad04119f22d1be9cc7054de2": "2f517a5d50ad8cc3899fdb7071867181611d4ee1",
+      "c52e787f9847b024900a821354f2f8b7a07f3b3a": "2f517a5d50ad8cc3899fdb7071867181611d4ee1"
+    },
+    "src/ui/screens/MainMenuScreen.jsx": {
+      "5cefb5e0205063f6ad04119f22d1be9cc7054de2": "abd32dd2b06ca76d8ad6d1b559290c0faaad3af7",
+      "c52e787f9847b024900a821354f2f8b7a07f3b3a": "abd32dd2b06ca76d8ad6d1b559290c0faaad3af7"
+    },
+    "tests/e2e/mobile-cash-mtt-crosscheck.spec.ts": {
+      "5cefb5e0205063f6ad04119f22d1be9cc7054de2": "56555ccb20c6716fdd0ea8773193927b559f3dc3",
+      "c52e787f9847b024900a821354f2f8b7a07f3b3a": "1b08a181bb2f48f2a72f04c178f3d98cc504658c"
+    }
+  },
+  "only_changed_file_from_prior": [
+    "tests/e2e/mobile-cash-mtt-crosscheck.spec.ts"
+  ],
+  "exact_additions_only": 2,
+  "existing_mobilecases_timeouts_force_retries_unchanged": true,
+  "original_MainMenu_except_removed_hover_transform_unchanged": true,
+  "git_status": "",
+  "qa_run_by_QM": false,
+  "provider_run_yet": false
+}

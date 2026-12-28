@@ -1,0 +1,1389 @@
+{
+  "observed_at_utc": "2026-12-28T08:48:19.304112+00:00",
+  "source": "GitHub GraphQL via gh pr list --state open --limit 200",
+  "scope": "fresh open-PR identity/one classification; detailed initial snapshot retains its own observation times",
+  "count": 65,
+  "draft": 64,
+  "ready": 1,
+  "counts": {
+    "A": 3,
+    "D": 44,
+    "C": 2,
+    "B": 12,
+    "E": 4,
+    "F": 0
+  },
+  "unclassified": 0,
+  "merged_in_this_task": 0,
+  "current_main_ref": {
+    "sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+    "source": "GitHub branch/main API, same call immediately before release fetch2026-12-28T08:47:35.928131Z"
+  },
+  "public_release": {
+    "commit": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+    "buildTime": "2026-12-20T18:29:28.193Z",
+    "source": "https://mgx-poker.com/release.json",
+    "fetched_at_utc": "2026-12-28T08:47:35.928131Z"
+  },
+  "qualification": "initial reported base SHA is historical PR metadata, not current main; source refs and current main are separate. No current CI PASS inferred from unchanged source. New run52259102181 pending full QA.",
+  "rows": [
+    {
+      "baseRefName": "main",
+      "headRefOid": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+      "isDraft": false,
+      "number": 681,
+      "title": "fix: resolve parser advisories and stabilize mode selection",
+      "updatedAt": "2026-12-28T08:43:53Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/681",
+      "classification": "A",
+      "initial_head": null,
+      "initial_reported_base": null,
+      "initial_detail_reference": null,
+      "classification_reason": "security + stable mode target; local and independent review complete; remote full CI/prod scope pending"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756",
+      "isDraft": true,
+      "number": 508,
+      "title": "Verify the Badugi M2 high-price pilot on the main-based CI",
+      "updatedAt": "2026-12-14T12:29:38Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/508",
+      "classification": "D",
+      "initial_head": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 508,
+        "fetched_at": "2026-12-28T02:46:16.147753+00:00"
+      },
+      "classification_reason": "82ahead/81behind・93file・競合。旧CI18成功でも累積researchは製品統合不可。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "8a441faa14dfcde963d8917f193c8f2716340b0e",
+      "isDraft": true,
+      "number": 502,
+      "title": "[MGX D03] Initialize a separate Badugi MTT specialist",
+      "updatedAt": "2026-12-02T14:47:07Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/502",
+      "classification": "A",
+      "initial_head": "8a441faa14dfcde963d8917f193c8f2716340b0e",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 502,
+        "fetched_at": "2026-12-28T02:46:16.148221+00:00"
+      },
+      "classification_reason": "4ファイルMTT専門モデル準備。旧head security失敗。現mainへ分離済、モデル採用ではない。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "isDraft": true,
+      "number": 496,
+      "title": "[Draft] Validate the Badugi M2 priority pilot pipeline on main-base CI",
+      "updatedAt": "2026-11-26T19:52:56Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/496",
+      "classification": "D",
+      "initial_head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 496,
+        "fetched_at": "2026-12-28T02:46:16.151514+00:00"
+      },
+      "classification_reason": "90file累積CI carrier、#495と同head。歴史来歴/予約未確定。"
+    },
+    {
+      "baseRefName": "codex/mgx-d03-entry-m2-integration-20261126",
+      "headRefOid": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "isDraft": true,
+      "number": 495,
+      "title": "[Draft] Record attempts and later predraw decisions for Badugi M2 pilot",
+      "updatedAt": "2026-11-26T19:53:25Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/495",
+      "classification": "D",
+      "initial_head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "initial_reported_base": {
+        "ref": "codex/mgx-d03-entry-m2-integration-20261126",
+        "sha": "5c6718a188d3cbeee86877438a17372f7c50b8eb"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 495,
+        "fetched_at": "2026-12-28T02:46:16.153183+00:00"
+      },
+      "classification_reason": "62condition M2 pilot、1391100 preview上限等の旧plan。#496同head。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+      "isDraft": true,
+      "number": 494,
+      "title": "[Draft] Run main-base CI for Badugi M2 opportunity collection and seed audits",
+      "updatedAt": "2026-11-26T11:50:33Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/494",
+      "classification": "D",
+      "initial_head": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 494,
+        "fetched_at": "2026-12-28T02:46:17.669321+00:00"
+      },
+      "classification_reason": "75file main-base CI carrier、#492/#490/#493を包含。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+      "isDraft": true,
+      "number": 493,
+      "title": "test: keep hand-review result open during save E2E",
+      "updatedAt": "2026-11-26T11:31:26Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/493",
+      "classification": "C",
+      "initial_head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 493,
+        "fetched_at": "2026-12-28T02:46:17.781386+00:00"
+      },
+      "classification_reason": "唯一の変更ファイルがmainとblob一致し全patch reverse-check成功。#504後mainに同差分あり。"
+    },
+    {
+      "baseRefName": "codex/mgx-d03-entry-m2-last-sources-20261126",
+      "headRefOid": "6dab89665d04b35b35c81993aad3d40b8571be36",
+      "isDraft": true,
+      "number": 492,
+      "title": "[MGX D03] Expand residual M2 root seeds across recorded hands",
+      "updatedAt": "2026-11-26T09:50:59Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/492",
+      "classification": "D",
+      "initial_head": "6dab89665d04b35b35c81993aad3d40b8571be36",
+      "initial_reported_base": {
+        "ref": "codex/mgx-d03-entry-m2-last-sources-20261126",
+        "sha": "1cc74989ccffb7a8323459888c6bb13727a250d1"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 492,
+        "fetched_at": "2026-12-28T02:46:18.115440+00:00"
+      },
+      "classification_reason": "17source展開・残33root未解決の旧index。"
+    },
+    {
+      "baseRefName": "codex/mgx-d03-entry-m2-collector-20261126",
+      "headRefOid": "a2f8e0439a2e6da96128cd9d2b8082fe1b4ed2db",
+      "isDraft": true,
+      "number": 490,
+      "title": "Summarize Badugi M2 opportunity deficits after safety collection",
+      "updatedAt": "2026-11-26T09:53:50Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/490",
+      "classification": "D",
+      "initial_head": "a2f8e0439a2e6da96128cd9d2b8082fe1b4ed2db",
+      "initial_reported_base": {
+        "ref": "codex/mgx-d03-entry-m2-collector-20261126",
+        "sha": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 490,
+        "fetched_at": "2026-12-28T02:46:18.250786+00:00"
+      },
+      "classification_reason": "completed collectorと265cell quotaの照合。zero rowsは強さでない。"
+    },
+    {
+      "baseRefName": "codex/mgx-d03-entry-m2-experiment-index-20261126",
+      "headRefOid": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+      "isDraft": true,
+      "number": 489,
+      "title": "Audit residual M2 experiment and schedule seeds",
+      "updatedAt": "2026-11-26T08:30:44Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/489",
+      "classification": "D",
+      "initial_head": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+      "initial_reported_base": {
+        "ref": "codex/mgx-d03-entry-m2-experiment-index-20261126",
+        "sha": "67e725fb16bfafb8cf9f356a9b639a3df43957d5"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 489,
+        "fetched_at": "2026-12-28T02:46:19.617681+00:00"
+      },
+      "classification_reason": "残75実験/12schedule index、50root source未解決。"
+    },
+    {
+      "baseRefName": "codex/mgx-d03-entry-m2-handtrace-index-20261126",
+      "headRefOid": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+      "isDraft": true,
+      "number": 488,
+      "title": "Index source-aware Badugi experiment deck exclusions",
+      "updatedAt": "2026-11-26T08:17:03Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/488",
+      "classification": "D",
+      "initial_head": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+      "initial_reported_base": {
+        "ref": "codex/mgx-d03-entry-m2-handtrace-index-20261126",
+        "sha": "8eeda5ef253846946f941418869f490f8179eee6"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 488,
+        "fetched_at": "2026-12-28T02:46:19.988292+00:00"
+      },
+      "classification_reason": "source-aware experiment index、旧予約union91456衝突。"
+    },
+    {
+      "baseRefName": "codex/mgx-d03-entry-m2-handtrace-audit-20261126",
+      "headRefOid": "8eeda5ef253846946f941418869f490f8179eee6",
+      "isDraft": true,
+      "number": 487,
+      "title": "Index recorded Badugi hand-trace deck seeds",
+      "updatedAt": "2026-11-26T08:05:02Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/487",
+      "classification": "D",
+      "initial_head": "8eeda5ef253846946f941418869f490f8179eee6",
+      "initial_reported_base": {
+        "ref": "codex/mgx-d03-entry-m2-handtrace-audit-20261126",
+        "sha": "66fe16564bcd3e7a9edb54092234ca36aa01cc87"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 487,
+        "fetched_at": "2026-12-28T02:46:20.023822+00:00"
+      },
+      "classification_reason": "828既存traceのsource-aware seed index、用途分離は別。"
+    },
+    {
+      "baseRefName": "codex/mgx-d03-entry-m2-source-aware-audit-20261126",
+      "headRefOid": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+      "isDraft": true,
+      "number": 486,
+      "title": "Audit recorded Badugi hand-trace deck seeds",
+      "updatedAt": "2026-11-26T07:48:08Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/486",
+      "classification": "D",
+      "initial_head": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+      "initial_reported_base": {
+        "ref": "codex/mgx-d03-entry-m2-source-aware-audit-20261126",
+        "sha": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 486,
+        "fetched_at": "2026-12-28T02:46:20.091987+00:00"
+      },
+      "classification_reason": "hand-trace producer監査、sample1656は全row証明でない。"
+    },
+    {
+      "baseRefName": "codex/mgx-d03-entry-m2-collector-20261126",
+      "headRefOid": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+      "isDraft": true,
+      "number": 485,
+      "title": "[MGX D03] Classify M2 seed collisions by source format",
+      "updatedAt": "2026-11-26T06:37:47Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/485",
+      "classification": "D",
+      "initial_head": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+      "initial_reported_base": {
+        "ref": "codex/mgx-d03-entry-m2-collector-20261126",
+        "sha": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 485,
+        "fetched_at": "2026-12-28T02:46:21.427464+00:00"
+      },
+      "classification_reason": "source別seed衝突分類。旧1.5M予約は実衝突あり無効。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "17f337c1c9206758ad96c0233deaa4619483c896",
+      "isDraft": true,
+      "number": 484,
+      "title": "D03: freeze actor-visible three-draw policy study design",
+      "updatedAt": "2026-11-26T05:52:47Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/484",
+      "classification": "D",
+      "initial_head": "17f337c1c9206758ad96c0233deaa4619483c896",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 484,
+        "fetched_at": "2026-12-28T02:46:21.754957+00:00"
+      },
+      "classification_reason": "3draw actor-visible比較の事前設計のみ。pilot未実施。"
+    },
+    {
+      "baseRefName": "codex/mgx-badugi-five-low-range",
+      "headRefOid": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+      "isDraft": true,
+      "number": 482,
+      "title": "[MGX D03] Add isolated M2 real-controller entry collector",
+      "updatedAt": "2026-11-26T06:03:34Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/482",
+      "classification": "D",
+      "initial_head": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+      "initial_reported_base": {
+        "ref": "codex/mgx-badugi-five-low-range",
+        "sha": "af058a525e8e87f63266346cc5a51f6d4ffef4c3"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 482,
+        "fetched_at": "2026-12-28T02:46:21.763800+00:00"
+      },
+      "classification_reason": "candidate real-controller collector。旧seed reservation衝突・来歴未完。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "0434de04a9b655a7fdb7f9da2ad94a3cf429e9ab",
+      "isDraft": true,
+      "number": 481,
+      "title": "D03: exact one-draw distributions for all starting-hand keeps",
+      "updatedAt": "2026-11-26T05:34:49Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/481",
+      "classification": "D",
+      "initial_head": "0434de04a9b655a7fdb7f9da2ad94a3cf429e9ab",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 481,
+        "fetched_at": "2026-12-28T02:46:21.940246+00:00"
+      },
+      "classification_reason": "全16keepの厳密一draw分布。多streetEV/強さの証明でない。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "6e3f249f5c70037378f86e2c403bfac11855b68a",
+      "isDraft": true,
+      "number": 480,
+      "title": "[Draft] D03 M2 opening-hand stratification contract",
+      "updatedAt": "2026-11-26T05:32:04Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/480",
+      "classification": "D",
+      "initial_head": "6e3f249f5c70037378f86e2c403bfac11855b68a",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 480,
+        "fetched_at": "2026-12-28T02:46:23.128015+00:00"
+      },
+      "classification_reason": "M2 stratification設計。現mainにV3 bridgeなし、samplingだけでは実行不可。"
+    },
+    {
+      "baseRefName": "codex/mgx-badugi-conditioned-deck-range",
+      "headRefOid": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+      "isDraft": true,
+      "number": 477,
+      "title": "Draft: split rare five-low Badugi opponent range",
+      "updatedAt": "2026-11-25T01:56:11Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/477",
+      "classification": "D",
+      "initial_head": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+      "initial_reported_base": {
+        "ref": "codex/mgx-badugi-conditioned-deck-range",
+        "sha": "f876595b6e9c78670ea4ab1bf30830495d258e2e"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 477,
+        "fetched_at": "2026-12-28T02:46:23.430775+00:00"
+      },
+      "classification_reason": "fine range prototype。旧selected Pro final DRAW異常は#478、校正未完。"
+    },
+    {
+      "baseRefName": "codex/mgx-badugi-conditional-snow-20261118",
+      "headRefOid": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+      "isDraft": true,
+      "number": 475,
+      "title": "Screen actor hand seeds for rare Badugi predraw ranges",
+      "updatedAt": "2026-11-23T09:29:57Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/475",
+      "classification": "D",
+      "initial_head": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+      "initial_reported_base": {
+        "ref": "codex/mgx-badugi-conditional-snow-20261118",
+        "sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 475,
+        "fetched_at": "2026-12-28T02:46:23.458614+00:00"
+      },
+      "classification_reason": "rare actor-hand screenとselected局所比較。自然頻度・未知相手未確認。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-leak-discovery-20261118",
+      "headRefOid": "e334f28aec72060eb8ebd52f94ce3cd703c45c6e",
+      "isDraft": true,
+      "number": 460,
+      "title": "D03 Iron: candidate first-draw count guard",
+      "updatedAt": "2026-11-21T09:48:32Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/460",
+      "classification": "D",
+      "initial_head": "e334f28aec72060eb8ebd52f94ce3cd703c45c6e",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-leak-discovery-20261118",
+        "sha": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 460,
+        "fetched_at": "2026-12-28T02:46:23.661469+00:00"
+      },
+      "classification_reason": "candidate first-draw count guardは研究ルール、自然戦評価なし。"
+    },
+    {
+      "baseRefName": "codex/mgx-mobile-cash-mtt-crosscheck",
+      "headRefOid": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+      "isDraft": true,
+      "number": 456,
+      "title": "Bound browser diagnostics and measure repeated mobile switching",
+      "updatedAt": "2026-11-21T06:30:36Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/456",
+      "classification": "C",
+      "initial_head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+      "initial_reported_base": {
+        "ref": "codex/mgx-mobile-cash-mtt-crosscheck",
+        "sha": "c15e307244e891c38b254663586f43acfd74c81b"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 456,
+        "fetched_at": "2026-12-28T02:46:24.796425+00:00"
+      },
+      "classification_reason": "診断上限制御4ファイルがmainとblob一致、#509で実装採用済み。残18ファイルは旧実験証拠。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "d5e2e55c18bc12f0ab5aa93b7c656954144f799c",
+      "isDraft": true,
+      "number": 430,
+      "title": "Shorten local MTT CPU action waits",
+      "updatedAt": "2026-11-21T05:38:53Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/430",
+      "classification": "A",
+      "initial_head": "d5e2e55c18bc12f0ab5aa93b7c656954144f799c",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "45c7a36627be2d632884b426accb546b16a8bc10"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 430,
+        "fetched_at": "2026-12-28T02:46:25.055865+00:00"
+      },
+      "classification_reason": "MTT CPU action wait短縮、4ファイル51behind。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-leak-discovery-20261118",
+      "headRefOid": "b6f01cbdaac5c4a1697bd3adc1f1a4beb7676444",
+      "isDraft": true,
+      "number": 413,
+      "title": "D03: compare fold policies across all post-draw streets",
+      "updatedAt": "2026-11-18T11:02:56Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/413",
+      "classification": "D",
+      "initial_head": "b6f01cbdaac5c4a1697bd3adc1f1a4beb7676444",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-leak-discovery-20261118",
+        "sha": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 413,
+        "fetched_at": "2026-12-28T02:46:25.108713+00:00"
+      },
+      "classification_reason": "post-draw全street fold局所比較、自然session未認定。"
+    },
+    {
+      "baseRefName": "codex/mgx-badugi-conditional-snow-20261118",
+      "headRefOid": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+      "isDraft": true,
+      "number": 412,
+      "title": "D03: add proactive decision leak discovery audit",
+      "updatedAt": "2026-11-18T10:52:50Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/412",
+      "classification": "D",
+      "initial_head": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+      "initial_reported_base": {
+        "ref": "codex/mgx-badugi-conditional-snow-20261118",
+        "sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 412,
+        "fetched_at": "2026-12-28T02:46:25.256476+00:00"
+      },
+      "classification_reason": "proactive leak discovery監査、自然戦/独立評価ではない。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+      "isDraft": true,
+      "number": 408,
+      "title": "D03: reject aliased deck seeds before frozen evaluation",
+      "updatedAt": "2026-11-18T08:36:19Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/408",
+      "classification": "B",
+      "initial_head": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "2a618d2756c9d021d5c0ed0c6da92e320a4f9b52"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 408,
+        "fetched_at": "2026-12-28T02:46:26.306690+00:00"
+      },
+      "classification_reason": "実効deck seed alias拒否、#353と同ファイルの累積候補。"
+    },
+    {
+      "baseRefName": "codex/mgx-badugi-conditional-snow-20261118",
+      "headRefOid": "f343ecc3df11efa2999a6766ef9b9df5397309ec",
+      "isDraft": true,
+      "number": 406,
+      "title": "Record public PAT response history for Iron diagnosis",
+      "updatedAt": "2026-11-18T08:44:34Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/406",
+      "classification": "D",
+      "initial_head": "f343ecc3df11efa2999a6766ef9b9df5397309ec",
+      "initial_reported_base": {
+        "ref": "codex/mgx-badugi-conditional-snow-20261118",
+        "sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 406,
+        "fetched_at": "2026-12-28T02:46:26.587053+00:00"
+      },
+      "classification_reason": "public PAT response history記録、戦略変更ではない。"
+    },
+    {
+      "baseRefName": "codex/mgx-badugi-hand-aware-train-20261118",
+      "headRefOid": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+      "isDraft": true,
+      "number": 403,
+      "title": "Candidate DRAW context and isolated PAT-response opponents",
+      "updatedAt": "2026-11-18T07:45:02Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/403",
+      "classification": "D",
+      "initial_head": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+      "initial_reported_base": {
+        "ref": "codex/mgx-badugi-hand-aware-train-20261118",
+        "sha": "e724cce97b85194e867f7f3057ae41ea8a3abbcd"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 403,
+        "fetched_at": "2026-12-28T02:46:26.786016+00:00"
+      },
+      "classification_reason": "DRAW context/PAT response候補、現公開モデル不変。"
+    },
+    {
+      "baseRefName": "codex/mgx-badugi-range-action-ev-20261118",
+      "headRefOid": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+      "isDraft": true,
+      "number": 401,
+      "title": "Isolate hand-aware opponent curriculum for Iron training",
+      "updatedAt": "2026-11-18T01:54:26Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/401",
+      "classification": "D",
+      "initial_head": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+      "initial_reported_base": {
+        "ref": "codex/mgx-badugi-range-action-ev-20261118",
+        "sha": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 401,
+        "fetched_at": "2026-12-28T02:46:27.000281+00:00"
+      },
+      "classification_reason": "hand-aware curriculum候補、現在公開trainerとは独立。"
+    },
+    {
+      "baseRefName": "codex/mgx-badugi-history-profile-20261118",
+      "headRefOid": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+      "isDraft": true,
+      "number": 399,
+      "title": "D03 Iron: isolated paired legal-action EV diagnostics",
+      "updatedAt": "2026-11-18T01:07:47Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/399",
+      "classification": "D",
+      "initial_head": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+      "initial_reported_base": {
+        "ref": "codex/mgx-badugi-history-profile-20261118",
+        "sha": "f545cd182b8bfce177a026ae7ecab85e50443369"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 399,
+        "fetched_at": "2026-12-28T02:46:27.978197+00:00"
+      },
+      "classification_reason": "paired legal-action EV局所診断、自然対戦証明でない。"
+    },
+    {
+      "baseRefName": "codex/mgx-badugi-conditional-range-20261118",
+      "headRefOid": "f545cd182b8bfce177a026ae7ecab85e50443369",
+      "isDraft": true,
+      "number": 398,
+      "title": "D03 candidate public-history profiled action likelihood",
+      "updatedAt": "2026-11-17T23:52:41Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/398",
+      "classification": "D",
+      "initial_head": "f545cd182b8bfce177a026ae7ecab85e50443369",
+      "initial_reported_base": {
+        "ref": "codex/mgx-badugi-conditional-range-20261118",
+        "sha": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 398,
+        "fetched_at": "2026-12-28T02:46:28.291740+00:00"
+      },
+      "classification_reason": "public-history profiled likelihood候補、#399依存。"
+    },
+    {
+      "baseRefName": "codex/mgx-badugi-public-range-belief-20261117",
+      "headRefOid": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+      "isDraft": true,
+      "number": 397,
+      "title": "D03 candidate conditional action likelihood (development only)",
+      "updatedAt": "2026-11-17T23:00:15Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/397",
+      "classification": "D",
+      "initial_head": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+      "initial_reported_base": {
+        "ref": "codex/mgx-badugi-public-range-belief-20261117",
+        "sha": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 397,
+        "fetched_at": "2026-12-28T02:46:28.416726+00:00"
+      },
+      "classification_reason": "conditional likelihood開発用、独立強度未確認。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-hand-aware-known-opponents-20261117",
+      "headRefOid": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+      "isDraft": true,
+      "number": 395,
+      "title": "Draft: add actor-visible Badugi range belief prototype",
+      "updatedAt": "2026-11-17T22:54:10Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/395",
+      "classification": "D",
+      "initial_head": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-hand-aware-known-opponents-20261117",
+        "sha": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 395,
+        "fetched_at": "2026-12-28T02:46:28.752420+00:00"
+      },
+      "classification_reason": "actor-visible range belief prototype、uncalibrated。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-nine-low-value-diagnostic-20261117",
+      "headRefOid": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+      "isDraft": true,
+      "number": 394,
+      "title": "Draft: add hand-aware known-development Badugi opponents",
+      "updatedAt": "2026-11-17T12:14:45Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/394",
+      "classification": "D",
+      "initial_head": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-nine-low-value-diagnostic-20261117",
+        "sha": "9217041d6187fe31054e43d4e0694d8829a75e14"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 394,
+        "fetched_at": "2026-12-28T02:46:29.739106+00:00"
+      },
+      "classification_reason": "4種hand-aware既知開発相手、5k安全性のみ。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-k-pat-first-street-diagnostic-20261117",
+      "headRefOid": "9217041d6187fe31054e43d4e0694d8829a75e14",
+      "isDraft": true,
+      "number": 392,
+      "title": "D03: isolate nine-low first-street value raise diagnosis",
+      "updatedAt": "2026-11-17T11:43:49Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/392",
+      "classification": "D",
+      "initial_head": "9217041d6187fe31054e43d4e0694d8829a75e14",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-k-pat-first-street-diagnostic-20261117",
+        "sha": "e60903ed802ba4852544f50aaabde1e25d3ac829"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 392,
+        "fetched_at": "2026-12-28T02:46:29.970404+00:00"
+      },
+      "classification_reason": "nine-low初手raise診断。旧相手が手札無視でfoldなし。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-occupied-seat-observation-20261117",
+      "headRefOid": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+      "isDraft": true,
+      "number": 391,
+      "title": "D03: isolate K-high pat first-street raise diagnosis",
+      "updatedAt": "2026-11-17T11:30:35Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/391",
+      "classification": "D",
+      "initial_head": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-occupied-seat-observation-20261117",
+        "sha": "ede13dd375d2e0b18a126656d3e8f414df07f7d7"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 391,
+        "fetched_at": "2026-12-28T02:46:30.077362+00:00"
+      },
+      "classification_reason": "K-high pat初手raise局所比較、負cellあり普遍戦略でない。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-anchor-rate-20261117",
+      "headRefOid": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+      "isDraft": true,
+      "number": 390,
+      "title": "Draft: normalize occupied-seat Badugi observations for Iron candidates",
+      "updatedAt": "2026-11-17T10:39:24Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/390",
+      "classification": "D",
+      "initial_head": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-anchor-rate-20261117",
+        "sha": "94420bc4210114ecd98d389a4c64f87d20ddf2fa"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 390,
+        "fetched_at": "2026-12-28T02:46:30.373660+00:00"
+      },
+      "classification_reason": "occupied-seat observation v3候補。現学習/推論へ未接続。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-constrained-update-20261117",
+      "headRefOid": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+      "isDraft": true,
+      "number": 387,
+      "title": "D03 Iron: freeze low-rate Pro-anchor diagnostic",
+      "updatedAt": "2026-11-17T10:01:16Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/387",
+      "classification": "D",
+      "initial_head": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-constrained-update-20261117",
+        "sha": "14a6eb7df56110b1f95f55a90b232e67ba914769"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 387,
+        "fetched_at": "2026-12-28T02:46:31.560710+00:00"
+      },
+      "classification_reason": "Pro-anchor低LRの旧5k原因実験plan。製品採用証拠でない。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-unknown-opponents-20261117",
+      "headRefOid": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+      "isDraft": true,
+      "number": 386,
+      "title": "D03 Iron: freeze constrained continuation rate",
+      "updatedAt": "2026-11-17T09:16:50Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/386",
+      "classification": "D",
+      "initial_head": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-unknown-opponents-20261117",
+        "sha": "a22722dc79d59717750da1e65e8f242d72602c35"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 386,
+        "fetched_at": "2026-12-28T02:46:31.617312+00:00"
+      },
+      "classification_reason": "低LR既知開発比較はcash劣化、事前ルールでcheckpoint31維持。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-no-anchor-20261117",
+      "headRefOid": "a22722dc79d59717750da1e65e8f242d72602c35",
+      "isDraft": true,
+      "number": 361,
+      "title": "D03 Iron: add unseen-opponent controller evaluation suite",
+      "updatedAt": "2026-11-17T05:02:36Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/361",
+      "classification": "D",
+      "initial_head": "a22722dc79d59717750da1e65e8f242d72602c35",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-no-anchor-20261117",
+        "sha": "7c281b4750e6929264cfc9ed476ca39afb9e1715"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 361,
+        "fetched_at": "2026-12-28T02:46:31.991496+00:00"
+      },
+      "classification_reason": "unknown-v1の旧逐次比較。後続ではrejected holdoutとして閉鎖。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-cycle3-20261117",
+      "headRefOid": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+      "isDraft": true,
+      "number": 360,
+      "title": "D03 Iron: isolate no-anchor 5k cause experiment",
+      "updatedAt": "2026-11-17T04:20:35Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/360",
+      "classification": "D",
+      "initial_head": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-cycle3-20261117",
+        "sha": "5b3c6edf4407988134520d4604e3b5c6b5d735ec"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 360,
+        "fetched_at": "2026-12-28T02:46:32.204448+00:00"
+      },
+      "classification_reason": "no-anchor5kは既知相手開発比較。独立finalではない。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-next-cycle-20261117",
+      "headRefOid": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+      "isDraft": true,
+      "number": 359,
+      "title": "Freeze next isolated Badugi Iron 20k cycle from checkpoint31",
+      "updatedAt": "2026-11-17T03:52:04Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/359",
+      "classification": "D",
+      "initial_head": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-next-cycle-20261117",
+        "sha": "e2d4039bd104507f3c615add1565aca5cab5a75a"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 359,
+        "fetched_at": "2026-12-28T02:46:33.148318+00:00"
+      },
+      "classification_reason": "checkpoints32–35が開発比較で全体劣化、checkpoint31維持・同curriculum停止。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-alt-next-20261117",
+      "headRefOid": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+      "isDraft": true,
+      "number": 358,
+      "title": "D03 Iron: freeze next isolated cycle from checkpoint27",
+      "updatedAt": "2026-11-17T03:27:02Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/358",
+      "classification": "D",
+      "initial_head": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-alt-next-20261117",
+        "sha": "cd5e9042dca310f9a9e3024370540a7dbe6a9163"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 358,
+        "fetched_at": "2026-12-28T02:46:33.456745+00:00"
+      },
+      "classification_reason": "checkpoint27から旧cycle、#359が後継。過去の進行中記載は現在状態でない。"
+    },
+    {
+      "baseRefName": "codex/mgx-personal-results",
+      "headRefOid": "32d93ccdc0b3277f42596cc170bb99339cf07ff2",
+      "isDraft": true,
+      "number": 357,
+      "title": "Make the final-draw drill use the stated T-high betting threshold",
+      "updatedAt": "2026-11-17T03:23:30Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/357",
+      "classification": "B",
+      "initial_head": "32d93ccdc0b3277f42596cc170bb99339cf07ff2",
+      "initial_reported_base": {
+        "ref": "codex/mgx-personal-results",
+        "sha": "befdf20cd8e5e68b81f9e4346a4f39e2039cfd7d"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 357,
+        "fetched_at": "2026-12-28T02:46:33.564148+00:00"
+      },
+      "classification_reason": "T-high drill説明と閾値一致修正。baseが旧personal-results branch。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+      "isDraft": true,
+      "number": 353,
+      "title": "Iron evaluation: scan recorded training hand seeds",
+      "updatedAt": "2026-11-17T03:02:27Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/353",
+      "classification": "B",
+      "initial_head": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 353,
+        "fetched_at": "2026-12-28T02:46:33.801110+00:00"
+      },
+      "classification_reason": "actual training trace seedの衝突監査。#408と同一evaluationファイル変更。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-phase2-alternative-curriculum-20261117",
+      "headRefOid": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+      "isDraft": true,
+      "number": 351,
+      "title": "D03 Iron: freeze next balanced 20k training continuation",
+      "updatedAt": "2026-11-17T03:26:47Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/351",
+      "classification": "D",
+      "initial_head": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-phase2-alternative-curriculum-20261117",
+        "sha": "476143ded45ce9b4249450ab2777c86eab0b5d48"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 351,
+        "fetched_at": "2026-12-28T02:46:34.738472+00:00"
+      },
+      "classification_reason": "旧continuation計画とrun25 collision失敗を含む研究。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+      "isDraft": true,
+      "number": 350,
+      "title": "公開用のBadugi Replayと開始手札の練習を追加",
+      "updatedAt": "2026-11-17T02:26:47Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/350",
+      "classification": "B",
+      "initial_head": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 350,
+        "fetched_at": "2026-12-28T02:46:35.017904+00:00"
+      },
+      "classification_reason": "Replay/開始手札練習、15ファイル競合、公開・Coach認定なし。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+      "isDraft": true,
+      "number": 348,
+      "title": "Iron gate: add precommitted per-cell conservation bounds",
+      "updatedAt": "2026-11-17T03:49:29Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/348",
+      "classification": "B",
+      "initial_head": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 348,
+        "fetched_at": "2026-12-28T02:46:35.104870+00:00"
+      },
+      "classification_reason": "未来plan限定cell-conservation bounds。旧float境界失敗を再採点しない。"
+    },
+    {
+      "baseRefName": "codex/mgx-iron-phase2-continuation-20261117",
+      "headRefOid": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+      "isDraft": true,
+      "number": 347,
+      "title": "D03 Iron: freeze alternative RL curriculum from 100k checkpoint",
+      "updatedAt": "2026-11-17T01:04:29Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/347",
+      "classification": "D",
+      "initial_head": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+      "initial_reported_base": {
+        "ref": "codex/mgx-iron-phase2-continuation-20261117",
+        "sha": "5be0d6ceab941faebf013b2fa79844f1a3cec08e"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 347,
+        "fetched_at": "2026-12-28T02:46:35.589450+00:00"
+      },
+      "classification_reason": "別curriculum20kと旧Pro比較。後続#351/#358/#359へ連鎖。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+      "isDraft": true,
+      "number": 346,
+      "title": "D03 Iron: exact checkpoint handoff for next 100k isolated hands",
+      "updatedAt": "2026-11-17T00:11:43Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/346",
+      "classification": "D",
+      "initial_head": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "0ab28b739839c59d955b423858287ddde076be7e"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 346,
+        "fetched_at": "2026-12-28T02:46:36.259289+00:00"
+      },
+      "classification_reason": "optimizer付き100k継続とcheckpoint chain。未知相手/本番認定なし。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "c5512cb93acb0e5140f359adbe92c948c4367b62",
+      "isDraft": true,
+      "number": 344,
+      "title": "Resume isolated Badugi Iron learning with sealed continuation gates",
+      "updatedAt": "2026-11-16T14:39:22Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/344",
+      "classification": "D",
+      "initial_head": "c5512cb93acb0e5140f359adbe92c948c4367b62",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "0ab28b739839c59d955b423858287ddde076be7e"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 344,
+        "fetched_at": "2026-12-28T02:46:36.431884+00:00"
+      },
+      "classification_reason": "凍結継続planと隔離学習証拠。昇格証明なし。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "53f1e99c1fd141d12547d0897e5f40138cf41045",
+      "isDraft": true,
+      "number": 341,
+      "title": "Diagnose intermittent WebKit ONNX initialization failure",
+      "updatedAt": "2026-11-16T11:01:16Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/341",
+      "classification": "D",
+      "initial_head": "53f1e99c1fd141d12547d0897e5f40138cf41045",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "0ab28b739839c59d955b423858287ddde076be7e"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 341,
+        "fetched_at": "2026-12-28T02:46:36.745465+00:00"
+      },
+      "classification_reason": "WebKit ONNX初期化診断。1check成功はfull QAではない。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "912ff79388e9587a0a5b8ffde3d15eeff97eb889",
+      "isDraft": true,
+      "number": 331,
+      "title": "Measure D03 Phase 0 controller throughput and compute budget",
+      "updatedAt": "2026-11-15T23:33:42Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/331",
+      "classification": "D",
+      "initial_head": "912ff79388e9587a0a5b8ffde3d15eeff97eb889",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "dd571b0370f026171d5217a90fa9b70c4460a811"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 331,
+        "fetched_at": "2026-12-28T02:46:37.316103+00:00"
+      },
+      "classification_reason": "当時性能・費用benchmark。CI15失敗、旧base85behind。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "63b4ea15a369534315bca7315dc324d479fce7f7",
+      "isDraft": true,
+      "number": 322,
+      "title": "Stabilize draw-phase browser QA across BET to DRAW transition",
+      "updatedAt": "2026-11-08T16:22:54Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/322",
+      "classification": "B",
+      "initial_head": "63b4ea15a369534315bca7315dc324d479fce7f7",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "b79198824bb74ca0db9c3d59b9797c3c0a23a887"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 322,
+        "fetched_at": "2026-12-28T02:46:37.896273+00:00"
+      },
+      "classification_reason": "BET→DRAW transition QAの1ファイルだが競合・88behind。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "isDraft": true,
+      "number": 304,
+      "title": "Move the current hand line into a shared Decision First history sheet",
+      "updatedAt": "2026-11-17T03:12:26Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/304",
+      "classification": "B",
+      "initial_head": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 304,
+        "fetched_at": "2026-12-28T02:46:38.126833+00:00"
+      },
+      "classification_reason": "Decision First現ハンド履歴UI。App/workflow含む9ファイル・77behind。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "isDraft": true,
+      "number": 300,
+      "title": "Verify immediate next-hand results by overlay identity and saved history",
+      "updatedAt": "2026-11-02T02:45:40Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/300",
+      "classification": "B",
+      "initial_head": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "9ee9609bad95f4b555e2697fff3996cf889956ab"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 300,
+        "fetched_at": "2026-12-28T02:46:38.203305+00:00"
+      },
+      "classification_reason": "結果overlay identityと保存履歴を確認するQA。競合・191behind。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "isDraft": true,
+      "number": 298,
+      "title": "Establish MGX v1 Core gates, Play comparisons and scoped Coach qualification",
+      "updatedAt": "2026-11-02T04:13:01Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/298",
+      "classification": "B",
+      "initial_head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "9ee9609bad95f4b555e2697fff3996cf889956ab"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 298,
+        "fetched_at": "2026-12-28T02:46:39.005765+00:00"
+      },
+      "classification_reason": "33ファイル競合・CI cancel、Coach自己review whitespace bypassをQM再現。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "isDraft": true,
+      "number": 297,
+      "title": "Serialize production deployment and live nightly QA",
+      "updatedAt": "2026-11-02T02:24:31Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/297",
+      "classification": "B",
+      "initial_head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "9ee9609bad95f4b555e2697fff3996cf889956ab"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 297,
+        "fetched_at": "2026-12-28T02:46:39.367029+00:00"
+      },
+      "classification_reason": "productionとnightlyのconcurrency差分。現在競合・191behind。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+      "isDraft": true,
+      "number": 284,
+      "title": "Fix live draw pot input for uncollected street bets",
+      "updatedAt": "2026-12-28T07:48:29Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/284",
+      "classification": "E",
+      "initial_head": "8d1470c5de55504e9fcdaf7ba93da43791ef8699",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "0e1a62b1a296fa2f5d8829e0c86af2e697b4058a"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 284,
+        "fetched_at": "2026-12-28T02:46:39.617808+00:00"
+      },
+      "classification_reason": "model/input provenance HOLD; see #184 and preserved artifact-specific findings"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "9c69707ac5fd2946431b98c88bb450ea8c97671d",
+      "isDraft": true,
+      "number": 283,
+      "title": "Align isolated draw training observations with browser input",
+      "updatedAt": "2026-11-01T05:33:06Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/283",
+      "classification": "E",
+      "initial_head": "9c69707ac5fd2946431b98c88bb450ea8c97671d",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "0e1a62b1a296fa2f5d8829e0c86af2e697b4058a"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 283,
+        "fetched_at": "2026-12-28T02:46:39.762926+00:00"
+      },
+      "classification_reason": "browser-v1 96slot契約の是正候補。実controller EVとdeadline・異なる相手の比較未確認。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "94f620690736818a8e5313b3887cbce963b9550a",
+      "isDraft": true,
+      "number": 281,
+      "title": "Align board RL fixture replay with evaluation context",
+      "updatedAt": "2026-11-01T03:33:41Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/281",
+      "classification": "E",
+      "initial_head": "94f620690736818a8e5313b3887cbce963b9550a",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "e66853e335f1cba8bdd8a6bf4d9cf864193d0eaa"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 281,
+        "fetched_at": "2026-12-28T02:46:40.625151+00:00"
+      },
+      "classification_reason": "flop-only replay候補はheld-out教師一致とfold recallで劣化。CI成功でも採用不可。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "578daa15cf6882ead917b13c184e60710f3cf227",
+      "isDraft": true,
+      "number": 266,
+      "title": "Gate bounded Windows 10-Game training probes",
+      "updatedAt": "2026-10-27T23:43:16Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/266",
+      "classification": "E",
+      "initial_head": "578daa15cf6882ead917b13c184e60710f3cf227",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "c03ae0b47504a7960d5b3416829b1bd290824b5d"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 266,
+        "fetched_at": "2026-12-28T02:46:40.890371+00:00"
+      },
+      "classification_reason": "Windows当時非system保存先なし・RAM不足。PowerShell実行未確認。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+      "isDraft": true,
+      "number": 265,
+      "title": "Derive partial live 10-Game board and Stud betting context",
+      "updatedAt": "2026-10-29T00:08:08Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/265",
+      "classification": "B",
+      "initial_head": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "43b9ead7a7dbd5ccbb6b9e46f17be3529dae3771"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 265,
+        "fetched_at": "2026-12-28T02:46:41.292097+00:00"
+      },
+      "classification_reason": "read-only betting context。readyForModel=false、学習停止記録、CI cancel残。"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+      "isDraft": true,
+      "number": 263,
+      "title": "Audit 10-Game Beginner and Standard model usage",
+      "updatedAt": "2026-10-28T01:19:24Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/263",
+      "classification": "B",
+      "initial_head": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+      "initial_reported_base": {
+        "ref": "main",
+        "sha": "c03ae0b47504a7960d5b3416829b1bd290824b5d"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 263,
+        "fetched_at": "2026-12-28T02:46:41.489724+00:00"
+      },
+      "classification_reason": "20route旧実測とstrict adapterの価値を分離。現main競合、board/Stud14route未接続。"
+    },
+    {
+      "baseRefName": "feature/d-04-next-actor-unify",
+      "headRefOid": "f1ea656d575c5c3168688f021d9746e2e0e310e0",
+      "isDraft": true,
+      "number": 18,
+      "title": "Document MGX-SEC-001 dependency triage",
+      "updatedAt": "2026-08-11T02:32:17Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/18",
+      "classification": "D",
+      "initial_head": "f1ea656d575c5c3168688f021d9746e2e0e310e0",
+      "initial_reported_base": {
+        "ref": "feature/d-04-next-actor-unify",
+        "sha": "6a0cd89c6e78631b285a755bc723e47c5364e26c"
+      },
+      "initial_detail_reference": {
+        "file": "pr-inventory.json",
+        "number": 18,
+        "fetched_at": "2026-12-28T02:46:42.199015+00:00"
+      },
+      "classification_reason": "旧36件集計と当時20件監査を保存する歴史証拠。現在の依存安全性を証明しない。"
+    }
+  ]
+}

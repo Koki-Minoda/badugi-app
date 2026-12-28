@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-28T08:41:19.244159+00:00",
+  "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+  "worktree": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-dev-parser-security-20261228",
+  "uiBlob": "abd32dd2b06ca76d8ad6d1b559290c0faaad3af7",
+  "original834UIBlob": "abd32dd2b06ca76d8ad6d1b559290c0faaad3af7",
+  "e2eBlob": "56555ccb20c6716fdd0ea8773193927b559f3dc3",
+  "changesFrom834": "docs/security/2026-12-28-development-parser-advisories.md | 13 +++++++++++++\n tests/e2e/mobile-cash-mtt-crosscheck.spec.ts              |  2 ++\n 2 files changed, 15 insertions(+)",
+  "sourceEditsByDeveloper": 0,
+  "tracking": "Final head binding only. Original834 and old c1 evidence retained separately. c52 browser never started."
+}

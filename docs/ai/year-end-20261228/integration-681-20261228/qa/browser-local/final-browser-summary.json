@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-28T08:42:36.186835+00:00",
+  "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+  "localBrowserPassed": 4,
+  "localBrowserFailed": 0,
+  "scopes": [
+    "desktop geometry",
+    "Android geometry",
+    "iPhone WebKit geometry",
+    "original iPhone WebKit draw/resume"
+  ],
+  "servedShaEveryScope": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+  "geometry": [
+    {
+      "project": "mobile-cash-mtt-crosscheck-59fa6-r-a-stationary-edge-pointer-iphone-webkit",
+      "sampleCount": 30,
+      "hoverPositiveCount": 30,
+      "largestShiftCssPx": 0
+    },
+    {
+      "project": "mobile-cash-mtt-crosscheck-59fa6-r-a-stationary-edge-pointer-desktop-chromium",
+      "sampleCount": 30,
+      "hoverPositiveCount": 30,
+      "largestShiftCssPx": 0
+    },
+    {
+      "project": "mobile-cash-mtt-crosscheck-59fa6-r-a-stationary-edge-pointer-android-chromium",
+      "sampleCount": 30,
+      "hoverPositiveCount": 30,
+      "largestShiftCssPx": 0
+    }
+  ],
+  "rootPrechecksReference": "../prechecks.json",
+  "rootPrechecksSha256": "a131d7d31386a2e9fdb037d33de91dbeefeda62ef5c67dbe313707978166c3dd",
+  "sourceEdits": 0,
+  "trackedChanges": "",
+  "sameHeadRemoteCI": "NOT_RUN_BY_DEVELOPER",
+  "full14MobileMatrix": "NOT_RUN_LOCALLY",
+  "originalCIc1FailureRetained": true,
+  "originalCI15sTimeoutReproducedLocally": false,
+  "c52BrowserExecuted": false,
+  "privateRawPublication": false,
+  "portsFree": {
+    "3000": true,
+    "8000": true,
+    "18089": true
+  }
+}

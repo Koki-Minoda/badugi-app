@@ -1,0 +1,52 @@
+{
+  "observed_at_utc": "2026-12-28T08:46:27.157065+00:00",
+  "target_sha": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+  "original_files_unchanged": true,
+  "original_receipt_field": "public_output_sha256",
+  "original_receipt_value": "825c216e88835e6c7d6fa4ed7da015206d3d6cde63a96d64331fc0722b86b6ca",
+  "receipt_field_exact_representation": "UTF-8 bytes of JSON-decoded raw-private result string; no appended newline or normalization",
+  "result_character_length": 3527,
+  "result_utf8_byte_length": 5463,
+  "result_cr_count": 0,
+  "result_lf_count": 106,
+  "result_trailing_lf_count": 0,
+  "public_markdown_file": "provider-final-review.md",
+  "public_markdown_byte_length": 5464,
+  "public_markdown_cr_count": 0,
+  "public_markdown_lf_count": 107,
+  "public_markdown_sha256": "22824819d6d0088d7d549cfb0924d660c6b0c1fb1ab5fdd064173deae7cf4f58",
+  "variant_hashes": {
+    "raw_result_utf8": {
+      "sha256": "825c216e88835e6c7d6fa4ed7da015206d3d6cde63a96d64331fc0722b86b6ca",
+      "byte_length": 5463,
+      "matches_receipt": true,
+      "matches_public_file": false
+    },
+    "raw_result_utf8_plus_lf": {
+      "sha256": "22824819d6d0088d7d549cfb0924d660c6b0c1fb1ab5fdd064173deae7cf4f58",
+      "byte_length": 5464,
+      "matches_receipt": false,
+      "matches_public_file": true
+    },
+    "raw_result_lf_normalized": {
+      "sha256": "825c216e88835e6c7d6fa4ed7da015206d3d6cde63a96d64331fc0722b86b6ca",
+      "byte_length": 5463,
+      "matches_receipt": true,
+      "matches_public_file": false
+    },
+    "raw_result_lf_normalized_plus_lf": {
+      "sha256": "22824819d6d0088d7d549cfb0924d660c6b0c1fb1ab5fdd064173deae7cf4f58",
+      "byte_length": 5464,
+      "matches_receipt": false,
+      "matches_public_file": true
+    },
+    "raw_result_rstrip_newlines_plus_one_lf": {
+      "sha256": "22824819d6d0088d7d549cfb0924d660c6b0c1fb1ab5fdd064173deae7cf4f58",
+      "byte_length": 5464,
+      "matches_receipt": false,
+      "matches_public_file": true
+    }
+  },
+  "generation_transform": "provider-final-review.md is written with Path.write_text(result + chr(10)); receipt public_output_sha256 hashes result.encode() before the appended LF.",
+  "private_output_handling": "No raw JSON fields other than result were inspected for this check; result content and financial/token fields are not emitted."
+}

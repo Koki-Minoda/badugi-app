@@ -1,0 +1,20 @@
+[
+  {
+    "project": "mobile-cash-mtt-crosscheck-59fa6-r-a-stationary-edge-pointer-iphone-webkit",
+    "sampleCount": 30,
+    "hoverPositiveCount": 30,
+    "largestShiftCssPx": 0
+  },
+  {
+    "project": "mobile-cash-mtt-crosscheck-59fa6-r-a-stationary-edge-pointer-desktop-chromium",
+    "sampleCount": 30,
+    "hoverPositiveCount": 30,
+    "largestShiftCssPx": 0
+  },
+  {
+    "project": "mobile-cash-mtt-crosscheck-59fa6-r-a-stationary-edge-pointer-android-chromium",
+    "sampleCount": 30,
+    "hoverPositiveCount": 30,
+    "largestShiftCssPx": 0
+  }
+]

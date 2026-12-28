@@ -1,0 +1,305 @@
+diff --git a/docs/security/2026-12-28-development-parser-advisories.md b/docs/security/2026-12-28-development-parser-advisories.md
+new file mode 100644
+index 00000000..757f3e1b
+--- /dev/null
++++ b/docs/security/2026-12-28-development-parser-advisories.md
+@@ -0,0 +1,95 @@
++# Development parser advisory remediation — 2026-12-28
++
++Related: [Issue #679](https://github.com/Koki-Minoda/badugi-app/issues/679).
++Prepared by Codex Developer; independent QM review and Human CEO acceptance are separate.
++
++Scope: this note records the isolated four-file security preparation
++`e939701aa57c37ae957fbb2553385454674865e7`, later reused in combined candidate
++`c598f93c8cc03b4907da75d8b4cff4f44414ebfe`. Its historical tier1/safety counts
++below do not certify the combined candidate. Combination results and review
++limitations are recorded in [the continuation report](https://github.com/Koki-Minoda/badugi-app/blob/771d23b4d7feaa9f394bd12d6dad9be067d62cd2/docs/ai/year-end-20261228/EXECUTION-CONTINUATION.md).
++
++## Current integration scope
++
++PR [#681](https://github.com/Koki-Minoda/badugi-app/pull/681) also includes a
++separate mode-selection hitbox fix tracked in [#433](https://github.com/Koki-Minoda/badugi-app/issues/433):
++remove hover translation/scaling from the button target while retaining its
++color/shadow feedback and handlers. A stationary edge-pointer browser regression
++checks geometry and normal navigation without force-click or extended timeouts.
++The original CI click timeout is preserved; a geometry regression is not claimed
++to reproduce that entire failure. The historical CSS hashes and test counts in
++this note certify the isolated security preparation, not the combined UI change.
++Final-head QA and independent review are tracked in #681. The #284 model-input
++adoption HOLD and #417 physical-iPhone gate remain separate.
++
++## Observed baseline
++
++Base main: `43959429993f9d6cc7a1c6369b1b185a37852d55`.
++The independent #502 preparation commit `750b8ed53503cdc9b9efa3e5110638ba7180ebcb`
++retains that main dependency graph. Its first [CI run 52212093496](https://github.com/Koki-Minoda/badugi-app/actions/runs/52212093496)
++failed dependency-security; that failure is retained.
++
++On 2026-12-28, OSV found 0 advisories in 54 production packages and 2 in
++403 complete-lock packages: `parse5@7.3.0` and `postcss-selector-parser@7.1.6`.
++The active Research Lab checkout had no package/lock uncommitted differences.
++Checked #17 (closed historical runtime triage), #111 (closed older CSS
++advisories) and #409 (picomatch): none tracks these two new advisories.
++
++## Change and official evidence
++
++- [GHSA-wp8c-jm64-5g84](https://github.com/advisories/GHSA-wp8c-jm64-5g84):
++  the reviewed advisory lists parse5 8.1.1 as fixed. Add an exact development
++  override, retaining the existing jsdom range. Its required entities dependency
++  changes from 6.0.1 to 9.0.0, which requires Node >=20.19.0.
++- [GHSA-67xj-gfww-g738](https://github.com/advisories/GHSA-67xj-gfww-g738):
++  update the existing selector-parser override to official fixed 7.1.8.
++  Its removed cssesc dependency leaves the lock automatically. The advisory
++  describes untrusted synchronous selector parsing; MGX's trusted build CSS use
++  does not itself establish a browser runtime exposure.
++
++All production package-lock records are byte-equivalent after parsing.
++Within that isolated security delta, no audit suppression, source patch,
++registry/model, application, or runtime package change is included. Production OSV audit remains 54/0; full lock becomes
++402/0.
++
++## Verification
++
++- Developer reported an old-parse5 `RangeError: Invalid code point 1114112` on
++  consecutive low surrogates and an old-selector-parser child exceeding a
++  10-second bound during the original preparation. Those observations were in
++  the original tool output; separate raw reproduction logs were not retained.
++  They are not newly reproduced combined-head results. The fixed dependency
++  document/fragment/jsdom and four bounded quadratic regression cases pass;
++  retained combined-head logs are linked from the continuation report.
++- Dependency security regressions: 11/11 on Node 22.24.0 (CI major version),
++  including CommonJS jsdom 23.2.0 calling ESM parse5 8.1.1, template fragment
++  operations and serialization. A retained run on combined head c598f93c
++  passes the three new parser cases on Node 24.18.0; this is not full Node24
++  product qualification. See the [receipt](https://github.com/Koki-Minoda/badugi-app/blob/771d23b4d7feaa9f394bd12d6dad9be067d62cd2/docs/ai/year-end-20261228/continuation-evidence/node24-parser-receipt.json).
++- Local tier1: 396 files, 3016 passed / 1 existing skipped.
++- Build passes; lint has 0 errors / 3 existing warnings.
++- Generated CSS is byte-identical to baseline:
++  `index-BVQ__a9u.css` SHA256
++  `143df11ce37c6be8881695ca8fb2a16a68c724875a77a462156a90b5c371407e`,
++  `ui-support-CGhC6wAc.css` SHA256
++  `720decf79b8e9bfb85f11fbe2af9791c17c3a940f241bd72d55b2ae911730f31`.
++- Game/RL safety passes: known bugs 50/50, one-hand 54/54, EV 65/65,
++  RL safety 66/66. Exact-head remote CI results are linked from #679 after
++  completion. Unperformed or still running checks are not PASS.
++
++The full QA workflow on this feature branch cannot deploy: the existing deploy
++job requires `github.ref == 'refs/heads/main'`. Do not dispatch it on main.
++
++## Remaining gates and rollback
++
++Independent QM review, completed same-head CI including backend security, and
++Human CEO merge/release approval remain required. Node versions outside the
++supported Node 22 CI configuration were not qualified; Node 18 compatibility is
++not claimed. This development fix alone does not clear #417 physical iPhone QA,
++MTT controller integration, model strength, learning-contract or promotion gates.
++
++After adoption, a new combined #502 head must be tested and reviewed; results
++from its original `750b8ed5` head do not certify a changed head. No current PR is
++closed or rewritten here. Rollback is a reviewed revert of this isolated commit;
++preserve CI and research evidence. No deployment or production configuration is
++changed by this branch.
+diff --git a/package-lock.json b/package-lock.json
+index cb2892a2..fc48cedd 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -2606,19 +2606,6 @@
+         "node": "^10 || ^12.20.0 || ^14.13.0 || >=15.0.0"
+       }
+     },
+-    "node_modules/cssesc": {
+-      "version": "3.0.0",
+-      "resolved": "https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz",
+-      "integrity": "sha512-/Tb/JcjK111nNScGob5MNtsntNM1aCNUDipB/TkwZFhyDrrE47SOx/18wF2bbjgc3ZzCSKW1T5nt5EbFoAz/Vg==",
+-      "dev": true,
+-      "license": "MIT",
+-      "bin": {
+-        "cssesc": "bin/cssesc"
+-      },
+-      "engines": {
+-        "node": ">=4"
+-      }
+-    },
+     "node_modules/cssstyle": {
+       "version": "4.6.0",
+       "resolved": "https://registry.npmjs.org/cssstyle/-/cssstyle-4.6.0.tgz",
+@@ -2772,13 +2759,13 @@
+       "license": "ISC"
+     },
+     "node_modules/entities": {
+-      "version": "6.0.1",
+-      "resolved": "https://registry.npmjs.org/entities/-/entities-6.0.1.tgz",
+-      "integrity": "sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g==",
++      "version": "9.0.0",
++      "resolved": "https://registry.npmjs.org/entities/-/entities-9.0.0.tgz",
++      "integrity": "sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==",
+       "dev": true,
+       "license": "BSD-2-Clause",
+       "engines": {
+-        "node": ">=0.12"
++        "node": ">=20.19.0"
+       },
+       "funding": {
+         "url": "https://github.com/fb55/entities?sponsor=1"
+@@ -4166,13 +4153,13 @@
+       }
+     },
+     "node_modules/parse5": {
+-      "version": "7.3.0",
+-      "resolved": "https://registry.npmjs.org/parse5/-/parse5-7.3.0.tgz",
+-      "integrity": "sha512-IInvU7fabl34qmi9gY8XOVxhYyMyuH2xUNpb2q8/Y+7552KlejkRvqvD19nMoUW/uQGGbqNpA6Tufu5FL5BZgw==",
++      "version": "8.1.1",
++      "resolved": "https://registry.npmjs.org/parse5/-/parse5-8.1.1.tgz",
++      "integrity": "sha512-EcR/6WDcU7b2N3vQSxKALCk9lXGtUMQxXio008OEMBE0kavu/7JLfBEeFPzi43nMqVDSbEn3QCK+BMCc9zO//w==",
+       "dev": true,
+       "license": "MIT",
+       "dependencies": {
+-        "entities": "^6.0.0"
++        "entities": "^9.0.0"
+       },
+       "funding": {
+         "url": "https://github.com/inikulin/parse5?sponsor=1"
+@@ -4449,13 +4436,12 @@
+       }
+     },
+     "node_modules/postcss-selector-parser": {
+-      "version": "7.1.6",
+-      "resolved": "https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-7.1.6.tgz",
+-      "integrity": "sha512-7qASPzhKF2l2KLboRZux8CCTRMdGiV08vWmyKzPz22qZ7ZjQBOeY7rNzNoCLSUiftJ7HUq0GERHmxw/t0dCdMw==",
++      "version": "7.1.8",
++      "resolved": "https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-7.1.8.tgz",
++      "integrity": "sha512-4CrD1SdKVx3bWOXG6Mh5YI9s/NTEgMq4T+O0T4wj2JqGhxbi8BAPc8BJYDVrVOqXBbWGX7YMO3f3ldOSscdCew==",
+       "dev": true,
+       "license": "MIT",
+       "dependencies": {
+-        "cssesc": "^3.0.0",
+         "util-deprecate": "^1.0.2"
+       },
+       "engines": {
+diff --git a/package.json b/package.json
+index 7e8990be..93d2b845 100644
+--- a/package.json
++++ b/package.json
+@@ -132,8 +132,9 @@
+     "vitest": "^4.1.12"
+   },
+   "overrides": {
+-    "postcss-selector-parser": "7.1.6",
++    "postcss-selector-parser": "7.1.8",
+     "source-map-js": "1.2.2",
+-    "minimatch": "11.0.10"
++    "minimatch": "11.0.10",
++    "parse5": "8.1.1"
+   }
+ }
+diff --git a/scripts/ci/parser-dependency-security.test.mjs b/scripts/ci/parser-dependency-security.test.mjs
+new file mode 100644
+index 00000000..2f517a5d
+--- /dev/null
++++ b/scripts/ci/parser-dependency-security.test.mjs
+@@ -0,0 +1,47 @@
++import assert from 'node:assert/strict'
++import { execFileSync } from 'node:child_process'
++import { createRequire } from 'node:module'
++import test from 'node:test'
++
++const require = createRequire(import.meta.url)
++
++test('HTML parsing tolerates consecutive low surrogates in documents and fragments', async () => {
++  const { parse, parseFragment, serialize } = await import('parse5')
++  const html = '<p>before\uDC00\uDC00after</p>'
++  for (const parseHtml of [parse, parseFragment]) {
++    const serialized = serialize(parseHtml(html))
++    assert.ok(serialized.includes('before'))
++    assert.ok(serialized.includes('after'))
++  }
++})
++
++test('the supported Node runtime keeps jsdom CommonJS parsing compatible with parse5', () => {
++  const { JSDOM } = require('jsdom')
++  const dom = new JSDOM('<main><p>before\uDC00\uDC00after</p><template><b>nested</b></template></main>')
++  try {
++    assert.ok(dom.window.document.querySelector('p').textContent.startsWith('before'))
++    assert.ok(dom.window.document.querySelector('p').textContent.endsWith('after'))
++    const template = dom.window.document.querySelector('template')
++    assert.equal(template.content.querySelector('b').textContent, 'nested')
++    template.innerHTML = '<i>fragment</i>'
++    assert.equal(template.content.querySelector('i').textContent, 'fragment')
++    assert.match(dom.serialize(), /<main>/)
++  } finally {
++    dom.window.close()
++  }
++})
++
++test('selector parsing completes all four upstream quadratic regression cases within a bounded process', () => {
++  // GHSA-67xj-gfww-g738 exercises four independent paths; the existing flat
++  // selector regression covers an older advisory. Bound synchronous work in
++  // a child so an upstream regression cannot block the whole test runner.
++  execFileSync(process.execPath, ['--input-type=commonjs', '-e', `
++    const parser = require(${JSON.stringify(require.resolve('postcss-selector-parser'))});
++    for (const selector of [
++      '1'.repeat(40000) + '.a'.repeat(40000),
++      '/**/ '.repeat(40000),
++      '.a' + '( )'.repeat(16000),
++      '\\\\'.repeat(16000) + '|a',
++    ]) parser().astSync(selector);
++  `], { timeout: 10000, stdio: 'pipe' })
++})
+diff --git a/src/ui/screens/MainMenuScreen.jsx b/src/ui/screens/MainMenuScreen.jsx
+index cb89a277..abd32dd2 100644
+--- a/src/ui/screens/MainMenuScreen.jsx
++++ b/src/ui/screens/MainMenuScreen.jsx
+@@ -39,7 +39,7 @@ function ModeButton({
+       onMouseLeave={handleBlur}
+       onBlur={handleBlur}
+       data-testid={testId}
+-      className={`${base} ${accentClasses} hover:-translate-y-1 hover:scale-[1.03]`}
++      className={`${base} ${accentClasses}`}
+     >
+       <div className="pointer-events-none absolute inset-y-0 right-0 w-1/3 bg-gradient-to-l from-white/12 via-transparent to-transparent opacity-0 transition-opacity group-hover:opacity-100" />
+       <div className="text-sm lg:text-xs font-semibold uppercase tracking-[0.12em] lg:tracking-[0.35em] text-slate-200/90">
+diff --git a/tests/e2e/mobile-cash-mtt-crosscheck.spec.ts b/tests/e2e/mobile-cash-mtt-crosscheck.spec.ts
+index d720e1a2..56555ccb 100644
+--- a/tests/e2e/mobile-cash-mtt-crosscheck.spec.ts
++++ b/tests/e2e/mobile-cash-mtt-crosscheck.spec.ts
+@@ -220,3 +220,40 @@ for (const scenario of ["boundary", "bet", "draw", "reload", "reverse"]) {
+     }
+   });
+ }
++
++test("mode selection hitbox stays stable under a stationary edge pointer", async ({ page }, info) => {
++  const session = await openAuthenticatedGame(page, `${APP_URL}?variant=badugi&mode=cash`);
++  try {
++    await page.goto(new URL("/dev/menu", APP_URL).href);
++    const button = page.getByTestId("menu-ring");
++    await expect(button).toBeVisible();
++    await page.evaluate(() => document.fonts.ready.then(() => undefined));
++    await page.mouse.move(1, 1);
++    await expect.poll(() => button.evaluate(element => getComputedStyle(element).transform)).toBe("none");
++    const initial = await button.boundingBox();
++    expect(initial).toBeTruthy();
++    const point = { x: initial!.x + initial!.width * 0.85, y: initial!.y + initial!.height - 1.5 };
++    await page.mouse.move(point.x, point.y);
++    const samples = await button.evaluate(element => new Promise<Array<{ x: number; y: number; width: number; height: number; hover: boolean }>>(resolve => {
++      const rows: Array<{ x: number; y: number; width: number; height: number; hover: boolean }> = [];
++      function sample() {
++        const rect = element.getBoundingClientRect();
++        rows.push({ x: rect.x, y: rect.y, width: rect.width, height: rect.height, hover: element.matches(":hover") });
++        if (rows.length < 30) requestAnimationFrame(sample);
++        else resolve(rows);
++      }
++      requestAnimationFrame(sample);
++    }));
++    mark(info, "mode-selection-hitbox", { initial, point, samples });
++    expect(samples.some(rect => rect.hover), "edge pointer must hover the mode target").toBe(true);
++    const largestShift = Math.max(...samples.flatMap(rect => [
++      Math.abs(rect.x - initial!.x), Math.abs(rect.y - initial!.y),
++      Math.abs(rect.width - initial!.width), Math.abs(rect.height - initial!.height),
++    ]));
++    expect(largestShift).toBeLessThanOrEqual(0.1);
++    await button.click();
++    await expect(page).toHaveURL(/\/games\?mode=cash$/);
++  } finally {
++    await deleteAuthenticatedSession(page, session);
++  }
++});

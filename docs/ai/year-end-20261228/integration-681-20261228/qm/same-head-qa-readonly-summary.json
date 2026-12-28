@@ -1,0 +1,101 @@
+[
+  {
+    "step": "runtime",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "b36f7c4d8fb16d88a0a85cf2795a20c609a2f0db7a037dbe37caf5e02fff801e",
+    "summary_lines": []
+  },
+  {
+    "step": "install",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "f1151f0cfef66f09757afa39d622f29097bf384406ad7b3ad183ccfa379c9c75",
+    "summary_lines": []
+  },
+  {
+    "step": "lint",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "59f235cfd2fcfcbbf9b4814444ded9655e2a18e60bc97bf490cb3713a41f9dd6",
+    "summary_lines": [
+      "\u2716 3 problems (0 errors, 3 warnings)"
+    ]
+  },
+  {
+    "step": "build",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "f09f5c42399ba5ba44f0d0a73ddd9b475ae7bb7868f64f78f2b16e55ccec18c6",
+    "summary_lines": []
+  },
+  {
+    "step": "onnx-build",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "d936db8a066a52d3d514bf7a34a7c32ff1c745734029bdc8cead8a04ac52bedc",
+    "summary_lines": []
+  },
+  {
+    "step": "tier1",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "d701c8560a3395ddeef7705d10ba10239f9ce7e56776c1e48a9f65285bd90a7f",
+    "summary_lines": [
+      " Test Files  396 passed (396)",
+      "      Tests  3016 passed | 1 skipped (3017)"
+    ]
+  },
+  {
+    "step": "safety",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "f9331458371cc68f0ba8bd94ed44efcf4461f8b52a101feb83b0143cf761f114",
+    "summary_lines": [
+      " Test Files  1 passed (1)",
+      "      Tests  50 passed (50)",
+      " Test Files  2 passed (2)",
+      "      Tests  54 passed (54)",
+      " Test Files  2 passed (2)",
+      "      Tests  65 passed (65)",
+      " Test Files  8 passed (8)",
+      "      Tests  66 passed (66)"
+    ]
+  },
+  {
+    "step": "parser",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "8753187d972dbee0f51f0491c85cc3250d616ae756f11a347ce7f5b1fc6826fb",
+    "summary_lines": [
+      "# tests 11",
+      "# pass 11",
+      "# fail 0"
+    ]
+  },
+  {
+    "step": "production-audit",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "70d27d1476cdf20c410664354e70f8ba5e8fc959c9ce1a3630c4402f69a18378",
+    "summary_lines": [
+      "Audited 54 locked production packages: 0 known advisories."
+    ]
+  },
+  {
+    "step": "full-audit",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "e865927553e8098f3619ad0209a756674e0d6a3d2e3e27db53ce003b2bb3f922",
+    "summary_lines": [
+      "Audited 402 locked packages: 0 known advisories."
+    ]
+  },
+  {
+    "step": "diff-check",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "exit_code": 0,
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "summary_lines": []
+  }
+]

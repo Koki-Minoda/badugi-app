@@ -1,0 +1,25 @@
+{
+  "target": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+  "base": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "started_at_utc": "2026-12-28T12:43:14.085579+00:00",
+  "provider": "existing Claude CLI subscription OAuth",
+  "requested_model": "claude-sonnet-4-6",
+  "tools": [],
+  "mcp_servers": {},
+  "input_sha256": "91adca76a807b9cae7cf8673b5cd0986e25e2e85134d678607dde0aba9833007",
+  "input_chars": 37705,
+  "new_QA_by_QM": "one authorized existing synthetic property probe only; no new unit/CI/browser/training/model evaluation",
+  "exit_code": 0,
+  "is_error": false,
+  "models": [
+    "claude-haiku-4-5-20251001",
+    "claude-sonnet-4-6"
+  ],
+  "raw_result_utf8_sha256": "7c76547f91e724114d3f1f69b677a104950f8b03bb50188d8933a6ce2d170905",
+  "rendered_markdown_sha256": "2e9370ddd12230feba2be77c2ec8bedec264818ef60239896cb6698ff32e00d9",
+  "rendered_markdown_bytes": 5904,
+  "render_transform": "JSON decoded result UTF-8 plus one LF; no normalization",
+  "completed_at_utc": "2026-12-28T12:46:39.960879+00:00",
+  "head_after": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+  "status_after": ""
+}

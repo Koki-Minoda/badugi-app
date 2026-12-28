@@ -1,0 +1,20 @@
+{
+  "at_utc": "2026-12-28T12:39:33.683727+00:00",
+  "root": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr502-independent-20261228",
+  "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+  "main": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "parents": "a5679e2b1b4ad04558bc91aa36e64c8d5f2d80e4 57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "files": [
+    "src/rl/__tests__/test_badugi_mtt_policy_contract.py",
+    "src/rl/__tests__/test_badugi_mtt_warm_start.py",
+    "src/rl/training/badugi_mtt_policy_contract.py",
+    "src/rl/training/badugi_mtt_warm_start.py"
+  ],
+  "four_blobs_same_as_original": true,
+  "status": "",
+  "scope": "isolated Python contract/initialization scaffold, no runtime/model/registry/controller change",
+  "QA_this_head": "NOT_YET_RUN",
+  "remote_original_PR": "8a441faa unchanged until guarded push",
+  "original_dirty_worktree": "untouched",
+  "local_fetch_note": "Explicit remote-tracking main update failed after fetch/pruning in this single-branch clone. Downloaded full commit and parents verified; merged immutable verified SHA directly, without ref guessing, retry loops or force. Source/index had remained unchanged."
+}

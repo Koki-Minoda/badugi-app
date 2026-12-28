@@ -1,0 +1,118 @@
+{
+  "at_utc": "2026-12-28T12:53:29.811809+00:00",
+  "scope": "merged430, deployed681, final502 local/independent review; new main/PR CI separate",
+  "raw_private_published": false,
+  "files": [
+    {
+      "path": "merged-430-20261228/merge-receipt.json",
+      "bytes": 900,
+      "sha256": "2158c4746786e89fedfe40817f1942c3a9e54fc5c71dc3924d8b070590a06e1f"
+    },
+    {
+      "path": "merged-430-20261228/open-pr-snapshot-after-430.json",
+      "bytes": 277956,
+      "sha256": "bf1d7cd2bec84ae1ed4fb1d52bc289013f13d098fc5b62c1c9ff2e3e2b1ff871"
+    },
+    {
+      "path": "merged-681-20261228/root-public-verification.json",
+      "bytes": 533,
+      "sha256": "1a98d505a0d6ec2c886dc088a81f8e96be00ee743dd6bf1bfda86b0624fa696b"
+    },
+    {
+      "path": "merged-681-20261228/ci-final/WATCH-SUMMARY.md",
+      "bytes": 3501,
+      "sha256": "aac378042fd9281636438472ea2f0624d2da4c5bbe8cc353130df03e766878f5"
+    },
+    {
+      "path": "merged-681-20261228/ci-final/deploy-evidence-analysis.json",
+      "bytes": 1679,
+      "sha256": "dfb882881660f1e59ebb6ec0aae5256521f0079634bcd982f95f9fe565d2178b"
+    },
+    {
+      "path": "merged-681-20261228/ci-final/public-at-stop.json",
+      "bytes": 2575,
+      "sha256": "ff5e2333a309c09c34ec8f597c5b5abab6234e42bb7f3a7b4588b16a2239f58a"
+    },
+    {
+      "path": "integration-430-20261228/ci-final/CI-WATCH-RESULT.md",
+      "bytes": 3465,
+      "sha256": "f1f754d70996aa1a90e609c9d40fe4579a6d8a83caf00278495f46fe44a1ad65"
+    },
+    {
+      "path": "integration-430-20261228/ci-final/final-ci-receipt.json",
+      "bytes": 4316,
+      "sha256": "9d8fcd2568aba25aff070ffe1e4bc254d339d82072a767d2b6303048b1bf3487"
+    },
+    {
+      "path": "integration-430-20261228/ci-final/expected-job-scope.json",
+      "bytes": 918,
+      "sha256": "ebb727e5d5b99e42b4b2c4e86ff9c851b7e0ab864afafe2ec11c2d44ac7bfd56"
+    },
+    {
+      "path": "integration-430-20261228/ci-final/node-patch-evidence.json",
+      "bytes": 2142,
+      "sha256": "f0f9d7bed2d59d6739ef6bfb962b8e0452e4206c443681e659f9e939b6befece"
+    },
+    {
+      "path": "integration-502-20261228/REVIEW-PACKET.md",
+      "bytes": 6281,
+      "sha256": "e90335dd7d2ab75dd06d6d21948fe44e98f9fb367b2cc99e24a136859bf3701b"
+    },
+    {
+      "path": "integration-502-20261228/candidate-manifest.json",
+      "bytes": 1168,
+      "sha256": "63287aaa2eca9865312113717d66efa4d3f308c965bd0e9915f50cb7b5a20de9"
+    },
+    {
+      "path": "integration-502-20261228/prechecks.json",
+      "bytes": 8180,
+      "sha256": "d36d14420ac682901d5f069c52fb6dd4b65cacb5034064e2442eb76020361e00"
+    },
+    {
+      "path": "integration-502-20261228/qm/QM-FINAL-REVIEW.md",
+      "bytes": 8782,
+      "sha256": "971767bbac74b5980b1c05db2c1240d7a522df77bcb88e007a9f54b5dc4e1d32"
+    },
+    {
+      "path": "integration-502-20261228/qm/provider-final-review.md",
+      "bytes": 5904,
+      "sha256": "2e9370ddd12230feba2be77c2ec8bedec264818ef60239896cb6698ff32e00d9"
+    },
+    {
+      "path": "integration-502-20261228/qm/provider-final-receipt.json",
+      "bytes": 1103,
+      "sha256": "a5f7dcd3d500d58569cfa18416aecd5f5cf84ecd6e45de3119d7b53cfe0f86b2"
+    },
+    {
+      "path": "integration-502-20261228/qm/four-blob-source-rebind.json",
+      "bytes": 5318,
+      "sha256": "40d8f903df763db8703e40a2c8d56137f5fb606dff3a45392b3b1a55945ca0d1"
+    },
+    {
+      "path": "integration-502-20261228/qm/property-receipt.json",
+      "bytes": 1002,
+      "sha256": "b31042de1bc766f06ebdf59397462edf74c442e3600e677b75d92c74c395dc06"
+    },
+    {
+      "path": "integration-502-20261228/qm/property-stdout.json",
+      "bytes": 443,
+      "sha256": "b8d31c1d6541c01acb1903b7662d2f2696a9a70d81425edcc1ac4b98a7689f75"
+    },
+    {
+      "path": "integration-502-20261228/qm/same-head-qa-readonly-summary.json",
+      "bytes": 3835,
+      "sha256": "afc1576a2e5e81f2d80bdb311a0861047fcdd8c7f9cb7da699bfa59857e7ab1b"
+    },
+    {
+      "path": "integration-502-20261228/qm/base-schema-source-reference.json",
+      "bytes": 2080,
+      "sha256": "31632c74758b578da30ea62be7a9e7a7490c63485811a0846061ccc246766350"
+    },
+    {
+      "path": "integration-502-20261228/qm/four-file.diff.gz",
+      "bytes": 4871,
+      "sha256": "bed582eb703753f7d1fa70bf270644473da9c5dc0b92043fc2c0b68cb1c5ea00",
+      "decoded_original_sha256": "aeb143283f0f24b5f9c70a3c2e58f34cfb844725d7de8710ab4be5c6ccfa517f"
+    }
+  ]
+}

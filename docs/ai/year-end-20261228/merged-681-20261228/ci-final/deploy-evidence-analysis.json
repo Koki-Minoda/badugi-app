@@ -1,0 +1,36 @@
+{
+  "observed_at_utc": "2026-12-28T12:28:42.273218+00:00",
+  "run_id": 52282762595,
+  "main_sha": "db9153a95e150a6fccb86037a982032bd942e0fd",
+  "deploy_job_id": 161726154494,
+  "production_preflight_step_success": true,
+  "backup_step_success": true,
+  "backup_manifests": [
+    {
+      "createdAt": "2026-12-28T12:26:33.518884+00:00",
+      "sourceCommit": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "targetCommit": "db9153a95e150a6fccb86037a982032bd942e0fd",
+      "alembicRevision": "20261025_01",
+      "frontendFiles": 80,
+      "databaseBytes": 1004413147,
+      "frontendSha256": "f48f86c5d0e352351fc7107ec1a9f93a82e0df998abef8de222c6995de0d9a21",
+      "databaseSha256": "d3638c1c3208c0f127454e9fb0f921bf2e42319951cf4b72ab9cfd3045e1671d",
+      "status": "PASS"
+    }
+  ],
+  "release_identity_verified_log_sha": [
+    "db9153a95e150a6fccb86037a982032bd942e0fd"
+  ],
+  "masked_deployment_complete_log_seen": true,
+  "literal_prefix_field_qualification": "Earlier receipt checks exact [mgx-deploy] literal; GitHub masks its secret-matching prefix as [***-deploy]. The exact-literal false is not a failed deployment. Masked message plus real success step and independent public SHA are preserved.",
+  "production_health_step_success": true,
+  "public_release_matches": true,
+  "public_html_matches": true,
+  "public_health_ok": true,
+  "limits": [
+    "Backup integrity verified by existing production script; full disaster recovery rehearsal not performed",
+    "Read-only public checks at one post-deploy observation do not prove long-term stability or physical iPhone behavior",
+    "No new model certification or Issue417 resolution"
+  ],
+  "mutation_count": 0
+}

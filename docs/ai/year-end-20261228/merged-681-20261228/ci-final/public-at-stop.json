@@ -1,0 +1,92 @@
+{
+  "observed_at_utc": "2026-12-28T12:27:50.265040+00:00",
+  "expected_main_sha": "db9153a95e150a6fccb86037a982032bd942e0fd",
+  "requests": [
+    {
+      "url": "https://mgx-poker.com/release.json",
+      "status": 200,
+      "headers": {
+        "Date": "Mon, 28 Dec 2026 12:27:50 GMT",
+        "ETag": "\"6b325593-72\"",
+        "Last-Modified": "Mon, 28 Dec 2026 12:26:59 GMT",
+        "Cache-Control": null,
+        "Age": null,
+        "Content-Type": "application/json"
+      },
+      "bytes": 114,
+      "sha256": "d1b815deeef56fe2f0a6b8f6aa726738e54a5ef081aeaef2626a251ff8570d87",
+      "json": {
+        "commit": "db9153a95e150a6fccb86037a982032bd942e0fd",
+        "buildTime": "2026-12-28T12:26:49.198Z",
+        "appVersion": "0.0.0"
+      }
+    },
+    {
+      "url": "https://mgx-poker.com/",
+      "status": 200,
+      "headers": {
+        "Date": "Mon, 28 Dec 2026 12:27:50 GMT",
+        "ETag": "\"6b325593-610\"",
+        "Last-Modified": "Mon, 28 Dec 2026 12:26:59 GMT",
+        "Cache-Control": null,
+        "Age": null,
+        "Content-Type": "text/html"
+      },
+      "bytes": 1552,
+      "sha256": "5bfa0df702244476948c85e28afd422640690485a0c5a9d5bce5d5f1ee18377a",
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+        },
+        {
+          "name": "theme-color",
+          "content": "#020617"
+        },
+        {
+          "name": "apple-mobile-web-app-capable",
+          "content": "yes"
+        },
+        {
+          "name": "apple-mobile-web-app-title",
+          "content": "MGX"
+        },
+        {
+          "name": "apple-mobile-web-app-status-bar-style",
+          "content": "black-translucent"
+        },
+        {
+          "name": "mgx-release",
+          "content": "db9153a95e150a6fccb86037a982032bd942e0fd"
+        }
+      ]
+    },
+    {
+      "url": "https://mgx-poker.com/api/health",
+      "status": 200,
+      "headers": {
+        "Date": "Mon, 28 Dec 2026 12:27:50 GMT",
+        "ETag": null,
+        "Last-Modified": null,
+        "Cache-Control": null,
+        "Age": null,
+        "Content-Type": "application/json"
+      },
+      "bytes": 38,
+      "sha256": "15f8730adf944038bc93146292fe2ce77ee04aaba670235a45ff63329a7091ba",
+      "json": {
+        "status": "ok",
+        "env": "prod",
+        "db": "ok"
+      }
+    }
+  ],
+  "mutation_count": 0,
+  "release_matches_expected": true,
+  "html_meta_matches_expected": true,
+  "health_ok": true,
+  "public_checks_pass": true
+}

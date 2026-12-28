@@ -1,0 +1,122 @@
+[
+  {
+    "step": "node-runtime",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "b36f7c4d8fb16d88a0a85cf2795a20c609a2f0db7a037dbe37caf5e02fff801e",
+    "summary_lines": [
+      "v22.24.0"
+    ]
+  },
+  {
+    "step": "python-runtime",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "8afbcdb7f4d85af880bdb55e095964e26c3f42c8eb2334f57876d9ca95821c44",
+    "summary_lines": [
+      "{\"python\": \"3.13.14 (main, Jul 18 2026, 16:56:45) [Clang 22.1.3 ]\", \"executable\": \"/Users/koki/Documents/Codex/MGX-RL-Artifacts/.venv-d03-eval-20261123/bin/python\", \"torch\": \"2.15.0\", \"default_device\": \"cpu\", \"existing_env_only\": true}"
+    ]
+  },
+  {
+    "step": "install",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "f1151f0cfef66f09757afa39d622f29097bf384406ad7b3ad183ccfa379c9c75",
+    "summary_lines": []
+  },
+  {
+    "step": "lint",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "f3440afbf367526d5a835beaee5fa78d222656fad0c83da77257b6e4b542d4e3",
+    "summary_lines": [
+      "\u2716 3 problems (0 errors, 3 warnings)"
+    ]
+  },
+  {
+    "step": "build",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "5479b0a67041c414c53286daa5133ac571b7534167947b06a8b04ce9eba1dc9e",
+    "summary_lines": []
+  },
+  {
+    "step": "onnx-build",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "d936db8a066a52d3d514bf7a34a7c32ff1c745734029bdc8cead8a04ac52bedc",
+    "summary_lines": []
+  },
+  {
+    "step": "tier1",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "04c6b4ce4fbfd7b3be3208f9a4bc46fb747646af35ad1983ff153bca1af81364",
+    "summary_lines": [
+      " Test Files  396 passed (396)",
+      "      Tests  3017 passed | 1 skipped (3018)"
+    ]
+  },
+  {
+    "step": "safety",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "87600f4129e113f7a002c77e47c9b9e299f9d08907fe2840588ea8ce3834db64",
+    "summary_lines": [
+      " Test Files  1 passed (1)",
+      "      Tests  50 passed (50)",
+      " Test Files  2 passed (2)",
+      "      Tests  54 passed (54)",
+      " Test Files  2 passed (2)",
+      "      Tests  65 passed (65)",
+      " Test Files  8 passed (8)",
+      "      Tests  66 passed (66)"
+    ]
+  },
+  {
+    "step": "parser",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "a80981f0fc4a3437b1c1a95919f19e7549d13a129a217e9fdc6f1b279bbb64b2",
+    "summary_lines": [
+      "# tests 11",
+      "# pass 11",
+      "# fail 0"
+    ]
+  },
+  {
+    "step": "production-audit",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "70d27d1476cdf20c410664354e70f8ba5e8fc959c9ce1a3630c4402f69a18378",
+    "summary_lines": [
+      "Audited 54 locked production packages: 0 known advisories."
+    ]
+  },
+  {
+    "step": "full-audit",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "e865927553e8098f3619ad0209a756674e0d6a3d2e3e27db53ce003b2bb3f922",
+    "summary_lines": [
+      "Audited 402 locked packages: 0 known advisories."
+    ]
+  },
+  {
+    "step": "mtt-python8",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "65c2bacc11a697befb9a9da453c4cd80b3effcca876ed144d8dbcf7b51474981",
+    "summary_lines": [
+      "Ran 8 tests in 0.301s",
+      "OK"
+    ]
+  },
+  {
+    "step": "diff-check",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "exit_code": 0,
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "summary_lines": []
+  }
+]

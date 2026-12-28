@@ -1,0 +1,29 @@
+{
+  "target_sha": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+  "workflow": ".github/workflows/deploy-mgx-prod-01.yml",
+  "workflow_sha256": "7c414a8e55ebf6059261019e8b178892fd3155d8713784eb13fd48f54314f6e2",
+  "job_definitions": [
+    "quality",
+    "learning-qa",
+    "dependency-security",
+    "backend",
+    "tournament-qa",
+    "p2p-qa",
+    "history-qa",
+    "core5-device-qa",
+    "core5-qa",
+    "cash-playability-qa",
+    "mobile-webkit-qa",
+    "release-candidate-browser-qa",
+    "stud-razz-qa",
+    "nlh-qa",
+    "dramaha-qa",
+    "omaha-qa",
+    "chinese-qa",
+    "deploy"
+  ],
+  "expected_QA_instances": 18,
+  "matrix_note": "core5-device-qa desktop/android are two instances; core5-qa aggregate is generated later",
+  "PR_deploy_expected": "skipped",
+  "deploy_condition": "if: success() && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')"
+}

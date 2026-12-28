@@ -1,0 +1,11 @@
+{
+  "target": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+  "fixed_base": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "path": "src/rl/badugiControllerObservationV2Draft.js",
+  "source_sha256": "d46d7ed52eee7506d6d6e0f3dc26d6dcbcf9c0b04915930fef0a5c3dfec351b9",
+  "named_slot_reference_lines": {
+    "49-60": "\nexport const BADUGI_CONTROLLER_OBSERVATION_V2_DRAFT_SLOTS = Object.freeze([\n  ...Array.from({ length: 4 }, (_, index) => [`own_card_${index}_rank_over_12`, `own_card_${index}_suit_over_3`]).flat(),\n  'phase_draw', 'draw_round_over_3', 'table_size_over_6', 'in_hand_count_over_6',\n  'button_relative_position', 'is_button', 'own_stack_bb_over_200', 'pot_bb_over_400',\n  'own_round_bet_bb_over_20', 'current_bet_bb_over_20', 'to_call_bb_over_20',\n  'fixed_bet_unit_bb_over_2', 'raise_count_over_4', 'is_tournament', 'first_to_act',\n  'effective_stack_bb_over_200', 'best_badugi_count_over_4', 'best_high_rank_over_12',\n  'best_rank_sum_over_40', 'duplicate_rank_count_over_3', 'duplicate_suit_count_over_3',\n  'made_four_card_badugi', 'own_last_draw_count_over_4', 'draws_remaining_over_3',\n  ...Array.from({ length: 6 }, (_, index) => `legal_action_${index}`),\n  ...Array.from({ length: 3 }, (_, index) => `own_bet_history_round_${index}`),",
+    "176-185": "  const values = [];\n  for (const [rank, suit] of cards) values.push(rank / 12, suit / 3);\n  values.push(Number(phase === 'DRAW'), drawRoundIndex / 3, players.length / 6,\n    players.filter((player) => player.inHand).length / 6,\n    ((seatIndex - dealerIndex - 1 + players.length) % players.length) / (players.length - 1),\n    Number(seatIndex === dealerIndex), ratio(hero.stack / bigBlind, 200),\n    ratio(pot / bigBlind, 400), ratio(hero.betThisRound / bigBlind, 20),\n    ratio(current / bigBlind, 20), ratio(toCall / bigBlind, 20),\n    unit / bigBlind / 2, raiseCount / 4, Number(isTournament), Number(firstToAct),\n    ratio(effectiveStack / bigBlind, 200));"
+  },
+  "limit": "read-only source reference; no encoder/controller invocation; no publicMtt producer/live integration claim"
+}

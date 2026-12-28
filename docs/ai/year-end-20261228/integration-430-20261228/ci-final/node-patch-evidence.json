@@ -1,0 +1,62 @@
+{
+  "observed_at_utc": "2026-12-28T12:39:05.918253+00:00",
+  "run_id": 52284032696,
+  "target_head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+  "confirmed_jobs": [
+    {
+      "job_id": 161690982526,
+      "job_name": "dependency-security",
+      "node_version_evidence": [
+        "2026-12-28T11:19:33.7166340Z node: v22.24.0"
+      ],
+      "source": "GitHub plugin decoded job log preserved privately",
+      "source_log_sha256": "5e2dedb351ca8d841337cb3063b366b9051ea7159b9ff6b3562f30948d676700"
+    },
+    {
+      "job_id": 161690982759,
+      "job_name": "p2p-qa",
+      "node_version_evidence": [
+        "2026-12-28T11:19:27.4831602Z node: v22.23.5"
+      ],
+      "source": "GitHub plugin decoded job log preserved privately",
+      "source_log_sha256": "0cf9d09d2364d0bfa1814cc9c1a94d3bac46ce5204ec7544053ec03ec48861ec"
+    },
+    {
+      "job_id": 161690982814,
+      "job_name": "history-qa",
+      "node_version_evidence": [
+        "2026-12-28T11:19:28.8343050Z node: v22.23.5"
+      ],
+      "source": "GitHub plugin decoded job log preserved privately",
+      "source_log_sha256": "61b9dd9731af9d06550b3735edc5feb4ba17058cde172f1179c174430bfacc2d"
+    },
+    {
+      "job_id": 161690982962,
+      "job_name": "quality",
+      "node_version_evidence": [
+        "2026-12-28T11:20:19.9634009Z node: v22.24.0"
+      ],
+      "source": "GitHub plugin decoded job logs",
+      "source_log_preserved_privately": false
+    },
+    {
+      "job_id": 161690982794,
+      "job_name": "cash-playability-qa",
+      "node_version_evidence": [
+        "2026-12-28T11:19:28.5051103Z node: v22.23.5"
+      ],
+      "source": "GitHub plugin decoded job logs",
+      "source_log_preserved_privately": false
+    },
+    {
+      "job_id": 161690983042,
+      "job_name": "nlh-qa",
+      "node_version_evidence": [
+        "2026-12-28T11:19:27.1307984Z node: v22.23.5"
+      ],
+      "source": "GitHub plugin decoded job logs",
+      "source_log_preserved_privately": false
+    }
+  ],
+  "limit": "Only these six job logs were examined for exact Node patch. Do not transfer these versions to other jobs. Other job patch versions not extracted."
+}

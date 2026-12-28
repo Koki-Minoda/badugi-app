@@ -1,0 +1,28 @@
+{
+  "recorded_at_utc": "2026-12-28T12:38:31.681Z",
+  "repository": "Koki-Minoda/badugi-app",
+  "pr": 430,
+  "expected_head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+  "merge_result": {
+    "sha": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+    "merged": true,
+    "message": "Pull Request successfully merged"
+  },
+  "main_commit": {
+    "sha": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+    "tree": "694097c944244d41fae70449f1bca6f96437e611",
+    "parents": [
+      "db9153a95e150a6fccb86037a982032bd942e0fd",
+      "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0"
+    ]
+  },
+  "pr_qa_run": 52284032696,
+  "pr_qa_success": 18,
+  "pr_deploy": "skipped",
+  "prior_deployment_verified": "db9153a9 release/HTML/health verified before merge",
+  "merged_this_task": 2,
+  "formal_model_adoptions": 0,
+  "physical_iPhone_resolution": "UNVERIFIED",
+  "branch_deleted": false,
+  "new_main_deploy": "PENDING"
+}

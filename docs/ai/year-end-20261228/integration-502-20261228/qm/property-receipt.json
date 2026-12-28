@@ -1,0 +1,18 @@
+{
+  "target": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+  "cwd": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr502-independent-20261228",
+  "PYTHONPATH": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr502-independent-20261228/src",
+  "PYTHONDONTWRITEBYTECODE": "1",
+  "started_at_utc": "2026-12-28T12:40:30.481344+00:00",
+  "completed_at_utc": "2026-12-28T12:40:31.487011+00:00",
+  "command": [
+    "/Users/koki/Documents/Codex/MGX-RL-Artifacts/.venv-d03-eval-20261123/bin/python",
+    "/tmp/enishi-yearend-20261228/qm/check_502_properties.py"
+  ],
+  "probe_sha256": "6bff70ddbacfb88d145e4187e42321c71ad8ff8804ca0cfe2c592dd60f9f2db1",
+  "exit_code": 0,
+  "stdout_sha256": "b8d31c1d6541c01acb1903b7662d2f2696a9a70d81425edcc1ac4b98a7689f75",
+  "head_after": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+  "git_status_after": "",
+  "scope": "existing fixed synthetic fixture and random tensors only; no training/checkpoint/heldout/teacher/evaluation-score/controller/model adoption"
+}

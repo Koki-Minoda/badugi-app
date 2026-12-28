@@ -1,0 +1,126 @@
+{
+  "observed_at_utc": "2026-12-28T12:38:07.323178+00:00",
+  "run_id": 52284032696,
+  "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696",
+  "target_head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+  "event": "pull_request",
+  "run_status": "completed",
+  "run_conclusion": "success",
+  "QA_success": 18,
+  "QA_failed": 0,
+  "deploy": "skipped",
+  "deploy_job_id": 161732543909,
+  "new_rerun_cancel_source_GH_mutations_by_QM": 0,
+  "QA_job_results": [
+    {
+      "id": 161690982526,
+      "name": "dependency-security",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690982526"
+    },
+    {
+      "id": 161690982759,
+      "name": "p2p-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690982759"
+    },
+    {
+      "id": 161690982794,
+      "name": "cash-playability-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690982794"
+    },
+    {
+      "id": 161690982808,
+      "name": "learning-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690982808"
+    },
+    {
+      "id": 161690982814,
+      "name": "history-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690982814"
+    },
+    {
+      "id": 161690982920,
+      "name": "omaha-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690982920"
+    },
+    {
+      "id": 161690982962,
+      "name": "quality",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690982962"
+    },
+    {
+      "id": 161690982964,
+      "name": "backend",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690982964"
+    },
+    {
+      "id": 161690982970,
+      "name": "mobile-webkit-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690982970"
+    },
+    {
+      "id": 161690982976,
+      "name": "release-candidate-browser-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690982976"
+    },
+    {
+      "id": 161690983025,
+      "name": "tournament-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690983025"
+    },
+    {
+      "id": 161690983042,
+      "name": "nlh-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690983042"
+    },
+    {
+      "id": 161690983074,
+      "name": "core5-device-qa (desktop)",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690983074"
+    },
+    {
+      "id": 161690983127,
+      "name": "chinese-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690983127"
+    },
+    {
+      "id": 161690983144,
+      "name": "dramaha-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690983144"
+    },
+    {
+      "id": 161690983158,
+      "name": "stud-razz-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690983158"
+    },
+    {
+      "id": 161690983193,
+      "name": "core5-device-qa (android)",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161690983193"
+    },
+    {
+      "id": 161732396601,
+      "name": "core5-qa",
+      "conclusion": "success",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696/job/161732396601"
+    }
+  ],
+  "source_json_sha256": "93b3f06ff616c9f95a0838d69a0240d3fe6204a5f1eeb38c778678f216e8d31a",
+  "limit": "This proves this PR run, not production deployment/public URL/physical iPhone/model adoption or future main head checks."
+}

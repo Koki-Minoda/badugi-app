@@ -1,0 +1,47 @@
+{
+  "at_utc": "2026-12-28T12:40:56.241762+00:00",
+  "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+  "base": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "parents": [
+    "a5679e2b1b4ad04558bc91aa36e64c8d5f2d80e4",
+    "57afca023c672208b9bd6a3dff55c5b543a8777d"
+  ],
+  "original_head_ancestor": true,
+  "four_blob_map": {
+    "src/rl/__tests__/test_badugi_mtt_policy_contract.py": {
+      "ea4ae2da48a12d6882232f22cb61b535c53baa11": "79d1ce4317641b681b05fb50795e5d66d2b1e990",
+      "8a441faa14dfcde963d8917f193c8f2716340b0e": "79d1ce4317641b681b05fb50795e5d66d2b1e990",
+      "750b8ed53503cdc9b9efa3e5110638ba7180ebcb": "79d1ce4317641b681b05fb50795e5d66d2b1e990",
+      "1232f0642549bbd611d2c0d2bc9ffaab9768275a": "79d1ce4317641b681b05fb50795e5d66d2b1e990"
+    },
+    "src/rl/__tests__/test_badugi_mtt_warm_start.py": {
+      "ea4ae2da48a12d6882232f22cb61b535c53baa11": "9ddd32ef8a03d6e9e2dd0c2289c98f990d9dd2b6",
+      "8a441faa14dfcde963d8917f193c8f2716340b0e": "9ddd32ef8a03d6e9e2dd0c2289c98f990d9dd2b6",
+      "750b8ed53503cdc9b9efa3e5110638ba7180ebcb": "9ddd32ef8a03d6e9e2dd0c2289c98f990d9dd2b6",
+      "1232f0642549bbd611d2c0d2bc9ffaab9768275a": "9ddd32ef8a03d6e9e2dd0c2289c98f990d9dd2b6"
+    },
+    "src/rl/training/badugi_mtt_policy_contract.py": {
+      "ea4ae2da48a12d6882232f22cb61b535c53baa11": "08ed523d9759a0f69f657b598c3f08991018cecf",
+      "8a441faa14dfcde963d8917f193c8f2716340b0e": "08ed523d9759a0f69f657b598c3f08991018cecf",
+      "750b8ed53503cdc9b9efa3e5110638ba7180ebcb": "08ed523d9759a0f69f657b598c3f08991018cecf",
+      "1232f0642549bbd611d2c0d2bc9ffaab9768275a": "08ed523d9759a0f69f657b598c3f08991018cecf"
+    },
+    "src/rl/training/badugi_mtt_warm_start.py": {
+      "ea4ae2da48a12d6882232f22cb61b535c53baa11": "b1e1f93a09467664e4e268b5050d38a8995b0730",
+      "8a441faa14dfcde963d8917f193c8f2716340b0e": "b1e1f93a09467664e4e268b5050d38a8995b0730",
+      "750b8ed53503cdc9b9efa3e5110638ba7180ebcb": "b1e1f93a09467664e4e268b5050d38a8995b0730",
+      "1232f0642549bbd611d2c0d2bc9ffaab9768275a": "b1e1f93a09467664e4e268b5050d38a8995b0730"
+    }
+  },
+  "numstat": "120\t0\tsrc/rl/__tests__/test_badugi_mtt_policy_contract.py\n36\t0\tsrc/rl/__tests__/test_badugi_mtt_warm_start.py\n172\t0\tsrc/rl/training/badugi_mtt_policy_contract.py\n32\t0\tsrc/rl/training/badugi_mtt_warm_start.py",
+  "remaining_tree_diff": "",
+  "all_references": "ea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_policy_contract.py:4:from rl.training.badugi_mtt_policy_contract import (\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_policy_contract.py:27:            \"publicMtt\": {\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_policy_contract.py:61:        decision[\"publicMtt\"].update(stack=0, remaining=3, paidTransition=None)\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_policy_contract.py:69:        decision[\"publicMtt\"][\"paidTransition\"][\"seats\"][1][\"stack\"] = 30\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_policy_contract.py:73:        decision[\"publicMtt\"][\"paidTransition\"][\"seats\"][2][\"privateCards\"] = [\"7C\"]\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_policy_contract.py:85:            lambda d: d[\"publicMtt\"].update(paidPlaces=2),\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_policy_contract.py:86:            lambda d: d[\"publicMtt\"][\"amounts\"].__setitem__(2, 100),\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_policy_contract.py:87:            lambda d: d[\"publicMtt\"][\"paidTransition\"].update(pot=429),\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_policy_contract.py:88:            lambda d: d[\"publicMtt\"].update(paidTransition=None),\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_warm_start.py:6:from rl.training.badugi_mtt_warm_start import initialize_mtt_model\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_warm_start.py:14:            model = initialize_mtt_model(reference)\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/__tests__/test_badugi_mtt_warm_start.py:32:            initialize_mtt_model(DQNAgent(26, 6, hidden_dim=16))\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/training/badugi_mtt_policy_contract.py:95:    public = decision[\"publicMtt\"]\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/training/badugi_mtt_warm_start.py:8:from rl.training.badugi_mtt_policy_contract import BASE_SIZE, CONTEXT_FEATURES\nea4ae2da48a12d6882232f22cb61b535c53baa11:src/rl/training/badugi_mtt_warm_start.py:13:def initialize_mtt_model(checkpoint: DQNAgent) -> DQNAgent:",
+  "source_sha256": {
+    "src/rl/__tests__/test_badugi_mtt_policy_contract.py": "cac991b551bf56a8143c0a347cc9f359c6b74c41db3dc39e812a5725875d9c07",
+    "src/rl/__tests__/test_badugi_mtt_warm_start.py": "595d9ea7d5afc48f1bdc6ae2631dcda65b47fe85c96d2a7a793c9ea5a63b4e7a",
+    "src/rl/training/badugi_mtt_policy_contract.py": "fe1737b31dd2769abbf86976ba0aa7fde0159f3145f9cada3fb4e7cd0ebec9ce",
+    "src/rl/training/badugi_mtt_warm_start.py": "0199b2b3aa339af4c452f21b82e5023c897b9c561d05ac29b22a00093d5b09b8"
+  },
+  "git_status": "",
+  "alternates_exists": false
+}

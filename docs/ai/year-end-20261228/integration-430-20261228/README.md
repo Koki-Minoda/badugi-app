@@ -5,3 +5,7 @@
 原unified diffは[qm/four-file.diff.gz](qm/four-file.diff.gz)へ可逆圧縮して保存した。diffの空context行は1spaceを必要とするため、Markdown/sourceのwhitespace検査を無効化せず元bytesを維持する。gzip展開結果のSHAは上位POST-MERGE-DELIVERY-MANIFEST.jsonに記録し、local原本も保持する。provider原文/receiptは変更せず、raw resultと末尾改行付きMarkdownのhashを分けて記録。
 
 [検証packet](REVIEW-PACKET.md) / [独立QM](qm/QM-FINAL-REVIEW.md)。raw private provider JSON、auth/SQLite/trace、全logは公開しない。
+
+## 後着のCI・統合結果
+
+71fのPRCI全18QA成功・PRdeployskipを[最終CI記録](ci-final/CI-WATCH-RESULT.md)で確認。先行main db9153の公開確認後、21:38:13JSTにmain57afへmerge済み。新main CI/配備・公開は別確認中で、このlocal snapshotに成功を遡及転記しない。

@@ -1,19 +1,19 @@
-# MGX 年内PR対応 — 実行進捗 2026-12-28 20:31 JST
+# MGX 年内PR対応 — 実行進捗 2026-12-28 21:54 JST
 
 途中経過。各取得時刻を保持し、PR検証・main統合・配備・公開・実機を別に扱う。
 
 ## 1. CEO向け総括
 
-**統合1件（#681）**。20:11:37JSTにhead5cefb5e0をexpected-headでmergeし、mainはdb9153a95e150a6fccb86037a982032bd942e0fdへ進んだ。通常統合と既存自動本番配備はCEO承認済み。新mainの配備はCI52282762595で確認中。20:14時点の公開版は旧43959429であり、統合済みを配備済みと呼ばない。
+**統合2件（#681/#430）、配備・公開確認1件（#681）**。#681 main db9153a9は全18main QA＋実deploy/backup/preflight成功、21:28:33JST root独立GETでrelease/HTML同SHA・health prod/db okを確認。[公開検証receipt](merged-681-20261228/root-public-verification.json)。#430は21:38:13JSTにexpectedhead71fで統合し、新main57afca023c672208b9bd6a3dff55c5b543a8777dのCI52296620488で配備まで別確認中。通常統合と既存自動本番配備はCEO承認済みで再承認不要。
 
 ## 2. PR件数・対応状況
 
-20:14:17JSTの[全open snapshot](merged-681-20261228/open-pr-snapshot-after-681.json)は64件、原64件が全件残存。そこへ20:21の#430 Ready化を反映するとDraft63/Ready1。原64件のmergeは0、追加したsecurity前提#681のmergeが1。C分類の2件を今回mergeへ足さない。
+21:50:22JSTの[全open snapshot](merged-430-20261228/open-pr-snapshot-after-430.json)は63件、Draft62/Ready1（#502）。原64から#430の1件がmerge、追加security前提#681を含む計2件と区別する。C分類の2件を今回mergeへ足さない。公開版は取得時db9153、新mainは57afで別SHA。
 
 |区分|件数|
 |---|---:|
-|今回統合済み|1|
-|A 優先統合（未完Gateあり）|2|
+|今回統合済み|2|
+|A 優先統合（未完Gateあり）|1|
 |B 部分採用|12|
 |C 代替・既存統合済み|2|
 |D 研究保存|44|
@@ -21,13 +21,13 @@
 |F 終了候補|0|
 |未分類|0|
 
-対象履歴65=統合1+open64。新mainに対するahead/behind、merge-base、branch差分/直接tree差分、headごとのcheck rollupを再取得した。原inventoryの取得時刻・旧baseは書換えない。
+対象履歴65=統合2+open63。新mainに対するahead/behind、merge-base、branch差分/直接tree差分、headごとのcheck rollupを再取得した。原inventoryの取得時刻・旧baseは書換えない。
 
 ## 3. 優先PRの変更・検証・残課題
 
-- **#681**: dev parser advisoryとmode buttonのhitbox移動を修正、main比6file。最終head5ceでlocal11check、実servedSHA browser4件、独立QM/別provider code-doc0、[PR全18QA成功](integration-681-20261228/ci-final/WATCH-SUMMARY.md)。[merge receipt](merged-681-20261228/merge-receipt.json)。PR checkout59f24fda/head5ce/main db9153は同tree506e2…でcommitは別。新main QA/deploy/publicは未完。物理#417解消ではない。
-- **#430**: 元履歴を保全してmain db9153へ通常merge、最終71f93c17をguardedpush/Ready化。main比timer4fileのみ、MTT180ms/Cash450ms/Board380ms、actor/phase/cleanup/既存依存を維持。local13check（tier13017pass1skip）/独立code-doc0。[今回証拠](integration-430-20261228/REVIEW-PACKET.md)。新PRCI52284032696待ち、初回公開安定後に統合判断。計測OR条件を純粋なhero latency/改善率/実機可読性へ一般化しない。
-- **#502**: 原4Pythonを分離し、8unit/31独立assertions/257syntheticまで成功。dirty元研究worktree/exporterを保持。採用headは次の実mainへ追従してCI/providerを再束縛する。controller producer/モデル正式採用は未完。
+- **#681**: dev parser advisoryとmode buttonのhitbox移動を修正、main比6file。最終head5ceでlocal11check、実servedSHA browser4件、独立QM/別provider code-doc0、[PR全18QA成功](integration-681-20261228/ci-final/WATCH-SUMMARY.md)。[merge receipt](merged-681-20261228/merge-receipt.json)。PR checkout59f24fda/head5ce/main db9153は同tree506e2…でcommitは別。新main db9153のQA/deploy/publicも確認済み、[main結果](merged-681-20261228/ci-final/WATCH-SUMMARY.md)を参照。物理#417解消・復元訓練・長期安定の証明ではない。
+- **#430**: 元履歴を保全してmain db9153へ通常merge、最終71f93c17をguardedpush/Ready化。main比timer4fileのみ、MTT180ms/Cash450ms/Board380ms、actor/phase/cleanup/既存依存を維持。local13check（tier13017pass1skip）/独立code-doc0。[今回証拠](integration-430-20261228/REVIEW-PACKET.md)。新PRCI52284032696全18QA成功・初回db9153公開確認後に統合済み。[CI原結果](integration-430-20261228/ci-final/CI-WATCH-RESULT.md) / [merge receipt](merged-430-20261228/merge-receipt.json)。新main57afのCI52296620488/配備・公開は未完。計測OR条件を純粋なhero latency/改善率/実機可読性へ一般化しない。
+- **#502**: 元4Pythonを実main57afへ通常mergeし、final ea4ae2daを元PRへguardedpush/Ready化。dirty元研究worktree/exporterは保持。local13check（tier13017pass1skip/MTT8local）と独立31assertions/257synthetic、別provider code/doc0。[今回証拠](integration-502-20261228/README.md)。CI52298232349進行中。既存GitHub固定4Py suiteはMTT8を選択しない。producer/入力構造例外正規化/全特徴・action mapping/正式モデル採用は未完。準備scaffoldであり、実AIが強くなったという採用ではない。
 - **#284/#184**: Draft/HOLD。[モデル別来歴](integration-284-20261228/qm/provenance/PROVENANCE-FINDINGS.md)を保存。checksumと導入sourceは実学習slot契約の証明ではない。追加11worktree/archive filename探索でも対象run対応metadata未発見、Windows/WSL保存先は未確認。新実験/heldout消費0。
 - **#508**: bulk mergeを採用せず、committed head/成果を研究保存。旧mainの差分値を現在値に固定せず、上記snapshotの新main比較を参照。
 - **#417**: physical Safari接続はアプリnavigate前失敗、実指操作0。WebKit emulation成功や#509から解消を推定しない。
@@ -46,7 +46,7 @@ CIを阻害したdev依存とmode選択の不安定hitboxを是正し、MTT acti
 
 ## 7. 12月31日までの見込み
 
-全件一次分類/阻害・次担当・次行動の記録は完了し、main更新後も差分を取り直した。優先2件は既存成果を活用してCI/独立レビューへ進める。全PRのmain統合や未達実機/戦略Gateの年内合格を保証しない。新head/新PRがあれば既存日次で鮮度更新し、未分類0を維持する。
+全件一次分類/阻害・次担当・次行動の記録は完了し、main更新後も差分を取り直した。残る優先1件は既存成果を活用して同SHA CI/独立レビューへ進めた。全PRのmain統合や未達実機/戦略Gateの年内合格を保証しない。新head/新PRがあれば既存日次で鮮度更新し、未分類0を維持する。
 
 ## 8. 2027年1月への持越し候補
 
@@ -58,4 +58,4 @@ CIを阻害したdev依存とmode選択の不安定hitboxを是正し、MTT acti
 
 ## 10. 参照
 
-[PR681](https://github.com/Koki-Minoda/badugi-app/pull/681) / [main CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/52282762595) / [PR430](https://github.com/Koki-Minoda/badugi-app/pull/430) / [430 CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696) / [#502](https://github.com/Koki-Minoda/badugi-app/pull/502) / [#184](https://github.com/Koki-Minoda/badugi-app/issues/184) / [#417](https://github.com/Koki-Minoda/badugi-app/issues/417) / [#507](https://github.com/Koki-Minoda/badugi-app/issues/507) / [統括#678](https://github.com/Koki-Minoda/badugi-app/issues/678)。公開copyのhashは[manifest](POST-MERGE-DELIVERY-MANIFEST.json)、raw財務/認証/画像/SQLite/traceは非公開保全。
+[PR681](https://github.com/Koki-Minoda/badugi-app/pull/681) / [初回main CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/52282762595) / [現main CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/52296620488) / [PR430](https://github.com/Koki-Minoda/badugi-app/pull/430) / [430 CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/52284032696) / [#502](https://github.com/Koki-Minoda/badugi-app/pull/502) / [502 CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/52298232349) / [#184](https://github.com/Koki-Minoda/badugi-app/issues/184) / [#417](https://github.com/Koki-Minoda/badugi-app/issues/417) / [#507](https://github.com/Koki-Minoda/badugi-app/issues/507) / [統括#678](https://github.com/Koki-Minoda/badugi-app/issues/678)。公開copyのhashは[初回manifest](POST-MERGE-DELIVERY-MANIFEST.json)と[2回目manifest](SECOND-MERGE-DELIVERY-MANIFEST.json)、raw財務/認証/画像/SQLite/traceは非公開保全。

@@ -1,0 +1,41 @@
+{
+  "observed_at_utc": "2026-12-28T15:24:54.636409+00:00",
+  "run_id": 52310745732,
+  "main_sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "deploy_job_id": 161828742585,
+  "production_preflight_step_success": true,
+  "backup_step_success": true,
+  "backup_source_target_verified": true,
+  "expected_backup_source_sha": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "expected_backup_target_sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "backup_manifests": [
+    {
+      "createdAt": "2026-12-28T15:22:21.879035+00:00",
+      "sourceCommit": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+      "targetCommit": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "alembicRevision": "20261025_01",
+      "frontendFiles": 80,
+      "databaseBytes": 1004413147,
+      "frontendSha256": "48aaa574e3d54c5bd18213419f67a34b47c8465fb7bdf4eae0d53f2a64a8a767",
+      "databaseSha256": "74fee542b69ee091027347924906f890f9ad9f15cde3e834103ffcdc73bb392f",
+      "status": "PASS"
+    }
+  ],
+  "release_identity_verified_log_sha": [
+    "cf1b822ec985794ba0956112f27ca3a0518b8af1"
+  ],
+  "masked_deployment_complete_log_seen": true,
+  "literal_prefix_qualification": "Original exact [mgx-deploy] literal detection is false because GitHub masks the prefix. The masked completion message is independently matched here.",
+  "production_health_step_success": true,
+  "public_release_matches": true,
+  "public_html_matches": true,
+  "public_health_ok": true,
+  "limits": [
+    "Backup integrity verification is not a full restore rehearsal",
+    "No database or backup payload downloaded",
+    "Unconnected Python scaffold only: formal model adoption0, real producer/strength unverified",
+    "Physical iPhone Issue417 remains unverified",
+    "Immediate public checks do not prove long-term stability"
+  ],
+  "watcher_mutations": 0
+}

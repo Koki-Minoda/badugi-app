@@ -3,7 +3,7 @@
 > 最新の統合・配備段階は [実行進捗](MERGE-PROGRESS-20261228.md) を参照。下記の取得値は各時点の履歴。
 
 
-**最新現況: 17:22:32 JST** — [current-state overlay](CURRENT-STATE-20261228T082232Z.md)を優先。#284 Draft/HOLD、#681 CI未合格。以下の旧取得値は履歴として保持。
+**以下は17:22:32 JST時点の履歴** — [current-state overlay](CURRENT-STATE-20261228T082232Z.md)の取得値を保持。最新の3件統合・配備・公開は冒頭リンクの実行進捗を参照。
 
 Status: CANDIDATE。Codex実行担当の集計。既存ClaudeのChief本文は別の限定要約と独立内容レビューを参照。これは12/28着手成果であり、12/31最終報告・Gate-7 Final Acceptanceではない。
 

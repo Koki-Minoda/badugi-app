@@ -1,0 +1,33 @@
+{
+  "observed_at_utc": "2026-12-28T15:25:29.271663+00:00",
+  "run_id": 52310745732,
+  "job_id": 161780433873,
+  "main_sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "conclusion": "success",
+  "completed_at_utc": "2026-12-28T14:06:50Z",
+  "actual_node_versions": [
+    "v22.24.0"
+  ],
+  "actual_npm_versions": [
+    "10.9.9"
+  ],
+  "test_summary_lines": [
+    "2026-12-28T14:05:50.7174271Z  Test Files  396 passed (396)",
+    "2026-12-28T14:05:50.7188508Z       Tests  3017 passed | 1 skipped (3018)",
+    "2026-12-28T14:05:53.5627081Z  Test Files  1 passed (1)",
+    "2026-12-28T14:05:53.5629190Z       Tests  13 passed (13)",
+    "2026-12-28T14:06:20.2527641Z  Test Files  11 passed (11)",
+    "2026-12-28T14:06:20.2528459Z       Tests  176 passed | 1 skipped (177)",
+    "2026-12-28T14:06:44.8995910Z  Test Files  2 passed (2)",
+    "2026-12-28T14:06:44.8996639Z       Tests  65 passed (65)",
+    "2026-12-28T14:06:46.1218308Z  Test Files  2 passed (2)",
+    "2026-12-28T14:06:46.1219160Z       Tests  15 passed (15)"
+  ],
+  "raw_bytes": 606768,
+  "raw_sha256": "4be81d91991c5015857248022343ae19843bb3d259ab207fdde728209f6f8ba4",
+  "curated_sha256": "ce44fc73c9b0f60d80e2e6f12f198de00c45b0b74cbfdb96f960fcea3f97f70a",
+  "limits": [
+    "This quality job on current cf1 main only; actual Node patch not generalized to all jobs",
+    "Standard workflow quality does not certify formal model adoption or actual producer/strategy strength"
+  ]
+}

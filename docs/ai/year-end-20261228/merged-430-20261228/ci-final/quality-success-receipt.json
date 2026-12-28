@@ -1,0 +1,12 @@
+{
+  "observed_at_utc": "2026-12-28T13:23:25.481059+00:00",
+  "run_id": 52296620488,
+  "job_id": 161732911014,
+  "main_sha": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "conclusion": "success",
+  "completed_at_utc": "2026-12-28T12:42:21Z",
+  "raw_bytes": 606834,
+  "raw_sha256": "6d2427a15a7bc7f60a01bab8b41c93772ebdb5e39eb6c59d8a573b4b9a8e70f7",
+  "curated_sha256": "3a155e691e60173316892ed89272a931c2b9ad4ad5d3548744f9c4e954ea8305",
+  "limits": "This current main quality attempt only; other18QA/deploy/public are distinct. No prior run inherited."
+}

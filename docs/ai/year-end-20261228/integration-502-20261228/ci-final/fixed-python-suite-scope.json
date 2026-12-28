@@ -1,0 +1,8 @@
+{
+  "target_head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+  "workflow_path": ".github/workflows/deploy-mgx-prod-01.yml",
+  "workflow_sha256": "7c414a8e55ebf6059261019e8b178892fd3155d8713784eb13fd48f54314f6e2",
+  "quality_source_excerpt": "    runs-on: ubuntu-latest\n    timeout-minutes: 20\n    steps:\n      - uses: actions/checkout@v6\n      - uses: actions/setup-node@v6\n        with:\n          node-version: 22\n          cache: npm\n      - run: npm ci --legacy-peer-deps --no-audit\n      - run: npm run lint\n      - run: npm run build\n      - run: npm run test:build:onnx\n      - run: npm run test:tier1\n      - name: Audit isolated D03 Phase 1 evaluation contracts\n        run: |\n          python3 -m unittest src/rl/__tests__/test_sequential_gate.py src/rl/__tests__/test_audit_badugi_trace_units.py src/rl/__tests__/test_badugi_controller_step_ledger.py src/rl/__tests__/test_run_frozen_badugi_eval.py -q\n          npx vitest run src/rl/__tests__/badugiControllerInteractiveV2Draft.test.js\n      - run: npm run test:game:progress\n      - run: npm run test:game:ev\n      - run: npm run test:qm:public-games\n      - run: npm run test:deploy:static\n      - run: node --test scripts/deploy/public-release-audit.test.mjs\n      - run: node --test scripts/deploy/public-cash-gate.test.mjs\n",
+  "MTT_modules_mentioned": false,
+  "scope": "read-only fixed CI source, not another test run"
+}

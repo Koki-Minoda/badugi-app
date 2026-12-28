@@ -1,0 +1,126 @@
+{
+  "observed_at_utc": "2026-12-28T15:24:04.156695+00:00",
+  "qualification": "Immutable safe receipt copies only. Living README/report excluded; historical evidence not overwritten.",
+  "files": [
+    {
+      "path": "integration-502-20261228/ci-final/CI-WATCH-RESULT.md",
+      "bytes": 3358,
+      "sha256": "0cc2ef642b8cdb079f2c63638d7637e2136bb18b63fbf8b0c0e1624df9ef3a20"
+    },
+    {
+      "path": "integration-502-20261228/ci-final/final-ci-receipt.json",
+      "bytes": 4424,
+      "sha256": "15908a43254eabaaab94b6eb5f2a219b650f8575b61ea1871c74863763e8367b"
+    },
+    {
+      "path": "integration-502-20261228/ci-final/final-run-and-jobs.json",
+      "bytes": 68798,
+      "sha256": "c2848b14440a7ee93a73f939b6b606c9e2259a64efb975af8bcf9320b5fc9b34"
+    },
+    {
+      "path": "integration-502-20261228/ci-final/fixed-python-suite-scope.json",
+      "bytes": 1414,
+      "sha256": "1250cdb1b2af37b4282f188c95a4e401ad3f34d7791f56d1120439fc61b8e3be"
+    },
+    {
+      "path": "integration-502-20261228/ci-final/node-patch-evidence.json",
+      "bytes": 1711,
+      "sha256": "1190b08e94de08cb4be9576065861904232dd6544456756b41c50158fd37cfd9"
+    },
+    {
+      "path": "integration-502-20261228/ci-final/run-binding.json",
+      "bytes": 372,
+      "sha256": "1ef319f33cc83790b5ed59859abb9f4f3fd26e232ac5d91f178045c2a7e57a57"
+    },
+    {
+      "path": "merged-430-20261228/ci-final/WATCH-SUMMARY.md",
+      "bytes": 2906,
+      "sha256": "edd04ba8ffd9a090f3af1a0d2a42d5a6f6881e82ece6afd3e9333d3b3d610869"
+    },
+    {
+      "path": "merged-430-20261228/ci-final/deploy-evidence-analysis.json",
+      "bytes": 1750,
+      "sha256": "ae289ac817c910d02347fa6882686e9dd27e783c32c21aabc90692edea02c590"
+    },
+    {
+      "path": "merged-430-20261228/ci-final/main-source-identity.json",
+      "bytes": 393,
+      "sha256": "04c84dc57ae82cf5d5de36d58beaab1c03fc64bd9832fd25531eb7994113554c"
+    },
+    {
+      "path": "merged-430-20261228/ci-final/public-at-stop.json",
+      "bytes": 2575,
+      "sha256": "28d8cd6ed6f3b5d1dc72017e59d2af31d1a3948d9c4c7a10c1b5776495c1df3d"
+    },
+    {
+      "path": "merged-430-20261228/ci-final/quality-success-receipt.json",
+      "bytes": 554,
+      "sha256": "e6865283fa7a588a331eba55cd3626521ad88fbe9f43a74af8ad932d3864e080"
+    },
+    {
+      "path": "merged-430-20261228/ci-final/stop-summary.json",
+      "bytes": 76567,
+      "sha256": "9e25b4d109b469e479776e8944065b12f5c00f35d9e8cf38b6ce5600eed3e7fd"
+    },
+    {
+      "path": "merged-430-20261228/root-public-verification.json",
+      "bytes": 533,
+      "sha256": "88fe6d48ee94e37fb7ab478218b76bce582b2e33894808dc7fea1c4477b4042b"
+    },
+    {
+      "path": "merged-502-20261228/ci-final/WATCH-SUMMARY.md",
+      "bytes": 3587,
+      "sha256": "76cdcdbe2daa4a34022825ed65050f198dd060337d0fd3a5ddd035edd5f10ded"
+    },
+    {
+      "path": "merged-502-20261228/ci-final/deploy-evidence-analysis.json",
+      "bytes": 1818,
+      "sha256": "a5430ba55ac4f8c5fabc30a2bbbcd2290dfca1d6a595f8865a9ed3caf989e9db"
+    },
+    {
+      "path": "merged-502-20261228/ci-final/main-source-identity.json",
+      "bytes": 393,
+      "sha256": "dd029ce2165b02fcb741f15971535824eb7c1f4a13ea432565a67fdd75b56bf3"
+    },
+    {
+      "path": "merged-502-20261228/ci-final/public-at-stop.json",
+      "bytes": 2575,
+      "sha256": "89261faf7a4c060d7e7cfcf8fe84949336fc1dde9627787ef12af9b5f2856450"
+    },
+    {
+      "path": "merged-502-20261228/ci-final/quality-success-receipt.json",
+      "bytes": 1449,
+      "sha256": "48b3cd49a0328900e4d190779430d536a6645ffbf05f7b6e673eb5d79d834ec7"
+    },
+    {
+      "path": "merged-502-20261228/ci-final/stop-summary.json",
+      "bytes": 76567,
+      "sha256": "390c582b6a4ee63d69d386ec114170e44f48729a2d2cb58dd0756f6a89217792"
+    },
+    {
+      "path": "merged-502-20261228/final-open-pr-snapshot.json",
+      "bytes": 280931,
+      "sha256": "6fb80036509520a1982a5e18d84686c0954f8d17240d5a088299c31d7ade3090"
+    },
+    {
+      "path": "merged-502-20261228/merge-receipt.json",
+      "bytes": 1082,
+      "sha256": "d2ed1cc5e77f777487da4861d65c8f9e83f1237941fc10290850496600c541cf"
+    },
+    {
+      "path": "merged-502-20261228/open-pr-snapshot-after-502.json",
+      "bytes": 268969,
+      "sha256": "a5e2d6adee2c58c6155e66bd85a0eecd703d5bc219d9ba48bf362b935fda30dc"
+    },
+    {
+      "path": "merged-502-20261228/root-final-receipt.json",
+      "bytes": 1401,
+      "sha256": "b903a7b65937b1e83e7a354b0f568f0c2d9bd2ae238505976a1c1cbc212bbae0"
+    },
+    {
+      "path": "merged-502-20261228/root-public-verification.json",
+      "bytes": 533,
+      "sha256": "c08aa3c4856213c79f690d535b7f37b98337780485708f2b9859a7e4e23bf86c"
+    }
+  ]
+}

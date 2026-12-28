@@ -9,3 +9,8 @@
 ## 後着のCI・統合結果
 
 71fのPRCI全18QA成功・PRdeployskipを[最終CI記録](ci-final/CI-WATCH-RESULT.md)で確認。先行main db9153の公開確認後、21:38:13JSTにmain57afへmerge済み。新main CI/配備・公開は別確認中で、このlocal snapshotに成功を遡及転記しない。
+
+
+## 最終確認 2026-12-29 00:24:04 JST
+
+main57afca02の全18QA/実deployと22:53:20JSTの公開SHA/health確認を完了。 現況は[実行結果](../MERGE-PROGRESS-20261228.md)を参照。旧記載は各時刻の履歴。

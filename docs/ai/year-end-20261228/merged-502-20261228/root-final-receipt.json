@@ -1,0 +1,37 @@
+{
+  "observed_at_utc": "2026-12-28T15:24:04.156695+00:00",
+  "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "tree": "6ee1ccb98966e75ec8fb31153e3322fc941468f2",
+  "parents": [
+    "57afca023c672208b9bd6a3dff55c5b543a8777d",
+    "ea4ae2da48a12d6882232f22cb61b535c53baa11"
+  ],
+  "run_id": 52310745732,
+  "run_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52310745732",
+  "run_attempt": 1,
+  "qa_success": 18,
+  "deploy_success": true,
+  "deploy_job_id": 161828742585,
+  "deploy_steps": {
+    "Set up job": "success",
+    "Run actions/checkout@v6": "success",
+    "Validate deploy inputs and secrets": "success",
+    "Configure pinned SSH identity": "success",
+    "Production preflight": "success",
+    "Back up and verify the current production release": "success",
+    "Deploy selected production branch": "success",
+    "Verify production health": "success",
+    "Post Run actions/checkout@v6": "success",
+    "Complete job": "success"
+  },
+  "merged_this_task": 3,
+  "original64_merged": 2,
+  "additional_pr_merged": 1,
+  "production_public_verified": 3,
+  "remaining_open": 62,
+  "unclassified": 0,
+  "formal_model_adoptions": 0,
+  "manual_research_pr_closures": 0,
+  "branch_deletions": 0,
+  "qualification": "Immediate HTTP/identity/health validation, not long-term stability, physical iPhone certification, learned-model qualification or full backup restore rehearsal."
+}

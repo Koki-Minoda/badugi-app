@@ -1,0 +1,40 @@
+{
+  "observed_at_utc": "2026-12-28T13:54:00.478745+00:00",
+  "run_id": 52296620488,
+  "main_sha": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "deploy_job_id": 161773633171,
+  "production_preflight_step_success": true,
+  "backup_step_success": true,
+  "expected_backup_source_sha": "db9153a95e150a6fccb86037a982032bd942e0fd",
+  "expected_backup_target_sha": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "backup_source_target_verified": true,
+  "backup_manifests": [
+    {
+      "createdAt": "2026-12-28T13:51:36.746949+00:00",
+      "sourceCommit": "db9153a95e150a6fccb86037a982032bd942e0fd",
+      "targetCommit": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+      "alembicRevision": "20261025_01",
+      "frontendFiles": 80,
+      "databaseBytes": 1004413147,
+      "frontendSha256": "325ef0830f64f491f23bd66ef20207b01cbc20d54b1cbb3d44a7252f6b0180e8",
+      "databaseSha256": "953da8e717718d1889b4bba6b24a3964ed9b0b218a6f802ce62f08dc8c4762ec",
+      "status": "PASS"
+    }
+  ],
+  "release_identity_verified_log_sha": [
+    "57afca023c672208b9bd6a3dff55c5b543a8777d"
+  ],
+  "masked_deployment_complete_log_seen": true,
+  "literal_prefix_qualification": "Exact literal [mgx-deploy] is masked by GitHub; original receipt literal detection false is retained. Masked completion text is independently matched here.",
+  "production_health_step_success": true,
+  "public_release_matches": true,
+  "public_html_matches": true,
+  "public_health_ok": true,
+  "limits": [
+    "Backup integrity verification is not a full restore rehearsal",
+    "No DB/backup payload downloaded",
+    "No physical iPhone certification or model adoption Gate release",
+    "Immediate public checks do not certify long-term production stability"
+  ],
+  "watcher_mutations": 0
+}

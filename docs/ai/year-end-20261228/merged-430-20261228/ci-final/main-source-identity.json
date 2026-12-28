@@ -1,0 +1,11 @@
+{
+  "observed_at_utc": "2026-12-28T12:40:09.516382+00:00",
+  "source": "https://api.github.com/repos/Koki-Minoda/badugi-app/commits/main",
+  "main_sha": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "tree": "694097c944244d41fae70449f1bca6f96437e611",
+  "parents": [
+    "db9153a95e150a6fccb86037a982032bd942e0fd",
+    "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0"
+  ],
+  "watcher_mutations": 0
+}

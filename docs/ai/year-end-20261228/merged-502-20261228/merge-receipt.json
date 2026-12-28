@@ -1,0 +1,32 @@
+{
+  "recorded_at_utc": "2026-12-28T14:03:00.719Z",
+  "repository": "Koki-Minoda/badugi-app",
+  "pr": 502,
+  "expected_head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+  "merge_result": {
+    "sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+    "merged": true,
+    "message": "Pull Request successfully merged"
+  },
+  "main_commit": {
+    "sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+    "tree": "6ee1ccb98966e75ec8fb31153e3322fc941468f2",
+    "parents": [
+      "57afca023c672208b9bd6a3dff55c5b543a8777d",
+      "ea4ae2da48a12d6882232f22cb61b535c53baa11"
+    ]
+  },
+  "pr_qa_run": 52298232349,
+  "pr_qa_success": 18,
+  "pr_deploy": "skipped",
+  "local_MTT8": "8/8; not selected by remote fixed Python4 suite",
+  "independent_properties": "31 assertions/257 synthetic observations",
+  "preceding_public_verified": "57afca02 release/HTML/health verified",
+  "merged_this_task": 3,
+  "original64_merged": 2,
+  "additional_security_pr_merged": 1,
+  "formal_model_adoptions": 0,
+  "controller_producer_adoptions": 0,
+  "branch_deleted": false,
+  "new_main_deploy": "PENDING"
+}

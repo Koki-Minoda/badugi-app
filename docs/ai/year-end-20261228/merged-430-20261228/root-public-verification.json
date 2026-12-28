@@ -1,0 +1,24 @@
+{
+  "verified_at_utc": "2026-12-28T13:53:20.955905+00:00",
+  "expected_main": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+  "release": {
+    "status": 200,
+    "body": {
+      "commit": "57afca023c672208b9bd6a3dff55c5b543a8777d",
+      "buildTime": "2026-12-28T13:51:48.670Z",
+      "appVersion": "0.0.0"
+    }
+  },
+  "html": {
+    "status": 200,
+    "mgx_release": "57afca023c672208b9bd6a3dff55c5b543a8777d"
+  },
+  "health": {
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "env": "prod",
+      "db": "ok"
+    }
+  }
+}

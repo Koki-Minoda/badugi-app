@@ -37,7 +37,7 @@ main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削�
 | #417/#509/#456 | 公開main43959429一致、#509採用と#456buffer4file同blobを独立確認。最小実機計画を作成 | 12/21物理iPhoneのscripted DOM7切替/15handsは既存証拠。通常profile実指操作の原症状は未確認、#417open/blocked維持。CEOに途中E2Eを委ねず端末アクセス担当の引受を待つ |
 | #298/#295 | 旧純Gateで同一担当名の末尾空白を使う自己review回避を再現。2fileだけ3328a31cへ分離しtrim比較と8回帰を追加 | before3新規回帰fail→after28pass、独立28pass、lint/build。runtime接続・実人間識別/証拠真正性・同SHA CI・戦略認定は未完。正式Coach0/4という最新取得記録を維持 |
 | #123/#304/#350/#357 | v1完成条件、履歴→Replay→Drill/保留Gateへの貢献を対応付け。競合/旧baseを分離対象として記録 | 学習ループ完成/実機/ユーザー価値/戦略根拠の認定は未完。#304はUIとworkflowを分けるB、#350競合B、#357親#349を確認後B |
-| #284/#184 | 元PR2fileを現mainへ分離bc52b855。既存D01/S01 engineでpot0→expected3の2回帰失敗を再現して修正 | after7pass、safety50/54/65/68、build/lint成功。初回共用depsのVite拒否はtests0で保存しlocal offline install後に全回帰成功。独立QM確認中、同SHA CI/security・モデル契約/実EVは残 |
+| #284/#184 | 元PR2fileを現mainへ分離bc52b855。既存D01/S01 engineでpot0→expected3の2回帰失敗を再現して修正 | after7pass、safety50/54/65/68、build/lint成功。初回共用depsのVite拒否はtests0で保存しlocal offline install後に全回帰成功。独立QM35状態/151assertions、既存schema/TDcontroller36pass、同SHA CI/security・モデル契約/実EVは残 |
 | #430 | Aとして現main差分・依存・旧CI/未確認を記録 | MTT待機短縮は現main分離未着手。次実装担当受諾を確認し回帰を先に行う |
 
 全候補のSHA/branch/compare/CIは [candidate-evidence.json](candidate-evidence.json)。正式GitHub review投稿0、子コンテキストQMは [qm-review.md](qm-review.md)。独立性の制約も同報告に記録。

@@ -62,7 +62,7 @@
       "source_pr": 284,
       "tests": "before two engine tests failed pot0 expected3; after7pass; known50/onehand54/EV65/RL68; build/lint0errors3existingwarnings",
       "ci_result": "not_run",
-      "independent_review": "pending; see latest qm evidence",
+      "independent_review": "PASS scoped code review; 35 engine states/151 chip-conservation assertions, independent schema+TD controller36pass; no ONNX/EV/device/CI claim",
       "status": "unmerged / not deployed / existing models unchanged",
       "compare_url": "https://github.com/Koki-Minoda/badugi-app/compare/43959429993f9d6cc7a1c6369b1b185a37852d55...bc52b855aed335e1468a5f4b4efffb17c1f373f1",
       "remaining": "sameSHA CI/security with #679 fix, controller EV/deadline/fallback, model training/runtime schema and promotion remain separate"

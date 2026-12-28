@@ -1,0 +1,33 @@
+
+ RUN  v4.1.12 /Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-draw-pot-preparation-20261228
+
+xx·····
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |tier1| src/rl/__tests__/drawObservationSchema.test.js > draw observation schema > includes live street bets in the D01 engine-state pot input
+ FAIL  |tier1| src/rl/__tests__/drawObservationSchema.test.js > draw observation schema > includes live street bets in the S01 engine-state pot input
+AssertionError: expected +0 to be 3 // Object.is equality
+
+- Expected
++ Received
+
+- 3
++ 0
+
+ ❯ src/rl/__tests__/drawObservationSchema.test.js:33:34
+     31|     expect(state.pots).toEqual([]);
+     32|     expect(state.players.map((player) => player.bet)).toEqual([1, 2]);
+     33|     expect(payload.features.pot).toBe(3);
+       |                                  ^
+     34|     expect(vector[24]).toBeCloseTo(3 / (99 * 6));
+     35|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 5 passed (7)
+   Start at  12:06:52
+   Duration  496ms (transform 64ms, setup 0ms, import 86ms, tests 7ms, environment 320ms)
+

@@ -1,0 +1,10 @@
+
+ RUN  v4.1.12 /Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-draw-pot-preparation-20261228
+
+·······
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  12:07:04
+   Duration  316ms (transform 62ms, setup 0ms, import 84ms, tests 5ms, environment 158ms)
+

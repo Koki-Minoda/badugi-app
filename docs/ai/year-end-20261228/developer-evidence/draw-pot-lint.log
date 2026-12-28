@@ -1,0 +1,14 @@
+
+> badugi-app@0.0.0 lint
+> eslint .
+
+
+/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-draw-pot-preparation-20261228/src/games/config/variantAvailability.js
+  240:7  warning  'preview' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-draw-pot-preparation-20261228/src/ui/App.jsx
+   1598:5  warning  React Hook useMemo has an unnecessary dependency: 'tournamentHudState'. Either exclude it or remove the dependency array  react-hooks/exhaustive-deps
+  13434:6  warning  React Hook useEffect has a missing dependency: 'BB'. Either include it or remove the dependency array                     react-hooks/exhaustive-deps
+
+✖ 3 problems (0 errors, 3 warnings)
+

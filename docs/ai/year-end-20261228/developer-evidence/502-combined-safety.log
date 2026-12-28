@@ -1,0 +1,60 @@
+
+> badugi-app@0.0.0 test:mgx:safety
+> npm run test:game:known-bugs && npm run test:game:one-hand && npm run test:game:ev && npm run test:rl:safety
+
+
+> badugi-app@0.0.0 test:game:known-bugs
+> vitest run src/games/testing/regression/gameProgressKnownBugs.test.js
+
+
+ RUN  v4.1.12 /Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-502-security-preparation-20261228
+
+··················································
+
+ Test Files  1 passed (1)
+      Tests  50 passed (50)
+   Start at  11:53:07
+   Duration  566ms (transform 218ms, setup 0ms, import 293ms, tests 47ms, environment 158ms)
+
+
+> badugi-app@0.0.0 test:game:one-hand
+> vitest run src/games/testing/scenario/allVariantsOneHandProgression.test.js src/games/testing/scenario/familyOneHandProgression.test.js
+
+
+ RUN  v4.1.12 /Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-502-security-preparation-20261228
+
+······················································
+
+ Test Files  2 passed (2)
+      Tests  54 passed (54)
+   Start at  11:53:08
+   Duration  1.91s (transform 450ms, setup 0ms, import 622ms, tests 2.56s, environment 368ms)
+
+
+> badugi-app@0.0.0 test:game:ev
+> vitest run src/games/testing/ev
+
+
+ RUN  v4.1.12 /Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-502-security-preparation-20261228
+
+·································································
+
+ Test Files  2 passed (2)
+      Tests  65 passed (65)
+   Start at  11:53:10
+   Duration  11.69s (transform 265ms, setup 0ms, import 367ms, tests 11.12s, environment 401ms)
+
+
+> badugi-app@0.0.0 test:rl:safety
+> vitest run src/rl/testing/rlResumeSafetyGate.test.js src/rl/__tests__/rlDataPipelineAudit.test.js src/rl/__tests__/badugiObservationSchema.test.js src/rl/__tests__/drawObservationSchema.test.js src/ai/__tests__/onnxPolicyAdapter.test.js src/ai/__tests__/onnxPolicyAdapterInference.test.js src/ai/__tests__/modelRouter.test.js src/ai/__tests__/onnxFallbackSmoke.test.js
+
+
+ RUN  v4.1.12 /Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-502-security-preparation-20261228
+
+··································································
+
+ Test Files  8 passed (8)
+      Tests  66 passed (66)
+   Start at  11:53:23
+   Duration  1.80s (transform 1.47s, setup 0ms, import 2.10s, tests 357ms, environment 5.51s)
+

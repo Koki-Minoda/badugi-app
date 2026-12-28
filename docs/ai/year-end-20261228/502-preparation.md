@@ -51,3 +51,7 @@ QMが結合headで再度31assertions/257synthetic observations PASS。MTT4ファ
 first750b8ed5 CIはsecurityFAIL・quality/history/p2p/chinese/backend SUCCESSのsnapshotと失敗job全文を保存後、未完QAをcancel。security e939701a CIはdependency-security/backend SUCCESS保存後、重複QAをcancel。どちらもfull PASSではない。結合版CIへ資源を集中。cancel前snapshotと時刻は同directoryのJSONを参照。元失敗joblog SHA256 `470609bb1076e39914a1720073aa775b54f347d532216daeeb2b28aa85cf46bc`。
 
 正本Issueへ実施記録: [#501 comment](https://github.com/Koki-Minoda/badugi-app/issues/501#issuecomment-8137258704)、[#679 comment](https://github.com/Koki-Minoda/badugi-app/issues/679#issuecomment-8137258985)。既存PRを変更・新PR作成・main merge・deploy・モデル採用は実施なし。
+
+CI範囲の留意: 既存workflowのquality jobは固定されたPhase1 Python4suiteを呼び、今回のMTT Python2suiteを自動選択しない。MTT8件は上記Python/Torch環境で同一結合SHAをローカル実行した証拠であり、GitHub CI上でMTT8件を実行したとは扱わない。GitHub dependency-securityは結合SHAでSUCCESSを確認済み。必要なら将来のCI対象追加はTorch実行環境・所要時間を含め別の最小変更として判断する。
+
+実controller接続の具体的な解除条件: 結合branch内の `src/rl` / `scripts` を検索すると `publicMtt` / `paidTransition` のproducerはなく、契約と単体testだけに出現する。旧901decisionのartifact bridgeは `/Users/koki/.codex/worktrees/mgx-d03-entry-m2-priority-zero-20261126/badugi-app` の `BadugiControllerBeliefInteractiveV3Draft` をbundleする。従って旧再生を現mainのcontroller接続証拠として流用しない。研究producer/bridgeを必要差分として分離・仕様確認し、現main側で合法手/賞金/情報境界を再生検証することが次のDeveloper/QM作業。今回の4fileは隔離契約・初期化の採用候補までで、MTT専門モデルの製品採用完了ではない。

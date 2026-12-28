@@ -1,0 +1,30 @@
+
+> badugi-app@0.0.0 test:mgx:safety
+> npm run test:game:known-bugs && npm run test:game:one-hand && npm run test:game:ev && npm run test:rl:safety
+
+
+> badugi-app@0.0.0 test:game:known-bugs
+> vitest run src/games/testing/regression/gameProgressKnownBugs.test.js
+
+
+ RUN  v4.1.12 /Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-draw-pot-preparation-20261228
+
+
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |tier1| src/games/testing/regression/gameProgressKnownBugs.test.js [ src/games/testing/regression/gameProgressKnownBugs.test.js ]
+Error: Denied ID /Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-502-main-preparation-20261228/node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.wasm?url
+  File: /Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-502-main-preparation-20261228/node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.wasm?url
+ ❯ loadAndTransform ../mgx-502-main-preparation-20261228/node_modules/vite/dist/node/chunks/config.js:22864:33
+ ❯ doTransform ../mgx-502-main-preparation-20261228/node_modules/vite/dist/node/chunks/config.js:22841:17
+ ❯ fetchModule ../mgx-502-main-preparation-20261228/node_modules/vite/dist/node/chunks/config.js:34243:15
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  12:07:05
+   Duration  380ms (transform 105ms, setup 0ms, import 0ms, tests 0ms, environment 158ms)
+

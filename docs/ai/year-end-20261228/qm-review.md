@@ -108,3 +108,9 @@ rootの `pr-inventory.json` / `PR-INVENTORY.md` を元 `pr-list.json`（取得�
 分類はpolicyであり、Aの統合やDの研究完了の実績ではない。PR baseと現在mainのSHAが別欄にあり、旧CIを現main適用後へ転記しない限定表現もある。#304をBとしてUI/workflowを分離するroot方針は、QMの初期A候補より小さく採用範囲を絞る妥当な対応。
 
 台帳の64件は当初取得の対象集合。今回新たに作る準備PRは別に件数/状態を記載し、全open PR総数を再取得した最終値と混同しない。新準備PRの存在を理由に元PRのclose/削除・研究採用を自動承認しない。
+
+## 追補: #284 live draw pot修正
+
+root Developer分離候補 `bc52b855aed335e1468a5f4b4efffb17c1f373f1` を独立確認。現mainから2ファイル+48/-3、元PR head8d1470c5との対象2files差分0。D01/D02/S01実engineのraise/reraise/call/collection前後と3seat foldを、chip保存則から独立算出して35状態151assertions PASS。正規Vitestで実在2files36tests PASS。実controllerのaction前payload時点とcollected+live bets意味を静的確認した。blocking findingなし。詳細 `draw-pot-independent-review.md`、script `check_draw_pot.mjs`、結果 `draw-pot-independent-result.json`。
+
+controller plain Node importの既存WASM loader失敗は正規Vitest環境の結果と区別した。生engine・UI snapshot・外部hydrateの形を混同せず、任意の不完全snapshot復元を認定しない。remote CI、security候補との結合新head、ONNX/controller E2E、実EV/モデル採用、物理端末は別の残Gate。

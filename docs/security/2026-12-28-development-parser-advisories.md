@@ -9,6 +9,19 @@ Scope: this note records the isolated four-file security preparation
 below do not certify the combined candidate. Combination results and review
 limitations are recorded in [the continuation report](https://github.com/Koki-Minoda/badugi-app/blob/771d23b4d7feaa9f394bd12d6dad9be067d62cd2/docs/ai/year-end-20261228/EXECUTION-CONTINUATION.md).
 
+## Current integration scope
+
+PR [#681](https://github.com/Koki-Minoda/badugi-app/pull/681) also includes a
+separate mode-selection hitbox fix tracked in [#433](https://github.com/Koki-Minoda/badugi-app/issues/433):
+remove hover translation/scaling from the button target while retaining its
+color/shadow feedback and handlers. A stationary edge-pointer browser regression
+checks geometry and normal navigation without force-click or extended timeouts.
+The original CI click timeout is preserved; a geometry regression is not claimed
+to reproduce that entire failure. The historical CSS hashes and test counts in
+this note certify the isolated security preparation, not the combined UI change.
+Final-head QA and independent review are tracked in #681. The #284 model-input
+adoption HOLD and #417 physical-iPhone gate remain separate.
+
 ## Observed baseline
 
 Base main: `43959429993f9d6cc7a1c6369b1b185a37852d55`.

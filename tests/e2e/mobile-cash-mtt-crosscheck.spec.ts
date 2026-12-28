@@ -227,6 +227,7 @@ test("mode selection hitbox stays stable under a stationary edge pointer", async
     await page.goto(new URL("/dev/menu", APP_URL).href);
     const button = page.getByTestId("menu-ring");
     await expect(button).toBeVisible();
+    await page.evaluate(() => document.fonts.ready.then(() => undefined));
     await page.mouse.move(1, 1);
     await expect.poll(() => button.evaluate(element => getComputedStyle(element).transform)).toBe("none");
     const initial = await button.boundingBox();
@@ -244,6 +245,7 @@ test("mode selection hitbox stays stable under a stationary edge pointer", async
       requestAnimationFrame(sample);
     }));
     mark(info, "mode-selection-hitbox", { initial, point, samples });
+    expect(samples.some(rect => rect.hover), "edge pointer must hover the mode target").toBe(true);
     const largestShift = Math.max(...samples.flatMap(rect => [
       Math.abs(rect.x - initial!.x), Math.abs(rect.y - initial!.y),
       Math.abs(rect.width - initial!.width), Math.abs(rect.height - initial!.height),

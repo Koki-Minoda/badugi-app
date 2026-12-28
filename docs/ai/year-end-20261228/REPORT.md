@@ -1,5 +1,7 @@
 # ENISHI-LAB 年内PR収束・役員改善実行報告 — 2026-12-28
 
+**最新現況: 17:22:32 JST** — [current-state overlay](CURRENT-STATE-20261228T082232Z.md)を優先。#284 Draft/HOLD、#681 CI未合格。以下の旧取得値は履歴として保持。
+
 Status: CANDIDATE。Codex実行担当の集計。既存ClaudeのChief本文は別の限定要約と独立内容レビューを参照。これは12/28着手成果であり、12/31最終報告・Gate-7 Final Acceptanceではない。
 
 **16:25 JST 統合実行:** CEOから検証・独立レビュー完了対象のmain統合まで明示委任を受領。既存#284を再利用し、最終head467d7cb3へ通常mergeで更新、同head基本QAと別providerレビューを完了（code/doc blocking0）。Draft解除、GitHub全QAを実行中。[現在の統合記録](PR284-INTEGRATION.md)。main統合/配備はまだ0。mainに連動する既存自動本番配備の範囲だけCEOへ確認中。古い準備head/元snapshotを現在headに置き換えて解釈しない。
@@ -94,3 +96,7 @@ CEOはBadugi/2-7 TDを優先する既存認定教材/手動reviewによる初期
 - 会社資料: canonical OS `04_Operations/SPRINT-REPORTS/CANDIDATE/CHIEF/year-end-20261228/` の役員/運用/費用/規約/Claude本文・品質レビュー。財務詳細と全local worktree一覧は内部localのみ。会社方針・Knowledge/Decisionへ自動昇格しない。
 
 既存canonical各repoはdirty、MGX155worktrees中50dirty、WE136中14dirty、OS6中1dirtyを初回確認。取得後に作成した本タスクworktreeは別増分。元変更・研究資産を保全し、専用worktree/branchへ新成果物だけ保存。remote mainはMGX43959429、WE cdd15c46、OS0903cb0。local HEADと取得日時/参照先をOS evidenceに記録し、旧localや同期mirrorを現在mainとして扱わない。保存/commit/remote反映とmain/公開/配送は別々に最終確認する。
+
+## 17:22:32 JST 現況追補（旧記述より優先）
+
+[時刻付きcurrent-state overlay](CURRENT-STATE-20261228T082232Z.md) / [全65件JSON](CURRENT-STATE-20261228T082232Z.json)。open65（元64＋security-only#681）、Draft64/Ready1。元64の現分類はA2/B12/C2/D44/E4/F0/未分類0、追加681はA1。#284はDraft/HOLDへ変更し、live slot24 potと参照Python drawhistory・active model来歴未固定を解除Gateとした。#681 headc1a023abはReadyだがCI未合格、取得時qualityとmobile-webkitに実FAIL、他4QA進行中。quality単独再実行API要求はrun進行中の403で拒否され追加実行0。main/release43959429、今回main統合/配備0。旧Ready/進行中/A3表記は各節の取得時点に限定し、現在判断へ転記しない。c598 localは15/18でHOLD停止、#417実機接続未成立。これは最終報告ではない。

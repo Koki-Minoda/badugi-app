@@ -1,5 +1,7 @@
 # #284 統合実行 — 2026-12-28
 
+**最新現況: 17:22:32 JST** — [current-state overlay](CURRENT-STATE-20261228T082232Z.md)を優先。#284 Draft/HOLD、#681 CI未合格。以下の旧取得値は履歴として保持。
+
 Status: PR更新・レビュー完了、GitHub QA進行中。main統合/本番配備はまだ0。
 
 ## 実装と現時点の正本
@@ -34,3 +36,7 @@ Human CEOから検証・独立レビュー完了した対象のmain統合まで�
 残GateはGitHub全QA、main mergeと自動配備の承認範囲、merge後のmain SHA全QA/backup/preflight/公開確認。#417は別件で、物理Safari接続はアプリ到達前に失敗、実指検証は未実施。Node18は認定対象外（既存Vite7もNode20.19+等を要求）。runtime schemaの修正を新モデルの正式採用やS01のNL/FL契約解決としない。
 
 本番backupは配備前に実作成/検証できなければ進まない。既存frontend-only rollbackをbackend/DB全復帰と称さず、対象差分のrevertと正規配備・検証済backup参照を区別する。追加の本番設定/権限/契約/支出や破壊的復元は承認範囲に含めない。
+
+## 17:22:32 JST 現況追補（旧記述より優先）
+
+[時刻付きcurrent-state overlay](CURRENT-STATE-20261228T082232Z.md) / [全65件JSON](CURRENT-STATE-20261228T082232Z.json)。open65（元64＋security-only#681）、Draft64/Ready1。元64の現分類はA2/B12/C2/D44/E4/F0/未分類0、追加681はA1。#284はDraft/HOLDへ変更し、live slot24 potと参照Python drawhistory・active model来歴未固定を解除Gateとした。#681 headc1a023abはReadyだがCI未合格、取得時qualityとmobile-webkitに実FAIL、他4QA進行中。quality単独再実行API要求はrun進行中の403で拒否され追加実行0。main/release43959429、今回main統合/配備0。旧Ready/進行中/A3表記は各節の取得時点に限定し、現在判断へ転記しない。c598 localは15/18でHOLD停止、#417実機接続未成立。これは最終報告ではない。

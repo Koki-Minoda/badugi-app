@@ -1,5 +1,7 @@
 # 年内実行台帳・Decision Packet — 2026-12-28
 
+**最新現況: 17:22:32 JST** — [current-state overlay](CURRENT-STATE-20261228T082232Z.md)を優先。#284 Draft/HOLD、#681 CI未合格。以下の旧取得値は履歴として保持。
+
 対象Issue: [#678](https://github.com/Koki-Minoda/badugi-app/issues/678)。実装状態はGitHub Issue/PR、承認は既存Decisionが正本。このファイルは2026-12-28の候補実績と12/31までの作業案であり、新しい承認規約ではない。
 
 16:25更新: CEOより検証・独立レビューを終えた対象のmain統合まで委任を受領。既存#284を最終467d7cb3へ通常mergeで更新・基本検証・別provider review code/doc0を完了、Draft解除しGitHub CI実行中。[現在の進行](PR284-INTEGRATION.md)。本番自動配備の追加作用だけ確認中、通常mergeの再承認待ちにしない。元snapshotを上書きせず現在のhead/QAを優先する。
@@ -65,3 +67,7 @@ A3は全て現mainの独立branchに分離・ローカル検証・独立QMを実
 Human CEOから一任と実行継続を再確認。追加の実行順承認を求めず、security+potの最小6file候補c598f93cを作成してfull local QAを開始した。[成果と進行状況](EXECUTION-CONTINUATION.md)。main/公開版は43959429のまま。公開repoのstandard runner compute無料条件は確認できたが、artifact/account全体の費用は未確認でremote CI追加なし。財務詳細と端末識別子はCompany OS内部localにのみ保存する。
 
 12:58追補: mobile75件を完走しPASS、次tournamentを実行中。全18scopeのうち完了3、他は未完。実行/失敗停止/永続記録を通常Pythonへ組み込み、会話待ちで試験を止めない。D44＋#456は45headの隔離bare復元を実完了し、442file参照/194blob一致とfsckを確認した。別providerコードレビューはblocking0、文書レビューでは旧実績来歴に2件のblockingを検出。Node24新規3testsを実測し、不足するscope明示の修正patchを作成したが未適用。元doc/QA headを無断で変更せず、未完をPASSとしない。
+
+## 17:22:32 JST 現況追補（旧記述より優先）
+
+[時刻付きcurrent-state overlay](CURRENT-STATE-20261228T082232Z.md) / [全65件JSON](CURRENT-STATE-20261228T082232Z.json)。open65（元64＋security-only#681）、Draft64/Ready1。元64の現分類はA2/B12/C2/D44/E4/F0/未分類0、追加681はA1。#284はDraft/HOLDへ変更し、live slot24 potと参照Python drawhistory・active model来歴未固定を解除Gateとした。#681 headc1a023abはReadyだがCI未合格、取得時qualityとmobile-webkitに実FAIL、他4QA進行中。quality単独再実行API要求はrun進行中の403で拒否され追加実行0。main/release43959429、今回main統合/配備0。旧Ready/進行中/A3表記は各節の取得時点に限定し、現在判断へ転記しない。c598 localは15/18でHOLD停止、#417実機接続未成立。これは最終報告ではない。

@@ -1,0 +1,2005 @@
+{
+  "schema_version": 1,
+  "status": "INTERIM_CANDIDATE",
+  "purpose": "現況overlay。初期snapshot/研究保全manifestの書換えではない。12月31日最終確定ではない。",
+  "source_snapshot": {
+    "path": "pr-inventory.json",
+    "sha256": "af602acacea123945236eb2ba05c463a48cf123f614a0c2ced374440a283b305",
+    "snapshot_completed_at": "2026-12-28T02:46:43.769004+00:00",
+    "original_count": 64,
+    "original_counts": {
+      "A": 3,
+      "B": 12,
+      "C": 2,
+      "D": 44,
+      "E": 3,
+      "F": 0
+    }
+  },
+  "github_readonly_receipt": {
+    "schema_version": 1,
+    "fetched_from": "https://api.github.com/repos/Koki-Minoda/badugi-app",
+    "fetch_started_at_utc": "2026-12-28T08:22:28.028350+00:00",
+    "fetch_completed_at_utc": "2026-12-28T08:22:32.769457+00:00",
+    "main_sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+    "release": {
+      "commit": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "buildTime": "2026-12-20T18:29:28.193Z",
+      "appVersion": "0.0.0"
+    },
+    "open_count": 65,
+    "draft_count": 64,
+    "ready_count": 1,
+    "open_prs": [
+      {
+        "number": 681,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/681",
+        "title": "fix: remediate development parser advisories",
+        "draft": false,
+        "state": "open",
+        "updated_at": "2026-12-28T08:21:01Z",
+        "head": {
+          "ref": "codex/mgx-dev-parser-security-20261228",
+          "sha": "c1a023abcdf35d585c2ade137baa055508d95a59"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "43959429993f9d6cc7a1c6369b1b185a37852d55"
+        }
+      },
+      {
+        "number": 508,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/508",
+        "title": "Verify the Badugi M2 high-price pilot on the main-based CI",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-12-14T12:29:38Z",
+        "head": {
+          "ref": "codex/mgx-d03-m2-high-price-frequency-20261213",
+          "sha": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+        }
+      },
+      {
+        "number": 502,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/502",
+        "title": "[MGX D03] Initialize a separate Badugi MTT specialist",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-12-02T14:47:07Z",
+        "head": {
+          "ref": "codex/mgx-d03-mtt-policy-input",
+          "sha": "8a441faa14dfcde963d8917f193c8f2716340b0e"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+        }
+      },
+      {
+        "number": 496,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/496",
+        "title": "[Draft] Validate the Badugi M2 priority pilot pipeline on main-base CI",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T19:52:56Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-priority-integration-20261127",
+          "sha": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+        }
+      },
+      {
+        "number": 495,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/495",
+        "title": "[Draft] Record attempts and later predraw decisions for Badugi M2 pilot",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T19:53:25Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-priority-zero-20261126",
+          "sha": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b"
+        },
+        "base": {
+          "ref": "codex/mgx-d03-entry-m2-integration-20261126",
+          "sha": "5c6718a188d3cbeee86877438a17372f7c50b8eb"
+        }
+      },
+      {
+        "number": 494,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/494",
+        "title": "[Draft] Run main-base CI for Badugi M2 opportunity collection and seed audits",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T11:50:33Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-integration-20261126",
+          "sha": "5c6718a188d3cbeee86877438a17372f7c50b8eb"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+        }
+      },
+      {
+        "number": 493,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/493",
+        "title": "test: keep hand-review result open during save E2E",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T11:31:26Z",
+        "head": {
+          "ref": "codex/hand-review-e2e-auto-next-20261126",
+          "sha": "fd589275ffdb9ad26b206c8a4696c603b112dc0d"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+        }
+      },
+      {
+        "number": 492,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/492",
+        "title": "[MGX D03] Expand residual M2 root seeds across recorded hands",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T09:50:59Z",
+        "head": {
+          "ref": "codex/m2-root50-derived",
+          "sha": "6dab89665d04b35b35c81993aad3d40b8571be36"
+        },
+        "base": {
+          "ref": "codex/mgx-d03-entry-m2-last-sources-20261126",
+          "sha": "1cc74989ccffb7a8323459888c6bb13727a250d1"
+        }
+      },
+      {
+        "number": 490,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/490",
+        "title": "Summarize Badugi M2 opportunity deficits after safety collection",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T09:53:50Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-gap-ledger-20261126",
+          "sha": "a2f8e0439a2e6da96128cd9d2b8082fe1b4ed2db"
+        },
+        "base": {
+          "ref": "codex/mgx-d03-entry-m2-collector-20261126",
+          "sha": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee"
+        }
+      },
+      {
+        "number": 489,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/489",
+        "title": "Audit residual M2 experiment and schedule seeds",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T08:30:44Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-last-sources-20261126",
+          "sha": "1cc74989ccffb7a8323459888c6bb13727a250d1"
+        },
+        "base": {
+          "ref": "codex/mgx-d03-entry-m2-experiment-index-20261126",
+          "sha": "67e725fb16bfafb8cf9f356a9b639a3df43957d5"
+        }
+      },
+      {
+        "number": 488,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/488",
+        "title": "Index source-aware Badugi experiment deck exclusions",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T08:17:03Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-experiment-index-20261126",
+          "sha": "67e725fb16bfafb8cf9f356a9b639a3df43957d5"
+        },
+        "base": {
+          "ref": "codex/mgx-d03-entry-m2-handtrace-index-20261126",
+          "sha": "8eeda5ef253846946f941418869f490f8179eee6"
+        }
+      },
+      {
+        "number": 487,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/487",
+        "title": "Index recorded Badugi hand-trace deck seeds",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T08:05:02Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-handtrace-index-20261126",
+          "sha": "8eeda5ef253846946f941418869f490f8179eee6"
+        },
+        "base": {
+          "ref": "codex/mgx-d03-entry-m2-handtrace-audit-20261126",
+          "sha": "66fe16564bcd3e7a9edb54092234ca36aa01cc87"
+        }
+      },
+      {
+        "number": 486,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/486",
+        "title": "Audit recorded Badugi hand-trace deck seeds",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T07:48:08Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-handtrace-audit-20261126",
+          "sha": "66fe16564bcd3e7a9edb54092234ca36aa01cc87"
+        },
+        "base": {
+          "ref": "codex/mgx-d03-entry-m2-source-aware-audit-20261126",
+          "sha": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4"
+        }
+      },
+      {
+        "number": 485,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/485",
+        "title": "[MGX D03] Classify M2 seed collisions by source format",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T06:37:47Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-source-aware-audit-20261126",
+          "sha": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4"
+        },
+        "base": {
+          "ref": "codex/mgx-d03-entry-m2-collector-20261126",
+          "sha": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee"
+        }
+      },
+      {
+        "number": 484,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/484",
+        "title": "D03: freeze actor-visible three-draw policy study design",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T05:52:47Z",
+        "head": {
+          "ref": "codex/d03-draw3-policy-design",
+          "sha": "17f337c1c9206758ad96c0233deaa4619483c896"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+        }
+      },
+      {
+        "number": 482,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/482",
+        "title": "[MGX D03] Add isolated M2 real-controller entry collector",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T06:03:34Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-collector-20261126",
+          "sha": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee"
+        },
+        "base": {
+          "ref": "codex/mgx-badugi-five-low-range",
+          "sha": "af058a525e8e87f63266346cc5a51f6d4ffef4c3"
+        }
+      },
+      {
+        "number": 481,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/481",
+        "title": "D03: exact one-draw distributions for all starting-hand keeps",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T05:34:49Z",
+        "head": {
+          "ref": "codex/d03-draw1-exact",
+          "sha": "0434de04a9b655a7fdb7f9da2ad94a3cf429e9ab"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+        }
+      },
+      {
+        "number": 480,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/480",
+        "title": "[Draft] D03 M2 opening-hand stratification contract",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-26T05:32:04Z",
+        "head": {
+          "ref": "codex/mgx-d03-entry-m2-sampling-20261126",
+          "sha": "6e3f249f5c70037378f86e2c403bfac11855b68a"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bb25f6709937b709cc28144ca7098caec06a38d1"
+        }
+      },
+      {
+        "number": 477,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/477",
+        "title": "Draft: split rare five-low Badugi opponent range",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-25T01:56:11Z",
+        "head": {
+          "ref": "codex/mgx-badugi-five-low-range",
+          "sha": "af058a525e8e87f63266346cc5a51f6d4ffef4c3"
+        },
+        "base": {
+          "ref": "codex/mgx-badugi-conditioned-deck-range",
+          "sha": "f876595b6e9c78670ea4ab1bf30830495d258e2e"
+        }
+      },
+      {
+        "number": 475,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/475",
+        "title": "Screen actor hand seeds for rare Badugi predraw ranges",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-23T09:29:57Z",
+        "head": {
+          "ref": "codex/mgx-badugi-conditioned-deck-range",
+          "sha": "f876595b6e9c78670ea4ab1bf30830495d258e2e"
+        },
+        "base": {
+          "ref": "codex/mgx-badugi-conditional-snow-20261118",
+          "sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576"
+        }
+      },
+      {
+        "number": 460,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/460",
+        "title": "D03 Iron: candidate first-draw count guard",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-21T09:48:32Z",
+        "head": {
+          "ref": "codex/d03-first-draw-count",
+          "sha": "e334f28aec72060eb8ebd52f94ce3cd703c45c6e"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-leak-discovery-20261118",
+          "sha": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208"
+        }
+      },
+      {
+        "number": 456,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/456",
+        "title": "Bound browser diagnostics and measure repeated mobile switching",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-21T06:30:36Z",
+        "head": {
+          "ref": "codex/mgx-mobile-switch-performance",
+          "sha": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f"
+        },
+        "base": {
+          "ref": "codex/mgx-mobile-cash-mtt-crosscheck",
+          "sha": "c15e307244e891c38b254663586f43acfd74c81b"
+        }
+      },
+      {
+        "number": 430,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/430",
+        "title": "Shorten local MTT CPU action waits",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-21T05:38:53Z",
+        "head": {
+          "ref": "codex/mgx-mtt-start-latency-20261121",
+          "sha": "d5e2e55c18bc12f0ab5aa93b7c656954144f799c"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "45c7a36627be2d632884b426accb546b16a8bc10"
+        }
+      },
+      {
+        "number": 413,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/413",
+        "title": "D03: compare fold policies across all post-draw streets",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-18T11:02:56Z",
+        "head": {
+          "ref": "codex/mgx-iron-all-street-fold-20261118",
+          "sha": "b6f01cbdaac5c4a1697bd3adc1f1a4beb7676444"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-leak-discovery-20261118",
+          "sha": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208"
+        }
+      },
+      {
+        "number": 412,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/412",
+        "title": "D03: add proactive decision leak discovery audit",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-18T10:52:50Z",
+        "head": {
+          "ref": "codex/mgx-iron-leak-discovery-20261118",
+          "sha": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208"
+        },
+        "base": {
+          "ref": "codex/mgx-badugi-conditional-snow-20261118",
+          "sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576"
+        }
+      },
+      {
+        "number": 408,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/408",
+        "title": "D03: reject aliased deck seeds before frozen evaluation",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-18T08:36:19Z",
+        "head": {
+          "ref": "codex/mgx-badugi-deck-seed-preflight-20261118",
+          "sha": "3624ee8abb73880f4408f7523da5fd4665bf4a18"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "2a618d2756c9d021d5c0ed0c6da92e320a4f9b52"
+        }
+      },
+      {
+        "number": 406,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/406",
+        "title": "Record public PAT response history for Iron diagnosis",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-18T08:44:34Z",
+        "head": {
+          "ref": "codex/mgx-badugi-pat-response-history-20261118",
+          "sha": "f343ecc3df11efa2999a6766ef9b9df5397309ec"
+        },
+        "base": {
+          "ref": "codex/mgx-badugi-conditional-snow-20261118",
+          "sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576"
+        }
+      },
+      {
+        "number": 403,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/403",
+        "title": "Candidate DRAW context and isolated PAT-response opponents",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-18T07:45:02Z",
+        "head": {
+          "ref": "codex/mgx-badugi-conditional-snow-20261118",
+          "sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576"
+        },
+        "base": {
+          "ref": "codex/mgx-badugi-hand-aware-train-20261118",
+          "sha": "e724cce97b85194e867f7f3057ae41ea8a3abbcd"
+        }
+      },
+      {
+        "number": 401,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/401",
+        "title": "Isolate hand-aware opponent curriculum for Iron training",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-18T01:54:26Z",
+        "head": {
+          "ref": "codex/mgx-badugi-hand-aware-train-20261118",
+          "sha": "e724cce97b85194e867f7f3057ae41ea8a3abbcd"
+        },
+        "base": {
+          "ref": "codex/mgx-badugi-range-action-ev-20261118",
+          "sha": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d"
+        }
+      },
+      {
+        "number": 399,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/399",
+        "title": "D03 Iron: isolated paired legal-action EV diagnostics",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-18T01:07:47Z",
+        "head": {
+          "ref": "codex/mgx-badugi-range-action-ev-20261118",
+          "sha": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d"
+        },
+        "base": {
+          "ref": "codex/mgx-badugi-history-profile-20261118",
+          "sha": "f545cd182b8bfce177a026ae7ecab85e50443369"
+        }
+      },
+      {
+        "number": 398,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/398",
+        "title": "D03 candidate public-history profiled action likelihood",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T23:52:41Z",
+        "head": {
+          "ref": "codex/mgx-badugi-history-profile-20261118",
+          "sha": "f545cd182b8bfce177a026ae7ecab85e50443369"
+        },
+        "base": {
+          "ref": "codex/mgx-badugi-conditional-range-20261118",
+          "sha": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae"
+        }
+      },
+      {
+        "number": 397,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/397",
+        "title": "D03 candidate conditional action likelihood (development only)",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T23:00:15Z",
+        "head": {
+          "ref": "codex/mgx-badugi-conditional-range-20261118",
+          "sha": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae"
+        },
+        "base": {
+          "ref": "codex/mgx-badugi-public-range-belief-20261117",
+          "sha": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7"
+        }
+      },
+      {
+        "number": 395,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/395",
+        "title": "Draft: add actor-visible Badugi range belief prototype",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T22:54:10Z",
+        "head": {
+          "ref": "codex/mgx-badugi-public-range-belief-20261117",
+          "sha": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-hand-aware-known-opponents-20261117",
+          "sha": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e"
+        }
+      },
+      {
+        "number": 394,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/394",
+        "title": "Draft: add hand-aware known-development Badugi opponents",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T12:14:45Z",
+        "head": {
+          "ref": "codex/mgx-iron-hand-aware-known-opponents-20261117",
+          "sha": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-nine-low-value-diagnostic-20261117",
+          "sha": "9217041d6187fe31054e43d4e0694d8829a75e14"
+        }
+      },
+      {
+        "number": 392,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/392",
+        "title": "D03: isolate nine-low first-street value raise diagnosis",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T11:43:49Z",
+        "head": {
+          "ref": "codex/mgx-iron-nine-low-value-diagnostic-20261117",
+          "sha": "9217041d6187fe31054e43d4e0694d8829a75e14"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-k-pat-first-street-diagnostic-20261117",
+          "sha": "e60903ed802ba4852544f50aaabde1e25d3ac829"
+        }
+      },
+      {
+        "number": 391,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/391",
+        "title": "D03: isolate K-high pat first-street raise diagnosis",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T11:30:35Z",
+        "head": {
+          "ref": "codex/mgx-iron-k-pat-first-street-diagnostic-20261117",
+          "sha": "e60903ed802ba4852544f50aaabde1e25d3ac829"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-occupied-seat-observation-20261117",
+          "sha": "ede13dd375d2e0b18a126656d3e8f414df07f7d7"
+        }
+      },
+      {
+        "number": 390,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/390",
+        "title": "Draft: normalize occupied-seat Badugi observations for Iron candidates",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T10:39:24Z",
+        "head": {
+          "ref": "codex/mgx-iron-occupied-seat-observation-20261117",
+          "sha": "ede13dd375d2e0b18a126656d3e8f414df07f7d7"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-anchor-rate-20261117",
+          "sha": "94420bc4210114ecd98d389a4c64f87d20ddf2fa"
+        }
+      },
+      {
+        "number": 387,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/387",
+        "title": "D03 Iron: freeze low-rate Pro-anchor diagnostic",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T10:01:16Z",
+        "head": {
+          "ref": "codex/mgx-iron-anchor-rate-20261117",
+          "sha": "94420bc4210114ecd98d389a4c64f87d20ddf2fa"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-constrained-update-20261117",
+          "sha": "14a6eb7df56110b1f95f55a90b232e67ba914769"
+        }
+      },
+      {
+        "number": 386,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/386",
+        "title": "D03 Iron: freeze constrained continuation rate",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T09:16:50Z",
+        "head": {
+          "ref": "codex/mgx-iron-constrained-update-20261117",
+          "sha": "14a6eb7df56110b1f95f55a90b232e67ba914769"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-unknown-opponents-20261117",
+          "sha": "a22722dc79d59717750da1e65e8f242d72602c35"
+        }
+      },
+      {
+        "number": 361,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/361",
+        "title": "D03 Iron: add unseen-opponent controller evaluation suite",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T05:02:36Z",
+        "head": {
+          "ref": "codex/mgx-iron-unknown-opponents-20261117",
+          "sha": "a22722dc79d59717750da1e65e8f242d72602c35"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-no-anchor-20261117",
+          "sha": "7c281b4750e6929264cfc9ed476ca39afb9e1715"
+        }
+      },
+      {
+        "number": 360,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/360",
+        "title": "D03 Iron: isolate no-anchor 5k cause experiment",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T04:20:35Z",
+        "head": {
+          "ref": "codex/mgx-iron-no-anchor-20261117",
+          "sha": "7c281b4750e6929264cfc9ed476ca39afb9e1715"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-cycle3-20261117",
+          "sha": "5b3c6edf4407988134520d4604e3b5c6b5d735ec"
+        }
+      },
+      {
+        "number": 359,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/359",
+        "title": "Freeze next isolated Badugi Iron 20k cycle from checkpoint31",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T03:52:04Z",
+        "head": {
+          "ref": "codex/mgx-iron-cycle3-20261117",
+          "sha": "5b3c6edf4407988134520d4604e3b5c6b5d735ec"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-next-cycle-20261117",
+          "sha": "e2d4039bd104507f3c615add1565aca5cab5a75a"
+        }
+      },
+      {
+        "number": 358,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/358",
+        "title": "D03 Iron: freeze next isolated cycle from checkpoint27",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T03:27:02Z",
+        "head": {
+          "ref": "codex/mgx-iron-next-cycle-20261117",
+          "sha": "e2d4039bd104507f3c615add1565aca5cab5a75a"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-alt-next-20261117",
+          "sha": "cd5e9042dca310f9a9e3024370540a7dbe6a9163"
+        }
+      },
+      {
+        "number": 357,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/357",
+        "title": "Make the final-draw drill use the stated T-high betting threshold",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T03:23:30Z",
+        "head": {
+          "ref": "codex/mgx-final-draw-rank-354",
+          "sha": "32d93ccdc0b3277f42596cc170bb99339cf07ff2"
+        },
+        "base": {
+          "ref": "codex/mgx-personal-results",
+          "sha": "befdf20cd8e5e68b81f9e4346a4f39e2039cfd7d"
+        }
+      },
+      {
+        "number": 353,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/353",
+        "title": "Iron evaluation: scan recorded training hand seeds",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T03:02:27Z",
+        "head": {
+          "ref": "codex/mgx-training-trace-seed-audit-20261117",
+          "sha": "3a3b345648e473e098d9f333c1cb2425b88ad6ab"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2"
+        }
+      },
+      {
+        "number": 351,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/351",
+        "title": "D03 Iron: freeze next balanced 20k training continuation",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T03:26:47Z",
+        "head": {
+          "ref": "codex/mgx-iron-alt-next-20261117",
+          "sha": "cd5e9042dca310f9a9e3024370540a7dbe6a9163"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-phase2-alternative-curriculum-20261117",
+          "sha": "476143ded45ce9b4249450ab2777c86eab0b5d48"
+        }
+      },
+      {
+        "number": 350,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/350",
+        "title": "公開用のBadugi Replayと開始手札の練習を追加",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T02:26:47Z",
+        "head": {
+          "ref": "codex/badugi-unscored-replay-release",
+          "sha": "d153c6c7466e49230da6d242ce8c0f96f53699f3"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2"
+        }
+      },
+      {
+        "number": 348,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/348",
+        "title": "Iron gate: add precommitted per-cell conservation bounds",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T03:49:29Z",
+        "head": {
+          "ref": "codex/mgx-iron-cell-bounds-20261117",
+          "sha": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2"
+        }
+      },
+      {
+        "number": 347,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/347",
+        "title": "D03 Iron: freeze alternative RL curriculum from 100k checkpoint",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T01:04:29Z",
+        "head": {
+          "ref": "codex/mgx-iron-phase2-alternative-curriculum-20261117",
+          "sha": "476143ded45ce9b4249450ab2777c86eab0b5d48"
+        },
+        "base": {
+          "ref": "codex/mgx-iron-phase2-continuation-20261117",
+          "sha": "5be0d6ceab941faebf013b2fa79844f1a3cec08e"
+        }
+      },
+      {
+        "number": 346,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/346",
+        "title": "D03 Iron: exact checkpoint handoff for next 100k isolated hands",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T00:11:43Z",
+        "head": {
+          "ref": "codex/mgx-iron-phase2-continuation-20261117",
+          "sha": "5be0d6ceab941faebf013b2fa79844f1a3cec08e"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "0ab28b739839c59d955b423858287ddde076be7e"
+        }
+      },
+      {
+        "number": 344,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/344",
+        "title": "Resume isolated Badugi Iron learning with sealed continuation gates",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-16T14:39:22Z",
+        "head": {
+          "ref": "codex/mgx-iron-phase2-training-20261116",
+          "sha": "c5512cb93acb0e5140f359adbe92c948c4367b62"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "0ab28b739839c59d955b423858287ddde076be7e"
+        }
+      },
+      {
+        "number": 341,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/341",
+        "title": "Diagnose intermittent WebKit ONNX initialization failure",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-16T11:01:16Z",
+        "head": {
+          "ref": "codex/webkit-ort-init-diagnostic-20261116",
+          "sha": "53f1e99c1fd141d12547d0897e5f40138cf41045"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "0ab28b739839c59d955b423858287ddde076be7e"
+        }
+      },
+      {
+        "number": 331,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/331",
+        "title": "Measure D03 Phase 0 controller throughput and compute budget",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-15T23:33:42Z",
+        "head": {
+          "ref": "codex/mgx-phase0-performance-20261116",
+          "sha": "912ff79388e9587a0a5b8ffde3d15eeff97eb889"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "dd571b0370f026171d5217a90fa9b70c4460a811"
+        }
+      },
+      {
+        "number": 322,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/322",
+        "title": "Stabilize draw-phase browser QA across BET to DRAW transition",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-08T16:22:54Z",
+        "head": {
+          "ref": "codex/mgx-qa-draw-race-20261108",
+          "sha": "63b4ea15a369534315bca7315dc324d479fce7f7"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "b79198824bb74ca0db9c3d59b9797c3c0a23a887"
+        }
+      },
+      {
+        "number": 304,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/304",
+        "title": "Move the current hand line into a shared Decision First history sheet",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-17T03:12:26Z",
+        "head": {
+          "ref": "codex/mgx-v1-decision-first-history-20261102",
+          "sha": "a34aade7195867656aad1149815625fbcb7d78f0"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2"
+        }
+      },
+      {
+        "number": 300,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/300",
+        "title": "Verify immediate next-hand results by overlay identity and saved history",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-02T02:45:40Z",
+        "head": {
+          "ref": "codex/mgx-v1-cash-result-id-20261102",
+          "sha": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "9ee9609bad95f4b555e2697fff3996cf889956ab"
+        }
+      },
+      {
+        "number": 298,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/298",
+        "title": "Establish MGX v1 Core gates, Play comparisons and scoped Coach qualification",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-02T04:13:01Z",
+        "head": {
+          "ref": "codex/mgx-v1-foundation-20261102",
+          "sha": "d5103943efe2ab5975d225298d23c43f3cbe3071"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "9ee9609bad95f4b555e2697fff3996cf889956ab"
+        }
+      },
+      {
+        "number": 297,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/297",
+        "title": "Serialize production deployment and live nightly QA",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-02T02:24:31Z",
+        "head": {
+          "ref": "codex/mgx-v1-completion-20261102",
+          "sha": "e3dc15d17dcca1135be0ec0b129349452c498cdd"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "9ee9609bad95f4b555e2697fff3996cf889956ab"
+        }
+      },
+      {
+        "number": 284,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/284",
+        "title": "Fix live draw pot input for uncollected street bets",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-12-28T07:48:29Z",
+        "head": {
+          "ref": "codex/mgx-draw-runtime-pot-20261101",
+          "sha": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "43959429993f9d6cc7a1c6369b1b185a37852d55"
+        }
+      },
+      {
+        "number": 283,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/283",
+        "title": "Align isolated draw training observations with browser input",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-01T05:33:06Z",
+        "head": {
+          "ref": "codex/mgx-draw-observation-contract-20261101",
+          "sha": "9c69707ac5fd2946431b98c88bb450ea8c97671d"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "0e1a62b1a296fa2f5d8829e0c86af2e697b4058a"
+        }
+      },
+      {
+        "number": 281,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/281",
+        "title": "Align board RL fixture replay with evaluation context",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-11-01T03:33:41Z",
+        "head": {
+          "ref": "codex/mgx-board-fixture-coherence-20261101",
+          "sha": "94f620690736818a8e5313b3887cbce963b9550a"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "e66853e335f1cba8bdd8a6bf4d9cf864193d0eaa"
+        }
+      },
+      {
+        "number": 266,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/266",
+        "title": "Gate bounded Windows 10-Game training probes",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-10-27T23:43:16Z",
+        "head": {
+          "ref": "codex/mgx-10game-f04-preflight-20261028",
+          "sha": "578daa15cf6882ead917b13c184e60710f3cf227"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "c03ae0b47504a7960d5b3416829b1bd290824b5d"
+        }
+      },
+      {
+        "number": 265,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/265",
+        "title": "Derive partial live 10-Game board and Stud betting context",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-10-29T00:08:08Z",
+        "head": {
+          "ref": "codex/mgx-10game-f03-producers-20261028",
+          "sha": "9d4e6431ddd7978c37b810f4637d6bc6680b0115"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "43b9ead7a7dbd5ccbb6b9e46f17be3529dae3771"
+        }
+      },
+      {
+        "number": 263,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/263",
+        "title": "Audit 10-Game Beginner and Standard model usage",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-10-28T01:19:24Z",
+        "head": {
+          "ref": "codex/mgx-10game-rl-audit-20261027",
+          "sha": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "c03ae0b47504a7960d5b3416829b1bd290824b5d"
+        }
+      },
+      {
+        "number": 18,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/pull/18",
+        "title": "Document MGX-SEC-001 dependency triage",
+        "draft": true,
+        "state": "open",
+        "updated_at": "2026-08-11T02:32:17Z",
+        "head": {
+          "ref": "agent/mgx-sec-001-triage",
+          "sha": "f1ea656d575c5c3168688f021d9746e2e0e310e0"
+        },
+        "base": {
+          "ref": "feature/d-04-next-actor-unify",
+          "sha": "6a0cd89c6e78631b285a755bc723e47c5364e26c"
+        }
+      }
+    ],
+    "security_ci": {
+      "id": 52251978763,
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763",
+      "head_sha": "c1a023abcdf35d585c2ade137baa055508d95a59",
+      "event": "pull_request",
+      "run_attempt": 1,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-28T07:55:52Z",
+      "updated_at": "2026-12-28T07:56:03Z"
+    },
+    "security_ci_jobs": [
+      {
+        "id": 161585145003,
+        "name": "tournament-qa",
+        "status": "in_progress",
+        "conclusion": null,
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": null,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145003"
+      },
+      {
+        "id": 161585145345,
+        "name": "omaha-qa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": "2026-12-28T08:21:44Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145345"
+      },
+      {
+        "id": 161585145368,
+        "name": "core5-device-qa (desktop)",
+        "status": "in_progress",
+        "conclusion": null,
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": null,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145368"
+      },
+      {
+        "id": 161585145396,
+        "name": "quality",
+        "status": "completed",
+        "conclusion": "failure",
+        "started_at": "2026-12-28T07:55:59Z",
+        "completed_at": "2026-12-28T07:59:51Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145396"
+      },
+      {
+        "id": 161585145439,
+        "name": "dependency-security",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:56:03Z",
+        "completed_at": "2026-12-28T07:56:45Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145439"
+      },
+      {
+        "id": 161585145446,
+        "name": "core5-device-qa (android)",
+        "status": "in_progress",
+        "conclusion": null,
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": null,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145446"
+      },
+      {
+        "id": 161585145471,
+        "name": "p2p-qa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:55:54Z",
+        "completed_at": "2026-12-28T07:57:57Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145471"
+      },
+      {
+        "id": 161585145515,
+        "name": "learning-qa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": "2026-12-28T08:08:13Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145515"
+      },
+      {
+        "id": 161585145561,
+        "name": "cash-playability-qa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": "2026-12-28T08:02:47Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145561"
+      },
+      {
+        "id": 161585145595,
+        "name": "mobile-webkit-qa",
+        "status": "completed",
+        "conclusion": "failure",
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": "2026-12-28T08:20:34Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145595"
+      },
+      {
+        "id": 161585145645,
+        "name": "nlh-qa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": "2026-12-28T08:02:37Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145645"
+      },
+      {
+        "id": 161585145658,
+        "name": "history-qa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": "2026-12-28T07:59:30Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145658"
+      },
+      {
+        "id": 161585145768,
+        "name": "dramaha-qa",
+        "status": "in_progress",
+        "conclusion": null,
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": null,
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145768"
+      },
+      {
+        "id": 161585145848,
+        "name": "stud-razz-qa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:55:54Z",
+        "completed_at": "2026-12-28T08:14:40Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145848"
+      },
+      {
+        "id": 161585145860,
+        "name": "backend",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:55:58Z",
+        "completed_at": "2026-12-28T07:56:44Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145860"
+      },
+      {
+        "id": 161585145887,
+        "name": "release-candidate-browser-qa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": "2026-12-28T08:22:10Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145887"
+      },
+      {
+        "id": 161585145906,
+        "name": "chinese-qa",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-28T07:55:55Z",
+        "completed_at": "2026-12-28T07:59:05Z",
+        "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52251978763/job/161585145906"
+      }
+    ],
+    "pr284_ci": {
+      "id": 52244822910,
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52244822910",
+      "head_sha": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+      "event": "pull_request",
+      "run_attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-28T07:05:32Z",
+      "updated_at": "2026-12-28T07:49:02Z"
+    }
+  },
+  "classification": {
+    "original_64": {
+      "A": 2,
+      "B": 12,
+      "C": 2,
+      "D": 44,
+      "E": 4,
+      "F": 0
+    },
+    "additional_681": {
+      "A": 1,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0
+    },
+    "current_open_65": {
+      "A": 3,
+      "B": 12,
+      "C": 2,
+      "D": 44,
+      "E": 4,
+      "F": 0
+    },
+    "unclassified": 0,
+    "merged_in_this_task": 0,
+    "rows": [
+      {
+        "number": 18,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "f1ea656d575c5c3168688f021d9746e2e0e310e0",
+        "base_sha": "6a0cd89c6e78631b285a755bc723e47c5364e26c",
+        "draft": true,
+        "updated_at": "2026-08-11T02:32:17Z",
+        "source": "original_64"
+      },
+      {
+        "number": 263,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+        "base_sha": "c03ae0b47504a7960d5b3416829b1bd290824b5d",
+        "draft": true,
+        "updated_at": "2026-10-28T01:19:24Z",
+        "source": "original_64"
+      },
+      {
+        "number": 265,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+        "base_sha": "43b9ead7a7dbd5ccbb6b9e46f17be3529dae3771",
+        "draft": true,
+        "updated_at": "2026-10-29T00:08:08Z",
+        "source": "original_64"
+      },
+      {
+        "number": 266,
+        "classification": "E",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "578daa15cf6882ead917b13c184e60710f3cf227",
+        "base_sha": "c03ae0b47504a7960d5b3416829b1bd290824b5d",
+        "draft": true,
+        "updated_at": "2026-10-27T23:43:16Z",
+        "source": "original_64"
+      },
+      {
+        "number": 281,
+        "classification": "E",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "94f620690736818a8e5313b3887cbce963b9550a",
+        "base_sha": "e66853e335f1cba8bdd8a6bf4d9cf864193d0eaa",
+        "draft": true,
+        "updated_at": "2026-11-01T03:33:41Z",
+        "source": "original_64"
+      },
+      {
+        "number": 283,
+        "classification": "E",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "9c69707ac5fd2946431b98c88bb450ea8c97671d",
+        "base_sha": "0e1a62b1a296fa2f5d8829e0c86af2e697b4058a",
+        "draft": true,
+        "updated_at": "2026-11-01T05:33:06Z",
+        "source": "original_64"
+      },
+      {
+        "number": 284,
+        "classification": "E",
+        "classification_changed_from_snapshot": true,
+        "head_sha": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+        "base_sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+        "draft": true,
+        "updated_at": "2026-12-28T07:48:29Z",
+        "source": "original_64"
+      },
+      {
+        "number": 297,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+        "base_sha": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+        "draft": true,
+        "updated_at": "2026-11-02T02:24:31Z",
+        "source": "original_64"
+      },
+      {
+        "number": 298,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+        "base_sha": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+        "draft": true,
+        "updated_at": "2026-11-02T04:13:01Z",
+        "source": "original_64"
+      },
+      {
+        "number": 300,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+        "base_sha": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+        "draft": true,
+        "updated_at": "2026-11-02T02:45:40Z",
+        "source": "original_64"
+      },
+      {
+        "number": 304,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "a34aade7195867656aad1149815625fbcb7d78f0",
+        "base_sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+        "draft": true,
+        "updated_at": "2026-11-17T03:12:26Z",
+        "source": "original_64"
+      },
+      {
+        "number": 322,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "63b4ea15a369534315bca7315dc324d479fce7f7",
+        "base_sha": "b79198824bb74ca0db9c3d59b9797c3c0a23a887",
+        "draft": true,
+        "updated_at": "2026-11-08T16:22:54Z",
+        "source": "original_64"
+      },
+      {
+        "number": 331,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "912ff79388e9587a0a5b8ffde3d15eeff97eb889",
+        "base_sha": "dd571b0370f026171d5217a90fa9b70c4460a811",
+        "draft": true,
+        "updated_at": "2026-11-15T23:33:42Z",
+        "source": "original_64"
+      },
+      {
+        "number": 341,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "53f1e99c1fd141d12547d0897e5f40138cf41045",
+        "base_sha": "0ab28b739839c59d955b423858287ddde076be7e",
+        "draft": true,
+        "updated_at": "2026-11-16T11:01:16Z",
+        "source": "original_64"
+      },
+      {
+        "number": 344,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "c5512cb93acb0e5140f359adbe92c948c4367b62",
+        "base_sha": "0ab28b739839c59d955b423858287ddde076be7e",
+        "draft": true,
+        "updated_at": "2026-11-16T14:39:22Z",
+        "source": "original_64"
+      },
+      {
+        "number": 346,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+        "base_sha": "0ab28b739839c59d955b423858287ddde076be7e",
+        "draft": true,
+        "updated_at": "2026-11-17T00:11:43Z",
+        "source": "original_64"
+      },
+      {
+        "number": 347,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+        "base_sha": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+        "draft": true,
+        "updated_at": "2026-11-17T01:04:29Z",
+        "source": "original_64"
+      },
+      {
+        "number": 348,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+        "base_sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+        "draft": true,
+        "updated_at": "2026-11-17T03:49:29Z",
+        "source": "original_64"
+      },
+      {
+        "number": 350,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+        "base_sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+        "draft": true,
+        "updated_at": "2026-11-17T02:26:47Z",
+        "source": "original_64"
+      },
+      {
+        "number": 351,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+        "base_sha": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+        "draft": true,
+        "updated_at": "2026-11-17T03:26:47Z",
+        "source": "original_64"
+      },
+      {
+        "number": 353,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+        "base_sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+        "draft": true,
+        "updated_at": "2026-11-17T03:02:27Z",
+        "source": "original_64"
+      },
+      {
+        "number": 357,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "32d93ccdc0b3277f42596cc170bb99339cf07ff2",
+        "base_sha": "befdf20cd8e5e68b81f9e4346a4f39e2039cfd7d",
+        "draft": true,
+        "updated_at": "2026-11-17T03:23:30Z",
+        "source": "original_64"
+      },
+      {
+        "number": 358,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+        "base_sha": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+        "draft": true,
+        "updated_at": "2026-11-17T03:27:02Z",
+        "source": "original_64"
+      },
+      {
+        "number": 359,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+        "base_sha": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+        "draft": true,
+        "updated_at": "2026-11-17T03:52:04Z",
+        "source": "original_64"
+      },
+      {
+        "number": 360,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+        "base_sha": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+        "draft": true,
+        "updated_at": "2026-11-17T04:20:35Z",
+        "source": "original_64"
+      },
+      {
+        "number": 361,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "a22722dc79d59717750da1e65e8f242d72602c35",
+        "base_sha": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+        "draft": true,
+        "updated_at": "2026-11-17T05:02:36Z",
+        "source": "original_64"
+      },
+      {
+        "number": 386,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+        "base_sha": "a22722dc79d59717750da1e65e8f242d72602c35",
+        "draft": true,
+        "updated_at": "2026-11-17T09:16:50Z",
+        "source": "original_64"
+      },
+      {
+        "number": 387,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+        "base_sha": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+        "draft": true,
+        "updated_at": "2026-11-17T10:01:16Z",
+        "source": "original_64"
+      },
+      {
+        "number": 390,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+        "base_sha": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+        "draft": true,
+        "updated_at": "2026-11-17T10:39:24Z",
+        "source": "original_64"
+      },
+      {
+        "number": 391,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+        "base_sha": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+        "draft": true,
+        "updated_at": "2026-11-17T11:30:35Z",
+        "source": "original_64"
+      },
+      {
+        "number": 392,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "9217041d6187fe31054e43d4e0694d8829a75e14",
+        "base_sha": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+        "draft": true,
+        "updated_at": "2026-11-17T11:43:49Z",
+        "source": "original_64"
+      },
+      {
+        "number": 394,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+        "base_sha": "9217041d6187fe31054e43d4e0694d8829a75e14",
+        "draft": true,
+        "updated_at": "2026-11-17T12:14:45Z",
+        "source": "original_64"
+      },
+      {
+        "number": 395,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+        "base_sha": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+        "draft": true,
+        "updated_at": "2026-11-17T22:54:10Z",
+        "source": "original_64"
+      },
+      {
+        "number": 397,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+        "base_sha": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+        "draft": true,
+        "updated_at": "2026-11-17T23:00:15Z",
+        "source": "original_64"
+      },
+      {
+        "number": 398,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "f545cd182b8bfce177a026ae7ecab85e50443369",
+        "base_sha": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+        "draft": true,
+        "updated_at": "2026-11-17T23:52:41Z",
+        "source": "original_64"
+      },
+      {
+        "number": 399,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+        "base_sha": "f545cd182b8bfce177a026ae7ecab85e50443369",
+        "draft": true,
+        "updated_at": "2026-11-18T01:07:47Z",
+        "source": "original_64"
+      },
+      {
+        "number": 401,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+        "base_sha": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+        "draft": true,
+        "updated_at": "2026-11-18T01:54:26Z",
+        "source": "original_64"
+      },
+      {
+        "number": 403,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+        "base_sha": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+        "draft": true,
+        "updated_at": "2026-11-18T07:45:02Z",
+        "source": "original_64"
+      },
+      {
+        "number": 406,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "f343ecc3df11efa2999a6766ef9b9df5397309ec",
+        "base_sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+        "draft": true,
+        "updated_at": "2026-11-18T08:44:34Z",
+        "source": "original_64"
+      },
+      {
+        "number": 408,
+        "classification": "B",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+        "base_sha": "2a618d2756c9d021d5c0ed0c6da92e320a4f9b52",
+        "draft": true,
+        "updated_at": "2026-11-18T08:36:19Z",
+        "source": "original_64"
+      },
+      {
+        "number": 412,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+        "base_sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+        "draft": true,
+        "updated_at": "2026-11-18T10:52:50Z",
+        "source": "original_64"
+      },
+      {
+        "number": 413,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "b6f01cbdaac5c4a1697bd3adc1f1a4beb7676444",
+        "base_sha": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+        "draft": true,
+        "updated_at": "2026-11-18T11:02:56Z",
+        "source": "original_64"
+      },
+      {
+        "number": 430,
+        "classification": "A",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "d5e2e55c18bc12f0ab5aa93b7c656954144f799c",
+        "base_sha": "45c7a36627be2d632884b426accb546b16a8bc10",
+        "draft": true,
+        "updated_at": "2026-11-21T05:38:53Z",
+        "source": "original_64"
+      },
+      {
+        "number": 456,
+        "classification": "C",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+        "base_sha": "c15e307244e891c38b254663586f43acfd74c81b",
+        "draft": true,
+        "updated_at": "2026-11-21T06:30:36Z",
+        "source": "original_64"
+      },
+      {
+        "number": 460,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "e334f28aec72060eb8ebd52f94ce3cd703c45c6e",
+        "base_sha": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+        "draft": true,
+        "updated_at": "2026-11-21T09:48:32Z",
+        "source": "original_64"
+      },
+      {
+        "number": 475,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+        "base_sha": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+        "draft": true,
+        "updated_at": "2026-11-23T09:29:57Z",
+        "source": "original_64"
+      },
+      {
+        "number": 477,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+        "base_sha": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+        "draft": true,
+        "updated_at": "2026-11-25T01:56:11Z",
+        "source": "original_64"
+      },
+      {
+        "number": 480,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "6e3f249f5c70037378f86e2c403bfac11855b68a",
+        "base_sha": "bb25f6709937b709cc28144ca7098caec06a38d1",
+        "draft": true,
+        "updated_at": "2026-11-26T05:32:04Z",
+        "source": "original_64"
+      },
+      {
+        "number": 481,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "0434de04a9b655a7fdb7f9da2ad94a3cf429e9ab",
+        "base_sha": "bb25f6709937b709cc28144ca7098caec06a38d1",
+        "draft": true,
+        "updated_at": "2026-11-26T05:34:49Z",
+        "source": "original_64"
+      },
+      {
+        "number": 482,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+        "base_sha": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+        "draft": true,
+        "updated_at": "2026-11-26T06:03:34Z",
+        "source": "original_64"
+      },
+      {
+        "number": 484,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "17f337c1c9206758ad96c0233deaa4619483c896",
+        "base_sha": "bb25f6709937b709cc28144ca7098caec06a38d1",
+        "draft": true,
+        "updated_at": "2026-11-26T05:52:47Z",
+        "source": "original_64"
+      },
+      {
+        "number": 485,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+        "base_sha": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+        "draft": true,
+        "updated_at": "2026-11-26T06:37:47Z",
+        "source": "original_64"
+      },
+      {
+        "number": 486,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+        "base_sha": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+        "draft": true,
+        "updated_at": "2026-11-26T07:48:08Z",
+        "source": "original_64"
+      },
+      {
+        "number": 487,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "8eeda5ef253846946f941418869f490f8179eee6",
+        "base_sha": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+        "draft": true,
+        "updated_at": "2026-11-26T08:05:02Z",
+        "source": "original_64"
+      },
+      {
+        "number": 488,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+        "base_sha": "8eeda5ef253846946f941418869f490f8179eee6",
+        "draft": true,
+        "updated_at": "2026-11-26T08:17:03Z",
+        "source": "original_64"
+      },
+      {
+        "number": 489,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+        "base_sha": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+        "draft": true,
+        "updated_at": "2026-11-26T08:30:44Z",
+        "source": "original_64"
+      },
+      {
+        "number": 490,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "a2f8e0439a2e6da96128cd9d2b8082fe1b4ed2db",
+        "base_sha": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+        "draft": true,
+        "updated_at": "2026-11-26T09:53:50Z",
+        "source": "original_64"
+      },
+      {
+        "number": 492,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "6dab89665d04b35b35c81993aad3d40b8571be36",
+        "base_sha": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+        "draft": true,
+        "updated_at": "2026-11-26T09:50:59Z",
+        "source": "original_64"
+      },
+      {
+        "number": 493,
+        "classification": "C",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+        "base_sha": "bb25f6709937b709cc28144ca7098caec06a38d1",
+        "draft": true,
+        "updated_at": "2026-11-26T11:31:26Z",
+        "source": "original_64"
+      },
+      {
+        "number": 494,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+        "base_sha": "bb25f6709937b709cc28144ca7098caec06a38d1",
+        "draft": true,
+        "updated_at": "2026-11-26T11:50:33Z",
+        "source": "original_64"
+      },
+      {
+        "number": 495,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+        "base_sha": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+        "draft": true,
+        "updated_at": "2026-11-26T19:53:25Z",
+        "source": "original_64"
+      },
+      {
+        "number": 496,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+        "base_sha": "bb25f6709937b709cc28144ca7098caec06a38d1",
+        "draft": true,
+        "updated_at": "2026-11-26T19:52:56Z",
+        "source": "original_64"
+      },
+      {
+        "number": 502,
+        "classification": "A",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "8a441faa14dfcde963d8917f193c8f2716340b0e",
+        "base_sha": "bb25f6709937b709cc28144ca7098caec06a38d1",
+        "draft": true,
+        "updated_at": "2026-12-02T14:47:07Z",
+        "source": "original_64"
+      },
+      {
+        "number": 508,
+        "classification": "D",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756",
+        "base_sha": "bb25f6709937b709cc28144ca7098caec06a38d1",
+        "draft": true,
+        "updated_at": "2026-12-14T12:29:38Z",
+        "source": "original_64"
+      },
+      {
+        "number": 681,
+        "classification": "A",
+        "classification_changed_from_snapshot": false,
+        "head_sha": "c1a023abcdf35d585c2ade137baa055508d95a59",
+        "base_sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+        "draft": false,
+        "updated_at": "2026-12-28T08:21:01Z",
+        "source": "new_after_snapshot"
+      }
+    ]
+  },
+  "pr284_hold": {
+    "head_sha": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "issue": 184,
+    "reason": "live JS slot24はpot/(maxStack*6)、現参照Python sixmax slot24はopp_total_draws/15。active checkpointごとの学習来歴/feature契約は未固定。既存source mismatchだけから全重みの履歴を断定しない。",
+    "release_conditions": [
+      "既存#184担当が各active checkpointのtraining source/version/hash・人数/SD/TD/limitとfeature契約を固定",
+      "既存隔離encoderを活用し実controller公開情報から全slotを同一状態比較",
+      "承認済み評価設計で合法手/fallback/deadline/意思決定差と品質を独立確認。未使用評価データは無断使用しない",
+      "同じ採用headの通常CIと独立reviewを揃える"
+    ],
+    "owner": "既存Developer/Issue184担当、独立QM。Chiefが完遂追跡。新役員登録ではない。"
+  },
+  "security_quality_failure": {
+    "job_id": 161585145396,
+    "step": "Run npm run test:tier1",
+    "test": "src/ui/tools/__tests__/badugiRange.test.js",
+    "cases": [
+      "2 remaining rounds",
+      "3 remaining rounds"
+    ],
+    "timeout_ms_per_case": 5000,
+    "passed": 3014,
+    "failed": 2,
+    "skipped": 1,
+    "cause": "unknown",
+    "fix_completed": false,
+    "source_same_as_base_qualification": "test blobはbase/head一致。既存failureやrunner一過性を証明するものではない。"
+  },
+  "security_additional_failure": {
+    "job_id": 161585145595,
+    "name": "mobile-webkit-qa",
+    "conclusion": "failure",
+    "completed_at_utc": "2026-12-28T08:20:34Z",
+    "cause": "unknown",
+    "log_read_at_snapshot": "gh run view --log-failedはrun進行中のため取得不可。failureステータスだけ確認。"
+  },
+  "quality_retry_observation": {
+    "api_requested_at_utc": "2026-12-28T08:21:49.699362+00:00",
+    "additional_api_requests": 1,
+    "additional_job_executions": 0,
+    "http_status": 403,
+    "message": "The workflow run containing this job is already running",
+    "state": "blocked_until_run_terminal",
+    "next_action": "run terminal後にrootが同head/状態/予算を再判定。現時点で再要求せず。認証/認可不足と断定しない。"
+  },
+  "c598_local_qa": {
+    "head_sha": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "at_utc": "2026-12-28T07:58:04.842477+00:00",
+    "state": "BLOCKED_ADOPTION_GATE",
+    "completed_scopes": 15,
+    "total_scopes": 18,
+    "unexecuted_scopes": [
+      "learning-qa",
+      "nlh-qa",
+      "chinese-qa"
+    ],
+    "qualification": "15/18でadoption Gateにより停止。#284/681の同SHA PASSへ転記しない。"
+  },
+  "device417": {
+    "state": "blocked_before_app_navigation",
+    "physical_touch_verified": false,
+    "qualification": "物理Safari接続未成立。今回のアクセス失敗はフリーズ再現/解消の証拠ではない。"
+  },
+  "mutation_by_this_overlay_task": {
+    "source_changes": 0,
+    "ci_execution": 0,
+    "retry_requests": 0,
+    "settings_changes": 0,
+    "merge": 0,
+    "deployment": 0,
+    "github_posts": 0
+  }
+}

@@ -1,5 +1,7 @@
 # 12月28日・最小統合候補の実行継続
 
+**最新現況: 17:22:32 JST** — [current-state overlay](CURRENT-STATE-20261228T082232Z.md)を優先。#284 Draft/HOLD、#681 CI未合格。以下の旧取得値は履歴として保持。
+
 Status: RUNNING / CANDIDATE。各節に観測時刻を記載。完了・全Gate PASS・main統合の宣言ではない。
 
 Human CEOの実行継続指示を受け、次の実装単位をsecurity修正とDraw observationのpot修正だけに絞った。既存#184/#679の作業を再利用し、MTTモデル・Coach・タイマーの別候補は混ぜない。scopeを小さくし、同一headで検証と別providerレビューを完結させる。
@@ -51,3 +53,7 @@ main統合・配備・モデル正式採用・顧客連絡・PR close・branch�
 D44件＋C#456、計45 committed headsを保全。既存#508 bundleは#508自身＋D祖先33件＝D34件に再利用し、追加362040bytesのbundleで残D10件＋C#456を保存した。隔離bare repoへmain→既存508→追加bundleの順で実importし、45head/45全tree、442file参照/194unique blobのSHA256とbytes一致、fsck成功。LFS pointer/submoduleは選択45headで0件。元main/dirty/元snapshot/既存bundle不変、network fetchと新実験0。
 
 [復元手順と保全manifest](research-preservation/RESTORE.md)。採録後の相対パス指定検証でverifierのパス解決不具合を発見し、入力を絶対化して修正、同じ45headの再検証を成功させた。[初回失敗と修正後結果](research-preservation/integration-verification.json)を残した。未commit/ignoreされた研究成果や外部評価データ・checkpoint本体の全保存ではなく、PR close/branch削除の承認でもない。
+
+## 17:22:32 JST 現況追補（旧記述より優先）
+
+[時刻付きcurrent-state overlay](CURRENT-STATE-20261228T082232Z.md) / [全65件JSON](CURRENT-STATE-20261228T082232Z.json)。open65（元64＋security-only#681）、Draft64/Ready1。元64の現分類はA2/B12/C2/D44/E4/F0/未分類0、追加681はA1。#284はDraft/HOLDへ変更し、live slot24 potと参照Python drawhistory・active model来歴未固定を解除Gateとした。#681 headc1a023abはReadyだがCI未合格、取得時qualityとmobile-webkitに実FAIL、他4QA進行中。quality単独再実行API要求はrun進行中の403で拒否され追加実行0。main/release43959429、今回main統合/配備0。旧Ready/進行中/A3表記は各節の取得時点に限定し、現在判断へ転記しない。c598 localは15/18でHOLD停止、#417実機接続未成立。これは最終報告ではない。

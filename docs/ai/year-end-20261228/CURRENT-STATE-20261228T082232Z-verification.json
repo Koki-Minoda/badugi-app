@@ -1,0 +1,44 @@
+{
+  "verified_at_utc": "2026-12-28T08:24:52.904491+00:00",
+  "result": "PASS",
+  "checks": [
+    "65 unique rows and original64 exact membership",
+    "classification arithmetic and only284 A-to-E",
+    "GH expected head/event/draft/main/release",
+    "17 QA snapshot 11success/2fail/4running",
+    "quality rejected API != executed retry",
+    "initial inventory bytes identical to HEAD",
+    "only four existing report docs modified",
+    "relative links resolve",
+    "no new personal absolute path/email/credential pattern"
+  ],
+  "limits": [
+    "Documentation/receipt checks only; no CI product Gate rerun; snapshot state may advance after fetch; no all-Gate PASS claim"
+  ],
+  "files": {
+    "CURRENT-STATE-20261228T082232Z.md": {
+      "sha256": "342d3d5e1f8dc9b718360f3bacf036ea00e6defa62d10e68485af7ea864761b5",
+      "bytes": 6185
+    },
+    "CURRENT-STATE-20261228T082232Z.json": {
+      "sha256": "7c8b47b4d079562a447f01a8904190ccc8b55742b0b3b4c1ee03ca745e9cdacd",
+      "bytes": 71225
+    },
+    "EXECUTION-CONTINUATION.md": {
+      "sha256": "b3b8ea1a431d90e7433e8c84548d9464cfba98154c42940e6e40741712c2a11c",
+      "bytes": 9574
+    },
+    "EXECUTION-TRACKER.md": {
+      "sha256": "6499c6ed2fc08c59350dc687764a299d56b321ef07e806e3e147e7f29a261efd",
+      "bytes": 10775
+    },
+    "PR284-INTEGRATION.md": {
+      "sha256": "b3eeac3be4cade088b4e6fe0af6ccf39bf02278c2d5f95dab3515209ec68b2d9",
+      "bytes": 6884
+    },
+    "REPORT.md": {
+      "sha256": "8a37c4213c6b4a5e28b2def346da6d3d21ff8348e7df8b72fb6698f583f6a896",
+      "bytes": 16839
+    }
+  }
+}

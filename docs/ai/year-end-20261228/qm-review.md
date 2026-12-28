@@ -114,3 +114,9 @@ rootの `pr-inventory.json` / `PR-INVENTORY.md` を元 `pr-list.json`（取得�
 root Developer分離候補 `bc52b855aed335e1468a5f4b4efffb17c1f373f1` を独立確認。現mainから2ファイル+48/-3、元PR head8d1470c5との対象2files差分0。D01/D02/S01実engineのraise/reraise/call/collection前後と3seat foldを、chip保存則から独立算出して35状態151assertions PASS。正規Vitestで実在2files36tests PASS。実controllerのaction前payload時点とcollected+live bets意味を静的確認した。blocking findingなし。詳細 `draw-pot-independent-review.md`、script `check_draw_pot.mjs`、結果 `draw-pot-independent-result.json`。
 
 controller plain Node importの既存WASM loader失敗は正規Vitest環境の結果と区別した。生engine・UI snapshot・外部hydrateの形を混同せず、任意の不完全snapshot復元を認定しない。remote CI、security候補との結合新head、ONNX/controller E2E、実EV/モデル採用、物理端末は別の残Gate。
+
+## 追補: #430 MTT待機短縮
+
+root Developer分離候補 `69ab348dd6f7cf7d0cf5b94d72972f9506098ed5` を独立確認。現mainから元PRと同じ4files。Appはimport/delay式だけを逆変換するとbase全文と完全一致し、callback・cleanup・isTournament依存・actor/controller安全guardは不変。Cash450/Board380/MTT180、NPC all-in DRAW即時とHero/BET非変更を独立16assertionsでPASS、既存unit5/5 PASS。blocking findingなし。詳細 `mtt-wait-independent-review.md`、script `check_mtt_wait.mjs`、結果 `mtt-wait-independent-result.json`。
+
+QMはrootのlocal preview browser測定を重複実行せず、public URLへ操作していない。full Appのmode切替/長時間/実機readability、同SHA CI/securityは未確認であり、#417解消や推論速度・戦略強度改善を主張しない。

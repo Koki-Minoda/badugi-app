@@ -1,10 +1,16 @@
 {
-  "checked_at": "2026-12-28T03:04:04.537087+00:00",
+  "checked_at": "2026-12-28T03:19:33.499061+00:00",
   "total_open": 64,
   "draft": 64,
   "added": [],
   "removed": [],
   "changed_head": [],
   "new_prs_created_by_this_session": 0,
-  "qualification": "original 64 classification remains snapshot-bound; statuses and CI of independent branches are separate"
+  "main": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "public_release": {
+    "commit": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+    "buildTime": "2026-12-20T18:29:28.193Z",
+    "appVersion": "0.0.0"
+  },
+  "qualification": "original classification snapshot plus current set/head/main/release recheck; independent branch CI separately recorded"
 }

@@ -1,0 +1,94 @@
+{
+  "url": "http://127.0.0.1:4380/dev/game",
+  "stage": "local",
+  "entrants": 45,
+  "helperReadyMs": 2211,
+  "syncMs": 4,
+  "firstHandMs": 17,
+  "heroTurnMs": 718,
+  "phase": "BET",
+  "turn": 0,
+  "handIdPresent": true,
+  "storageTimings": {
+    "__mgx_variant_availability_probe__": {
+      "count": 11,
+      "ms": 0.3000001907348633,
+      "bytes": 11
+    },
+    "__mgx_preview_flag_probe__": {
+      "count": 26,
+      "ms": 0.19999980926513672,
+      "bytes": 26
+    },
+    "mgx.tournament.v2": {
+      "count": 2,
+      "ms": 0,
+      "bytes": 1006
+    },
+    "badugi.heroTracker": {
+      "count": 3,
+      "ms": 0,
+      "bytes": 434
+    },
+    "mgx.career.rivals": {
+      "count": 1,
+      "ms": 0,
+      "bytes": 684
+    },
+    "mgx.tournament.mtt.active": {
+      "count": 1,
+      "ms": 0,
+      "bytes": 38996
+    },
+    "sync.queue.v1": {
+      "count": 5,
+      "ms": 0.5999999046325684,
+      "bytes": 232423
+    },
+    "rl_hand_histories_v1": {
+      "count": 1,
+      "ms": 0,
+      "bytes": 4069
+    },
+    "badugi_human_benchmark_logs_v1": {
+      "count": 1,
+      "ms": 0,
+      "bytes": 3216
+    },
+    "playerRatingState": {
+      "count": 1,
+      "ms": 0,
+      "bytes": 533
+    },
+    "history.systemEvents": {
+      "count": 1,
+      "ms": 0,
+      "bytes": 240
+    },
+    "mgx.qa.sessionId": {
+      "count": 1,
+      "ms": 0,
+      "bytes": 25
+    }
+  },
+  "capturedLogCount": 80,
+  "heapBytes": 60300000,
+  "browserConsoleTags": {
+    "[vite]": 2,
+    "(untagged)": 21,
+    "[RESET]": 1,
+    "[ROUND-TRACK]": 12,
+    "[BADUGI]": 30,
+    "[HUMAN_BENCHMARK]": 1,
+    "[SAVE_RL]": 1,
+    "[HISTORY]": 1,
+    "[TRACE 03:16:49]": 2,
+    "[DEBUG]": 1,
+    "[INFO]": 1,
+    "[MERGE]": 12,
+    "[DECK]": 8,
+    "[E2E-EVENT]": 1,
+    "[E2E-ACTION]": 3
+  },
+  "pageErrors": []
+}

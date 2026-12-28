@@ -55,3 +55,7 @@ first750b8ed5 CIはsecurityFAIL・quality/history/p2p/chinese/backend SUCCESSの
 CI範囲の留意: 既存workflowのquality jobは固定されたPhase1 Python4suiteを呼び、今回のMTT Python2suiteを自動選択しない。MTT8件は上記Python/Torch環境で同一結合SHAをローカル実行した証拠であり、GitHub CI上でMTT8件を実行したとは扱わない。GitHub dependency-securityは結合SHAでSUCCESSを確認済み。必要なら将来のCI対象追加はTorch実行環境・所要時間を含め別の最小変更として判断する。
 
 実controller接続の具体的な解除条件: 結合branch内の `src/rl` / `scripts` を検索すると `publicMtt` / `paidTransition` のproducerはなく、契約と単体testだけに出現する。旧901decisionのartifact bridgeは `/Users/koki/.codex/worktrees/mgx-d03-entry-m2-priority-zero-20261126/badugi-app` の `BadugiControllerBeliefInteractiveV3Draft` をbundleする。従って旧再生を現mainのcontroller接続証拠として流用しない。研究producer/bridgeを必要差分として分離・仕様確認し、現main側で合法手/賞金/情報境界を再生検証することが次のDeveloper/QM作業。今回の4fileは隔離契約・初期化の採用候補までで、MTT専門モデルの製品採用完了ではない。
+
+## 最終CI状態・費用停止（2026-12-28）
+
+rootのbilling読取が404/権限不足で無料枠残量・従量額を確認できず、追加費用0円を証明できないため結合CIも停止。実額未確認を0円に置換しない。結合run52212862067はcompleted/cancelled、10success/8cancelled/1failure。10successはquality/security/backend/learning/p2p/history/cash-playability/stud-razz/chinese/nlh。7未完QAをcancel、core5-qaのFAILは取消されたmatrix `SHARD_RESULT: cancelled` の集約結果。deployのAPI結論もcancelled（stepsなし、実行なし、skippedとは記載しない）。取消前failure0・10success/7進行のsnapshotと取消後snapshot、時刻、aggregate logを保存。fullPASSではない。解除条件=既存契約/無料枠で当該CI追加課金なしを確認。認証scope/予算/設定変更や追加CIは実施なし。ローカル代替可否は `502-local-qa-alternatives.md`、未実行をPASSにしない。mainのsecurity未修正は継続、候補headのaudit0/CIsecuritySUCCESSと分ける。

@@ -1,0 +1,33 @@
+
+> badugi-app@0.0.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 497 modules transformed.
+Circular chunk: vendor -> react-vendor -> vendor. Please adjust the manual chunk logic for these chunks.
+Circular chunk: game-runtime -> ui-support -> game-runtime. Please adjust the manual chunk logic for these chunks.
+rendering chunks...
+computing gzip size...
+dist/release.json                                      0.11 kB │ gzip:     0.12 kB
+dist/index.html                                        1.55 kB │ gzip:     0.60 kB
+dist/assets/badugiEquity.worker-DLBFjiT_.js           16.44 kB
+dist/assets/mgx_title_kitsune-CyaCebVp.png           260.65 kB
+dist/assets/mgx_kitsune_transparent-DQigX5O2.png     814.08 kB
+dist/assets/ort-wasm-simd-threaded.wasm           11,905.54 kB │ gzip: 3,109.27 kB
+dist/assets/ui-support-CGhC6wAc.css                   22.89 kB │ gzip:     4.95 kB
+dist/assets/index-BVQ__a9u.css                        83.00 kB │ gzip:    14.64 kB
+dist/assets/tournament-engine-ncNgIfL1.js              5.46 kB │ gzip:     1.95 kB
+dist/assets/vendor-DwnCEJ9X.js                        29.03 kB │ gzip:    11.41 kB
+dist/assets/react-router-D4SHlyaQ.js                  39.31 kB │ gzip:    14.23 kB
+dist/assets/onnx-runtime-DWGanFCW.js                  67.67 kB │ gzip:    23.20 kB
+dist/assets/react-vendor-D81J4E_1.js                 181.59 kB │ gzip:    57.11 kB
+dist/assets/index-BZc9oxKT.js                        210.57 kB │ gzip:    66.80 kB
+dist/assets/game-runtime-Ar-BXMt1.js                 443.05 kB │ gzip:   122.57 kB
+dist/assets/ui-support-D3LZ7j1G.js                   857.50 kB │ gzip:   259.51 kB
+
+(!) Some chunks are larger than 600 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 2.75s

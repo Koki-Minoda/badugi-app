@@ -13,7 +13,7 @@
 | Gate-3 Worker | 未実施 | 登録定義・過去snapshot確認はlive全Worker起動検査の代わりでない。 |
 | Gate-3 Discord Gateway | 未実施 | 実Gateway接続証跡を取得していない。 |
 | Gate-3 /debug | 未実施 | 実Bot操作なし。 |
-| Gate-4 E2E | 未完 | 結合head GitHub browser QA進行。WE全stage E2E未実施。 |
+| Gate-4 E2E | 未完 | 結合head GitHub browser QAは無料枠未確認により取消。10success/8cancelled/1取消由来aggregateFAILでfullPASSでない。WE全stage E2E未実施。 |
 | Gate-4 Notification | 未実施 | 新Discord通知/外部配送なし。Issue evidence更新とは別。 |
 | Gate-5 Regression | 候補範囲PASS | tier13016pass1skip、known50/onehand54/EV65/RL66。Coach28。CI最終は別。 |
 | Gate-5 Known Bug | 新規追加なし | 既存50gateを維持。main共通dev advisoryと未統合Coach欠陥は下記既存failureとして記録。 |
@@ -35,3 +35,7 @@
 
 QMは実装とは別子コンテキストだが同系列modelで、人間戦略reviewの代用でない。PR64件metadata/CIは取得SHA固定。新候補branchのCIは元PRcheckに転記しない。実機・人間・自然戦・holdout評価の未実施は上記のまま維持。学習run/未使用評価データ消費/本番変更/既存PRclose/branch削除なし。
 
+
+## 費用境界の追加阻害
+
+CI開始前の無料枠確認が不足していた。GitHub billing APIは現在tokenにuser scopeがなくHTTP404、Actions実額/無料枠残量未確認。残runをcancelし新CIを停止、課金なし条件の証拠が解除条件。認証scope/課金設定/予算を変更していない。追加費用0円を確認済みとは記さない。

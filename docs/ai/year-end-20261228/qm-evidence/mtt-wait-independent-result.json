@@ -1,0 +1,18 @@
+{
+  "head": "69ab348dd6f7cf7d0cf5b94d72972f9506098ed5",
+  "base": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "result": "pass",
+  "assertions": 16,
+  "scope": "source-equivalence and timing selection, not full App/browser effect execution",
+  "verified": [
+    "App callback/cleanup/dependencies/actor guards identical after reverting only delay and import",
+    "Cash450/Board380/MTT180",
+    "NPC all-in DRAW immediate; Hero and BET unchanged"
+  ],
+  "limits": [
+    "No physical-device readability claim",
+    "No public URL/browser action",
+    "No exact-head CI/security result",
+    "The measurement script defaults to the public URL; callers must explicitly choose the authorized local URL for this run"
+  ]
+}

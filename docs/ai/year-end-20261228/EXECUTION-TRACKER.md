@@ -53,3 +53,7 @@
 ## 検証と未確認
 
 全Gateの判定は `verification-status.md`。台帳は元64件と欠落/重複0で独立照合済み。研究データ未使用、既存dirty/並行worktreeは保全。保存/commit/remote反映と、main反映/公開配備/内部配送を別々に記録する。
+
+## 12:17 JST 追補
+
+A3は全て現mainの独立branchに分離・ローカル検証・独立QMを実施。#502結合6265db1b、#284bc52b855、#43069ab348d。Actions無料枠を確認できず結合CIもcancel、10success/8cancel/1取消由来aggregateFAIL。全CI未完のままで合格にしない。CFO/OS費用阻害票と#679blockedを参照。新規remoteCIは課金なし証拠取得まで停止。

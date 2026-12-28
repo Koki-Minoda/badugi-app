@@ -35,7 +35,7 @@
       "tests": "local Python MTT8, security11, tier13016pass1skip, known50/onehand54/EV65/RL66, lint0err3warning/build",
       "independent_review": "31assertions/257synthetic observations; four MTT files unchanged from750b8ed5; three security implementation files unchanged frome939701a",
       "ci": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52212862067",
-      "ci_result": "in_progress; final snapshot in developer-evidence/502-combined-ci.json",
+      "ci_result": "completed/cancelled 2026-12-28 12:17 JST; 10success/8cancelled/1cancellation-derived aggregateFAIL; stopped because no evidence of no additional Actions charges; not full PASS",
       "ci_scope": "GitHub standard app QA/security; MTT Python8 not wired into GitHub workflow and only executed locally on this exact SHA",
       "remaining": "current-main MTT producer/bridge absent; actual controller/MTT contracts/evaluation and formal adoption remain separate",
       "compare_url": "https://github.com/Koki-Minoda/badugi-app/compare/43959429993f9d6cc7a1c6369b1b185a37852d55...6265db1bb30deb32ea30e95c8ad2ccb7e8db916c",
@@ -66,6 +66,20 @@
       "status": "unmerged / not deployed / existing models unchanged",
       "compare_url": "https://github.com/Koki-Minoda/badugi-app/compare/43959429993f9d6cc7a1c6369b1b185a37852d55...bc52b855aed335e1468a5f4b4efffb17c1f373f1",
       "remaining": "sameSHA CI/security with #679 fix, controller EV/deadline/fallback, model training/runtime schema and promotion remain separate"
+    },
+    {
+      "purpose": "local MTT CPU wait existing PR430 separated on current main",
+      "head": "69ab348dd6f7cf7d0cf5b94d72972f9506098ed5",
+      "branch": "codex/mgx-mtt-wait-preparation-20261228",
+      "issue": 433,
+      "source_pr": 430,
+      "compare_url": "https://github.com/Koki-Minoda/badugi-app/compare/43959429993f9d6cc7a1c6369b1b185a37852d55...69ab348dd6f7cf7d0cf5b94d72972f9506098ed5",
+      "status": "unmerged / not deployed / no model adoption",
+      "tests": "unit5; safety50/54/65/66; build/lint0errors3existingwarnings",
+      "independent_review": "16assertions+unit5; actor/controller/cleanup/effect dependencies unchanged; cash450/board380/MTT180",
+      "browser": "local production build release69ab348d at127.0.0.1:4381/game, headlessChromium, callback2.7ms/firstHand12ms/heroTurn720ms/pageErrors0, one sample; not matched before-after or physical device",
+      "ci_result": "not_run; Actions cost proof missing",
+      "remaining": "sameSHA CI/security with #679, physical readability and longer Cash/MTT switching; #417 not resolved"
     }
   ]
 }

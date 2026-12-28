@@ -6,13 +6,13 @@ Status: CANDIDATE。Codex実行担当の集計。既存ClaudeのChief本文は�
 
 未統合64PRを全件取得し、重複なくA〜F分類、未分類0の台帳と依存/次行動/解除条件を作成した。独立QMが元64件に1990項目照合、欠落・余分・重複0を確認。分類しただけで統合完了とは扱わない。
 
-#502の必要4fileを現mainへ実際に分離し、main共通のdev依存脆弱性2件を修正、結合候補6265db1bを作った。Coach #298の自己review空白回避を再現し、純Gateのみ別branch3328a31cで修正。実装者と別コンテキストのQM確認済み。#508は93file一括統合を行わず復元bundleと分離manifestを作成。#507顧客資料、研究/HOLD/30万条件、CEO学習案、費用/利用条件資料も作成した。
+#502の必要4fileを現mainへ実際に分離し、main共通のdev依存脆弱性2件を修正、結合候補6265db1bを作った。Coach #298の自己review空白回避を再現し、純Gateのみ別branch3328a31cで修正。#284 pot修正bc52b855、#430 MTT wait修正69ab348dも現mainへ分離・回帰/独立QMを実施。実装者と別コンテキストのQM確認済み。#508は93file一括統合を行わず復元bundleと分離manifestを作成。#507顧客資料、研究/HOLD/30万条件、CEO学習案、費用/利用条件資料も作成した。
 
 main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削除・未使用評価データ消費は各0。既存定期Chief日次枠は本日朝も上限失敗していたが、今回CEOの明示承認を受け実行modelだけgpt-6.1-solへ変更・再読取した。次回実行成功は未確認。
 
 ## 2. PR総数と対応状況
 
-取得完了2026-12-28 02:46 UTC前後、最終再取得 **2026-12-28 12:04:04 JST**。open64、Draft64、追加/消滅/head変更0。今回新規PR作成0。独立branchesは元PRと重複計上しない。
+取得完了2026-12-28 02:46 UTC前後、最終再取得 **2026-12-28 12:19:33 JST**。open64、Draft64、追加/消滅/head変更0。今回新規PR作成0。独立branchesは元PRと重複計上しない。
 
 | 状態/方針 | 件数 | 意味 |
 |---|---:|---|
@@ -31,14 +31,14 @@ main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削�
 
 | 対象 | 実際に進めたこと | 検証と残課題 |
 |---|---|---|
-| #502/#501 | 旧head8a441faa、1ahead/11behind、4file360行を現mainへ分離。依存修正との結合head6265db1bをremote独立branchへ保存 | 同SHAローカルMTT8、security11、audit全402/prod54両0、tier13016pass1skip、safety50/54/65/66、lint/build成功。独立31assertions/257合成観測成功。GitHub standard QA/security進行中、MTT8自体はworkflow未接続でローカル実施のみ。現main publicMTT/paidTransition producer不在、実controllerbridge/学習契約/強度/正式採用は未完 |
+| #502/#501 | 旧head8a441faa、1ahead/11behind、4file360行を現mainへ分離。依存修正との結合head6265db1bをremote独立branchへ保存 | 同SHAローカルMTT8、security11、audit全402/prod54両0、tier13016pass1skip、safety50/54/65/66、lint/build成功。独立31assertions/257合成観測成功。GitHub standard QAは10success/8cancelled/1取消由来aggregateFAILで未完。無料枠の課金なし証拠を取得できず停止。MTT8自体はworkflow未接続でローカル実施のみ。現main publicMTT/paidTransition producer不在、実controllerbridge/学習契約/強度/正式採用は未完 |
 | #679 security | parse5 8.1.1、selector-parser7.1.8の最小dev overrideとregressionを作成e939701a。結合6265へ採用 | production lock58path完全不変（OSV54uniqueとは定義別）、Node22互換/独立11成功。旧FAIL/cancelを保全 |
 | #508 | 現82ahead/81behind・93file・競合を取得。218362byte incremental Git bundleと93file/blob依存sliceを保存 | bundle SHA/verify成功。前提commit0ab28b73は現main履歴に存在。学習/collectionなし。#493重複と#494/#496累積、Lab現作業との重複を分離。研究原本全体の完全保全や一括採用を宣言しない |
 | #417/#509/#456 | 公開main43959429一致、#509採用と#456buffer4file同blobを独立確認。最小実機計画を作成 | 12/21物理iPhoneのscripted DOM7切替/15handsは既存証拠。通常profile実指操作の原症状は未確認、#417open/blocked維持。CEOに途中E2Eを委ねず端末アクセス担当の引受を待つ |
 | #298/#295 | 旧純Gateで同一担当名の末尾空白を使う自己review回避を再現。2fileだけ3328a31cへ分離しtrim比較と8回帰を追加 | before3新規回帰fail→after28pass、独立28pass、lint/build。runtime接続・実人間識別/証拠真正性・同SHA CI・戦略認定は未完。正式Coach0/4という最新取得記録を維持 |
 | #123/#304/#350/#357 | v1完成条件、履歴→Replay→Drill/保留Gateへの貢献を対応付け。競合/旧baseを分離対象として記録 | 学習ループ完成/実機/ユーザー価値/戦略根拠の認定は未完。#304はUIとworkflowを分けるB、#350競合B、#357親#349を確認後B |
 | #284/#184 | 元PR2fileを現mainへ分離bc52b855。既存D01/S01 engineでpot0→expected3の2回帰失敗を再現して修正 | after7pass、safety50/54/65/68、build/lint成功。初回共用depsのVite拒否はtests0で保存しlocal offline install後に全回帰成功。独立QM35状態/151assertions、既存schema/TDcontroller36pass、同SHA CI/security・モデル契約/実EVは残 |
-| #430 | Aとして現main差分・依存・旧CI/未確認を記録 | MTT待機短縮は現main分離未着手。次実装担当受諾を確認し回帰を先に行う |
+| #430/#433 | 元4fileを現mainへ分離69ab348d。MTT180ms、Cash450/Board380保持。unit5とsafety50/54/65/66、build/lint成功 | 独立16assertions+unit5。local production buildのSHA一致、45entrant開始callback2.7ms/firstHand12ms/firstHero720ms/pageErrors0（単発Chromium）。実機readability/長時間切替/sameSHA CI/securityは未完 |
 
 全候補のSHA/branch/compare/CIは [candidate-evidence.json](candidate-evidence.json)。正式GitHub review投稿0、子コンテキストQMは [qm-review.md](qm-review.md)。独立性の制約も同報告に記録。
 
@@ -46,7 +46,7 @@ main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削�
 
 [EXECUTION-TRACKER.md](EXECUTION-TRACKER.md)で「候補」「引受」「着手」「作成/検証」「独立確認」を分離。AI-001/002は登録active、CTO/CMO/CFO/Legalは未登録。新役員を登録したり肩書だけで稼働実績を作らない。既存Developer/QM責務と調査文書担当が本セッションの実作業を引受済み。
 
-Chief: 全体集計と欠落検査、既存Claude実生成を実施。自由生成2稿はevidence逸脱を独立検出して不採用、原本保全。限定要約を別生成して独立確認対象にした。生成/保存/配送/定期成功を分離。Developer: #502/security/Coachの変更branch。QM: 差分・合成特性・security・台帳の独立確認。CIO観点: 研究来歴/HOLD/費用/停止線。CMO観点: #507公開SHA更新と5名計画。CFO観点: 請求1件のみ確認、月間合計未確認。Legal観点: 公式15出典、採用版/実account条件未確認。
+Chief: 全体集計と欠落検査、既存Claude実生成を実施。自由生成2稿はevidence逸脱を独立検出して不採用、原本保全。限定要約を別生成して独立確認対象にした。生成/保存/配送/定期成功を分離。Developer: #502/security/Coachの変更branch。QM: 差分・合成特性・security・台帳の独立確認。CIO観点: 研究来歴/HOLD/費用/停止線。CMO観点: #507公開SHA更新と5名計画。CFO観点: 請求1件のみ確認、月間合計未確認。CI開始前の無料枠確認が不足していたため、請求API権限不足が判明した時点で残CIをcancel・追加CI停止。Actions従量額は未確認で、追加費用0円を実証したとは報告しない。Legal観点: 公式15出典、採用版/実account条件未確認。
 
 ## 5. MGX v1完成への進捗
 
@@ -60,7 +60,7 @@ CEOはBadugi/2-7 TDを優先する既存認定教材/手動reviewによる初期
 
 ## 7. 12/31までにできる範囲と根拠
 
-全件の一次方針・阻害・次担当役割・次行動は今回作成/独立照合済み。12/31に新規PRとhead/CI/main/releaseを再取得し、状態を更新して最終分類を確定する。必要な4file分離・依存修正・純Gate修正は実装済みで、残CI/レビュー証拠を集約可能。設定変更で日次枠を準備したが次run成功を保証しない。研究保存/代替採用の根拠を明示し、統合不能も理由を残す。
+全件の一次方針・阻害・次担当役割・次行動は今回作成/独立照合済み。12/31に新規PRとhead/CI/main/releaseを再取得し、状態を更新して最終分類を確定する。必要な4file分離・依存修正・純Gate修正は実装済みで、残レビュー証拠を集約可能。リモートCI再開は既存無料枠/課金なし条件の証拠取得後に限定する。設定変更で日次枠を準備したが次run成功を保証しない。研究保存/代替採用の根拠を明示し、統合不能も理由を残す。
 
 全PR統合、MGX v1全Gate、物理原症状解決、Coach認定、30万実controller独立評価、初見5名実施の年内完了を裏付ける証拠はない。期限のためGateを省略しない。
 
@@ -72,6 +72,8 @@ CEOはBadugi/2-7 TDを優先する既存認定教材/手動reviewによる初期
 
 承認/実行済み: 日次実行model限定変更のみ。設定再読取でmodel/updated_at以外不変を確認。今の回答待ちはない。
 
+未解決の外部条件: GitHub billing読取はHTTP404/user scope不足。既存無料枠または課金なし条件の証拠が得られるまでリモートCIを再開しない。新規課金設定操作/契約は0だが、今回開始した3runの実際の請求額は未確認。予算増額は提案しない。
+
 後続の判断資料: #493/#456のclose可否（採用根拠・研究保全先確認後、branch削除は不要）、5名試用の外部連絡担当/対象・日程/保管責任者/削除窓口/録画、利用可能な既存学習・契約記録の所在が解消できない場合の最小指定。追加費用案0。
 
 #502/Coach/securityのmerge/配備/モデル採用は全Gate前の承認要求にしない。[verification-status.md](verification-status.md)の17項目は全PASSでなく、Gate-7受入要求NO-GO。未確認GateをPASSと記していない。
@@ -79,7 +81,7 @@ CEOはBadugi/2-7 TDを優先する既存認定教材/手動reviewによる初期
 ## 10. 出典・成果物・保存状態
 
 - 全PR: [#678](https://github.com/Koki-Minoda/badugi-app/issues/678)、[台帳](PR-INVENTORY.md)、[最終再取得](final-pr-recheck.json)、[独立検査](inventory-independent-check.json)、[read-only検証スクリプト](verify_snapshot.py)。
-- 実装: [#501](https://github.com/Koki-Minoda/badugi-app/issues/501)、[#502](https://github.com/Koki-Minoda/badugi-app/pull/502)、[#679](https://github.com/Koki-Minoda/badugi-app/issues/679)、[結合CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/52212862067)、[準備報告](502-preparation.md)。旧失敗/cancel evidenceも保存。
+- 実装: [#501](https://github.com/Koki-Minoda/badugi-app/issues/501)、[#502](https://github.com/Koki-Minoda/badugi-app/pull/502)、[#679](https://github.com/Koki-Minoda/badugi-app/issues/679)、[結合CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/52212862067)、[準備報告](502-preparation.md)、[ローカル代替可否](502-local-qa-alternatives.md)。旧失敗/cancel evidenceも保存。
 - 研究保存: [#508](https://github.com/Koki-Minoda/badugi-app/pull/508)、[manifest](508-preservation-manifest.json)、[bundle](pr508-relative-to-main.bundle)。
 - 品質/製品: [#417](https://github.com/Koki-Minoda/badugi-app/issues/417)、[#509](https://github.com/Koki-Minoda/badugi-app/pull/509)、[#123](https://github.com/Koki-Minoda/badugi-app/issues/123)、[#295](https://github.com/Koki-Minoda/badugi-app/issues/295)、[QM](qm-review.md)。
 - 公開版: [release.json](https://mgx-poker.com/release.json)、commit43959429（取得時の一致）。

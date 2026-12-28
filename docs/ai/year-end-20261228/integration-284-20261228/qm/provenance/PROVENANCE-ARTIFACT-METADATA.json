@@ -1,0 +1,223 @@
+{
+  "observed_at_utc": "2026-12-28T08:30:36.398966+00:00",
+  "source_checkout": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-dev-parser-security-20261228",
+  "head": "c1a023abcdf35d585c2ade137baa055508d95a59",
+  "main_reference": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "mode": "hash and top-level ONNX ModelProto header fields only; graph/tensor/weights skipped; no imports/inference/checkpoint deserialization/evaluation data",
+  "registry_blobs": {
+    "43959429993f9d6cc7a1c6369b1b185a37852d55": "170eb444ff7993621ed6064de589a2dd9ad3e1b1",
+    "c1a023abcdf35d585c2ade137baa055508d95a59": "170eb444ff7993621ed6064de589a2dd9ad3e1b1"
+  },
+  "models": [
+    {
+      "registry_entry": {
+        "id": "model-27draw-beginner-dqn-v1",
+        "version": "v1",
+        "variantIds": [
+          "D01",
+          "S01"
+        ],
+        "characterIds": [],
+        "tier": "beginner",
+        "onnx": "models/27draw_beginner_dqn_v1.onnx",
+        "checksumSha256": "7e24d28a713910e841dec4fe6e3368aa61ea83ffbf47330b31ee1fb152edcf5e",
+        "trainingRun": "draw_low27_beginner_3k_20260505",
+        "trainingCheckpoint": "low-27_draw_dqn_latest.pt",
+        "trainingStatus": "active",
+        "trainingNotes": "Current-env 2-7/A-5 draw-family DQN for beginner 2-7 lowball. Trained 3k episodes with beginner/loose opponent profiles, teacher warmup, fixture replay, and imitation pretrain. Intended for approachable D01/S01 CPUs; not promoted above beginner without human/practice gate.",
+        "featureSet": "draw-lowball-observation-v1",
+        "productionRequired": true,
+        "inputShape": [
+          96
+        ],
+        "outputShape": [
+          11
+        ]
+      },
+      "artifact_path": "public/models/27draw_beginner_dqn_v1.onnx",
+      "artifact_sha256": "7e24d28a713910e841dec4fe6e3368aa61ea83ffbf47330b31ee1fb152edcf5e",
+      "checksum_matches_registry": true,
+      "byte_length": 241454,
+      "git_blob_main": "2d8b2cabdddd8bc5092a2a9218ac82a1fb7e7e3c",
+      "git_blob_c1": "2d8b2cabdddd8bc5092a2a9218ac82a1fb7e7e3c",
+      "last_artifact_commit": "bc0e4f81778f9b48c0a4cd158683ef8795643720 2026-05-05T10:38:32+09:00 Add initial board game RL models",
+      "header_metadata_only": {
+        "ir_version": 10,
+        "producer_name": "pytorch",
+        "producer_version": "2.11.0+cu130",
+        "graph_skipped_bytes": 241419,
+        "metadata_props": []
+      },
+      "sidecar_names": []
+    },
+    {
+      "registry_entry": {
+        "id": "model-27draw-standard-dqn-v1",
+        "version": "v1",
+        "variantIds": [
+          "D01",
+          "S01"
+        ],
+        "characterIds": [],
+        "tier": "standard",
+        "onnx": "models/27draw_standard_dqn_v1.onnx",
+        "checksumSha256": "322be5d8c07c685b36ee670e0dc09f18a1b58a9889356d8094d01cc3c3c672a0",
+        "trainingRun": "draw_low27_standard_5k_20260505",
+        "trainingCheckpoint": "low-27_draw_dqn_latest.pt",
+        "trainingStatus": "active",
+        "trainingNotes": "Current-env 2-7 draw DQN for standard D01/S01 CPUs. Trained 5k episodes against beginner/standard/tight/loose/aggressive profiles with teacher warmup, fixture replay, and imitation support. Last 500 episode reward moved positive; still requires human/practice benchmark before higher tiers.",
+        "featureSet": "draw-lowball-observation-v1",
+        "productionRequired": true,
+        "inputShape": [
+          96
+        ],
+        "outputShape": [
+          11
+        ]
+      },
+      "artifact_path": "public/models/27draw_standard_dqn_v1.onnx",
+      "artifact_sha256": "322be5d8c07c685b36ee670e0dc09f18a1b58a9889356d8094d01cc3c3c672a0",
+      "checksum_matches_registry": true,
+      "byte_length": 241454,
+      "git_blob_main": "9b3c4000ec208c6625ee09a73ac3720aea4c78e5",
+      "git_blob_c1": "9b3c4000ec208c6625ee09a73ac3720aea4c78e5",
+      "last_artifact_commit": "bc0e4f81778f9b48c0a4cd158683ef8795643720 2026-05-05T10:38:32+09:00 Add initial board game RL models",
+      "header_metadata_only": {
+        "ir_version": 10,
+        "producer_name": "pytorch",
+        "producer_version": "2.11.0+cu130",
+        "graph_skipped_bytes": 241419,
+        "metadata_props": []
+      },
+      "sidecar_names": []
+    },
+    {
+      "registry_entry": {
+        "id": "model-27draw-pro-dqn-v1",
+        "version": "v1",
+        "variantIds": [
+          "D01",
+          "S01"
+        ],
+        "characterIds": [],
+        "tier": "pro",
+        "onnx": "models/27draw_pro_dqn_v1.onnx",
+        "checksumSha256": "a60e5bf3bc8cf47d53511c4b0d0b26b757bc4c0b64f7326b39ff5199fe3d457d",
+        "trainingRun": "draw_low27_pro_probe_2500_20260505",
+        "trainingCheckpoint": "low-27_draw_dqn_latest.pt",
+        "trainingStatus": "active",
+        "trainingNotes": "Current-env 2-7 draw DQN for Pro D01/S01 CPUs. Trained 2.5k episodes against standard/tight/aggressive profiles with teacher warmup, imitation pretrain, fixture replay, and low exploration floor. This clears the draw ONNX fixture gate and is the first Pro routing checkpoint; it still needs 20k+ checkpoint comparison and human/practice benchmark before promotion to Iron/WorldMaster.",
+        "featureSet": "draw-lowball-observation-v1",
+        "productionRequired": true,
+        "inputShape": [
+          96
+        ],
+        "outputShape": [
+          11
+        ]
+      },
+      "artifact_path": "public/models/27draw_pro_dqn_v1.onnx",
+      "artifact_sha256": "a60e5bf3bc8cf47d53511c4b0d0b26b757bc4c0b64f7326b39ff5199fe3d457d",
+      "checksum_matches_registry": true,
+      "byte_length": 241454,
+      "git_blob_main": "cee810f0ba10c04d5b65f3bca65cb3c45ccb3b54",
+      "git_blob_c1": "cee810f0ba10c04d5b65f3bca65cb3c45ccb3b54",
+      "last_artifact_commit": "e8b6db3aff846e0c1ac55c7698100054c8f0b0f9 2026-05-05T22:14:17+09:00 Add pro draw lowball DQN models",
+      "header_metadata_only": {
+        "ir_version": 10,
+        "producer_name": "pytorch",
+        "producer_version": "2.11.0+cu130",
+        "graph_skipped_bytes": 241419,
+        "metadata_props": []
+      },
+      "sidecar_names": []
+    },
+    {
+      "registry_entry": {
+        "id": "model-d01-td-pro-dqn-025000",
+        "version": "v025000",
+        "variantId": "D01",
+        "variantIds": [
+          "D01"
+        ],
+        "family": "low-27",
+        "maxDraws": 3,
+        "characterIds": [],
+        "tier": "pro",
+        "activeTier": "pro",
+        "ironPassed": true,
+        "onnx": "models/d01_td_pro_dqn_025000.onnx",
+        "checksumSha256": "9c6156b70745d899ccd35d609f087dbd5c5dffd7d58f70742368ee664b14657e",
+        "trainingRun": "d01_local_25k_20260604",
+        "trainingCheckpoint": "low-27_selfplay_dqn_025000_20260604-012200.pt",
+        "sourceCheckpoint": "rl/models/draw/d01_local_25k/low-27_selfplay_dqn_025000_20260604-012200.pt",
+        "evaluationReport": "reports/ai-eval/draw-lowball-eval-D01-local-25k-20260604.json",
+        "gateReport": "reports/ai-eval/draw-lowball-gate-D01-pro-local-25k-20260604.json",
+        "standardGateReport": "reports/ai-eval/draw-lowball-gate-D01-standard-local-25k-20260604.json",
+        "ironGateReport": "reports/ai-eval/draw-lowball-gate-D01-iron-local-25k-20260604.json",
+        "trainingStatus": "active",
+        "trainingNotes": "D01 2-7 Triple Draw local 25k self-play DQN. Gate reports pass standard/pro/iron, but runtime exposes this checkpoint only for the Pro tier while D01 Iron remains on the existing iron entry.",
+        "featureSet": "draw-lowball-observation-v1",
+        "productionRequired": true,
+        "inputShape": [
+          96
+        ],
+        "outputShape": [
+          11
+        ]
+      },
+      "artifact_path": "public/models/d01_td_pro_dqn_025000.onnx",
+      "artifact_sha256": "9c6156b70745d899ccd35d609f087dbd5c5dffd7d58f70742368ee664b14657e",
+      "checksum_matches_registry": true,
+      "byte_length": 241454,
+      "git_blob_main": "ff690a52740e622018924914ca5a18ceb11a5bd8",
+      "git_blob_c1": "ff690a52740e622018924914ca5a18ceb11a5bd8",
+      "last_artifact_commit": "127296f985f0bb208e5fdeea0f0635b1bd9b94f1 2026-06-04T01:52:42+09:00 feat(ai): connect D01 triple draw pro model",
+      "header_metadata_only": {
+        "ir_version": 10,
+        "producer_name": "pytorch",
+        "producer_version": "2.12.0+cu130",
+        "graph_skipped_bytes": 241419,
+        "metadata_props": []
+      },
+      "sidecar_names": []
+    },
+    {
+      "registry_entry": {
+        "id": "model-27draw-iron-v1",
+        "version": "v1",
+        "variantIds": [
+          "D01",
+          "S01"
+        ],
+        "tier": "iron",
+        "onnx": "models/27draw_iron_v1.onnx",
+        "checksumSha256": "8393fcc21a07fa950126a223fffa46003f1ad44bde6752a9a591743bf889f0dc",
+        "productionRequired": false,
+        "inputShape": [
+          96
+        ],
+        "outputShape": [
+          11
+        ],
+        "trainingStatus": "bootstrap",
+        "trainingNotes": "Teacher-initialized draw bootstrap ONNX. This is not a full self-play RL checkpoint; replace after variant-specific draw RL and human/practice gates pass."
+      },
+      "artifact_path": "public/models/27draw_iron_v1.onnx",
+      "artifact_sha256": "8393fcc21a07fa950126a223fffa46003f1ad44bde6752a9a591743bf889f0dc",
+      "checksum_matches_registry": true,
+      "byte_length": 4482,
+      "git_blob_main": "b7521f9c121c8f5d773c0b6a8d7d4191441770db",
+      "git_blob_c1": "b7521f9c121c8f5d773c0b6a8d7d4191441770db",
+      "last_artifact_commit": "bfc64b6f2c42dba4a851f9fef0864b896ed2ce5d 2026-05-05T08:02:19+09:00 Add draw bootstrap ONNX models",
+      "header_metadata_only": {
+        "ir_version": 8,
+        "producer_name": "mgx-draw-bootstrap-policy",
+        "graph_skipped_bytes": 4444,
+        "metadata_props": []
+      },
+      "sidecar_names": []
+    }
+  ],
+  "git_status_after": ""
+}

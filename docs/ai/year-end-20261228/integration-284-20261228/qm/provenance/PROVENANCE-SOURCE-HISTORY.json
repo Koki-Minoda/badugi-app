@@ -1,0 +1,111 @@
+{
+  "at_utc": "2026-12-28T08:31:05.693534+00:00",
+  "sources": [
+    {
+      "version": "bc0e4f81778f9b48c0a4cd158683ef8795643720",
+      "path": "src/rl/env/draw_lowball_env.py",
+      "git_blob": "9ec2bd5b65501f589e182a241d9da65868f193e5",
+      "sha256": "67f8434f7a38d972197bf13b4dbedc310ac53d06cbd95ffc3e98b63ed7d41a69",
+      "line_excerpt": {
+        "start": 364,
+        "end": 389,
+        "text": "    def _observation(self):\n        vector = np.zeros(DRAW_OBSERVATION_VECTOR_SIZE, dtype=np.float32)\n        features = evaluate_lowball(self.hero_hand, self.family)\n        vector[0] = self.draw_round / max(1, self.max_draws)\n        vector[1] = 1.0 if self.phase == \"BET\" else 0.0\n        vector[2] = 1.0 if self.phase == \"DRAW\" else 0.0\n        vector[15] = features.made_cards / 5.0\n        vector[16] = features.highest_rank / 14.0\n        vector[17] = features.rank_sum / 70.0\n        vector[18] = features.duplicate_ranks / 4.0\n        vector[19] = features.duplicate_suits / 4.0\n        vector[20] = 1.0 if features.straight else 0.0\n        vector[21] = 1.0 if features.flush else 0.0\n        vector[22] = features.strength\n        vector[25] = self.current_bet / 20.0\n        vector[26] = self.raise_count / 4.0\n        vector[40] = 0.0\n        vector[41] = 1.0 if self.family == \"low-27\" else 0.0\n        vector[42] = 1.0 if self.family == \"low-a5\" else 0.0\n        mask = self.legal_action_mask()\n        vector[48 : 48 + len(mask)] = mask\n        return vector\n\n\ndef draw_teacher_action(env: DrawLowballEnv) -> int:\n    features = evaluate_lowball(env.hero_hand, env.family)"
+      },
+      "claim_limit": "source at artifact introduction/current commit only; not proven training source for historical weights"
+    },
+    {
+      "version": "e8b6db3aff846e0c1ac55c7698100054c8f0b0f9",
+      "path": "src/rl/env/draw_lowball_env.py",
+      "git_blob": "9ec2bd5b65501f589e182a241d9da65868f193e5",
+      "sha256": "67f8434f7a38d972197bf13b4dbedc310ac53d06cbd95ffc3e98b63ed7d41a69",
+      "line_excerpt": {
+        "start": 364,
+        "end": 389,
+        "text": "    def _observation(self):\n        vector = np.zeros(DRAW_OBSERVATION_VECTOR_SIZE, dtype=np.float32)\n        features = evaluate_lowball(self.hero_hand, self.family)\n        vector[0] = self.draw_round / max(1, self.max_draws)\n        vector[1] = 1.0 if self.phase == \"BET\" else 0.0\n        vector[2] = 1.0 if self.phase == \"DRAW\" else 0.0\n        vector[15] = features.made_cards / 5.0\n        vector[16] = features.highest_rank / 14.0\n        vector[17] = features.rank_sum / 70.0\n        vector[18] = features.duplicate_ranks / 4.0\n        vector[19] = features.duplicate_suits / 4.0\n        vector[20] = 1.0 if features.straight else 0.0\n        vector[21] = 1.0 if features.flush else 0.0\n        vector[22] = features.strength\n        vector[25] = self.current_bet / 20.0\n        vector[26] = self.raise_count / 4.0\n        vector[40] = 0.0\n        vector[41] = 1.0 if self.family == \"low-27\" else 0.0\n        vector[42] = 1.0 if self.family == \"low-a5\" else 0.0\n        mask = self.legal_action_mask()\n        vector[48 : 48 + len(mask)] = mask\n        return vector\n\n\ndef draw_teacher_action(env: DrawLowballEnv) -> int:\n    features = evaluate_lowball(env.hero_hand, env.family)"
+      },
+      "claim_limit": "source at artifact introduction/current commit only; not proven training source for historical weights"
+    },
+    {
+      "version": "127296f985f0bb208e5fdeea0f0635b1bd9b94f1",
+      "path": "src/rl/env/draw_lowball_env_selfplay.py",
+      "git_blob": "ef1f6969c3da4efb3d9fea4350d8d59a89116f62",
+      "sha256": "b3da7d7f52cb3d44c1d1aa90618d8907d3af284c379061137bab790af52f1e4a",
+      "line_excerpt": {
+        "start": 276,
+        "end": 310,
+        "text": "        vector = np.zeros(DRAW_OBSERVATION_VECTOR_SIZE, dtype=np.float32)\n        features = evaluate_lowball(my_hand, self.family)\n        to_call = max(0, self.current_bet - my_bet)\n        pot_odds = to_call / max(1, self.pot + to_call) if to_call > 0 else 0.0\n\n        # ---- v1 既存フィーチャー ----\n        vector[0] = self.draw_round / max(1, self.max_draws)\n        vector[1] = 1.0 if self.phase == \"BET\" else 0.0\n        vector[2] = 1.0 if self.phase == \"DRAW\" else 0.0\n        vector[3] = pot_odds\n        vector[4] = min(self.pot, 100) / 100.0\n        vector[5] = 1.0 if my_is_button else 0.0\n        vector[6] = 1.0 if (self.phase == \"BET\" and self.draw_round >= self.max_draws) else 0.0\n        vector[7] = opp_last_draw / 5.0\n        vector[8] = 0.05   # neutral profile\n        vector[9] = 0.54\n        vector[10] = 0.50\n        vector[11] = 0.76\n        vector[12] = (self.max_draws - self.draw_round) / max(1, self.max_draws)\n        vector[13] = opp_draw_hist[0] / 5.0\n        vector[14] = opp_draw_hist[1] / 5.0\n        vector[15] = features.made_cards / 5.0\n        vector[16] = features.highest_rank / 14.0\n        vector[17] = features.rank_sum / 70.0\n        vector[18] = features.duplicate_ranks / 4.0\n        vector[19] = features.duplicate_suits / 4.0\n        vector[20] = 1.0 if features.straight else 0.0\n        vector[21] = 1.0 if features.flush else 0.0\n        vector[22] = features.strength\n        vector[23] = opp_draw_hist[2] / 5.0\n        vector[24] = opp_total_draws / 15.0\n        vector[25] = self.current_bet / 20.0\n        vector[26] = self.raise_count / 4.0\n        vector[27] = 1.0 if (opp_last_draw == 0 and self.draw_round > 0) else 0.0\n        vector[28] = 1.0 if opp_opened else 0.0"
+      },
+      "claim_limit": "source at artifact introduction/current commit only; not proven training source for historical weights"
+    },
+    {
+      "version": "c1a023abcdf35d585c2ade137baa055508d95a59",
+      "path": "src/rl/env/draw_lowball_env.py",
+      "git_blob": "d2b0ef13ce4af95eeffe1b40c27466c8173428dc",
+      "sha256": "e4fdf3ba3edba9e02e403a2f8c6e3fc03b27f78ba71d760b82cb6a347841b845",
+      "line_excerpt": {
+        "start": 483,
+        "end": 514,
+        "text": "    def _observation(self):\n        vector = np.zeros(DRAW_OBSERVATION_VECTOR_SIZE, dtype=np.float32)\n        features = evaluate_lowball(self.hero_hand, self.family)\n\n        # ---- v1 既存フィーチャー ----\n        vector[0] = self.draw_round / max(1, self.max_draws)\n        vector[1] = 1.0 if self.phase == \"BET\" else 0.0\n        vector[2] = 1.0 if self.phase == \"DRAW\" else 0.0\n        vector[3] = self._pot_odds()\n        vector[4] = min(self.pot, 100) / 100.0\n        vector[5] = 1.0 if self.hero_is_button else 0.0\n        vector[6] = 1.0 if self._is_final_street() else 0.0\n        vector[7] = self.opp_last_draw_count / 5.0\n        vector[8] = self.profile.bluff_frequency\n        vector[9] = self.profile.open_strength\n        vector[10] = self.profile.call_strength\n        vector[11] = self.profile.raise_strength\n        vector[12] = (self.max_draws - self.draw_round) / max(1, self.max_draws)\n        vector[13] = self.opp_draw_history[0] / 5.0\n        vector[14] = self.opp_draw_history[1] / 5.0\n        vector[15] = features.made_cards / 5.0\n        vector[16] = features.highest_rank / 14.0\n        vector[17] = features.rank_sum / 70.0\n        vector[18] = features.duplicate_ranks / 4.0\n        vector[19] = features.duplicate_suits / 4.0\n        vector[20] = 1.0 if features.straight else 0.0\n        vector[21] = 1.0 if features.flush else 0.0\n        vector[22] = features.strength\n        vector[23] = self.opp_draw_history[2] / 5.0\n        vector[24] = self.opp_total_draws / 15.0\n        vector[25] = self.current_bet / 20.0\n        vector[26] = self.raise_count / 4.0"
+      },
+      "claim_limit": "source at artifact introduction/current commit only; not proven training source for historical weights"
+    },
+    {
+      "version": "c1a023abcdf35d585c2ade137baa055508d95a59",
+      "path": "src/rl/env/draw_lowball_env_selfplay.py",
+      "git_blob": "ef1f6969c3da4efb3d9fea4350d8d59a89116f62",
+      "sha256": "b3da7d7f52cb3d44c1d1aa90618d8907d3af284c379061137bab790af52f1e4a",
+      "line_excerpt": {
+        "start": 276,
+        "end": 308,
+        "text": "        vector = np.zeros(DRAW_OBSERVATION_VECTOR_SIZE, dtype=np.float32)\n        features = evaluate_lowball(my_hand, self.family)\n        to_call = max(0, self.current_bet - my_bet)\n        pot_odds = to_call / max(1, self.pot + to_call) if to_call > 0 else 0.0\n\n        # ---- v1 既存フィーチャー ----\n        vector[0] = self.draw_round / max(1, self.max_draws)\n        vector[1] = 1.0 if self.phase == \"BET\" else 0.0\n        vector[2] = 1.0 if self.phase == \"DRAW\" else 0.0\n        vector[3] = pot_odds\n        vector[4] = min(self.pot, 100) / 100.0\n        vector[5] = 1.0 if my_is_button else 0.0\n        vector[6] = 1.0 if (self.phase == \"BET\" and self.draw_round >= self.max_draws) else 0.0\n        vector[7] = opp_last_draw / 5.0\n        vector[8] = 0.05   # neutral profile\n        vector[9] = 0.54\n        vector[10] = 0.50\n        vector[11] = 0.76\n        vector[12] = (self.max_draws - self.draw_round) / max(1, self.max_draws)\n        vector[13] = opp_draw_hist[0] / 5.0\n        vector[14] = opp_draw_hist[1] / 5.0\n        vector[15] = features.made_cards / 5.0\n        vector[16] = features.highest_rank / 14.0\n        vector[17] = features.rank_sum / 70.0\n        vector[18] = features.duplicate_ranks / 4.0\n        vector[19] = features.duplicate_suits / 4.0\n        vector[20] = 1.0 if features.straight else 0.0\n        vector[21] = 1.0 if features.flush else 0.0\n        vector[22] = features.strength\n        vector[23] = opp_draw_hist[2] / 5.0\n        vector[24] = opp_total_draws / 15.0\n        vector[25] = self.current_bet / 20.0\n        vector[26] = self.raise_count / 4.0"
+      },
+      "claim_limit": "source at artifact introduction/current commit only; not proven training source for historical weights"
+    }
+  ],
+  "registry_referenced_artifact_existence_only": [
+    {
+      "model_id": "model-d01-td-pro-dqn-025000",
+      "field": "sourceCheckpoint",
+      "path": "rl/models/draw/d01_local_25k/low-27_selfplay_dqn_025000_20260604-012200.pt",
+      "exists_in_review_checkout": false,
+      "is_tracked": false
+    },
+    {
+      "model_id": "model-d01-td-pro-dqn-025000",
+      "field": "evaluationReport",
+      "path": "reports/ai-eval/draw-lowball-eval-D01-local-25k-20260604.json",
+      "exists_in_review_checkout": false,
+      "is_tracked": false
+    },
+    {
+      "model_id": "model-d01-td-pro-dqn-025000",
+      "field": "gateReport",
+      "path": "reports/ai-eval/draw-lowball-gate-D01-pro-local-25k-20260604.json",
+      "exists_in_review_checkout": false,
+      "is_tracked": false
+    },
+    {
+      "model_id": "model-d01-td-pro-dqn-025000",
+      "field": "standardGateReport",
+      "path": "reports/ai-eval/draw-lowball-gate-D01-standard-local-25k-20260604.json",
+      "exists_in_review_checkout": false,
+      "is_tracked": false
+    },
+    {
+      "model_id": "model-d01-td-pro-dqn-025000",
+      "field": "ironGateReport",
+      "path": "reports/ai-eval/draw-lowball-gate-D01-iron-local-25k-20260604.json",
+      "exists_in_review_checkout": false,
+      "is_tracked": false
+    }
+  ],
+  "isolated_encoder_reference_lines": "scripts/audit-draw-training-observation-parity.py:93:import { buildDrawTrainingObservationV1 } from './src/rl/drawTrainingObservationV1.js';\nsrc/rl/__tests__/drawTrainingObservationV1.test.js:2:import fixtures from \"./fixtures/drawTrainingObservationV1.json\";\nsrc/rl/__tests__/drawTrainingObservationV1.test.js:3:import { buildDrawTrainingObservationV1 } from \"../drawTrainingObservationV1.js\";",
+  "search_scopes": [
+    "c1/main439 tracked source and model headers",
+    "git model path history at introductions",
+    "known canonical rl/models directory filename-only",
+    "known /Users/koki/Documents/Codex/MGX-RL-Artifacts manifest/config/provenance filenames only"
+  ],
+  "search_limit": "not an exhaustive external/Windows/WSL/archive storage search; dirty ResearchLab sources not used as authority; no evaluation fixture contents opened",
+  "source_changes": ""
+}

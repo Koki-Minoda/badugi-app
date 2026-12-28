@@ -1,0 +1,643 @@
+{
+  "source_pr": "https://github.com/Koki-Minoda/badugi-app/pull/508",
+  "head": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756",
+  "main": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "bundle": {
+    "path": "pr508-relative-to-main.bundle",
+    "sha256": "fe9643dba1779fc38f904e27d8f169f2542483269e4cb99385a48e8ac00acdd4",
+    "bytes": 218362,
+    "prerequisite_commit": "0ab28b739839c59d955b423858287ddde076be7e",
+    "verify": "git -C <MGX-repo> bundle verify <bundle-path> succeeded; Workflow Engine lacks prerequisite and is not the restore repository"
+  },
+  "files": [
+    {
+      "path": "package-lock.json",
+      "head_blob": "c23e06a80d7b0b3149469859e7853e55e07162c9",
+      "main_blob": "cb2892a29f5c9b6626906458ebc1d6060459a8cc",
+      "exact_blob_equal": false
+    },
+    {
+      "path": "package.json",
+      "head_blob": "c5bc174f6e928579e50a639b5e3890c7a5a918aa",
+      "main_blob": "7e8990be9c65c36a02e1c1b083fcc23516d444d3",
+      "exact_blob_equal": false
+    },
+    {
+      "path": "scripts/badugi-controller-belief-v3-bridge.mjs",
+      "head_blob": "b7a509e92ac6573b269aab446bae19f5b75a5739",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "scripts/badugi-entry-m2-bridge-draft.mjs",
+      "head_blob": "bb3a36f97f566e81f493bd718fc2319b8cf730ab",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "scripts/badugi-entry-m2-priority-screen.mjs",
+      "head_blob": "825d385df6f3b5dcf9564b68b0cd890b64876d02",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "scripts/badugi-entry-m2-screen-draft.mjs",
+      "head_blob": "279f57d29ad3fb95141a01b3985e2917cd019ee5",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "scripts/badugi-five-low-initial-screen-draft.mjs",
+      "head_blob": "3ddded1ce6b6581e843d0ea5508925a2fa6f48ae",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "scripts/badugi-four-card-range-screen-draft.mjs",
+      "head_blob": "83f9e8e4d04167e4713a0e6bf4e2f915119da96e",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/badugiControllerBeliefInteractiveV3Draft.test.js",
+      "head_blob": "50d92642b92fbab0e4b7a8e65207638a50c08893",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/badugiControllerOccupiedSeatObservationV3Draft.test.js",
+      "head_blob": "a5eff28d784532808cf605a9ae50c70f02e169e0",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/badugiFiveLowInitialScreenDraft.test.js",
+      "head_blob": "808b017b449e69bc4a9b655f2e5c15b14907de6c",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/badugiFourCardRangeScreenDraft.test.js",
+      "head_blob": "98fa035154f243fce1731cf758e818fb2f6881c3",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/badugiPredrawSeedScreenDraft.test.js",
+      "head_blob": "3c3b0d9c14e92b35daf4fbbb909ba9ca56ed2616",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_action_ev_draft.py",
+      "head_blob": "99a1ca775c6ee8c5b677ecaeaac59d67bb1f0211",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_conditional_action_model_draft.py",
+      "head_blob": "d30f183bc6295e889df95dabed524d234b72584a",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_controller_v2_bootstrap.py",
+      "head_blob": "0451e8a9c9a1d4ba20c40657d895d6f8c3155bf4",
+      "main_blob": "f987f02b82be1eaea4b0bf811152fc735a19830a",
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_direct_range_features_draft.py",
+      "head_blob": "b02a4bea5e6e73778224bac4fbbcfbbc5bd56dea",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_iron_phase2_training_gate.py",
+      "head_blob": "5d13430aabd2a6361a2f57de1025f347b62e407a",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_pat_signal_opponents_draft.py",
+      "head_blob": "eb763e09f4eeb14fe16dff27badadeed3732e166",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_profiled_action_model_draft.py",
+      "head_blob": "5d6a9a881b42f91c004be2383fe8ba42cccd5f4e",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_public_range_belief_draft.py",
+      "head_blob": "0da1d2af7a1f9736d7f1d372986ec6286b8ccba5",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_public_range_calibration_draft.py",
+      "head_blob": "a541aa6e9b49b6711a3a4a58a40f4df0dd21e62d",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_public_style_draft.py",
+      "head_blob": "421019b6eef24ce36af4b2d21ded2775c348544b",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_public_style_weight_fit_draft.py",
+      "head_blob": "c97cef6e074d3c827e7111d0a8f620183a6567ba",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_badugi_range_blend_draft.py",
+      "head_blob": "f75939af4cd91b2e20c16c92c320c3182be5f5ee",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_bridge_draft.py",
+      "head_blob": "40eb8b51c3809992ae7ec022a26b6f540615f77e",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_collector_draft.py",
+      "head_blob": "22e361970f10c2a1dd652526926c56d3642c3a50",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_experiment_index.py",
+      "head_blob": "b54ca2246b0a627d18f430f220a0e9c2d3f1e2c9",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_handtrace_index.py",
+      "head_blob": "c0dbe0a7d681fb60259f9ea8ac9b2030eb6d188f",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_last_source_index.py",
+      "head_blob": "1ab9abb201742a808b3adc27ff5503fc404f1528",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_priority_reconcile.py",
+      "head_blob": "943c94209c17bec77fb46f379af4e0965f3e0180",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_priority_recount.py",
+      "head_blob": "817f002099bee04070d13a001dfc84cb364d6f8a",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_priority_reservation.py",
+      "head_blob": "53f805579e7aebe25c7a0d7da21f944ea3e03c13",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_priority_runner.py",
+      "head_blob": "31066ec030a40d9c2602dcfaa967c76f0403c2d7",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_priority_screen_design.py",
+      "head_blob": "5abaac11eca638b059c4c82529a47856459be940",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_priority_screen_runner.py",
+      "head_blob": "8459a6bf45c40a98d049adf43bcbf3f9394979e1",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_root50_expansion.py",
+      "head_blob": "d79b194734ce39908fd7352a0e0ec15f089c572d",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_sampling_contract.py",
+      "head_blob": "ed562b6b65b621d244a7f09595b98123a9fd7b7b",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_seed_inventory.py",
+      "head_blob": "82db2c32549d14ba941d75705474206bb6a526c3",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_entry_m2_unmatched_source_audit.py",
+      "head_blob": "54ecf6bd9b35b1e827e9abc8ac9e0a9d49a12a56",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_hand_aware_known_badugi_opponents_draft.py",
+      "head_blob": "9a12bace02f94417420ced2773f1767739a0d028",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+      "head_blob": "a9707d1ab378160d166dbf9fca7c5357538c1f57",
+      "main_blob": "db6ffb9e9f0e5162f2885a7cf2d310fae7c732ac",
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_sequential_gate.py",
+      "head_blob": "295e4c863c0251434d1118cb15c4fc89e22cd81e",
+      "main_blob": "035a4cda4832e5a67d26134a5f09db8d9fbcdc68",
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_summarize_badugi_entry_m2_gaps.py",
+      "head_blob": "e7db124605501139320f799baa3e8415157f33b6",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_summarize_badugi_entry_m2_priority_attempts.py",
+      "head_blob": "ac596aebaa277665af1b1ae27a4e20388b1e781d",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/__tests__/test_unknown_badugi_opponents.py",
+      "head_blob": "ec91730414ed0ef1ce0b3d86225b60a6631f35a0",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/badugiControllerBeliefInteractiveV3Draft.js",
+      "head_blob": "4b69890c4b0a02a952da1ec8918037868b4614e2",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/badugiControllerOccupiedSeatObservationV3Draft.js",
+      "head_blob": "06b44866cb9f8ca2c680c194a112900e0322a1e3",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/badugiFiveLowInitialScreenDraft.js",
+      "head_blob": "e148c6aee94a36239a70daf884da69f681781176",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/badugiFourCardRangeScreenDraft.js",
+      "head_blob": "bd2ddf6dccc7a50a9963c5d0a6e39e049962be85",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/evaluation/badugi_action_ev_draft.py",
+      "head_blob": "630f3604a6fb52bd18d9cec7dfa5a2c074f8e96e",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/evaluation/run_frozen_badugi_eval.py",
+      "head_blob": "0486f0c561d9e82657b06860c1781684139d781b",
+      "main_blob": "e56c75be7ff1f23ba3384b763ff28cc2958ed757",
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/evaluation/sequential_gate.py",
+      "head_blob": "565bcfa5536fb1d05b75411d62630253ec8c88c4",
+      "main_blob": "9aa763fed7e12ab17ed2e35b4206c2fd1f60c1c1",
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/audit_badugi_entry_m2_priority_reservation.py",
+      "head_blob": "8f1868d79e54b71ef60ff5f81d23e4338869b5f4",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/audit_badugi_entry_m2_unmatched.py",
+      "head_blob": "fabd7e9580e1767a0496dd91e71a23786a73ff47",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_conditional_action_model_draft.py",
+      "head_blob": "bd0c5ea8e630910e9c6b1a8bf104c48e27849559",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_controller_v2_iron_anchor_rate_plan.json",
+      "head_blob": "3fa38304f01871c86e8e69e6dc6255412df06982",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_controller_v2_iron_constrained_update_plan.json",
+      "head_blob": "aa990be0943818fdefb070a786feee307560e958",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_controller_v2_iron_hand_aware_safety_plan.json",
+      "head_blob": "8407bd04c66870c093d0cead67ae84e73d9f31e5",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_controller_v2_iron_phase2_continuation_plan.json",
+      "head_blob": "8465aa33c5210e958ae711c9f7578718aea8aa5c",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_controller_v2_iron_phase2_plan.json",
+      "head_blob": "f8c52933036407e7755f31cfe317b47bff0aa382",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_direct_range_features_draft.py",
+      "head_blob": "1b26f274cc8740d0ec5a6d8b40bc4f74b6993903",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_pat_signal_opponents_draft.py",
+      "head_blob": "a7bb0ffa859272227bde15d3544065ae8e048d70",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_profiled_action_model_draft.py",
+      "head_blob": "ac191f94155807772ccfaff574deff0c98cf7180",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_public_range_belief_draft.py",
+      "head_blob": "e98e760f02817c11ab215c40c5668d17f93ab629",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_public_range_calibration_draft.py",
+      "head_blob": "8fd07a581d0ee56d45137837c855e95c389eba6d",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_public_style_draft.py",
+      "head_blob": "7b276126d7e92dcfa83b2b7662ff4d9be4ac1a47",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_public_style_weight_fit_draft.py",
+      "head_blob": "3b39be64750f4a755158a606ef87e8d30e84eb77",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/badugi_range_blend_draft.py",
+      "head_blob": "0edcfd1286ac443eb69178a96564635a62a987ee",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/build_badugi_entry_m2_experiment_index.py",
+      "head_blob": "af4902c5b908193224a7ff2268ba0c77b9025a1c",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/build_badugi_entry_m2_handtrace_index.py",
+      "head_blob": "f7de7c42165641174787c46c5990cd521909c2d1",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/build_badugi_entry_m2_last_source_index.py",
+      "head_blob": "a749d309ccb403ccebc7f8c46855fccf0a40d0aa",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/build_badugi_entry_m2_root50_expansion.py",
+      "head_blob": "1a35c196c76b7a4f12ab4b624e5bc31d4195b2a1",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/collect_badugi_entry_m2_draft.py",
+      "head_blob": "ee8c80d7696b52ccc8391c3ccd68a594e8da08c2",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/collect_badugi_entry_m2_priority.py",
+      "head_blob": "3a59d12ada9590ca2197e9691ef9f696aa711efa",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/data/badugi_m2_high_price_targets.json",
+      "head_blob": "9da6679bf5a6fcc77abdd517b0bd6c85987f2c69",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/entry_m2_sampling_contract.py",
+      "head_blob": "471ad649358ade64fa5948be0e92266f3fe77575",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/export_badugi_controller_v2_candidate.py",
+      "head_blob": "fec24965599634ed04b1ba47393b0422956bca7b",
+      "main_blob": "27d4fa59f79293e53dbc1d0e88120a6a1b94e515",
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/finalize_badugi_entry_m2_plan.py",
+      "head_blob": "20b2415df526b1e374183fe341c9b6678c2f751d",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/hand_aware_known_badugi_opponents_draft.py",
+      "head_blob": "136f442b8489313924d5846954ceb722a892b22d",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/inventory_badugi_entry_m2_prior_seeds.py",
+      "head_blob": "6f4b5cd723ea6a6736a77c8593349db78726b3b8",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/plan_badugi_entry_m2_priority_screen.py",
+      "head_blob": "5e5b8aa303751c4e137d520f7bb2974c5fcd3cfc",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/prepare_badugi_entry_m2_screen.py",
+      "head_blob": "5f9af8f7cc55d04abf408f87ac70c5c65c07935b",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/reconcile_badugi_entry_m2_priority_run.py",
+      "head_blob": "e4e74eca44a67e01df4202b336eacb4e22929cd9",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/recount_badugi_entry_m2_priority_screen.py",
+      "head_blob": "c79f7fbbb5ee156f65da6d6cf543e209344bc015",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/screen_badugi_entry_m2_priority.py",
+      "head_blob": "35311dce04d3c3b7b02fd2f319306b879dff4d66",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/screen_badugi_predraw_range_seeds.mjs",
+      "head_blob": "c80b5c1eb97b2929eb3ddec8108a272f5fff4f45",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/summarize_badugi_entry_m2_gaps.py",
+      "head_blob": "a7190fe6080ac51ffa9db813191a25d57440fa6d",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/summarize_badugi_entry_m2_priority_attempts.py",
+      "head_blob": "0c4e8f9d1920185fe202f7c47a7b1432eff4c0e7",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/train_badugi_controller_v2_draft.py",
+      "head_blob": "3da59bab94319266c27dc6c1a548e0b969391974",
+      "main_blob": "4c853a2e075921b22f55e89a7f4403e85d1d0288",
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/unknown_badugi_opponents.py",
+      "head_blob": "e3fe0526da098758c3d613069cb8697b56bf2bc1",
+      "main_blob": null,
+      "exact_blob_equal": false
+    },
+    {
+      "path": "src/rl/training/validate_badugi_controller_v2_draft.py",
+      "head_blob": "6f89b0aa845e9f0fa34fbcdadcf212dd61054ba4",
+      "main_blob": "ee3f393caa5d1971ab982f89a19e1c20b012bd25",
+      "exact_blob_equal": false
+    },
+    {
+      "path": "tests/e2e/hand-review.spec.ts",
+      "head_blob": "451823afc2ae9083262213b7fd2a89e20a23fead",
+      "main_blob": "4663ac841ac6771332e527b7bdb8673b81f16164",
+      "exact_blob_equal": false
+    }
+  ],
+  "scope": "code history only; no model/holdout/seed experiment consumption",
+  "conflicts": [
+    "package dependency changes must retain latest security fixes",
+    "shared evaluation/training source has 81 main commits absent in PR",
+    "tests/e2e/hand-review.spec.ts #493 already incorporated in main"
+  ],
+  "slices": [
+    {
+      "name": "historical plan/known experiments",
+      "disposition": "retain; never rerun historical GO",
+      "prs": [
+        344,
+        346,
+        347,
+        351,
+        358,
+        359,
+        360,
+        361,
+        386,
+        387
+      ]
+    },
+    {
+      "name": "belief/controller/opponent candidates",
+      "disposition": "compare with active Lab #515/#676 before any adoption",
+      "prs": [
+        390,
+        391,
+        392,
+        394,
+        395,
+        397,
+        398,
+        399,
+        401,
+        403,
+        406,
+        412,
+        413,
+        460,
+        475,
+        477
+      ]
+    },
+    {
+      "name": "sampling/seed/collector audits",
+      "disposition": "preserve provenance; current Lab already handles overlapping duties, no blind cherry-pick",
+      "prs": [
+        480,
+        482,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        492,
+        494,
+        495,
+        496
+      ]
+    },
+    {
+      "name": "nonresearch hand-review QA",
+      "disposition": "#493 duplicate; current main blob identical",
+      "prs": [
+        493
+      ]
+    }
+  ]
+}

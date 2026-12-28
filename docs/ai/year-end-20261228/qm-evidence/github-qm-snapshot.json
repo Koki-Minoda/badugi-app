@@ -1,0 +1,758 @@
+{
+  "retrieved_at": "2026-12-28T02:46:20.176Z",
+  "issues": {
+    "123": {
+      "issue": {
+        "id": 6009237728,
+        "url": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+        "title": "MGX v1 完成ロードマップ：10 Core・Play品質・限定Coach",
+        "issue_number": 123,
+        "body": "# MGX v1 完成ロードマップ\n\nStatus: running\nTask ID: MGX-V1-ROADMAP\nPriority: P1\nOwner: Codex（実装・検証）、独立Reviewer・実機担当は別途\n\n## 現在の方針 2026-11-02\nユーザーの「v1として一度完成させる」「1〜5で作業を進めて」により、以下を現行の完成条件とする。下部の旧ロードマップは履歴として保全し、全37種目×全難度RLをv1完了条件には使わない。\n\nCore: NLH / PLO / FLO8 / Stud / Stud8 / Razz / 2-7 TD / A-5 TD / Badugi / 2-7 SD。\n\n## Release Gates\n- [ ] G0 Critical Stability: 公開版のP0・重大P1が0、#291の本番QA全完了。\n- [ ] G1 Core Game Quality: Coreごとの勝敗・合法手・チップ・カード・長時間連続QA。\n- [ ] G2 Tournament: 対応組合せごとのバースト、table merge、再開、Next Hand、完走。\n- [ ] G3 UI/UX: 手番・金額・可能action・preset・予約・History導線、実機と初見評価。\n- [ ] G4 Visual Design: Constitutionと優先6画面の一貫した階層・状態。\n- [ ] G5 Learning: 少なくとも1つのMixed代表種目の認定局面でScore→Why→Leak→Drill→Replay→成長。\n- [ ] G6 Coach Quality: baseline、未見評価、confidence校正、独立戦略レビュー。未認定は採点保留。\n- [ ] G7 Release: 同一SHAでCI、バックアップ、配備、公開QA、実機・独立レビュー。\n\n## 実行順と管理正本\n1. #291 本番QA復旧とPR #290の公開確認。\n2. #292 10 Core×mode×Gate台帳。\n3. #293 Playの3案比較とDesign Constitution。\n4. #294 Core長時間QA。10,000 engine hands/10 seeds、browser各100 hands/3 profiles、2時間連続、Tournamentを分けて記録。\n5. #295 Coach品質Gateと候補比較。推論成功を戦略精度へ転記しない。\n\n## 2026-11-16 実装・CI確認\n- mainと公開版は `dd571b0370f026171d5217a90fa9b70c4460a811` で一致。[配備 42724804262](https://github.com/Koki-Minoda/badugi-app/actions/runs/42724804262) 成功。#307 のCPU +200msと対局名修正、#316 のBadugi Pro、#324〜#326の結果表示・QA修正が含まれる。\n- Decision Firstの履歴シートはDraft #304、v1台帳/Constitution/Coach公開契約はDraft #298。#308の約2秒自動Nextは未実装。現行キャッシュは手動、大会継続時の既存タイマーは5秒。Review・練習・履歴の土台はあるが、品質認定済みのScore→Why→Leak→Drill→Replay→成長ループは未完。\n- #294 の100ハンド26/30は旧版 `9ee9609b` の証拠。現在の公開版へ転用しない。長時間・大会・物理端末・独立評価は未達。#295の正式認定4候補中0件（Badugi Proの対局導入とは別）。\n- #328: Production nightly、Tournament mobile nightly、週次Soak、研究PRの共通失敗はUbuntu 26.04でPlaywrightブラウザがインストールできないため。#329の修正headは全18 QA通過、4ワークフロー・21ブラウザジョブ定義を比較し実行環境名のみ変更を確認。未統合、mainの定期QAは未復旧。統合後に本番nightlyと週次gateを再実行し公開QAを回復確認する。\n\n## 2026-11-17 JST v1採用候補への対応\n- 本番は `810ad6f7`。2秒自動Next #340は公開済み。Decision First履歴シート #304 は現行mainとの競合を解消。自動Next中の履歴閲覧を保護し、local browser 18/18、focused 33/33。現head CI44008433882。実機・全体の視覚仕上げと公開は別。\n- #349 の最終ドローは有力候補。独立列挙でランク単位不一致を確認し、練習と条件付きEV比較の修正を別draft #357 に切り出した。対象局面の情報量、実戦保存時の仮定、独立戦略レビューは #295 で保留。Iron・Solver研究はv1依存にしない。\n- #303で同じ種目の「新しい卓」が開始できない不具合を再現。#355 / Draft #356 の短い回帰は修正後PASS。自然bust後の再参加はPLO PC、S01 Android・WebKit相当がPASS、S01 PCも別seedで自然bust後に再参加し、4/4ケースがPASS。連続100ハンド認定とは分離。全体QA、実機、公開は残る。\n\n## Post-v1\n新ゲーム追加、37種目×全難度RL、全ゲームGTO、Exploitative CPU、高度な汎用Drill生成、新規オンラインMTT。既存 #124〜#128 等の整合性課題は公開Coachに必要な範囲だけv1依存とし、残作業は保持する。既存公開範囲の重大不具合は引き続き修正する。\n\n## Evidence\n[監査・設計初稿・QA基準](https://chatgpt.com/space/page_50223aa10140819183db279cccacc2a6)。実装と状態の正本は上記GitHub Issue。人による独立レビューと実機未実施をPASSにしない。\n\n---\n\n## 旧ロードマップと当時の証拠 履歴\n\n# MGX 未完了項目の完了ロードマップ（2026-10-24）\n\nStatus: running（公開可能化を最優先に実行中）\nTask ID: MGX-COMP-ROADMAP\nPriority: P1\nOwner: 未割当（着手時に実装担当を記録。独立Reviewer/実機担当は別に確定）\n基準: main `a7170a64f59f553d8fbeddf93bc0e9e0d7c37f76`。調査checkoutの追跡ファイルはこのmainと同一。\n\n## Objective / Scope\n登録37種目について、ゲームとして公開できる状態と、各難度の学習AIが評価を通って実際に使われる状態を別々に完成させる。37種目外のDouble Board Bomb Pot Omahaは追加枠X01/X02として残す。\n本Issueはロードマップと未起票タスクの索引。実装の状態・Evidenceは個別Issueを正本とし、着手前に必ず発行する。家族単位のNタスクとR07は種目×難度に分割してから実装する。依存未完を完了扱い・不要扱いにしない。\n\n## 現状と根拠\n- 通常プレイ可能26種目、preview11種目。ゲーム処理がない11種目という意味ではない。\n- 種目に対応したモデル登録は12種目、残る25種目は登録なし。未登録のWindows成果物の有無はF01/F04で確認する。\n- 本番必須30モデル資産はローカルで存在/台帳ハッシュ一致を確認。これは強さ/本番推論成功の証明ではない。\n- NLH/FLH/PLO/PLO8およびStud系はcontrollerにteacher policyがあるが、実際のApp対局BET経路は直接check/callを決めており、そのteacher経路を呼んでいないことをF01/F02で確認。モデル資産を登録するだけでは接続完了にならない。\n- S02専用Proは存在するがStandard専用の登録はない。S01はTD共通モデルが選択される。\n- Badugi E11はStandard。E12によるPro改善は計画段階。Ironの条件未達とWorldMasterの仮モデルが残る。\n- 最新の本番夜間検査: [40034627409](https://github.com/Koki-Minoda/badugi-app/actions/runs/40034627409) success。前回のfailureがなくなった理由の個別調査は今回未実施。これはRL完成の根拠にはしない。\n- source: `src/games/config/variantAvailability.js`, `src/config/ai/modelRegistry.json`, `src/ai/modelRouter.js`, `src/games/nlh/NLHGameController.js`, `src/games/stud/StudGameController.js`, `src/games/draw/DeuceToSevenTripleDrawController.js`, `src/ui/App.jsx`。\n- 既存計画: `docs/ai/MGX_BADUGI_E12_PRO_EXPERIMENT_PLAN.md`, `docs/ai/MGX_WINDOWS_RL_ARTIFACT_RETENTION.md`。古い「35種目」「S02未学習」「OFC未実装」は現在の判定に使わない。\n\n## ロードマップと時期\n開始日をTとする。週数は1実装担当・Windows学習1ジョブの暫定計画枠であり納期の約束ではない。F04の実測後に再見積もりする。ユーザー不在中の自動学習や将来の自動実行はこの計画作成には含めない。\n\n| 段階 | 暫定時期 | 内容 | 次段階へ進む条件 |\n|---|---|---|---|\n| M0 完了基準と現状確定 | Tから1週目 | F01〜F04、185組合せの台帳・評価基準・学習資産確認 | 不明なモデル経路/証拠を識別、環境検証と試走計画が揃う |\n| M1 既存AIの接続 | 2〜3週目を目安 | C01〜C03、S01/S02の設計準備 | 採用に適したモデルが対局で使用され、代替処理が記録される。不合格は再学習へ |\n| M2 未公開11種目の仕上げ | 2〜6週目の実装枠 | G01〜G11、Qを種目ごと実施 | 11種目それぞれG合格。26→37種目の公開を段階実施 |\n| M3 既存Draw/Badugi学習強化 | M0と該当ゲーム/環境検証後 | C04、R01〜R06 | SD専用化・Standard欠落解消・各上位難度の評価合格 |\n| M4 専用RLがない25種目 | 該当ゲーム・環境の完成後、家族ごと順次 | N01〜N07 | 25種目それぞれ初級/標準のR合格・本番接続 |\n| M5 上位AIを完成 | 各種目Standard完成後 | R07、残るPro/Iron/WorldMaster | 全対象難度の事前基準・実戦評価に合格。学習回数では完了にしない |\n| M6 追加種目 | 37種目のゲーム公開後 | X01/X02 | ダブルボードの対局とRLを別々に完成 |\n\nM1とM2は依存上は別経路だが、1人の実装担当が同時に複数作業を進める前提にはしない。上記週枠は兼務を織り込む目安で、発見不具合・実機待ち・学習待ちにより延びる。RL全体は数か月単位の計画とし、特にWorldMasterの強度達成時期は現時点で確約できない。各実験は所要時間/容量の予算と停止条件を設定し、不合格なら未完了のまま原因を記録して次実験を設計する。\n\n## 完了条件G：ゲーム\n1. 役判定・合法手・進行・終局・チップ保存・side pot/端数・同点・all-inを適用ルールに照合。種目固有例を含むテストを通す。\n2. PC、AndroidサイズChromium、iPhoneサイズWebKitで、原則3seed×10handの連続自然操作を実施。特殊局面は別fixtureで補う。勝者・分配・次ハンド・履歴/リプレイが一致。\n3. Q02の実機で縦横・数字入力・タッチ・席/アイコン・ゲーム間レイアウト・BET/DRAW色を確認。物理端末未接続は未確認のまま残す。\n4. 初心者が現在の手番・必要金額・次の操作を把握できるか確認し、独立Reviewerの指摘を解消。\n5. public manifest、本番検査の対象、ルール説明、対応モードを一致させ、本番SHAと公開後の証拠を保存。\n\n## 完了条件R：RL\n1. 種目・難度・人数・ベット構造・TD/SD・モードの対象を固定。37種目×5難度を目標台帳とし、未対応モードを表示する。キャッシュで合格しただけでMTT/ICM対応としない。\n2. 学習前に実ゲームと環境の整合、合法手マスク、観測と報酬を検証。隠し情報漏洩/未来情報漏洩とデータ混入を防ぐ。\n3. 種目×難度ごとに、評価単位、最低品質、難度の順序、相手群、未見seed/未見データ、サンプル数・不確実性の扱い、停止条件を学習前に固定。Badugi E12は既存の具体的閾値を維持。異なるゲームへreward閾値をそのままコピーしない。\n4. 学習/checkpoint/ONNX/ハッシュ/評価ログを紐付けて保存。学習回数だけ、自己対戦だけ、teacher fixtureだけで完了にしない。\n5. 通常条件の管理された評価はONNX使用100%・fallback0%を要求。別の故障注入でモデル不在・推論失敗・timeout時の安全な復旧を確認。本番でも推論実績と代替処理を観測。\n6. 初級は遊びやすさ、標準は基準CPUとの比較、上位は下位難度への安定した優位性と未見相手/実戦での弱点確認を要求。人の実戦評価と独立レビューを記録し、WorldMasterという名称だけで世界水準と認定しない。\n7. 対応するBET/DRAW/配置の全判断経路を確認し、公開SHA・モデルhash・端末上の動作を一致させる。旧版へ戻す方法を実証してから採用する。\n\n## タスク一覧\n初期状態は全件未着手。チェックボックスは完了時だけ変更する。個別Issue発行後はそちらの状態を正本とし、この一覧は参照を保つ。\n\n| ID | 優先 | タスク | 依存 | 完了条件 |\n|---|---|---|---|---|\n| F01 | P1 | 37種目×5難度の実装・学習台帳を確定 | なし | 公開状態、対応モード、モデルID・ハッシュ、学習条件、選択経路、実推論、評価証拠、未確認事項を全185組合せに記録。未対応を明記し、モデル登録だけで完了にしない。 |\n| F02 | P1 | 対局中のAI使用実績を記録 | F01 | 種目・難度・BET/DRAW/配置別に要求モデル、実使用モデル、決定元、代替処理の理由、遅延を記録。未接続と推論失敗を区別し、通常時と故障時を検証。 |\n| F03 | P1 | 学習環境と実ゲームの一致を検証 | F01 | 公開済み12モデル対象種目を起点に、観測・合法手・報酬・終局・ポット配分・SD/TD差分を実エンジンと照合。差異を残した種目は学習・昇格を止める。以降の新種目にも同じ検査を適用。 |\n| F04 | P1 | Windows学習環境と所要時間を確定 | なし | 保存先、空き容量、復元できる固定チェックポイント、実行プロセスを確認。学習再開時に1ジョブの小規模試走で時間・メモリ・保存容量を計測し、残工数を再見積もり。既存成果物は削除しない。 |\n| C01 | P1 | Badugiのモデル選択と対局処理を整合 | F01,F02 | Beginner/Standard/E11を維持し、Pro/Iron/WorldMasterの実際の決定元を照合。不一致を解消し、学習済み・ルールベース・仮モデルの表示と記録を一致させる。弱いモデルへの無条件切替は禁止。 |\n| C02 | P1 | NLH・FLH・PLO・PLO8の学習モデル接続 | F02,F03 | 4種目それぞれの初級・標準について、現CPUとの比較評価を通ったモデルを対局へ接続。観測/出力、金額、タイムアウト、合法手、復旧を検証。不合格モデルは再学習してから接続完了とする。 |\n| C03 | P1 | Stud・Stud8・Razzの学習モデル接続 | F02,F03 | 3種目それぞれの初級・標準でモデルとルールベースを比較。bring-in、complete、公開カード、ストリート、splitの整合と実推論を検証して接続。 |\n| C04 | P1 | A-5 Single DrawのStandardモデルを整備 | F02,F03,F04 | SD専用Standardを学習・評価し登録、通常対局のBET/DRAW両方で使用を確認。既存SD専用Proを無条件にStandardへ流用しない。 |\n| G01 | P1 | NL Super Hold’emを公開可能にする | F01 | ゲーム共通完了条件Gを当該種目で満たし、3枚の手札の役判定・操作・結果・リプレイを検証して公開。 |\n| G02 | P1 | FL Super Hold’emを公開可能にする | F01 | Gに加え、固定リミットのベット額・レイズ上限・オールイン後の再開を検証して公開。 |\n| G03 | P1 | Badeucey Triple Drawを公開可能にする | F01 | Gに加え、両側の役判定、スプリット・スクープ・サイドポット・端数配分を検証して公開。 |\n| G04 | P1 | Badacey Triple Drawを公開可能にする | F01 | Gに加え、A-5側/Badugi側の判定・分配と結果表示を検証して公開。 |\n| G05 | P1 | Hidugi Triple Drawを公開可能にする | F01 | Gに加え、Hidugiの役順・交換判断表示・リプレイを検証して公開。 |\n| G06 | P1 | Archie Triple Drawを公開可能にする | F01 | Gに加え、ハイ/ローの資格条件、両側不成立、スクープ・分配をルールに照合して公開。 |\n| G07 | P1 | 5-Card Single Drawを公開可能にする | F01 | Gに加え、1回の交換、交換前後のベット、勝者・金額入力を検証して公開。 |\n| G08 | P1 | Badugi Single Drawを公開可能にする | F01 | Gに加え、4枚手札、1回の交換、UI・ポットに残る公開阻害事項を再現確認し解消。 |\n| G09 | P1 | Badeucey Single Drawを公開可能にする | F01 | Gに加え、SDの進行と両側の役判定・分配・結果/履歴の一致を検証して公開。 |\n| G10 | P1 | Badacey Single Drawを公開可能にする | F01 | Gに加え、SDの進行とA-5/Badugiの分配・結果/履歴の一致を検証して公開。 |\n| G11 | P1 | Hidugi Single Drawを公開可能にする | F01 | Gに加え、SDの交換・特殊役順・結果/履歴の一致を検証して公開。 |\n| R01 | P1 | 2-7 Single Drawの専用RLを完成 | F03,F04 | maxDraws=1の専用学習を実施。初級・標準・Proを個別評価し、TD共通モデルに依存しない採用経路とBET/DRAW実績を確立。Iron以上はR07。 |\n| R02 | P2 | 2-7 Triple DrawのPro/Ironを完成 | F02,F03,F04 | 専用25k Proを現行環境で再評価。Ironの仮モデルを、当該難度の評価を通ったモデルに置換。既存のironPassedだけで昇格しない。 |\n| R03 | P2 | A-5 Triple DrawのPro/Ironを完成 | F02,F03,F04 | 25k Standardを基準に専用Pro/Ironを学習・評価。初期Proと仮Ironを置換し本番使用を確認。 |\n| R04 | P2 | A-5 Single DrawのPro/Ironを完成 | C04,F04 | 専用25k Proの現行評価と実戦比較を実施。採用チェックポイントを固定し、Ironは追加評価を通して個別に昇格。 |\n| R05 | P2 | Badugi E12からProを完成 | C01,F03,F04 | 既存E12計画の固定E11親・3実験・停止条件・確認評価を遵守。既定の数値基準を満たす候補だけ採用。不合格は計画完了と学習完了を混同しない。 |\n| R06 | P2 | Badugi Ironを完成 | R05 | strict foldRateなど既存未達条件を再評価・改善し、人の実戦ログを含む条件を通過。Proに対する優位性と弱点を報告し、本番使用まで確認。 |\n| R07 | P2 | 全37種目の上位難度の残りを完成 | 各種目のStandard完了 | NLH等のPro/Iron、全種目WorldMasterを含む残組合せを種目×難度の子Issueへ分割。難度別の事前基準・独立評価・実戦検証・本番接続をすべて満たす。名称だけで世界水準を主張しない。 |\n| N01 | P2 | Super Hold’em 2種の初級・標準RLを完成 | G01,G02,F03,F04 | NL/FLを区別した環境・観測・報酬・学習・評価・接続を整備し、2種目別にRL共通完了条件Rを満たす。 |\n| N02 | P2 | 特殊Draw 9種の初級・標準RLを完成 | G03〜G11,F03,F04 | Badeucey/Badacey/HidugiのTD・SD、Archie TD、5-Card SD、Badugi SDを個別学習・評価。splitの報酬とTD/SDの差を保持し、9種目別にRを満たす。 |\n| N03 | P2 | FLO8・Big-O・5-Card PLOの初級・標準RLを完成 | C02,F03,F04 | 手札枚数、必ず2枚使用、リミット、ハイローの差を学習環境に反映し、3種目別にRを満たす。 |\n| N04 | P2 | Razzdugi・Razzducey・2-7 Razzの初級・標準RLを完成 | C03,F03,F04 | 公開カード・ロー判定・split報酬の差を反映し、3種目別にRを満たす。 |\n| N05 | P2 | Dramaha 6種の初級・標準RLを完成 | F03,F04 | ボード側/手札側の評価とBET/DRAW判断を整備。Hi・2-7・A-5・Zero・Hidugi・Badugiを個別学習・評価し、6種目別にRを満たす。 |\n| N06 | P2 | Chinese Pokerの初級・標準RLを完成 | F03,F04 | 13枚配置の観測・合法配置・foul/royalty報酬・比較相手を整備し、配置方策でRを満たす。ベット用モデルを流用しない。 |\n| N07 | P2 | OFCの初級・標準RLを完成 | N06,F03,F04 | 初期5枚、逐次配置、Fantasyland、foul/royaltyを扱う環境と方策を整備し、Rを満たす。Chineseの一括配置評価だけで完了にしない。 |\n| Q01 | P1 | 種目・モード横断の自動回帰を完成 | 公開/モデル変更ごと | MIX切替、キャッシュ、対応トーナメントのバースト・順位・統合・優勝、対応P2P、リプレイを検証。対象SHAと種目別結果を保存。 |\n| Q02 | P1 | 実機QAと独立レビューを完了 | 公開/モデル変更ごと | iPhone SafariとAndroid実機の縦横・タッチ・数字入力・席/アイコン・phase色・結果を確認。独立したレビューと証拠を記録。エミュレータ結果で実機完了にしない。 |\n| Q03 | P1 | 公開・本番再確認・完了台帳を更新 | 対象G/R,C,NとQ01,Q02 | 対象SHA、モデルハッシュ、本番実推論、代表対局、CI/本番検査、復旧手順を確認して種目単位で公開。全対象完了まで親ロードマップは閉じない。 |\n| X01 | P3 | Double Board Bomb Pot Omahaの対局を完成 | G01〜G11,Q01 | 37種目外の追加枠。2ボード・全員ante・preflopなし・2枚使用・ボード別/side pot分配・UI・replayを実装しGを満たす。完了時に38種目へ台帳を拡張。 |\n| X02 | P3 | Double Board Bomb Pot OmahaのRLを完成 | X01,F03,F04 | 専用観測・分配報酬・学習・全難度評価・接続を整備しRを満たす。37種目の完了件数には混ぜない。 |\n\n## 完了チェック\n- [ ] MGX-COMP-F01: 37種目×5難度の実装・学習台帳を確定\n- [ ] MGX-COMP-F02: 対局中のAI使用実績を記録\n- [ ] MGX-COMP-F03: 学習環境と実ゲームの一致を検証\n- [ ] MGX-COMP-F04: Windows学習環境と所要時間を確定\n- [ ] MGX-COMP-C01: Badugiのモデル選択と対局処理を整合\n- [ ] MGX-COMP-C02: NLH・FLH・PLO・PLO8の学習モデル接続\n- [ ] MGX-COMP-C03: Stud・Stud8・Razzの学習モデル接続\n- [ ] MGX-COMP-C04: A-5 Single DrawのStandardモデルを整備\n- [ ] MGX-COMP-G01: NL Super Hold’emを公開可能にする\n- [ ] MGX-COMP-G02: FL Super Hold’emを公開可能にする\n- [ ] MGX-COMP-G03: Badeucey Triple Drawを公開可能にする\n- [ ] MGX-COMP-G04: Badacey Triple Drawを公開可能にする\n- [ ] MGX-COMP-G05: Hidugi Triple Drawを公開可能にする\n- [ ] MGX-COMP-G06: Archie Triple Drawを公開可能にする\n- [ ] MGX-COMP-G07: 5-Card Single Drawを公開可能にする\n- [ ] MGX-COMP-G08: Badugi Single Drawを公開可能にする\n- [ ] MGX-COMP-G09: Badeucey Single Drawを公開可能にする\n- [ ] MGX-COMP-G10: Badacey Single Drawを公開可能にする\n- [ ] MGX-COMP-G11: Hidugi Single Drawを公開可能にする\n- [ ] MGX-COMP-R01: 2-7 Single Drawの専用RLを完成\n- [ ] MGX-COMP-R02: 2-7 Triple DrawのPro/Ironを完成\n- [ ] MGX-COMP-R03: A-5 Triple DrawのPro/Ironを完成\n- [ ] MGX-COMP-R04: A-5 Single DrawのPro/Ironを完成\n- [ ] MGX-COMP-R05: Badugi E12からProを完成\n- [ ] MGX-COMP-R06: Badugi Ironを完成\n- [ ] MGX-COMP-R07: 全37種目の上位難度の残りを完成\n- [ ] MGX-COMP-N01: Super Hold’em 2種の初級・標準RLを完成\n- [ ] MGX-COMP-N02: 特殊Draw 9種の初級・標準RLを完成\n- [ ] MGX-COMP-N03: FLO8・Big-O・5-Card PLOの初級・標準RLを完成\n- [ ] MGX-COMP-N04: Razzdugi・Razzducey・2-7 Razzの初級・標準RLを完成\n- [ ] MGX-COMP-N05: Dramaha 6種の初級・標準RLを完成\n- [ ] MGX-COMP-N06: Chinese Pokerの初級・標準RLを完成\n- [ ] MGX-COMP-N07: OFCの初級・標準RLを完成\n- [ ] MGX-COMP-Q01: 種目・モード横断の自動回帰を完成\n- [ ] MGX-COMP-Q02: 実機QAと独立レビューを完了\n- [ ] MGX-COMP-Q03: 公開・本番再確認・完了台帳を更新\n- [ ] MGX-COMP-X01: Double Board Bomb Pot Omahaの対局を完成\n- [ ] MGX-COMP-X02: Double Board Bomb Pot OmahaのRLを完成\n\n## QA・公開・運用の扱い\n- Q01〜Q03は最後の一括作業にせず、種目/モデルの変更ごとに実施。対応中の対象が合格しても37種目全体の完了に置き換えない。\n- 「対応モード」には現在公開しているcash/tournament/MIX/P2P等を記録する。すべての種目を37種目P2PやオンラインMTTへ広げることは別スコープ。既存対応モードのバースト/テーブル統合は必須。\n- UI、エンジン、モデルの変更は分けてレビューし、実装者の自己確認を独立QMとして扱わない。\n- 学習はWindowsで1ジョブ。再開前に既存の製品作業/保存先条件を確認し、F04に証拠を残す。未評価latestや過去のモデルを無条件に昇格しない。\n- 計画作成時点では新しい学習・配備・製品コード変更を行っていない。\n\n## Done Conditions（親ロードマップ）\n- [ ] G01〜G11と全対象のQ01〜Q03が完了し、37種目のゲーム公開に証拠がある。\n- [ ] F/C/R/Nの各項目が完了し、37種目の目標難度すべてについて学習・評価・実使用の証拠がある。\n- [ ] 未完了、未確認、実機待ち、独立評価待ちが区別されており、未達を「完了」としていない。\n- [ ] X01/X02の追加枠が完了するか、ユーザーが別ロードマップへの分離を明示的に決めている。無断で対象から落とさない。\n\n## Blockers / Dependencies / CEO Decision\n現時点で計画作成にブロッカーはない。実装時は物理端末の接続、独立Reviewer、人の実戦ログ、学習資源が必要となる。現在揃っているとは断定しない。開始後の学習時間/保存容量予算はF04の計測を基に提案し、追加機材購入や有料計算資源はこの計画で決定しない。\nCEO Decision: このIssueはユーザーの「未完了を完了にするロードマップとタスク一覧を作成」の依頼に基づく計画。強度達成・独立承認・完了状態の自己承認はしない。\n\n\n## 起票済みの先行タスク\n- [F01: 37種目×5難度の実装・学習台帳を確定](https://github.com/Koki-Minoda/badugi-app/issues/124)\n- [F02: 対局中のAI使用実績を記録](https://github.com/Koki-Minoda/badugi-app/issues/125)\n- [F03: 学習環境と実ゲームの一致を検証](https://github.com/Koki-Minoda/badugi-app/issues/126)\n- [F04: Windows学習環境と所要時間を確定](https://github.com/Koki-Minoda/badugi-app/issues/127)\n- [C01: Badugiのモデル選択と対局処理を整合](https://github.com/Koki-Minoda/badugi-app/issues/128)\n\n残る33項目は本ロードマップに完了条件付きで登録済み。個別Issueは着手前に作成する。特にN01〜N07/R07は種目×難度へ展開し、評価結果の一括扱いを避ける。\n\n\n\n## 2026-10-24 実行指示と優先順位の更新\nユーザーから「公開することができるようにするのが最優先。全タスク完了まで継続」と指示を受領。G01〜G11とQ01〜Q03を先行する。F01は種目の実装/公開に必要な部分を先に行い、全185難度台帳やRL強化をゲーム公開の前提条件にしない。現CPUでゲーム品質を満たした種目は、AIの学習状況を正確に表示した上で公開する。学習・評価の残作業は後続として継続する。各完了条件と独立/実機証拠の要件は維持する。\n\n## 公開作業の個別Issue\nG01 #129、G02 #130、G03 #131、G04 #132、G05 #133、G06 #134、G07 #135、G08 #136、G09 #137、G10 #138、G11 #139。G02の公開前に共有固定リミット処理の不具合 #140 を修正する。全項目は完了証拠が揃うまでopenを維持する。\n\n\n## 2026-10-24 進捗記録\n2026-10-24実装進行: #140/PR #141 固定リミット単位と拒否時の回数保持、#142/PR #143 依存監査7件修正、#144/PR #145 all-in上限迂回修正、#146/PR #147 分割ポット表示修正。#129/#130 の公開設定はPR #148で準備中。実機・独立レビュー・最終本番反映は未完了。\n\n\n\n## 2026-10-24 公開候補と後続作業（18時45分更新）\n- 最優先の26種目公開候補: PR #176。トーナメント集計・手番・終局・再接続・履歴保護 #187 を統合。現候補 `4978f7cc6cbb8317173204420db42f87269dc3e7` の全15 CIゲートを実行中。Badugi MTTの手番/必要額同期 #189 も修正し、前回失敗したWebKit CIは通過。本番はまだ旧SHA `97992b604ab5d5586377678c7c4bf4da87472449`。公開済みとは扱わない。\n- 本番更新前のDB/フロントエンドバックアップと復元確認を実施。フロントエンド76ファイル一致、DBは独立した一時DBに復元し16テーブル・Alembic revision一致を確認。一時DBだけ削除し、本番DBは変更なし。\n- 履歴の匿名アクセス/別アカウントアクセスを修正。バックエンド117件と実際のログインを使ったローカル分離検証が合格。本番再検証は配備後。\n- G01〜G11の11 preview種目は未公開のまま。Q01 #188 で現在の修正版の3seed×10hand×3環境の自然操作検証を進める。実機・独立レビューをブラウザ自動検証で代替しない。\n- F01/F02の後続ブランチでは175種目×難度行の実使用記録を採取。モデル使用17、未設定50、未接続108。配置系10目標行は難度選択がなく別記。学習強度の合格ではなく、未接続を明示するための記録。\n- F03: 学習側Badugi/Lowball役比較の誤り #182/#183 を修正・回帰検証。ブラウザとPythonの観測意味の不一致 #184/#186 は未解決で、学習・モデル昇格の前提作業として残す。合法な少額all-in CALLが学習マスクで除外される #190 も再現し修正検証中。\n- F04: Windowsの専用保存先等の条件が未充足。新しい学習は開始していない。実機QA・独立評価・学習が未完了のため、親と該当子タスクを閉じない。\n\n\n\n## 2026-10-24 19時30分 公開候補更新\n- PR #176 の前候補4978f7cは15 CIゲートすべて成功。アカウント削除と所有者検索の修正 #197 を加えた最終候補2dcbcbcで再実行中。まだ本番反映前。\n- バックエンド120件、実HTTPの認証・分離・削除29項目が成功。追加の所有者索引移行を本番コピーで往復検証し、全件数の保持と検索時間改善を確認。本番DBは未変更。\n- PR #196 は結果文言/チップ単位統一、MIX不足経路、QA中の不要リロード対策。初回公開後の更新としてCI実行中。\n- F03 #190 の少額all-in CALLマスクと #192 のBadugi観測用役の選び方を修正・テスト済みの別ブランチに保存。学習やモデル昇格は未実施。\n\n\n## 2026-10-24 20時18分 公開候補・検証更新\n- PR #176 の現候補は `cf1262bb8f0af0d181a4cea02dc094ad72ba7fcb`、CIは [40089121376](https://github.com/Koki-Minoda/badugi-app/actions/runs/40089121376)。#201 の削除後の遅延書き込みを修正。backend 132件、安全ゲート、MySQL隔離DBでの同時実行検証はPASS。本番未反映。\n- 2dcbcbc のビルド済み画面60ハンドは対局自体PASSだが、削除済みQAアカウントの操作ログ1件残存で公開を止めた。#201 の修正後に全6種目60ハンドと削除後のDB確認を再実行中。新規QA用DBの初期化不足による開始失敗は記録し、migration適用後に再実行している。\n- 2dcbcbcのWebKit CIはWASM初期化の単発メモリエラー #200 で失敗。原本を保存し、同じコードの40回cold-start＋該当対局30ハンドは再現せずPASS。既知の削除競合を修正したため、旧候補のCIと再試行待ちを停止し、現候補の全15ゲートを判定に使う。\n- Q01 #188: G01〜G11は各90ハンド、合計990ハンドの自然操作cashゲートPASS（3seed × WebKit iPhone画面/Chromium desktop画面/Android画面）。ソース41bd172。実機・独立評価・本番公開は別ゲートであり、Gの完了扱いにはしない。\n- F03: #198 Badugiの交換枚数/デッキ再利用、#199 Lowballの明示交換無視を修正。#184/#186の専用バージョン付き観測変換はPythonとの96スロット一致を検証済みだが、実アプリ接続・学習品質評価・モデル昇格は未完了。公開候補にRL変更は含めない。\n\n\n\n## 実行状況更新（2026-10-24 21:04 JST）\n公開を最優先に継続中。本番はまだ `97992b6`、公開26/preview11のまま。新しいモデルの学習・昇格は未実施。\n\n- 公開候補PR #176: `94ebad0688d9eb8f6accaf3151998e0e100b7135`、CI [40091935064](https://github.com/Koki-Minoda/badugi-app/actions/runs/40091935064) 実行中。6項目PASS時点で記録。旧a3c7e84は13項目PASS、Store完走の時間超過 #207 があり、旧runを最終合格として数えない。\n- #201: 削除と認証済み遅延書込みをDB取引で直列化。実MySQLで順序/削除後/ID再利用を確認。修正後のbuilt frontend ×実backend60hand完走後、利用者/履歴等7テーブル全件0。旧版で残った1ログの失敗証拠も保持。\n- #202: トーナメント初回配布を不変オブジェクト同一性ではなくrun IDで守り、プロフィール変更で配布が中止される経路を修正。WebKit11ケースPASS。\n- #207: Store自然完走65handの6分枠超過を確認。Store/Local最大15分・job60分へ変更し、全判定は維持。ローカル53hand/優勝確定PASS。最終CI待ち。\n- Q01 #188: preview11種目×3seed×3browser-size×10hand = 990hand/99ケースPASS。実backendで保存・cashout確認。実機・独立QM・公開を代替しない。\n- Q02 #191: iPhoneはpaired/Developer Mode/tunnel接続、Safari起動まで確認。ただしSafari遠隔セッションを開始できず、今回の物理タッチ/縦横は未確認。Android実機/独立レビューも未確認。\n- 後続PR #196: `c736864`、初回公開のrunner容量を優先してCI一旦取消。初回公開後に再検査・反映。未合格/未配備。\n- F03専用ブランチ `3dd80a5`: #198/#199の交換枚数、#203のドロー後架空BET、#204のHUベット単位、#206のall-in手番/終局返却、#205の学習ソース証跡、#208の静的台帳による誤った学習準備完了判定を修正。全Python631 PASS/22 subtests PASS。本番非統合・報酬/side-pot/評価は未完了。\n- F04: Windowsの既知checkpoint2件とMacの92ファイル/58内容hashを確認。E11 checkpoint→ONNX252観測の出力/合法手選択一致を確認。ただし旧学習時の未コミットsource復元、非システム保存先、試走予算/評価は未確定。D01過去成果は研究用/REJECT/CONDITIONALを区別し、ファイル存在で完成扱いしない。\n- 復旧用バックアップ更新: `/var/backups/mgx/releases/20261024-115439-before-public-release`。hash/gzip/tar検査PASS。既存の隔離復元・所有者index移行試験の証拠も保持。\n\n次の順序: 最終CI → PR176統合 → 同一main SHAで全gate付き本番配備 → 公開版の資産/対局/所有者分離・削除確認 → 後続PR196。親の完了チェックはまだ変更しない。\n\n\n### 2026-10-24 22:34 JST — 公開前検査と実機確認の扱い\n\n- 公開候補 PR #176 は `09255eede2c3b6e1ad370d91fbdd4f6a2e541054`。CI run `40094819881` は15検査中14成功、全公開種目の連続プレイ検査を実行中。未マージ・未デプロイ。\n- 後続 PR #196 は `ac7b37e52880fd2b746a6ca36d8ed4a02b3f1cbb`。CI run `40095373631` も14成功、残る全公開種目の検査を実行中。初回公開と確認後に別途反映する。\n- #209 の操作ボタン判定競合を修正。ローカルのトーナメント検査71件、ゲーム進行175件（既存1 skip）、安全性検査を通過。\n- ユーザーから「今は操作できないので他の作業を進めて」と回答あり。iPhone実機QAは保留・未確認のままとし、公開準備と独立して進める。エミュレーションの結果を実機確認の代わりにしない。\n- 学習側の別ブランチ `3dd80a5` はPython 631件と22 subtestsが成功。学習開始可否の静的レポートが実行許可を誤表示する問題を修正。実学習・モデル採用は未実施、公開候補には含めない。\n\n\n### 2026-10-24 — 公開候補の取り込み完了、配信処理実行中\n\n- PR #176: 15検査すべて成功。全公開キャッシュ種目24×PC/Android相当2環境×10ハンド、48ケース480ハンドPASS。別ジョブのChinese/OFC等と合わせて公開範囲の検査を通過。\n- mainに `d4405c782f270905cab09eb857623b285f1bc99d` としてマージ済み。PR検査の仮マージ `dd3364807de39f658ebe7809c0d0f12d949236c2` とファイルツリー `08850a3c5582d75f3522dc6ef7cb7082539754d3` が一致することを確認。\n- 本番配信 run https://github.com/Koki-Minoda/badugi-app/actions/runs/40099197329 を起動。GitHubはSHA直接指定のdispatchを拒否するためmainを指定し、実行対象SHAが上記確定版と一致することを確認。重複するpush CI `40099178552` のみキャンセル。配信runが全15検査を再実行後にデプロイする。現時点では本番反映・反映後検証は未完了。\n- PR #196 も15検査成功。初回公開の検証前にはマージしない。\n- #210: 別RLブランチ `64a5d26` で範囲外アクションの例外と負添字の誤参照を修正。修正前7失敗、修正後対象12成功、RL全体639成功+22 subtests。公開候補やモデル昇格には含まない。\n- iPhone実機はユーザー都合で保留。実機QA、独立レビュー、実学習・昇格は完了扱いにしない。\n- 自動継続ゴールの状態は `usageLimited`。公開runはGitHub上で継続するが、反映後確認・後続PRの反映はまだ未実施。再開時はまずrun40099197329の結果と実配信SHAを確認し、既存公開検証手順を実施する。\n\n\n### 2026-10-25 09:55 JST — 初回公開を実地で検証、後続版の配信中\n\n- 最初の公開版 `d4405c782f270905cab09eb857623b285f1bc99d` は本番配信 run `40099197329` が15検査＋deploy成功。`https://mgx-poker.com/release.json` と本番Git HEADが一致。\n- 本番公開監査は43 HTTP要求、20点の相手画像、health、各画面と資産を検査しPASS。記録: `reports/production-release/first-public-audit.json`。\n- 専用の実アカウント2件で、履歴・アクション・統計の所有者分離、匿名拒否、退会後トークン拒否と削除を計28項目PASS。記録: `reports/production-release/first-public-privacy.json`。テストアカウントは削除済み。\n- 公開サイトでBadugiのボタンを使ったPC3ハンドとAndroid横画面3ハンド、バースト後の再購入と追加ハンドをPASS。PC/iPhone相当WebKitでNLH・2-7TD・Badugiの相手画像6件PASS。これは物理iPhoneの確認ではない。\n- 後続 PR #196 は別版 `ab586c61b55125808f2e89faeba9a889e112f099` としてマージ。旧head `ac7b37e52880fd2b746a6ca36d8ed4a02b3f1cbb` の15検査が成功。配信 run `40148424191` は進行中。前版から言語・チップ表記とMIX振り分け、QA記録を改善する。配信完了と本番確認前には後続版の公開完了を宣言しない。\n- 学習、独立QA、物理iPhone、未公開11種目の公開は引き続き未完了。自動継続ゴールの内部状態は `usageLimited` と表示されているが、ユーザーから作業継続の指示があり、このターンで作業を再開した。\n\n\n## 2026-10-29 — 公開済み範囲と非RL優先への切替\n\n- 37種目版は #243 と #264 を経て公開済み。現行 `https://mgx-poker.com/release.json` は `43b9ead7a7dbd5ccbb6b9e46f17be3529dae3771` を返す。#267 のWebKit CPU専用ONNX緩和策もこのSHAに含まれ、公開後の資産・代表対局の監査を記録済み。\n- G01〜G11（#129〜#139）は公開可能化の完了証拠を #188/#243 と各Issueへ紐付けて閉じた。重複して残っていた候補PR #223〜#228 は各headが公開mainの祖先であることを確認し、履歴を保全したまま閉じた。Q01 #188と統合フォローアップ #195も完了。\n- ユーザー指示で強化学習の追加実装・学習・評価を一時停止。draft PR #263/#265/#266は維持し、#265の現head run 40786363537 は15/16成功・core5-qa未完の時点でCI容量を空けるためキャンセルした。全CI成功やモデル接続には数えない。RL監視自動化も停止。\n- 非RLの現行作業: Stud/Stud8/Razzのゲームルール修正はdraft PR #268（head `db33f1a2dd9910f1f747705f6fa5e3ca542f8d0b`、exact-head CI run 40790140109）。1024px PCの対局操作ボタンを31pxから44px以上にする改善はdraft PR #269（head `335dc172bfe41001b04f5ec86b3eda8d98d3b2e6`、exact-head CI run 40791953191）。両方のCI、統合、本番配備、公開後確認は未完了。\n- 物理iPhoneの指入力と人による初見評価は #191 で未確認として継続。以前のユーザー指示により物理実機は37種目公開前の条件から除外したが、合格扱いしない。WebKit/ONNX初期化例外の根本原因も #200 で未確定として監視する。\n\n\n## CI修正のmain反映\nユーザーから統合の指示を受け、#329を通常の保護経由で `b33c9487` に統合。検証済みheadと同一treeを確認。修正ブランチの大会モバイルもPASS。本番アプリは再配備せず、公開中の `dd571b03` とmainの差分がCI設定だけであることを監査（43リクエスト、問題0）。mainで[本番夜間](https://github.com/Koki-Minoda/badugi-app/actions/runs/43803242096)・[大会モバイル](https://github.com/Koki-Minoda/badugi-app/actions/runs/43803245168)・[週次Soak](https://github.com/Koki-Minoda/badugi-app/actions/runs/43803247943)を再実行。夜間の先行4ジョブはブラウザインストールを通過。全体結果は各runを参照。#328は完全通過までopen。\n",
+        "state": "open",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 130,
+        "created_at": "2026-10-24T04:17:13Z",
+        "updated_at": "2026-11-17T03:32:18Z",
+        "closed_at": null,
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+        "display_title": "MGX v1 完成ロードマップ：10 Core・Play品質・限定Coach"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "title": "MGX v1 完成ロードマップ：10 Core・Play品質・限定Coach",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "display_title": "MGX v1 完成ロードマップ：10 Core・Play品質・限定Coach"
+    },
+    "295": {
+      "issue": {
+        "id": 6154626336,
+        "url": "https://github.com/Koki-Minoda/badugi-app/issues/295",
+        "title": "[MGX v1] 限定Coachの品質Gateと候補ゲームを評価",
+        "issue_number": 295,
+        "body": "Status: running\nTask ID: MGX-V1-010\nPriority: P1\nOwner: Codex（実装・検証）、独立Reviewerは未割当\nParent: #123\n\n## Objective\n誤った助言を断定しないCoach公開範囲を決める。\n\n## Scope\nNLH/PLO/2-7TD/Badugiのbaseline、観測とaction意味、score校正、隠れ情報、未見評価、説明根拠を比較。Strategy ScoreとHigh/Medium/Experimental/保留の契約を作る。新学習・モデル置換は不要。\n\n## Done Conditions\n- [ ] 候補ごとの根拠と不合格理由、機械検証可能な公開Gate、保留動作の回帰、採点対象範囲が存在する。品質証拠のない候補は公開しない。独立戦略レビューは別途記録。\n- [ ] 変更SHA、実行条件、結果、失敗・未確認事項を記録する。\n\n## Evidence\n[監査と開発計画](https://chatgpt.com/space/page_50223aa10140819183db279cccacc2a6)。ユーザーの「1〜5で作業を進めて」に基づいて開始。実施結果は関連PRと証拠へ追記する。\n\n## Blockers / Dependencies\n#126/#128/#184/#186、PR #283/#284\n\n## CEO Decision\n今回のユーザー指示の範囲で実行。品質合格・独立承認・v1完成を自己承認しない。\n\n## 2026-11-02 実施証拠\nPR #298にscopeと根拠・校正・独立レビューに基づくCoach公開契約を実装。欠損、scope逸脱、NaN、Experimental、自己承認等の18回帰がPASS。4候補の正式認定は0件。Badugi #186、D01 #184とローカル研究のREADY=NO、NLH/PLOの適合baselineと校正不足を保留理由として記録。新しいScore利用者の前提契約で、既存previewやCPUを昇格した変更ではない。独立戦略レビューと認定datasetは未完了。\n\n[PR #298](https://github.com/Koki-Minoda/badugi-app/pull/298) / [検査修正PR #300](https://github.com/Koki-Minoda/badugi-app/pull/300)。実装者の確認を独立承認として扱わず、Issueはopenを維持する。\n\n\n## #349 Badugi最終ドロー採用審査（2026-11-17 JST）\n対象head `befdf20cd8e5e68b81f9e4346a4f39e2039cfd7d`。手札を独立の部分集合列挙で比較し、相手チェック/ベット、自分コール/フォールドを別実装で計算。現実装のJ-high以下ベットモデルは22条件×5選択=110のEVで一致（最大絶対差8.89e-16 BBet）。これは仮定内の数値照合であり、レンジの現実適合や評価認定ではない。\n\n**認定ブロッカー**: `badugiFinalDraw.js` の説明はT-high以下だが、Badugi evaluatorの `kicker` はAce=0のため `<=10` はJ-high以下。UI表示・計算の前提を統一し、10-high/J-high境界の回帰を追加する。T-high以下の独立計算との差は58/110選択、最大0.32 BBet、今回の22条件で最良候補の逆転は0。例 AS 3H 5D 10C、3 BBet、相手パット、balancedでHeroパットEVは現実装1.18／T-high以下なら1.50。\n\nv1採点の条件は、実戦記録から相手の交換0/1・固定リミット1ベットを支払える有効スタック・当時知っていたカードだけを確認できる場面。保存経路の `BadugiFinalBet` はスタックを制限するが、相手交換が未観測でも保存可能。実戦スコアでは観測できた条件に限定し、仮定で変わる結果は「条件付き比較」または保留にする。最終ドロー練習の学習モデルと保存経路は別実装のため、後者も同じ範囲で独立照合と説明/未見ドリルの確認が必要。成果物 `/tmp/mgx349-oracle.mjs` と `/tmp/mgx349-oracle.json`。#349は編集・承認していない。v1 Coachは保留。\n",
+        "state": "open",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 0,
+        "created_at": "2026-11-02T01:42:17Z",
+        "updated_at": "2026-11-17T03:12:23Z",
+        "closed_at": null,
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/295",
+        "display_title": "[MGX v1] 限定Coachの品質Gateと候補ゲームを評価"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/295",
+      "title": "[MGX v1] 限定Coachの品質Gateと候補ゲームを評価",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/295",
+      "display_title": "[MGX v1] 限定Coachの品質Gateと候補ゲームを評価"
+    },
+    "298": {
+      "issue": {
+        "id": 6154815071,
+        "url": "https://github.com/Koki-Minoda/badugi-app/pull/298",
+        "title": "Establish MGX v1 Core gates, Play comparisons and scoped Coach qualification",
+        "issue_number": 298,
+        "body": "MGX's existing roadmap ties completion to all 37 games and every AI difficulty. Establish a finite v1 contract around ten Core Games, consistent Play design and evidence-qualified coaching; #123 now preserves the old plan as history and points to #292–#295.\n\nThis PR adds a 320-row Core×mode×gate evidence snapshot, a reproducible sampled controller soak, three interactive Play comparison layouts and a Design Constitution, plus a fail-closed Strategy Score qualification contract and candidate audit. The existing progression harness now honors requested seat counts for draw games. It changes no game engine, production Play layout, CPU routing, model registry or model assets. The Coach gate is a prerequisite for future Score consumers, not a certification or retrofit of existing preview feedback.\n\nValidation: 100,000 independent Check/Call/Pat controller hands across ten games and 2–6 seats passed strict settlement; this is not continuous browser play, aggressive-action coverage or an independent evaluator proof. Tier1 2,791 passed/1 known skip; progression 180 passed/1 known skip; EV 65/65; known bugs 49/49; RL safety 64/64; Coach contract 20/20; summary negative cases 3/3; prototype Chromium/WebKit 72 combinations including overlap, 44px targets, touch, keyboard focus restoration and scripted interactions; build and lint pass (two pre-existing warnings). Source hashes and scoped reports are included.\n\n100-hand real-button browser runs on three profiles are in progress (17/30 passing cases in the committed snapshot, four coverage failures and nine Stud-family cases running; desktop PLO and S01 exhausted the Hero bankroll, so subsequent spectator hands do not count as Hero interaction coverage). Result-ID QA corrections live in PR #300. P2P mode is applicable only to currently exposed D01/D02/Badugi, so 56 out-of-scope ledger rows are explicitly N/A. An iPhone review sheet records human tasks without pre-filling results. The quality workflow now executes the Coach and native evidence regressions.\n\nThe first local attempt failed the exact-release check because preview served /dev/, and that failure is preserved separately. All four Coach candidates remain unqualified. 120-minute continuity, Tournament matrix, physical devices and independent human reviews are pending. No v1 release gate is marked passed.\n\nRelated #123, #292, #293, #294, #295. Production synchronization is isolated in PR #297. Exact-head CI and independent review remain pending.\n\nAdditional source audit: heuristic confidence constants and fixture EV maps are explicitly excluded from scoring evidence. Self-play docstrings, comments and CLI help now describe greedy opponent actions without claiming GTO or Nash convergence; no training logic, hyperparameters, weights or inference route changed. Python syntax parsing passed. Related #301. Draft PR CI runs were canceled to prioritize the exact-main production dispatch; no canceled run is counted as passing CI. Current-head CI and independent review still need completion.\n\nThe user corrected the intermediate A answer to B Decision First and authorized implementation. The Constitution records B as the direction, while physical measurements and independent usability validation remain pending. The first production UI increment is isolated in PR #304. Bankroll-exhaustion coverage is tracked in #303 rather than weakening the QA threshold. Main9ee9609b deployment passed all16 required QA and the backup/deploy/health chain; the included public audit passed43 requests/20 portraits with matching release identity. Full public nightly41384089647 remains in progress. CI passed on previous head3040b3c7; latest documentation/evidence headd5103943 requires its own CI.\n",
+        "state": "open",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 0,
+        "created_at": "2026-11-02T02:02:21Z",
+        "updated_at": "2026-11-02T04:13:01Z",
+        "closed_at": null,
+        "draft": true,
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/298",
+        "display_title": "Establish MGX v1 Core gates, Play comparisons and scoped Coach qualification"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/298",
+      "title": "Establish MGX v1 Core gates, Play comparisons and scoped Coach qualification",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/298",
+      "display_title": "Establish MGX v1 Core gates, Play comparisons and scoped Coach qualification"
+    },
+    "304": {
+      "issue": {
+        "id": 6156025780,
+        "url": "https://github.com/Koki-Minoda/badugi-app/pull/304",
+        "title": "Move the current hand line into a shared Decision First history sheet",
+        "issue_number": 304,
+        "body": "The Play screen mixes recent actions with the current decision, and its line reads the legacy hand record rather than the canonical event stream, leaving real NLH actions absent. Provide one-click access to the complete current hand line in a shared desktop/mobile sheet, following the user's B Decision First selection.\n\nReplace the desktop inline strip and add a mobile header entry. Read canonical events, remove the five-event limit, and bind the view to the hand identity. Native modal isolation, explicit cross-engine Tab order, Escape/Close and focus restoration keep navigation predictable. Saved hand history remains a separate destination. This is the first B increment; it does not reproduce the full comparison layout or change engines, legal actions, amounts, CPU policies or model assets. App.jsx changes only three lines.\n\nValidation: 6 component tests plus 18 existing layout tests passed; tier1 2,792 passed/1 known skip; known bugs49; RL safety64; build passed; lint0 errors/two existing warnings. Browser verification passed16 cases: NLH/Stud8/2-7TD across Chromium desktop, Android-equivalent portrait/short landscape, WebKit portrait/short landscape, plus a live NLH canonical-action test. The live test failed against the old history reference; native keyboard focus tests exposed Chromium and Safari differences before fixes. See reports/ui/decision-first-line-20261102.json for exact source hashes and scope. Static layout fixture controllers are read-only; the separate live-hand case verifies real recorded events.\n\nPhysical iPhone/Android measurements, independent review, full B visual hierarchy and long Core coverage remain pending. Current-head CI is pending. No release gate is certified and this UI is not deployed.\n\nCloses #302. Related #293, #123; broader foundation is PR #298 and bankroll QA is #303.\n\n## Current-main integration (2026-11-17 JST)\nUpdated against published base `810ad6f7`. The mobile header now keeps both the current-hand line and Seats menu. When the result appears behind an open history sheet, both layouts block #340's auto-next until the sheet closes; the open sheet doesn't dispatch actions. This preserves past-hand history and result actions. Local: 33 focused tests, 18 browser scenarios (15 cross-profile layout cases, live history, desktop/mobile auto-next interruption), known bugs 49, RL safety 66, lint 0 errors and build PASS. The browser spec is now part of the release-candidate job. [Exact-head CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/44008433882) for `a34aade7` pending. Physical hardware, first-time-user evaluation and full Decision First visual redesign are separate.\n",
+        "state": "open",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 0,
+        "created_at": "2026-11-02T04:11:00Z",
+        "updated_at": "2026-11-17T03:12:26Z",
+        "closed_at": null,
+        "draft": true,
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/304",
+        "display_title": "Move the current hand line into a shared Decision First history sheet"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/304",
+      "title": "Move the current hand line into a shared Decision First history sheet",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/304",
+      "display_title": "Move the current hand line into a shared Decision First history sheet"
+    },
+    "341": {
+      "issue": {
+        "id": 6419593276,
+        "url": "https://github.com/Koki-Minoda/badugi-app/pull/341",
+        "title": "Diagnose intermittent WebKit ONNX initialization failure",
+        "issue_number": 341,
+        "body": "## Purpose\nDiagnose intermittent ONNX Runtime 1.23.2 CPU WASM `_OrtInit` out-of-bounds failure in Linux WebKit (issue #200).\n\n## Evidence collected\n- 120 independent cold WebKit contexts load the exact Pro model via the existing `onnxExecutor` and record browser environment, ONNX thread count, WASM SHA256, timing, errors, cgroup memory/events, and top process RSS.\n- Repeat the original D03 Pro 2-seat tournament real-controller test 30 times with two Playwright workers, recording cgroup memory and retaining failed traces.\n- Artifacts are uploaded even when a check fails.\n\n## Safety\nDiagnostic workflow runs only on this Draft PR branch. It does not train, select, publish, or deploy a model and does not change application runtime behavior. Root cause and any remedy require evidence from the run.\n\n## Local verification\n`node --check`, `git diff --check`, and 2 cold WebKit initializations passed on macOS. An earlier 80-context local run also passed. Linux result pending.\n",
+        "state": "open",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 0,
+        "created_at": "2026-11-16T10:51:08Z",
+        "updated_at": "2026-11-16T11:01:16Z",
+        "closed_at": null,
+        "draft": true,
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/341",
+        "display_title": "Diagnose intermittent WebKit ONNX initialization failure"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/341",
+      "title": "Diagnose intermittent WebKit ONNX initialization failure",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/341",
+      "display_title": "Diagnose intermittent WebKit ONNX initialization failure"
+    },
+    "350": {
+      "issue": {
+        "id": 6435646605,
+        "url": "https://github.com/Koki-Minoda/badugi-app/pull/350",
+        "title": "公開用のBadugi Replayと開始手札の練習を追加",
+        "issue_number": 350,
+        "body": "## 変更内容\n\n- 完了済みのBadugiハンドで、Replayの判断前の局面を通常対局と同じ画面から閲覧できます。自分のカードと、その時点で公開されていた情報を表示します。\n- Replayの開始手札を引き継いだ練習も通常対局の画面で操作できます。練習記録は既存の練習経路に保存します。\n- 行動別EVと推奨は保留します。従来の未検証の分析パネルもBadugi Replayでは表示を止め、ポットや手札を復元できない履歴では「記録なし」と表示します。\n\n## 検証\n\n- 通常の本番ビルドから認証付きBadugi対局を実行し、デスクトップChromiumとiPhone相当WebKit（縦・横）で3件合格。履歴 → 操作前の局面 → 開始手札で練習 → ベット → 1枚交換 → 結果表示を検証。通常対局と練習の卓・手札・操作欄・操作ボタンの位置も比較し、練習前後の通常対局履歴と成績が同一であることを確認しました。\n- Tier 1 は2,915件合格、1件スキップ。履歴契約32件、Replay・練習の対象テスト48件、ビルド、actionlintが合格。ESLintはエラー0件、既存警告3件でした。\n- CIの履歴ジョブに本番ビルドの3画面テストを登録しました。物理iPhoneの更新後の操作は未検証です。\n- ベースは `810ad6f7`、検証対象は `d153c6c7`。モデル資産・推論・レート処理の変更は含みません。\n\nRelated to #295. このPRの公開対象はBadugiの局面閲覧と練習です。採点や戦略助言の認定は #295 で引き続き管理します。\n",
+        "state": "open",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 0,
+        "created_at": "2026-11-17T02:26:47Z",
+        "updated_at": "2026-11-17T02:26:47Z",
+        "closed_at": null,
+        "draft": true,
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/350",
+        "display_title": "公開用のBadugi Replayと開始手札の練習を追加"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/350",
+      "title": "公開用のBadugi Replayと開始手札の練習を追加",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/350",
+      "display_title": "公開用のBadugi Replayと開始手札の練習を追加"
+    },
+    "357": {
+      "issue": {
+        "id": 6436367588,
+        "url": "https://github.com/Koki-Minoda/badugi-app/pull/357",
+        "title": "Make the final-draw drill use the stated T-high betting threshold",
+        "issue_number": 357,
+        "body": "The drill tells the player the opponent bets T-high Badugi or better. The legacy evaluator uses Ace=0, so <=10 included J-high. Use the T-high cutoff and retain the near-tie test with a fixture checked under the corrected model. The boundary regression failed at 1.18 BBet and now passes at the independently enumerated 1.50. All 110 action EVs across 22 modeled spots matched the independent T-high enumeration to floating-point tolerance. 13 personal-results tests, 49 known-bug tests and 66 RL-safety tests passed.\n\nThis is a follow-up to #349. The original branch and production are untouched. It fixes model/explanation consistency and does not qualify real-world strategy scoring or close #295.\n\nRelated #354 and #295.\n\n## Shared betting-tool cutoff (32d93ccd)\nThe range/replay EV tool had the same Ace=0 vs displayed rank mismatch. Its internal high rank is now normalized to Ace=1 for both betting and calling thresholds; equity evaluation itself is unchanged. The fixed-hand T/J regression failed before the fix and passes after it. Combined personal-results and tool tests 43/43, known bugs 49/49, RL safety 66/66. Draft follow-up #357 targets #349’s branch; no adoption or deployment yet. Opponent-range validity, observed eligibility and independent strategy qualification remain #295.",
+        "state": "open",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 0,
+        "created_at": "2026-11-17T03:19:22Z",
+        "updated_at": "2026-11-17T03:23:30Z",
+        "closed_at": null,
+        "draft": true,
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/357",
+        "display_title": "Make the final-draw drill use the stated T-high betting threshold"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/357",
+      "title": "Make the final-draw drill use the stated T-high betting threshold",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/357",
+      "display_title": "Make the final-draw drill use the stated T-high betting threshold"
+    },
+    "417": {
+      "issue": {
+        "id": 6492314649,
+        "url": "https://github.com/Koki-Minoda/badugi-app/issues/417",
+        "title": "Investigate mobile freeze when switching games after Badeucey",
+        "issue_number": 417,
+        "body": "Status: blocked\n\nTask ID: MGX-MOBILE-BADEUCEY-SWITCH\nPriority: P1\nOwner: Codex\nObjective: Reproduce the reported mobile freeze when switching from Badeucey to Badugi.\n\nScope: Current production release 756137b57788378d74e0db8ac3367138aa9d8173. Touch-enabled Android Chromium and iPhone 13 WebKit browser contexts at 844x390, disposable authenticated QA accounts. Tests use the normal selector and real Hero action buttons, wait for CPU turns and finish hands.\n\nEvidence (2026-11-20 JST):\n- 8 passed cases covering Badeucey result / cash-out / selector to Badugi, NLH, 2-7 TD and Badeucey on both browser contexts. Each source and destination hand completed.\n- 4 passed cases covering mid-BET and mid-DRAW cash-out / selector to Badugi on both contexts. Destination hand completed.\n- iPhone WebKit completed 5 Badeucey-to-Badugi cycles without a reload, completing 10 hands, with no page errors.\n- An initial uninstrumented repeat test reached its 420-second timeout and browser teardown timeout without yielding a screenshot or state. Re-run with step recording completed in 3.7 minutes. This does not establish the cause of the initial timeout.\n- Logs and step evidence are in /tmp/mgx417-live.log, /tmp/mgx417-mid.log, /tmp/mgx417-cycles.log, /tmp/mgx417-cycles2.log and /tmp/mgx417-cycles-progress.jsonl. The local investigation spec is tests/e2e/mobile-badeucey-switch.spec.ts (uncommitted, separate from PR #416).\n\nDone Conditions: Confirm a repeatable trigger with state evidence before applying a game-engine fix. The original user incident is not yet reproduced.\nBlockers / Dependencies: Physical iPhone session, prior local data and exact point of leaving Badeucey remain unverified. User confirmed destination was Badugi. No game-engine change was made from these observations.\n\n\nPost-release follow-up: PR #416 is live as 45c7a36627be2d632884b426accb546b16a8bc10. The iPhone WebKit result/cash-out/selector to Badugi case passed on this release. The two mid-hand rechecks initially failed due to a local test-instrumentation ReferenceError, which was corrected. Subsequent rechecks did not complete. A single-case instrumented attempt did not reach the marker after browser.newPage, before openAuthenticatedGame or MGX navigation, locating that attempt in test-browser initialization. The physical iPhone incident remains unresolved. Incomplete attempts are not counted as passing application checks. Temporary local evidence paths listed above were no longer accessible after the execution environment changed.\n\n\n2026-11-20 JST cross-mode follow-up: #418 completed a corrected 12-case Android Chromium / iPhone WebKit matrix on production 45c7a36627be2d632884b426accb546b16a8bc10, completing 30 hands without retries. Covered Cash Badeucey to Badugi MTT and Badeucey MTT to Badugi Cash followed by tournament resume from boundary/BET/DRAW and after reload, plus the reverse game combination. No page errors, normalized isolation failures or suspended tournament state mutations. Reusable regression tests and aggregate evidence are in draft PR #423. These emulated, fresh-account scenarios did not reproduce the original physical-phone incident.\n\n\n## 2026-12-21 JST physical iPhone recheck\n\nProduction and tested source both matched [`43959429`](https://github.com/Koki-Minoda/badugi-app/commit/43959429993f9d6cc7a1c6369b1b185a37852d55). The iPhone 16 ran Safari 27.2, in portrait, with dedicated QA accounts.\n\n- In physical Safari using scripted DOM activation, 7 Badeucey → Badugi switches reached a completed Badugi hand. This covered 3 result/cash-out switches with fresh history, 2 result/cash-out switches after adding 71 synthetic history records (10,162,208 estimated UTF-16 bytes), and 2 in-progress cash-outs with Hero actor in BET and DRAW respectively. 15 hands completed across these runs and the disposable accounts were deleted.\n- The emulated WebKit comparison completed all 14 hands across Cash, an interrupted and resumed MTT, and a reload. There were zero page errors in that run.\n- The WebDriver touch probe selected text on the initial Cash menu button, before entering a game. The live document was still responsive to script and screenshots. This is an automation observation and physical finger input in the ordinary user profile remains unverified.\n\nThe reported freeze is still open. The next discriminating evidence is the exact exit point, Safari tab or home-screen app mode, and screen/actor state at the failure using the ordinary iPhone profile. If it recurs, take a screenshot before reload and export the Freeze Report if the QA panel responds. No causal patch was identified. Local measurements and diagnostic screenshot were retained under `/tmp/mgx-417.wFBcQY/reports/mobile-performance/`.",
+        "state": "open",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 0,
+        "created_at": "2026-11-19T14:53:44Z",
+        "updated_at": "2026-12-21T00:41:32Z",
+        "closed_at": null,
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/417",
+        "display_title": "Investigate mobile freeze when switching games after Badeucey"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/417",
+      "title": "Investigate mobile freeze when switching games after Badeucey",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/417",
+      "display_title": "Investigate mobile freeze when switching games after Badeucey"
+    },
+    "430": {
+      "issue": {
+        "id": 6525034265,
+        "url": "https://github.com/Koki-Minoda/badugi-app/pull/430",
+        "title": "Shorten local MTT CPU action waits",
+        "issue_number": 430,
+        "body": "## What changed\n- Shorten the ordinary CPU action beat in local MTT from 450 ms to 180 ms. Cash timing and board-game timing stay as they are.\n- Add a reproducible isolated-browser timing script for the 45-entrant local-stage start path.\n\n## Evidence\n- Published build 45c7a366: start callback 2.6 ms, first hand 12 ms, first hero action opportunity 2,572 ms. Instrumented localStorage writes totaled under 1 ms.\n- Same local checkout with only the MTT timer toggled: 450 ms setting reached the first hero turn in 1,507 ms; 180 ms reached it in 698 ms. Console capture counted 79 entries in both runs.\n- Focused timer tests 5/5, known game regressions 50/50, RL safety 66/66; lint has 0 errors and 3 existing warnings. Browser start had no page errors.\n\n## Limits\n- Headless Chromium on this Mac. Physical iPhone and longer MTT readability remain unverified.\n- No model, registry, training, controller legality, payout, or deployment changes. This is a Draft for review; production adoption follows the Company OS human gate.\n",
+        "state": "open",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 0,
+        "created_at": "2026-11-21T05:38:53Z",
+        "updated_at": "2026-11-21T05:38:53Z",
+        "closed_at": null,
+        "draft": true,
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/430",
+        "display_title": "Shorten local MTT CPU action waits"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/430",
+      "title": "Shorten local MTT CPU action waits",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/430",
+      "display_title": "Shorten local MTT CPU action waits"
+    },
+    "456": {
+      "issue": {
+        "id": 6525508264,
+        "url": "https://github.com/Koki-Minoda/badugi-app/pull/456",
+        "title": "Bound browser diagnostics and measure repeated mobile switching",
+        "issue_number": 456,
+        "body": "Browser console diagnostics and CPU decision traces grew indefinitely during play. Bound retained browser diagnostics to 256 entries / 256 Ki characters and CPU traces to 2,000 rows, keeping recent diagnostic evidence and normal console forwarding.\n\nRelated #433 and #417. Stacked on #423 for its mobile functional harness. Source fix is independent of game engines.\n\nValidated 52 production emulated hands and 40 matched CPU-throttled, near-quota hands. Retained console text dropped from 5,819,095 to 222,785 characters in matched runs. Aggregate response/render timings were similar; the reported severe whole-screen slowdown was not reproduced and is not claimed fixed. One physical iPhone 16 portrait hand completed using scripted button activation; repeated hardware switching and physical touch latency remain unverified because Safari reconnection failed.\n\nEvidence and limitations: reports/mobile-performance/evidence-20261121/README.md, compressed raw timing rows, per-stage summaries and checksums.\n\nValidation: 4 new retention regression tests, 50 known-game regressions, 66 RL safety tests, lint (0 errors / 3 existing warnings), production build; 2 baseline mobile E2E tests and both matched pressure runs passed. Not deployed.",
+        "state": "open",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 0,
+        "created_at": "2026-11-21T06:30:36Z",
+        "updated_at": "2026-11-21T06:30:36Z",
+        "closed_at": null,
+        "draft": true,
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/456",
+        "display_title": "Bound browser diagnostics and measure repeated mobile switching"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/456",
+      "title": "Bound browser diagnostics and measure repeated mobile switching",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/456",
+      "display_title": "Bound browser diagnostics and measure repeated mobile switching"
+    },
+    "509": {
+      "issue": {
+        "id": 7138754322,
+        "url": "https://github.com/Koki-Minoda/badugi-app/pull/509",
+        "title": "fix: bound browser diagnostics during long gameplay",
+        "issue_number": 509,
+        "body": "## Scope\n\nThis five-file patch extracts the diagnostic retention fix and its regression tests from #456 onto main `74841427` after #423. The original pressure-run evidence remains in #456.\n\n- Keep the most recent 256 console entries under a total of 256 Ki characters, with a 16 Ki character limit per entry. Ordinary console forwarding continues.\n- Keep the latest 2,000 browser CPU decision trace rows. Mobile QA session summaries use those retained rows.\n- Cover both limits with four regression tests.\n\nThe patch addresses unbounded diagnostic retention. The physical-device incident in #417 remains open, and repeated physical-device transitions are unverified. Related #433.\n\n## Evidence\n\n- Candidate `b2869b363d87d352c807165b774a7e7f3cbb401a` has the same tree as the locally tested integration `61ab61b7`.\n- Four focused retention tests also passed on the exact candidate.\n- Tier 1 passed 3,016 tests, with one skipped. MGX safety passed 235 tests. Lint and production build passed.\n- In Android Chromium and iPhone WebKit emulation, the isolated backend passed all 12 Cash/MTT switching cases, completing 30 hands and checking 10 original tournament resumes.\n- CI starts from the exact candidate head. The current main release is being verified in run [50643857880](https://github.com/Koki-Minoda/badugi-app/actions/runs/50643857880).\n\n## CI follow-up\n\nOn the exact candidate, [the first quality job](https://github.com/Koki-Minoda/badugi-app/actions/runs/50643980267/job/156270317395) reported a 5,000 ms timeout in the three-draw Badugi range test. The test, its equity calculation, and Vitest config have identical diffs against main. A focused local run passed all ten range tests on both the main tree and the PR, with the timed-out case finishing in 1.073 s and 1.096 s respectively. The full workflow is still running. The failed quality job will be rerun on the same SHA after the workflow completes.\n\nThe [second workflow attempt](https://github.com/Koki-Minoda/badugi-app/actions/runs/50643980267/attempts/2) reran the failed quality job on the same head. All 18 QA/security jobs now report success. The PR does not run deployment.\n\n## Merge and production verification (2026-12-21 JST)\n\nMerged as `43959429993f9d6cc7a1c6369b1b185a37852d55` after verifying the previous public release. The merge tree matches the tested PR. The [main workflow](https://github.com/Koki-Minoda/badugi-app/actions/runs/50655547959) passed all 18 QA/security jobs on its first attempt, then completed backup, deployment and health verification.\n\nPublic release metadata, HTML, assets, API and database checks passed against the merge SHA. On the released application, Core5 Cash and Tournament smoke passed for all five variants, the friend-match create/reconnect/cleanup case passed, and Android Chromium plus iPhone WebKit passed all four BET/reload resume checks. The two mobile browser profiles also confirmed that 300 injected console entries retained the latest 256, long entries stayed within 256 Ki characters in total, and an oversized entry was truncated to 16 Ki characters. Evidence is in `/tmp/mgx-daily-423-20261220.w5rQap/post-509`. Repeated physical iPhone transitions remain tracked in #417.",
+        "state": "closed",
+        "user": {
+          "login": "Koki-Minoda",
+          "name": "Koki-Minoda",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+          "id": 60528522
+        },
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": 0,
+        "created_at": "2026-12-20T15:28:53Z",
+        "updated_at": "2026-12-20T18:34:38Z",
+        "closed_at": "2026-12-20T17:16:40Z",
+        "draft": false,
+        "merged_at": "2026-12-20T17:16:40Z",
+        "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/509",
+        "display_title": "fix: bound browser diagnostics during long gameplay"
+      },
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/509",
+      "title": "fix: bound browser diagnostics during long gameplay",
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/509",
+      "display_title": "fix: bound browser diagnostics during long gameplay"
+    }
+  },
+  "prs": {
+    "298": {
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/298",
+      "number": 298,
+      "state": "open",
+      "merged": false,
+      "mergeable": false,
+      "draft": true,
+      "body": "MGX's existing roadmap ties completion to all 37 games and every AI difficulty. Establish a finite v1 contract around ten Core Games, consistent Play design and evidence-qualified coaching; #123 now preserves the old plan as history and points to #292–#295.\n\nThis PR adds a 320-row Core×mode×gate evidence snapshot, a reproducible sampled controller soak, three interactive Play comparison layouts and a Design Constitution, plus a fail-closed Strategy Score qualification contract and candidate audit. The existing progression harness now honors requested seat counts for draw games. It changes no game engine, production Play layout, CPU routing, model registry or model assets. The Coach gate is a prerequisite for future Score consumers, not a certification or retrofit of existing preview feedback.\n\nValidation: 100,000 independent Check/Call/Pat controller hands across ten games and 2–6 seats passed strict settlement; this is not continuous browser play, aggressive-action coverage or an independent evaluator proof. Tier1 2,791 passed/1 known skip; progression 180 passed/1 known skip; EV 65/65; known bugs 49/49; RL safety 64/64; Coach contract 20/20; summary negative cases 3/3; prototype Chromium/WebKit 72 combinations including overlap, 44px targets, touch, keyboard focus restoration and scripted interactions; build and lint pass (two pre-existing warnings). Source hashes and scoped reports are included.\n\n100-hand real-button browser runs on three profiles are in progress (17/30 passing cases in the committed snapshot, four coverage failures and nine Stud-family cases running; desktop PLO and S01 exhausted the Hero bankroll, so subsequent spectator hands do not count as Hero interaction coverage). Result-ID QA corrections live in PR #300. P2P mode is applicable only to currently exposed D01/D02/Badugi, so 56 out-of-scope ledger rows are explicitly N/A. An iPhone review sheet records human tasks without pre-filling results. The quality workflow now executes the Coach and native evidence regressions.\n\nThe first local attempt failed the exact-release check because preview served /dev/, and that failure is preserved separately. All four Coach candidates remain unqualified. 120-minute continuity, Tournament matrix, physical devices and independent human reviews are pending. No v1 release gate is marked passed.\n\nRelated #123, #292, #293, #294, #295. Production synchronization is isolated in PR #297. Exact-head CI and independent review remain pending.\n\nAdditional source audit: heuristic confidence constants and fixture EV maps are explicitly excluded from scoring evidence. Self-play docstrings, comments and CLI help now describe greedy opponent actions without claiming GTO or Nash convergence; no training logic, hyperparameters, weights or inference route changed. Python syntax parsing passed. Related #301. Draft PR CI runs were canceled to prioritize the exact-main production dispatch; no canceled run is counted as passing CI. Current-head CI and independent review still need completion.\n\nThe user corrected the intermediate A answer to B Decision First and authorized implementation. The Constitution records B as the direction, while physical measurements and independent usability validation remain pending. The first production UI increment is isolated in PR #304. Bankroll-exhaustion coverage is tracked in #303 rather than weakening the QA threshold. Main9ee9609b deployment passed all16 required QA and the backup/deploy/health chain; the included public audit passed43 requests/20 portraits with matching release identity. Full public nightly41384089647 remains in progress. CI passed on previous head3040b3c7; latest documentation/evidence headd5103943 requires its own CI.\n",
+      "title": "Establish MGX v1 Core gates, Play comparisons and scoped Coach qualification",
+      "base": "main",
+      "base_sha": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+      "head": "codex/mgx-v1-foundation-20261102",
+      "head_sha": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "head_repo_id": 1068579798,
+      "head_repo_full_name": "Koki-Minoda/badugi-app",
+      "merge_commit_sha": null,
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "comments": [],
+      "created_at": "2026-11-02T02:02:21Z",
+      "updated_at": "2026-11-02T04:13:01Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 7,
+      "changed_files": 33,
+      "additions": 8771,
+      "deletions": 14,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/298",
+      "display_title": "Establish MGX v1 Core gates, Play comparisons and scoped Coach qualification"
+    },
+    "304": {
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/304",
+      "number": 304,
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "draft": true,
+      "body": "The Play screen mixes recent actions with the current decision, and its line reads the legacy hand record rather than the canonical event stream, leaving real NLH actions absent. Provide one-click access to the complete current hand line in a shared desktop/mobile sheet, following the user's B Decision First selection.\n\nReplace the desktop inline strip and add a mobile header entry. Read canonical events, remove the five-event limit, and bind the view to the hand identity. Native modal isolation, explicit cross-engine Tab order, Escape/Close and focus restoration keep navigation predictable. Saved hand history remains a separate destination. This is the first B increment; it does not reproduce the full comparison layout or change engines, legal actions, amounts, CPU policies or model assets. App.jsx changes only three lines.\n\nValidation: 6 component tests plus 18 existing layout tests passed; tier1 2,792 passed/1 known skip; known bugs49; RL safety64; build passed; lint0 errors/two existing warnings. Browser verification passed16 cases: NLH/Stud8/2-7TD across Chromium desktop, Android-equivalent portrait/short landscape, WebKit portrait/short landscape, plus a live NLH canonical-action test. The live test failed against the old history reference; native keyboard focus tests exposed Chromium and Safari differences before fixes. See reports/ui/decision-first-line-20261102.json for exact source hashes and scope. Static layout fixture controllers are read-only; the separate live-hand case verifies real recorded events.\n\nPhysical iPhone/Android measurements, independent review, full B visual hierarchy and long Core coverage remain pending. Current-head CI is pending. No release gate is certified and this UI is not deployed.\n\nCloses #302. Related #293, #123; broader foundation is PR #298 and bankroll QA is #303.\n\n## Current-main integration (2026-11-17 JST)\nUpdated against published base `810ad6f7`. The mobile header now keeps both the current-hand line and Seats menu. When the result appears behind an open history sheet, both layouts block #340's auto-next until the sheet closes; the open sheet doesn't dispatch actions. This preserves past-hand history and result actions. Local: 33 focused tests, 18 browser scenarios (15 cross-profile layout cases, live history, desktop/mobile auto-next interruption), known bugs 49, RL safety 66, lint 0 errors and build PASS. The browser spec is now part of the release-candidate job. [Exact-head CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/44008433882) for `a34aade7` pending. Physical hardware, first-time-user evaluation and full Decision First visual redesign are separate.\n",
+      "title": "Move the current hand line into a shared Decision First history sheet",
+      "base": "main",
+      "base_sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+      "head": "codex/mgx-v1-decision-first-history-20261102",
+      "head_sha": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "head_repo_id": 1068579798,
+      "head_repo_full_name": "Koki-Minoda/badugi-app",
+      "merge_commit_sha": "c78ee09a58f8654dd2b4084080bae75c1dd33d23",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "comments": [],
+      "created_at": "2026-11-02T04:11:00Z",
+      "updated_at": "2026-11-17T03:12:26Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 2,
+      "changed_files": 9,
+      "additions": 334,
+      "deletions": 34,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/304",
+      "display_title": "Move the current hand line into a shared Decision First history sheet"
+    },
+    "341": {
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/341",
+      "number": 341,
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "draft": true,
+      "body": "## Purpose\nDiagnose intermittent ONNX Runtime 1.23.2 CPU WASM `_OrtInit` out-of-bounds failure in Linux WebKit (issue #200).\n\n## Evidence collected\n- 120 independent cold WebKit contexts load the exact Pro model via the existing `onnxExecutor` and record browser environment, ONNX thread count, WASM SHA256, timing, errors, cgroup memory/events, and top process RSS.\n- Repeat the original D03 Pro 2-seat tournament real-controller test 30 times with two Playwright workers, recording cgroup memory and retaining failed traces.\n- Artifacts are uploaded even when a check fails.\n\n## Safety\nDiagnostic workflow runs only on this Draft PR branch. It does not train, select, publish, or deploy a model and does not change application runtime behavior. Root cause and any remedy require evidence from the run.\n\n## Local verification\n`node --check`, `git diff --check`, and 2 cold WebKit initializations passed on macOS. An earlier 80-context local run also passed. Linux result pending.\n",
+      "title": "Diagnose intermittent WebKit ONNX initialization failure",
+      "base": "main",
+      "base_sha": "0ab28b739839c59d955b423858287ddde076be7e",
+      "head": "codex/webkit-ort-init-diagnostic-20261116",
+      "head_sha": "53f1e99c1fd141d12547d0897e5f40138cf41045",
+      "head_repo_id": 1068579798,
+      "head_repo_full_name": "Koki-Minoda/badugi-app",
+      "merge_commit_sha": "d7c5db7b8961b05aa9719f98b54f176964107a0a",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "comments": [],
+      "created_at": "2026-11-16T10:51:08Z",
+      "updated_at": "2026-11-16T11:01:16Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 2,
+      "changed_files": 2,
+      "additions": 160,
+      "deletions": 0,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/341",
+      "display_title": "Diagnose intermittent WebKit ONNX initialization failure"
+    },
+    "350": {
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/350",
+      "number": 350,
+      "state": "open",
+      "merged": false,
+      "mergeable": false,
+      "draft": true,
+      "body": "## 変更内容\n\n- 完了済みのBadugiハンドで、Replayの判断前の局面を通常対局と同じ画面から閲覧できます。自分のカードと、その時点で公開されていた情報を表示します。\n- Replayの開始手札を引き継いだ練習も通常対局の画面で操作できます。練習記録は既存の練習経路に保存します。\n- 行動別EVと推奨は保留します。従来の未検証の分析パネルもBadugi Replayでは表示を止め、ポットや手札を復元できない履歴では「記録なし」と表示します。\n\n## 検証\n\n- 通常の本番ビルドから認証付きBadugi対局を実行し、デスクトップChromiumとiPhone相当WebKit（縦・横）で3件合格。履歴 → 操作前の局面 → 開始手札で練習 → ベット → 1枚交換 → 結果表示を検証。通常対局と練習の卓・手札・操作欄・操作ボタンの位置も比較し、練習前後の通常対局履歴と成績が同一であることを確認しました。\n- Tier 1 は2,915件合格、1件スキップ。履歴契約32件、Replay・練習の対象テスト48件、ビルド、actionlintが合格。ESLintはエラー0件、既存警告3件でした。\n- CIの履歴ジョブに本番ビルドの3画面テストを登録しました。物理iPhoneの更新後の操作は未検証です。\n- ベースは `810ad6f7`、検証対象は `d153c6c7`。モデル資産・推論・レート処理の変更は含みません。\n\nRelated to #295. このPRの公開対象はBadugiの局面閲覧と練習です。採点や戦略助言の認定は #295 で引き続き管理します。\n",
+      "title": "公開用のBadugi Replayと開始手札の練習を追加",
+      "base": "main",
+      "base_sha": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+      "head": "codex/badugi-unscored-replay-release",
+      "head_sha": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+      "head_repo_id": 1068579798,
+      "head_repo_full_name": "Koki-Minoda/badugi-app",
+      "merge_commit_sha": null,
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "comments": [],
+      "created_at": "2026-11-17T02:26:47Z",
+      "updated_at": "2026-11-17T02:26:47Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 5,
+      "changed_files": 15,
+      "additions": 722,
+      "deletions": 102,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/350",
+      "display_title": "公開用のBadugi Replayと開始手札の練習を追加"
+    },
+    "357": {
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/357",
+      "number": 357,
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "draft": true,
+      "body": "The drill tells the player the opponent bets T-high Badugi or better. The legacy evaluator uses Ace=0, so <=10 included J-high. Use the T-high cutoff and retain the near-tie test with a fixture checked under the corrected model. The boundary regression failed at 1.18 BBet and now passes at the independently enumerated 1.50. All 110 action EVs across 22 modeled spots matched the independent T-high enumeration to floating-point tolerance. 13 personal-results tests, 49 known-bug tests and 66 RL-safety tests passed.\n\nThis is a follow-up to #349. The original branch and production are untouched. It fixes model/explanation consistency and does not qualify real-world strategy scoring or close #295.\n\nRelated #354 and #295.\n\n## Shared betting-tool cutoff (32d93ccd)\nThe range/replay EV tool had the same Ace=0 vs displayed rank mismatch. Its internal high rank is now normalized to Ace=1 for both betting and calling thresholds; equity evaluation itself is unchanged. The fixed-hand T/J regression failed before the fix and passes after it. Combined personal-results and tool tests 43/43, known bugs 49/49, RL safety 66/66. Draft follow-up #357 targets #349’s branch; no adoption or deployment yet. Opponent-range validity, observed eligibility and independent strategy qualification remain #295.",
+      "title": "Make the final-draw drill use the stated T-high betting threshold",
+      "base": "codex/mgx-personal-results",
+      "base_sha": "befdf20cd8e5e68b81f9e4346a4f39e2039cfd7d",
+      "head": "codex/mgx-final-draw-rank-354",
+      "head_sha": "32d93ccdc0b3277f42596cc170bb99339cf07ff2",
+      "head_repo_id": 1068579798,
+      "head_repo_full_name": "Koki-Minoda/badugi-app",
+      "merge_commit_sha": "e9e43998d18cb1ea831378e8fcc14fbe91f0efc1",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "comments": [],
+      "created_at": "2026-11-17T03:19:22Z",
+      "updated_at": "2026-11-17T03:23:30Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 2,
+      "changed_files": 4,
+      "additions": 28,
+      "deletions": 3,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/357",
+      "display_title": "Make the final-draw drill use the stated T-high betting threshold"
+    },
+    "430": {
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/430",
+      "number": 430,
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "draft": true,
+      "body": "## What changed\n- Shorten the ordinary CPU action beat in local MTT from 450 ms to 180 ms. Cash timing and board-game timing stay as they are.\n- Add a reproducible isolated-browser timing script for the 45-entrant local-stage start path.\n\n## Evidence\n- Published build 45c7a366: start callback 2.6 ms, first hand 12 ms, first hero action opportunity 2,572 ms. Instrumented localStorage writes totaled under 1 ms.\n- Same local checkout with only the MTT timer toggled: 450 ms setting reached the first hero turn in 1,507 ms; 180 ms reached it in 698 ms. Console capture counted 79 entries in both runs.\n- Focused timer tests 5/5, known game regressions 50/50, RL safety 66/66; lint has 0 errors and 3 existing warnings. Browser start had no page errors.\n\n## Limits\n- Headless Chromium on this Mac. Physical iPhone and longer MTT readability remain unverified.\n- No model, registry, training, controller legality, payout, or deployment changes. This is a Draft for review; production adoption follows the Company OS human gate.\n",
+      "title": "Shorten local MTT CPU action waits",
+      "base": "main",
+      "base_sha": "45c7a36627be2d632884b426accb546b16a8bc10",
+      "head": "codex/mgx-mtt-start-latency-20261121",
+      "head_sha": "d5e2e55c18bc12f0ab5aa93b7c656954144f799c",
+      "head_repo_id": 1068579798,
+      "head_repo_full_name": "Koki-Minoda/badugi-app",
+      "merge_commit_sha": "384d142eb1f841423ff13ddb59a6f2ea51febf38",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "comments": [],
+      "created_at": "2026-11-21T05:38:53Z",
+      "updated_at": "2026-11-21T05:38:53Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 1,
+      "changed_files": 4,
+      "additions": 89,
+      "deletions": 3,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/430",
+      "display_title": "Shorten local MTT CPU action waits"
+    },
+    "456": {
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/456",
+      "number": 456,
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "draft": true,
+      "body": "Browser console diagnostics and CPU decision traces grew indefinitely during play. Bound retained browser diagnostics to 256 entries / 256 Ki characters and CPU traces to 2,000 rows, keeping recent diagnostic evidence and normal console forwarding.\n\nRelated #433 and #417. Stacked on #423 for its mobile functional harness. Source fix is independent of game engines.\n\nValidated 52 production emulated hands and 40 matched CPU-throttled, near-quota hands. Retained console text dropped from 5,819,095 to 222,785 characters in matched runs. Aggregate response/render timings were similar; the reported severe whole-screen slowdown was not reproduced and is not claimed fixed. One physical iPhone 16 portrait hand completed using scripted button activation; repeated hardware switching and physical touch latency remain unverified because Safari reconnection failed.\n\nEvidence and limitations: reports/mobile-performance/evidence-20261121/README.md, compressed raw timing rows, per-stage summaries and checksums.\n\nValidation: 4 new retention regression tests, 50 known-game regressions, 66 RL safety tests, lint (0 errors / 3 existing warnings), production build; 2 baseline mobile E2E tests and both matched pressure runs passed. Not deployed.",
+      "title": "Bound browser diagnostics and measure repeated mobile switching",
+      "base": "codex/mgx-mobile-cash-mtt-crosscheck",
+      "base_sha": "c15e307244e891c38b254663586f43acfd74c81b",
+      "head": "codex/mgx-mobile-switch-performance",
+      "head_sha": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+      "head_repo_id": 1068579798,
+      "head_repo_full_name": "Koki-Minoda/badugi-app",
+      "merge_commit_sha": "48de1040a9c1fb8a7d70bd492163a48fb815ddeb",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "comments": [],
+      "created_at": "2026-11-21T06:30:36Z",
+      "updated_at": "2026-11-21T06:30:36Z",
+      "closed_at": null,
+      "merged_at": null,
+      "commits": 2,
+      "changed_files": 22,
+      "additions": 8454,
+      "deletions": 3,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/456",
+      "display_title": "Bound browser diagnostics and measure repeated mobile switching"
+    },
+    "509": {
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/509",
+      "number": 509,
+      "state": "closed",
+      "merged": true,
+      "mergeable": false,
+      "draft": false,
+      "body": "## Scope\n\nThis five-file patch extracts the diagnostic retention fix and its regression tests from #456 onto main `74841427` after #423. The original pressure-run evidence remains in #456.\n\n- Keep the most recent 256 console entries under a total of 256 Ki characters, with a 16 Ki character limit per entry. Ordinary console forwarding continues.\n- Keep the latest 2,000 browser CPU decision trace rows. Mobile QA session summaries use those retained rows.\n- Cover both limits with four regression tests.\n\nThe patch addresses unbounded diagnostic retention. The physical-device incident in #417 remains open, and repeated physical-device transitions are unverified. Related #433.\n\n## Evidence\n\n- Candidate `b2869b363d87d352c807165b774a7e7f3cbb401a` has the same tree as the locally tested integration `61ab61b7`.\n- Four focused retention tests also passed on the exact candidate.\n- Tier 1 passed 3,016 tests, with one skipped. MGX safety passed 235 tests. Lint and production build passed.\n- In Android Chromium and iPhone WebKit emulation, the isolated backend passed all 12 Cash/MTT switching cases, completing 30 hands and checking 10 original tournament resumes.\n- CI starts from the exact candidate head. The current main release is being verified in run [50643857880](https://github.com/Koki-Minoda/badugi-app/actions/runs/50643857880).\n\n## CI follow-up\n\nOn the exact candidate, [the first quality job](https://github.com/Koki-Minoda/badugi-app/actions/runs/50643980267/job/156270317395) reported a 5,000 ms timeout in the three-draw Badugi range test. The test, its equity calculation, and Vitest config have identical diffs against main. A focused local run passed all ten range tests on both the main tree and the PR, with the timed-out case finishing in 1.073 s and 1.096 s respectively. The full workflow is still running. The failed quality job will be rerun on the same SHA after the workflow completes.\n\nThe [second workflow attempt](https://github.com/Koki-Minoda/badugi-app/actions/runs/50643980267/attempts/2) reran the failed quality job on the same head. All 18 QA/security jobs now report success. The PR does not run deployment.\n\n## Merge and production verification (2026-12-21 JST)\n\nMerged as `43959429993f9d6cc7a1c6369b1b185a37852d55` after verifying the previous public release. The merge tree matches the tested PR. The [main workflow](https://github.com/Koki-Minoda/badugi-app/actions/runs/50655547959) passed all 18 QA/security jobs on its first attempt, then completed backup, deployment and health verification.\n\nPublic release metadata, HTML, assets, API and database checks passed against the merge SHA. On the released application, Core5 Cash and Tournament smoke passed for all five variants, the friend-match create/reconnect/cleanup case passed, and Android Chromium plus iPhone WebKit passed all four BET/reload resume checks. The two mobile browser profiles also confirmed that 300 injected console entries retained the latest 256, long entries stayed within 256 Ki characters in total, and an oversized entry was truncated to 16 Ki characters. Evidence is in `/tmp/mgx-daily-423-20261220.w5rQap/post-509`. Repeated physical iPhone transitions remain tracked in #417.",
+      "title": "fix: bound browser diagnostics during long gameplay",
+      "base": "main",
+      "base_sha": "74841427c84ef335992fd466d7925ac0d1c710be",
+      "head": "codex/mgx-bounded-diagnostics-20261221",
+      "head_sha": "b2869b363d87d352c807165b774a7e7f3cbb401a",
+      "head_repo_id": 1068579798,
+      "head_repo_full_name": "Koki-Minoda/badugi-app",
+      "merge_commit_sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "comments": [],
+      "created_at": "2026-12-20T15:28:53Z",
+      "updated_at": "2026-12-20T18:34:38Z",
+      "closed_at": "2026-12-20T17:16:40Z",
+      "merged_at": "2026-12-20T17:16:40Z",
+      "commits": 1,
+      "changed_files": 5,
+      "additions": 89,
+      "deletions": 3,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/pull/509",
+      "display_title": "fix: bound browser diagnostics during long gameplay"
+    }
+  },
+  "runs": {
+    "298": {
+      "workflow_runs": [
+        {
+          "id": 41387166105,
+          "name": "Deploy mgx-prod-01",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "run_number": 583,
+          "jobs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/41387166105/jobs",
+          "logs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/41387166105/logs",
+          "workflow_id": 213946834
+        }
+      ]
+    },
+    "304": {
+      "workflow_runs": [
+        {
+          "id": 44008433882,
+          "name": "Deploy mgx-prod-01",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 663,
+          "jobs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/44008433882/jobs",
+          "logs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/44008433882/logs",
+          "workflow_id": 213946834
+        }
+      ]
+    },
+    "341": {
+      "workflow_runs": [
+        {
+          "id": 43854011516,
+          "name": "WebKit ONNX initialization diagnostic",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 2,
+          "jobs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/43854011516/jobs",
+          "logs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/43854011516/logs",
+          "workflow_id": 420014509
+        },
+        {
+          "id": 43854011357,
+          "name": "Deploy mgx-prod-01",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "run_number": 652,
+          "jobs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/43854011357/jobs",
+          "logs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/43854011357/logs",
+          "workflow_id": 213946834
+        }
+      ]
+    },
+    "350": {
+      "workflow_runs": [
+        {
+          "id": 44003039403,
+          "name": "Deploy mgx-prod-01",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 660,
+          "jobs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/44003039403/jobs",
+          "logs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/44003039403/logs",
+          "workflow_id": 213946834
+        }
+      ]
+    },
+    "357": {
+      "workflow_runs": []
+    },
+    "430": {
+      "workflow_runs": [
+        {
+          "id": 44871855203,
+          "name": "Deploy mgx-prod-01",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 691,
+          "jobs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/44871855203/jobs",
+          "logs_url": "https://api.github.com/repos/Koki-Minoda/badugi-app/actions/runs/44871855203/logs",
+          "workflow_id": 213946834
+        }
+      ]
+    }
+  },
+  "reviews": {
+    "298": {
+      "reviews": []
+    },
+    "304": {
+      "reviews": []
+    },
+    "341": {
+      "reviews": []
+    },
+    "350": {
+      "reviews": []
+    },
+    "357": {
+      "reviews": []
+    },
+    "430": {
+      "reviews": []
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+  "case": "reviewer equals implementer after trim",
+  "expectedEligible": false,
+  "actual": {
+    "eligible": true,
+    "scoreName": "MGX Strategy Score",
+    "confidence": "Medium Confidence",
+    "score": null,
+    "reasons": [],
+    "evaluatorVersion": "synthetic"
+  },
+  "syntheticOnly": true
+}

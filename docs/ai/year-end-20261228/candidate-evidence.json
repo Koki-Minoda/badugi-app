@@ -1,0 +1,71 @@
+{
+  "updated_at": "2026-12-28T03:04:04.572172+00:00",
+  "base": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "candidates": [
+    {
+      "purpose": "MTT original main separation",
+      "head": "750b8ed53503cdc9b9efa3e5110638ba7180ebcb",
+      "branch": "codex/mgx-502-main-preparation-20261228",
+      "issue": 501,
+      "source_pr": 502,
+      "disposition": "superseded for adoption by security-combined candidate; evidence preserved",
+      "ci": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52212093496",
+      "ci_result": "cancelled after securityFAIL; 5success/2failure/12cancelled; cancellation-derived aggregator failure separately recorded",
+      "compare_url": "https://github.com/Koki-Minoda/badugi-app/compare/43959429993f9d6cc7a1c6369b1b185a37852d55...750b8ed53503cdc9b9efa3e5110638ba7180ebcb",
+      "status": "unmerged / not deployed / no model adoption"
+    },
+    {
+      "purpose": "development dependency security",
+      "head": "e939701aa57c37ae957fbb2553385454674865e7",
+      "branch": "codex/mgx-dev-parser-security-20261228",
+      "issue": 679,
+      "disposition": "independent security candidate; also included in combined candidate",
+      "tests": "local Node22 security11, audit all402/prod54 zero, independent Node22.20 security11",
+      "ci": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52212581056",
+      "ci_result": "cancelled to concentrate on combined SHA; dependency/backend success; aggregator cancellation failure; not full PASS",
+      "compare_url": "https://github.com/Koki-Minoda/badugi-app/compare/43959429993f9d6cc7a1c6369b1b185a37852d55...e939701aa57c37ae957fbb2553385454674865e7",
+      "status": "unmerged / not deployed / no model adoption"
+    },
+    {
+      "purpose": "MTT+security combined",
+      "head": "6265db1bb30deb32ea30e95c8ad2ccb7e8db916c",
+      "branch": "codex/mgx-502-security-preparation-20261228",
+      "issue": 501,
+      "source_pr": 502,
+      "tests": "local Python MTT8, security11, tier13016pass1skip, known50/onehand54/EV65/RL66, lint0err3warning/build",
+      "independent_review": "31assertions/257synthetic observations; four MTT files unchanged from750b8ed5; three security implementation files unchanged frome939701a",
+      "ci": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52212862067",
+      "ci_result": "in_progress; final snapshot in developer-evidence/502-combined-ci.json",
+      "ci_scope": "GitHub standard app QA/security; MTT Python8 not wired into GitHub workflow and only executed locally on this exact SHA",
+      "remaining": "current-main MTT producer/bridge absent; actual controller/MTT contracts/evaluation and formal adoption remain separate",
+      "compare_url": "https://github.com/Koki-Minoda/badugi-app/compare/43959429993f9d6cc7a1c6369b1b185a37852d55...6265db1bb30deb32ea30e95c8ad2ccb7e8db916c",
+      "status": "unmerged / not deployed / no model adoption"
+    },
+    {
+      "purpose": "Coach review whitespace alias rejection",
+      "head": "3328a31c8f2c1c968a356161b61cb2ba6c5305e9",
+      "branch": "codex/mgx-coach-review-identity-20261228",
+      "issue": 295,
+      "source_pr": 298,
+      "tests": "original three new regressions failed; after28passed; independent28passed; lint/build passed",
+      "ci_result": "not_run",
+      "remaining": "pure isolated gate only; not connected/certified; sameSHA CI and authentic trusted reviewer/evidence linkage remain",
+      "compare_url": "https://github.com/Koki-Minoda/badugi-app/compare/43959429993f9d6cc7a1c6369b1b185a37852d55...3328a31c8f2c1c968a356161b61cb2ba6c5305e9",
+      "status": "unmerged / not deployed / no model adoption"
+    },
+    {
+      "purpose": "D01/S01 live pot observation existing PR284 separated on current main",
+      "head": "bc52b855aed335e1468a5f4b4efffb17c1f373f1",
+      "base": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "branch": "codex/mgx-draw-pot-preparation-20261228",
+      "issue": 184,
+      "source_pr": 284,
+      "tests": "before two engine tests failed pot0 expected3; after7pass; known50/onehand54/EV65/RL68; build/lint0errors3existingwarnings",
+      "ci_result": "not_run",
+      "independent_review": "pending; see latest qm evidence",
+      "status": "unmerged / not deployed / existing models unchanged",
+      "compare_url": "https://github.com/Koki-Minoda/badugi-app/compare/43959429993f9d6cc7a1c6369b1b185a37852d55...bc52b855aed335e1468a5f4b4efffb17c1f373f1",
+      "remaining": "sameSHA CI/security with #679 fix, controller EV/deadline/fallback, model training/runtime schema and promotion remain separate"
+    }
+  ]
+}

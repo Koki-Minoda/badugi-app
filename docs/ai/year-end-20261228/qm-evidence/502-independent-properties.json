@@ -1,0 +1,10 @@
+{
+  "result": "pass",
+  "assertions": 31,
+  "synthetic_decisions": 257,
+  "scope": "contract and initialization only; no training, strength, live controller, or production claim",
+  "source_sha256": {
+    "src/rl/training/badugi_mtt_policy_contract.py": "fe1737b31dd2769abbf86976ba0aa7fde0159f3145f9cada3fb4e7cd0ebec9ce",
+    "src/rl/training/badugi_mtt_warm_start.py": "0199b2b3aa339af4c452f21b82e5023c897b9c561d05ac29b22a00093d5b09b8"
+  }
+}

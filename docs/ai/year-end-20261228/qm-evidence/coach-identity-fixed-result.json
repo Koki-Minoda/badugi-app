@@ -1,0 +1,16 @@
+{
+  "head": "3328a31c8f2c1c968a356161b61cb2ba6c5305e9",
+  "case": "reviewer equals implementer after trim",
+  "expectedEligible": false,
+  "actual": {
+    "eligible": false,
+    "scoreName": "MGX Strategy Score",
+    "confidence": "保留",
+    "score": null,
+    "reasons": [
+      "independent-review-required"
+    ],
+    "evaluatorVersion": "synthetic"
+  },
+  "syntheticOnly": true
+}

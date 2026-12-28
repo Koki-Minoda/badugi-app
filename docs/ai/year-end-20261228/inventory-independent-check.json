@@ -1,0 +1,14 @@
+{
+  "result": "pass",
+  "assertions": 1990,
+  "snapshot_count": 64,
+  "duplicate_count": 0,
+  "missing_count": 0,
+  "extra_count": 0,
+  "unclassified": 0,
+  "counts": {"A":3,"B":12,"C":2,"D":44,"E":3,"F":0},
+  "snapshot_at": "2026-12-28T02:46:43.769004+00:00",
+  "inventory_sha256": "af602acacea123945236eb2ba05c463a48cf123f614a0c2ced374440a283b305",
+  "checks": ["Original PR-number set exactly equal to source snapshot", "Every head/base SHA matches", "Every Draft flag matches", "Every changed-file count matches", "Current main and public-release SHA bound", "Required inventory fields present", "Reason/owner/next action/release condition/forecast nonempty", "493 reverse-applies", "508 retains 93-file manifest and D classification"],
+  "limits": ["Original snapshot64 only; newly-created preparation PRs require separate accounting", "Policy classification is not merged/release/model acceptance", "Ahead/behind use current-main compare; PR file-list uses merge-base semantics"]
+}

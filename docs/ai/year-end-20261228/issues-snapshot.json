@@ -1,0 +1,308 @@
+{
+  "fetchWindowUtc": "2026-12-28T02:44Z/2026-12-28T02:47Z",
+  "note": "Tools fetched issues within this window; individual export times below are snapshot recording times, not GitHub updated_at.",
+  "issues": [
+    {
+      "id": 7208551047,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/515",
+      "title": "[MGX Research Lab] Badugi実controllerの固定50局面を抽出・再生検証",
+      "issue_number": 515,
+      "body": "Task ID MGX-LAB-BADUGI-REPLAY-50\nPriority P1\nOwner Codex\n\n## Objective\n既存の開発用記録からプリドロー20件と各交換・交換後BET各5件を固定し、実controllerの変更による回帰を検出する。\n\n## Scope\n#513 の既存FIT配札と検算済み精算、controller-v2を再利用。研究用の読み取りと再生検証に限定。既存CASH、教師、本番、独立評価の変更なし。\n\n## Done Conditions\n異なる50配札の指定局面を保存し、席・観測・合法手・追加額・交換・全席収支を機械照合する。欠落、改変時は失敗とし、差異を記録する。\n\n## Evidence\n出所・ハッシュ付き固定データ、再生レポート、異常系と再現テスト、独立QM。\n\n## Blockers / Dependencies\n#510、#513の凍結入力、checkpoint 31の推論環境。学習・昇格は対象外。",
+      "state": "open",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "assignees": null,
+      "labels": [
+        {
+          "name": "status:review",
+          "color": "5319E7",
+          "description": "Waiting for review or QM"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-12-23T06:58:09Z",
+      "updated_at": "2026-12-23T07:02:19Z",
+      "closed_at": null,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/515",
+      "display_title": "[MGX Research Lab] Badugi実controllerの固定50局面を抽出・再生検証",
+      "snapshotRecordedAt": "2026-12-28T02:47:50.350Z"
+    },
+    {
+      "id": 7279784327,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/517",
+      "title": "[MGX Research Lab] 用途別の配札利用台帳とCASH派生シードの重複拒否",
+      "issue_number": 517,
+      "body": "Task ID MGX-LAB-COHORT-REGISTRY\nPriority P1\nOwner Codex\n\nObjective: 学習・開発・検証・独立評価の配札の出所と利用履歴を追跡する。\nScope: 隔離研究用台帳と照合CLI。既存のCASH資産は読取のみ。\nDone Conditions: 利用目的・版・開封状態を検索し、同一配札に派生する別シード、重複、開封済み、由来不明を拒否。異常時は原子的に取り消す。\nEvidence: 独立したテスト・開発用原本との照合・未収録範囲を明示。\nDependencies: #491 #510 #513。",
+      "state": "open",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "assignees": null,
+      "labels": [
+        {
+          "name": "status:review",
+          "color": "5319E7",
+          "description": "Waiting for review or QM"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-12-25T22:56:33Z",
+      "updated_at": "2026-12-25T22:59:53Z",
+      "closed_at": null,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/517",
+      "display_title": "[MGX Research Lab] 用途別の配札利用台帳とCASH派生シードの重複拒否",
+      "snapshotRecordedAt": "2026-12-28T02:47:50.350Z"
+    },
+    {
+      "id": 7279860568,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/518",
+      "title": "[MGX Research Lab] 実controllerの新規開発配札100ペアによる再生・計算コスト検証",
+      "issue_number": 518,
+      "body": "Task ID MGX-LAB-DEV-100-PAIRS\nPriority P1\nOwner Codex\nObjective: HUの同一配札・席交換で100開発ペアを実行し、独立精算・観測・合法手と実行原価を検証。\nScope: #515 の50件回帰も同時に比較。小規模な機能診断。CASH開発原本は読取のみ。モデル採用や強度判定は範囲外。\nDone conditions: 凍結計画、事前重複拒否、200実ハンド、独立再計算、再現、経過時間・最大メモリ・保存量・30万換算、除外と未確認範囲を記録。\nEvidence: 研究用実行スクリプトと機械可読台帳・QM。\nDependencies: #510 #515 #517",
+      "state": "open",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "assignees": null,
+      "labels": [
+        {
+          "name": "status:review",
+          "color": "5319E7",
+          "description": "Waiting for review or QM"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-12-25T23:02:23Z",
+      "updated_at": "2026-12-25T23:07:15Z",
+      "closed_at": null,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/518",
+      "display_title": "[MGX Research Lab] 実controllerの新規開発配札100ペアによる再生・計算コスト検証",
+      "snapshotRecordedAt": "2026-12-28T02:47:50.350Z"
+    },
+    {
+      "id": 7299466766,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/619",
+      "title": "[MGX Research Lab] 来歴未検証のソルバー検算結果が教師候補の採否へ届く経路を監査する",
+      "issue_number": 619,
+      "body": "先行#618は報告の内部整合性と来歴の保証範囲を機械可読にした。次に現checkoutの教師候補登録・品質ゲート・Champion/Challenger経路で検算PASSがどう扱われるかを読取り専用で追跡する。来歴未検証やtrainingExport=falseのまま採用される経路の有無、未接続箇所と実際の保留条件を出典付きで記録する。モデル・教師・本線学習を変更せず、重み更新・新規評価配札・旧許可の再利用を行わない。実装要否は実際の呼出経路に基づいて決める。",
+      "state": "open",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "assignees": null,
+      "labels": [
+        {
+          "name": "status:review",
+          "color": "5319E7",
+          "description": "Waiting for review or QM"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-12-26T22:50:09Z",
+      "updated_at": "2026-12-26T22:55:53Z",
+      "closed_at": null,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/619",
+      "display_title": "[MGX Research Lab] 来歴未検証のソルバー検算結果が教師候補の採否へ届く経路を監査する",
+      "snapshotRecordedAt": "2026-12-28T02:47:50.350Z"
+    },
+    {
+      "id": 7299531503,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/620",
+      "title": "[MGX Research Lab] ソルバーの検算PASSを学習品質ゲートの合格と誤認しない回帰検査を追加する",
+      "issue_number": 620,
+      "body": "先行#619で検算結果と本線の学習品質ゲートの接続がないことを確認。現行の通常品質ゲートへ研究検算PASS形の合成入力を与えたとき、学習評価として合格しない挙動を既存テストへ追加する。report-onlyの終了0・recommendedTier文字列だけではgate.passedを代用できないことも検査する。既存ゲート契約の確認が目的。モデル更新・公開export・本番採用は実行しない。台帳の実手札等を使わず合成公開項目のみ。",
+      "state": "open",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "assignees": null,
+      "labels": [
+        {
+          "name": "status:review",
+          "color": "5319E7",
+          "description": "Waiting for review or QM"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-12-26T22:54:34Z",
+      "updated_at": "2026-12-26T22:57:38Z",
+      "closed_at": null,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/620",
+      "display_title": "[MGX Research Lab] ソルバーの検算PASSを学習品質ゲートの合格と誤認しない回帰検査を追加する",
+      "snapshotRecordedAt": "2026-12-28T02:47:50.350Z"
+    },
+    {
+      "id": 7299576798,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/621",
+      "title": "[MGX Research Lab] 未接続の教師候補受入を既存品質ゲートへ接続するPhase 2設計を具体化する",
+      "issue_number": 621,
+      "body": "先行#619/620の実経路を根拠に、既存の候補管理・学習器・品質ゲート・隔離CASを再利用する接続設計を既存監査/ロードマップ文書へ追記する。来歴照合、合法手、データ分離、重み更新なしの読取確認、再現評価、Champion維持、HOLD、独立QM、人間承認の実際の入口と未接続箇所を明示。新たな承認規則を創設せず既存規則を参照する。現在の研究PASSから自動採用できると説明しない。今回は設計とコード参照の検証のみ、学習・モデル更新・配布は実行しない。",
+      "state": "open",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "assignees": null,
+      "labels": [
+        {
+          "name": "status:review",
+          "color": "5319E7",
+          "description": "Waiting for review or QM"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-12-26T22:57:40Z",
+      "updated_at": "2026-12-26T23:01:51Z",
+      "closed_at": null,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/621",
+      "display_title": "[MGX Research Lab] 未接続の教師候補受入を既存品質ゲートへ接続するPhase 2設計を具体化する",
+      "snapshotRecordedAt": "2026-12-28T02:47:50.350Z"
+    },
+    {
+      "id": 7299645216,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/622",
+      "title": "[MGX Research Lab] 合成教師7行の出典・用途を既存reader前段で照合する開発用preflightを追加する",
+      "issue_number": 622,
+      "body": "先行#621で特定した最小単位。既存#530の人工7行を対象に外部固定の合成manifestと4用途の計画情報を照合し、developmentかつ既存sandbox-io-only範囲でのみ従来のread_batch/validateへ渡す。自己申告のreceiptだけでは許可にしない。既存pin/入力制約を緩めず、学習・評価用素材は受け付けない。成功でも実教師適格0・重み更新0・本番適格falseを集計。通常入口で用途不一致、出典欠損/置換、違法ターゲット、eligibility=trueを拒否する。非公開値やパスを失敗時にも表示しない。モデル実行・新配札・配布・本番接続なし。",
+      "state": "open",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "assignees": null,
+      "labels": [
+        {
+          "name": "status:review",
+          "color": "5319E7",
+          "description": "Waiting for review or QM"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-12-26T23:02:20Z",
+      "updated_at": "2026-12-26T23:07:29Z",
+      "closed_at": null,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/622",
+      "display_title": "[MGX Research Lab] 合成教師7行の出典・用途を既存reader前段で照合する開発用preflightを追加する",
+      "snapshotRecordedAt": "2026-12-28T02:47:50.350Z"
+    },
+    {
+      "id": 7238588506,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/516",
+      "title": "[Codex] MGX専用OSS技術検証 Phase 1",
+      "issue_number": 516,
+      "body": "## 目的\nMGXの対戦AIと開発品質を追加ライセンス費用なしで改善する。対象は本リポジトリ固有の技術のみ。\n## 作業指示\n- [ ] AGENTS.md、既存設計、依存関係、テスト、CI、ソルバーを棚卸しし重複を避ける。\n- [ ] OpenSpielのライセンス・対応ゲーム・CFR/MCCFRを確認し、独立PoCで既存エンジンとの接続可能性を検証。固定seed・比較対象・実測値を記録。30万ハンド評価は後続計画とする。\n- [ ] MGX専用Agent Skills（ルール、ソルバー、評価、UI、テスト）の最小構成を既存規約に沿って整備する。\n- [ ] MGX専用MCPは既存CLI等で代替できない場合のみ最小PoCを提案する。\n- [ ] 無料開発ツールの適用は既存テストと独立ブランチで検証する。\n## 対象外\n全社共通のエージェント統括・実行基盤・経営管理は本リポジトリの対象外。\n## 制約\n追加課金なし。秘密情報を外部無料APIへ送信しない。本番構成・DB・mainを変更しない。独立ブランチで作業しテスト結果と差分をPRにまとめる。未検証事項を成功扱いしない。外部アカウント接続や有料契約は人間承認を要する。\n## 成果物\n技術別の採用/保留/不採用、根拠URL、ライセンス、実測値、再現手順、リスク、次の実装タスクを日本語で報告。OpenSpielとMGX専用Skillsを優先する。",
+      "state": "open",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "assignees": null,
+      "labels": null,
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-12-24T06:19:40Z",
+      "updated_at": "2026-12-24T06:27:23Z",
+      "closed_at": null,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/516",
+      "display_title": "[Codex] MGX専用OSS技術検証 Phase 1",
+      "snapshotRecordedAt": "2026-12-28T02:47:50.350Z"
+    },
+    {
+      "id": 6996811026,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/507",
+      "title": "[Chief trial] Prepare an internal MGX customer and offer validation brief",
+      "issue_number": 507,
+      "body": "Status: running\nTask ID: MGX-CHIEF-SALES-PREPARATION-20261214\nPriority: P2\nOwner: Existing research/documentation executor; Chief review\n\n## Objective\nRemove sales-preparation work from the CEO by preparing one evidence-backed internal customer/offer validation brief during the approved Chief operating trial.\n\n## Scope\nRead published product evidence, current main/release identity, existing issues and research limitations. Separate current functionality from research candidates. Draft customer-problem hypotheses, evidence gaps and a next validation step without spending or outreach.\n\n## Done Conditions\n- [ ] One internal draft identifies candidate customer problems and actual evidence versus assumptions.\n- [ ] Published features, development candidates and unverified claims are separated.\n- [ ] No research gain is presented as a product guarantee, user learning gain, or business revenue.\n- [ ] A bounded next validation step, existing executor, Done condition and required CEO decision are stated.\n- [ ] Primary sources, retrieval times and limitations are linked.\n- [ ] Draft is stored in Company OS CANDIDATE/CHIEF and linked here.\n\n## Evidence\nHuman CEO approved the two-week MGX Chief operating plan on 2026-12-14 in the current Codex conversation.\nCanonical plan: enishi-lab-os/04_Operations/CHIEF-MGX-OPERATING-PLAN.md.\nOperating work: enishi-lab-os #10 / workflow-engine #221.\n\n## Blockers / Dependencies\nClaude report generation currently requires OAuth reauthentication. Product main and published release must be checked independently from the stale canonical local checkout. Current customer/revenue sources are not connected.\n\n## CEO Decision\nInternal research/draft preparation is authorized by the operating plan. No customer contact, pricing decision, external publication, advertising, contract, expenditure, model promotion, merge or deployment is authorized by this issue.\n\n## Initial draft\nSaved an explicitly unvalidated internal customer/offer hypothesis brief at enishi-lab-os/04_Operations/SPRINT-REPORTS/CANDIDATE/CHIEF/2026-12-14-sales-preparation-draft.md, preserved for review in https://github.com/Koki-Minoda/enishi-lab-os/pull/11.\nPublic release.json read on 2026-12-14 identified bb25f6709937b709cc28144ca7098caec06a38d1. Dynamic product features, customer needs, learning gains and revenue remain unverified. Next AI task: inspect the public feature surface and tie every offer claim to verified functionality; no outreach or spending.",
+      "state": "open",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "assignees": null,
+      "labels": null,
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-12-14T09:20:37Z",
+      "updated_at": "2026-12-14T09:29:09Z",
+      "closed_at": null,
+      "display_url": "https://github.com/Koki-Minoda/badugi-app/issues/507",
+      "display_title": "[Chief trial] Prepare an internal MGX customer and offer validation brief",
+      "snapshotRecordedAt": "2026-12-28T02:47:50.350Z"
+    },
+    {
+      "id": 7238725482,
+      "url": "https://github.com/Koki-Minoda/enishi-lab-os/issues/12",
+      "title": "[Codex] AI役員・全社共通AI基盤の無料OSS技術検証 Phase 1",
+      "issue_number": 12,
+      "body": "## 目的\n既存ENISHI-LAB-OSとAI役員制度を尊重し、追加ライセンス費用0円で実行能力を強化する。MGX等の個別プロダクトから統括基盤を分離する。\n## 作業指示\n- [ ] 既存Vault、役員定義、Chief of Staff週次監査、AGENTS.md、Skills、MCP、運用手順を棚卸しし、重複構築を避ける。\n- [ ] Antigravity無料枠・Remote Agents・並列実行・利用上限・データ利用条件を公式資料で確認し、既存Claude Code/Codexとの共存と安全な委譲手順を検証。\n- [ ] Gemma 4/Ollama/MLXの公式配布、ライセンス、モデルタグを確認し、MacBook M5 Pro 48GB向けの精度・速度・メモリ・構造化出力ベンチマークを作成。実機未実施は明記。\n- [ ] 全社共通Agent Skillsを既存役員定義から最小構成で整備し、Claude Code/Codex/Antigravity間の互換性を検証。\n- [ ] Google ADKとローカルモデル連携を最小PoCで検証。既存役員の役割・権限・承認・監査ログを維持し、必要な場合のみMCPを追加する。\n- [ ] Notebook、Markdown共同編集、Gemini Agent、Sheets AI等は無料条件・情報管理・既存環境との重複を評価し、必要なものだけ提案する。\n- [ ] MGX専用検証は badugi-app #516 に分離。共通基盤との接続仕様のみ定義する。\n## 制約\n追加課金なし。機密情報・経営情報を公開リポジトリや外部無料APIに送らない。既存Vaultと役員定義を破壊しない。独立ブランチで作業し、外部接続・権限変更・定期実行の有効化は人間承認を要する。未実測を成功扱いしない。\n## 成果物\n現状棚卸し、技術別採用判断、公式根拠URL、ライセンス、費用、再現手順、実測値、リスク、PR、週次監査への反映案を日本語で提出。共通SkillsとローカルAI検証を優先し、ADKは過剰設計を避ける。",
+      "state": "open",
+      "user": {
+        "login": "Koki-Minoda",
+        "name": "Koki-Minoda",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/60528522?v=4",
+        "id": 60528522
+      },
+      "assignees": null,
+      "labels": null,
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-12-24T06:27:33Z",
+      "updated_at": "2026-12-24T06:27:33Z",
+      "closed_at": null,
+      "display_url": "https://github.com/Koki-Minoda/enishi-lab-os/issues/12",
+      "display_title": "[Codex] AI役員・全社共通AI基盤の無料OSS技術検証 Phase 1",
+      "snapshotRecordedAt": "2026-12-28T02:47:50.350Z"
+    }
+  ]
+}

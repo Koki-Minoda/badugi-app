@@ -1,0 +1,647 @@
+{
+  "collected_at": "2026-12-28T02:46:43.769004+00:00",
+  "repository": "Koki-Minoda/badugi-app",
+  "main": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "prs": [
+    {
+      "number": 508,
+      "head": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756",
+      "base": "bb25f6709937b709cc28144ca7098caec06a38d1",
+      "base_ref": "main",
+      "updated": "2026-12-14T12:29:38Z",
+      "draft": true,
+      "changed_files": 93,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/508"
+    },
+    {
+      "number": 502,
+      "head": "8a441faa14dfcde963d8917f193c8f2716340b0e",
+      "base": "bb25f6709937b709cc28144ca7098caec06a38d1",
+      "base_ref": "main",
+      "updated": "2026-12-02T14:47:07Z",
+      "draft": true,
+      "changed_files": 4,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/502"
+    },
+    {
+      "number": 496,
+      "head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "base": "bb25f6709937b709cc28144ca7098caec06a38d1",
+      "base_ref": "main",
+      "updated": "2026-11-26T19:52:56Z",
+      "draft": true,
+      "changed_files": 90,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/496"
+    },
+    {
+      "number": 495,
+      "head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "base": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+      "base_ref": "codex/mgx-d03-entry-m2-integration-20261126",
+      "updated": "2026-11-26T19:53:25Z",
+      "draft": true,
+      "changed_files": 16,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/495"
+    },
+    {
+      "number": 494,
+      "head": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+      "base": "bb25f6709937b709cc28144ca7098caec06a38d1",
+      "base_ref": "main",
+      "updated": "2026-11-26T11:50:33Z",
+      "draft": true,
+      "changed_files": 75,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/494"
+    },
+    {
+      "number": 493,
+      "head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+      "base": "bb25f6709937b709cc28144ca7098caec06a38d1",
+      "base_ref": "main",
+      "updated": "2026-11-26T11:31:26Z",
+      "draft": true,
+      "changed_files": 1,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/493"
+    },
+    {
+      "number": 492,
+      "head": "6dab89665d04b35b35c81993aad3d40b8571be36",
+      "base": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+      "base_ref": "codex/mgx-d03-entry-m2-last-sources-20261126",
+      "updated": "2026-11-26T09:50:59Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/492"
+    },
+    {
+      "number": 490,
+      "head": "a2f8e0439a2e6da96128cd9d2b8082fe1b4ed2db",
+      "base": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+      "base_ref": "codex/mgx-d03-entry-m2-collector-20261126",
+      "updated": "2026-11-26T09:53:50Z",
+      "draft": true,
+      "changed_files": 3,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/490"
+    },
+    {
+      "number": 489,
+      "head": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+      "base": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+      "base_ref": "codex/mgx-d03-entry-m2-experiment-index-20261126",
+      "updated": "2026-11-26T08:30:44Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/489"
+    },
+    {
+      "number": 488,
+      "head": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+      "base": "8eeda5ef253846946f941418869f490f8179eee6",
+      "base_ref": "codex/mgx-d03-entry-m2-handtrace-index-20261126",
+      "updated": "2026-11-26T08:17:03Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/488"
+    },
+    {
+      "number": 487,
+      "head": "8eeda5ef253846946f941418869f490f8179eee6",
+      "base": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+      "base_ref": "codex/mgx-d03-entry-m2-handtrace-audit-20261126",
+      "updated": "2026-11-26T08:05:02Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/487"
+    },
+    {
+      "number": 486,
+      "head": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+      "base": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+      "base_ref": "codex/mgx-d03-entry-m2-source-aware-audit-20261126",
+      "updated": "2026-11-26T07:48:08Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/486"
+    },
+    {
+      "number": 485,
+      "head": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+      "base": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+      "base_ref": "codex/mgx-d03-entry-m2-collector-20261126",
+      "updated": "2026-11-26T06:37:47Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/485"
+    },
+    {
+      "number": 484,
+      "head": "17f337c1c9206758ad96c0233deaa4619483c896",
+      "base": "bb25f6709937b709cc28144ca7098caec06a38d1",
+      "base_ref": "main",
+      "updated": "2026-11-26T05:52:47Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/484"
+    },
+    {
+      "number": 482,
+      "head": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+      "base": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+      "base_ref": "codex/mgx-badugi-five-low-range",
+      "updated": "2026-11-26T06:03:34Z",
+      "draft": true,
+      "changed_files": 12,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/482"
+    },
+    {
+      "number": 481,
+      "head": "0434de04a9b655a7fdb7f9da2ad94a3cf429e9ab",
+      "base": "bb25f6709937b709cc28144ca7098caec06a38d1",
+      "base_ref": "main",
+      "updated": "2026-11-26T05:34:49Z",
+      "draft": true,
+      "changed_files": 8,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/481"
+    },
+    {
+      "number": 480,
+      "head": "6e3f249f5c70037378f86e2c403bfac11855b68a",
+      "base": "bb25f6709937b709cc28144ca7098caec06a38d1",
+      "base_ref": "main",
+      "updated": "2026-11-26T05:32:04Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/480"
+    },
+    {
+      "number": 477,
+      "head": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+      "base": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+      "base_ref": "codex/mgx-badugi-conditioned-deck-range",
+      "updated": "2026-11-25T01:56:11Z",
+      "draft": true,
+      "changed_files": 10,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/477"
+    },
+    {
+      "number": 475,
+      "head": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+      "base": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+      "base_ref": "codex/mgx-badugi-conditional-snow-20261118",
+      "updated": "2026-11-23T09:29:57Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/475"
+    },
+    {
+      "number": 460,
+      "head": "e334f28aec72060eb8ebd52f94ce3cd703c45c6e",
+      "base": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+      "base_ref": "codex/mgx-iron-leak-discovery-20261118",
+      "updated": "2026-11-21T09:48:32Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/460"
+    },
+    {
+      "number": 456,
+      "head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+      "base": "c15e307244e891c38b254663586f43acfd74c81b",
+      "base_ref": "codex/mgx-mobile-cash-mtt-crosscheck",
+      "updated": "2026-11-21T06:30:36Z",
+      "draft": true,
+      "changed_files": 22,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/456"
+    },
+    {
+      "number": 430,
+      "head": "d5e2e55c18bc12f0ab5aa93b7c656954144f799c",
+      "base": "45c7a36627be2d632884b426accb546b16a8bc10",
+      "base_ref": "main",
+      "updated": "2026-11-21T05:38:53Z",
+      "draft": true,
+      "changed_files": 4,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/430"
+    },
+    {
+      "number": 413,
+      "head": "b6f01cbdaac5c4a1697bd3adc1f1a4beb7676444",
+      "base": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+      "base_ref": "codex/mgx-iron-leak-discovery-20261118",
+      "updated": "2026-11-18T11:02:56Z",
+      "draft": true,
+      "changed_files": 6,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/413"
+    },
+    {
+      "number": 412,
+      "head": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+      "base": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+      "base_ref": "codex/mgx-badugi-conditional-snow-20261118",
+      "updated": "2026-11-18T10:52:50Z",
+      "draft": true,
+      "changed_files": 3,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/412"
+    },
+    {
+      "number": 408,
+      "head": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+      "base": "2a618d2756c9d021d5c0ed0c6da92e320a4f9b52",
+      "base_ref": "main",
+      "updated": "2026-11-18T08:36:19Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/408"
+    },
+    {
+      "number": 406,
+      "head": "f343ecc3df11efa2999a6766ef9b9df5397309ec",
+      "base": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+      "base_ref": "codex/mgx-badugi-conditional-snow-20261118",
+      "updated": "2026-11-18T08:44:34Z",
+      "draft": true,
+      "changed_files": 5,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/406"
+    },
+    {
+      "number": 403,
+      "head": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+      "base": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+      "base_ref": "codex/mgx-badugi-hand-aware-train-20261118",
+      "updated": "2026-11-18T07:45:02Z",
+      "draft": true,
+      "changed_files": 4,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/403"
+    },
+    {
+      "number": 401,
+      "head": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+      "base": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+      "base_ref": "codex/mgx-badugi-range-action-ev-20261118",
+      "updated": "2026-11-18T01:54:26Z",
+      "draft": true,
+      "changed_files": 4,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/401"
+    },
+    {
+      "number": 399,
+      "head": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+      "base": "f545cd182b8bfce177a026ae7ecab85e50443369",
+      "base_ref": "codex/mgx-badugi-history-profile-20261118",
+      "updated": "2026-11-18T01:07:47Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/399"
+    },
+    {
+      "number": 398,
+      "head": "f545cd182b8bfce177a026ae7ecab85e50443369",
+      "base": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+      "base_ref": "codex/mgx-badugi-conditional-range-20261118",
+      "updated": "2026-11-17T23:52:41Z",
+      "draft": true,
+      "changed_files": 7,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/398"
+    },
+    {
+      "number": 397,
+      "head": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+      "base": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+      "base_ref": "codex/mgx-badugi-public-range-belief-20261117",
+      "updated": "2026-11-17T23:00:15Z",
+      "draft": true,
+      "changed_files": 5,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/397"
+    },
+    {
+      "number": 395,
+      "head": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+      "base": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+      "base_ref": "codex/mgx-iron-hand-aware-known-opponents-20261117",
+      "updated": "2026-11-17T22:54:10Z",
+      "draft": true,
+      "changed_files": 11,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/395"
+    },
+    {
+      "number": 394,
+      "head": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+      "base": "9217041d6187fe31054e43d4e0694d8829a75e14",
+      "base_ref": "codex/mgx-iron-nine-low-value-diagnostic-20261117",
+      "updated": "2026-11-17T12:14:45Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/394"
+    },
+    {
+      "number": 392,
+      "head": "9217041d6187fe31054e43d4e0694d8829a75e14",
+      "base": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+      "base_ref": "codex/mgx-iron-k-pat-first-street-diagnostic-20261117",
+      "updated": "2026-11-17T11:43:49Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/392"
+    },
+    {
+      "number": 391,
+      "head": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+      "base": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+      "base_ref": "codex/mgx-iron-occupied-seat-observation-20261117",
+      "updated": "2026-11-17T11:30:35Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/391"
+    },
+    {
+      "number": 390,
+      "head": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+      "base": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+      "base_ref": "codex/mgx-iron-anchor-rate-20261117",
+      "updated": "2026-11-17T10:39:24Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/390"
+    },
+    {
+      "number": 387,
+      "head": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+      "base": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+      "base_ref": "codex/mgx-iron-constrained-update-20261117",
+      "updated": "2026-11-17T10:01:16Z",
+      "draft": true,
+      "changed_files": 1,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/387"
+    },
+    {
+      "number": 386,
+      "head": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+      "base": "a22722dc79d59717750da1e65e8f242d72602c35",
+      "base_ref": "codex/mgx-iron-unknown-opponents-20261117",
+      "updated": "2026-11-17T09:16:50Z",
+      "draft": true,
+      "changed_files": 3,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/386"
+    },
+    {
+      "number": 361,
+      "head": "a22722dc79d59717750da1e65e8f242d72602c35",
+      "base": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+      "base_ref": "codex/mgx-iron-no-anchor-20261117",
+      "updated": "2026-11-17T05:02:36Z",
+      "draft": true,
+      "changed_files": 7,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/361"
+    },
+    {
+      "number": 360,
+      "head": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+      "base": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+      "base_ref": "codex/mgx-iron-cycle3-20261117",
+      "updated": "2026-11-17T04:20:35Z",
+      "draft": true,
+      "changed_files": 1,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/360"
+    },
+    {
+      "number": 359,
+      "head": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+      "base": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+      "base_ref": "codex/mgx-iron-next-cycle-20261117",
+      "updated": "2026-11-17T03:52:04Z",
+      "draft": true,
+      "changed_files": 1,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/359"
+    },
+    {
+      "number": 358,
+      "head": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+      "base": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+      "base_ref": "codex/mgx-iron-alt-next-20261117",
+      "updated": "2026-11-17T03:27:02Z",
+      "draft": true,
+      "changed_files": 1,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/358"
+    },
+    {
+      "number": 357,
+      "head": "32d93ccdc0b3277f42596cc170bb99339cf07ff2",
+      "base": "befdf20cd8e5e68b81f9e4346a4f39e2039cfd7d",
+      "base_ref": "codex/mgx-personal-results",
+      "updated": "2026-11-17T03:23:30Z",
+      "draft": true,
+      "changed_files": 4,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/357"
+    },
+    {
+      "number": 353,
+      "head": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+      "base": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+      "base_ref": "main",
+      "updated": "2026-11-17T03:02:27Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/353"
+    },
+    {
+      "number": 351,
+      "head": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+      "base": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+      "base_ref": "codex/mgx-iron-phase2-alternative-curriculum-20261117",
+      "updated": "2026-11-17T03:26:47Z",
+      "draft": true,
+      "changed_files": 1,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/351"
+    },
+    {
+      "number": 350,
+      "head": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+      "base": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+      "base_ref": "main",
+      "updated": "2026-11-17T02:26:47Z",
+      "draft": true,
+      "changed_files": 15,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/350"
+    },
+    {
+      "number": 348,
+      "head": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+      "base": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+      "base_ref": "main",
+      "updated": "2026-11-17T03:49:29Z",
+      "draft": true,
+      "changed_files": 3,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/348"
+    },
+    {
+      "number": 347,
+      "head": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+      "base": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+      "base_ref": "codex/mgx-iron-phase2-continuation-20261117",
+      "updated": "2026-11-17T01:04:29Z",
+      "draft": true,
+      "changed_files": 3,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/347"
+    },
+    {
+      "number": 346,
+      "head": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+      "base": "0ab28b739839c59d955b423858287ddde076be7e",
+      "base_ref": "main",
+      "updated": "2026-11-17T00:11:43Z",
+      "draft": true,
+      "changed_files": 8,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/346"
+    },
+    {
+      "number": 344,
+      "head": "c5512cb93acb0e5140f359adbe92c948c4367b62",
+      "base": "0ab28b739839c59d955b423858287ddde076be7e",
+      "base_ref": "main",
+      "updated": "2026-11-16T14:39:22Z",
+      "draft": true,
+      "changed_files": 5,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/344"
+    },
+    {
+      "number": 341,
+      "head": "53f1e99c1fd141d12547d0897e5f40138cf41045",
+      "base": "0ab28b739839c59d955b423858287ddde076be7e",
+      "base_ref": "main",
+      "updated": "2026-11-16T11:01:16Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/341"
+    },
+    {
+      "number": 331,
+      "head": "912ff79388e9587a0a5b8ffde3d15eeff97eb889",
+      "base": "dd571b0370f026171d5217a90fa9b70c4460a811",
+      "base_ref": "main",
+      "updated": "2026-11-15T23:33:42Z",
+      "draft": true,
+      "changed_files": 3,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/331"
+    },
+    {
+      "number": 322,
+      "head": "63b4ea15a369534315bca7315dc324d479fce7f7",
+      "base": "b79198824bb74ca0db9c3d59b9797c3c0a23a887",
+      "base_ref": "main",
+      "updated": "2026-11-08T16:22:54Z",
+      "draft": true,
+      "changed_files": 1,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/322"
+    },
+    {
+      "number": 304,
+      "head": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "base": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+      "base_ref": "main",
+      "updated": "2026-11-17T03:12:26Z",
+      "draft": true,
+      "changed_files": 9,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/304"
+    },
+    {
+      "number": 300,
+      "head": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "base": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+      "base_ref": "main",
+      "updated": "2026-11-02T02:45:40Z",
+      "draft": true,
+      "changed_files": 3,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/300"
+    },
+    {
+      "number": 298,
+      "head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "base": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+      "base_ref": "main",
+      "updated": "2026-11-02T04:13:01Z",
+      "draft": true,
+      "changed_files": 33,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/298"
+    },
+    {
+      "number": 297,
+      "head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "base": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+      "base_ref": "main",
+      "updated": "2026-11-02T02:24:31Z",
+      "draft": true,
+      "changed_files": 3,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/297"
+    },
+    {
+      "number": 284,
+      "head": "8d1470c5de55504e9fcdaf7ba93da43791ef8699",
+      "base": "0e1a62b1a296fa2f5d8829e0c86af2e697b4058a",
+      "base_ref": "main",
+      "updated": "2026-11-01T05:43:44Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/284"
+    },
+    {
+      "number": 283,
+      "head": "9c69707ac5fd2946431b98c88bb450ea8c97671d",
+      "base": "0e1a62b1a296fa2f5d8829e0c86af2e697b4058a",
+      "base_ref": "main",
+      "updated": "2026-11-01T05:33:06Z",
+      "draft": true,
+      "changed_files": 4,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/283"
+    },
+    {
+      "number": 281,
+      "head": "94f620690736818a8e5313b3887cbce963b9550a",
+      "base": "e66853e335f1cba8bdd8a6bf4d9cf864193d0eaa",
+      "base_ref": "main",
+      "updated": "2026-11-01T03:33:41Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/281"
+    },
+    {
+      "number": 266,
+      "head": "578daa15cf6882ead917b13c184e60710f3cf227",
+      "base": "c03ae0b47504a7960d5b3416829b1bd290824b5d",
+      "base_ref": "main",
+      "updated": "2026-10-27T23:43:16Z",
+      "draft": true,
+      "changed_files": 4,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/266"
+    },
+    {
+      "number": 265,
+      "head": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+      "base": "43b9ead7a7dbd5ccbb6b9e46f17be3529dae3771",
+      "base_ref": "main",
+      "updated": "2026-10-29T00:08:08Z",
+      "draft": true,
+      "changed_files": 4,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/265"
+    },
+    {
+      "number": 263,
+      "head": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+      "base": "c03ae0b47504a7960d5b3416829b1bd290824b5d",
+      "base_ref": "main",
+      "updated": "2026-10-28T01:19:24Z",
+      "draft": true,
+      "changed_files": 39,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/263"
+    },
+    {
+      "number": 18,
+      "head": "f1ea656d575c5c3168688f021d9746e2e0e310e0",
+      "base": "6a0cd89c6e78631b285a755bc723e47c5364e26c",
+      "base_ref": "feature/d-04-next-actor-unify",
+      "updated": "2026-08-11T02:32:17Z",
+      "draft": true,
+      "changed_files": 2,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/18"
+    }
+  ]
+}

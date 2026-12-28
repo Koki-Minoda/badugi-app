@@ -1,0 +1,108 @@
+{
+  "retrieved_at": "2026-12-28T02:48:39.792Z",
+  "job": {
+    "jobs": [
+      {
+        "id": 133253504913,
+        "name": "cold-initialization",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 43854011516,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v6",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-node@v6",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run npm ci --legacy-peer-deps",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run npx playwright install --with-deps webkit",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Exercise cold WebKit ONNX initialization and record memory",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Repeat the original real-controller failure case",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Preserve diagnostic evidence",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Post Run actions/setup-node@v6",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          },
+          {
+            "name": "Post Run actions/checkout@v6",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17
+          }
+        ]
+      }
+    ]
+  },
+  "excerpts": [
+    "2026-11-16T11:02:06.0742810Z {\"round\":0,\"successes\":2,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:02:18.4867285Z {\"round\":5,\"successes\":12,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:02:29.7363279Z {\"round\":10,\"successes\":22,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:02:40.2936056Z {\"round\":15,\"successes\":32,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:02:50.5399645Z {\"round\":20,\"successes\":42,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:03:01.0374065Z {\"round\":25,\"successes\":52,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:03:11.4156816Z {\"round\":30,\"successes\":62,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:03:21.5616322Z {\"round\":35,\"successes\":72,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:03:31.4952648Z {\"round\":40,\"successes\":82,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:03:41.7200789Z {\"round\":45,\"successes\":92,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:03:52.6887955Z {\"round\":50,\"successes\":102,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:04:03.3995984Z {\"round\":55,\"successes\":112,\"failures\":0,\"cgroupCurrent\":null}",
+    "2026-11-16T11:04:20.3537832Z sort: fflush failed: 'standard output': Broken pipe",
+    "2026-11-16T11:04:20.3548339Z sort: write error",
+    "2026-11-16T11:05:49.5436655Z sort: fflush failed: 'standard output': Broken pipe",
+    "2026-11-16T11:05:49.5465089Z sort: write error",
+    "2026-11-16T11:06:34.1366719Z sort: fflush failed: 'standard output': Broken pipe",
+    "2026-11-16T11:06:34.1391986Z sort: write error",
+    "2026-11-16T11:07:40.9831989Z sort: fflush failed: 'standard output': Broken pipe",
+    "2026-11-16T11:07:40.9832802Z sort: write error",
+    "2026-11-16T11:09:17.1560015Z   30 passed (5.1m)",
+    "2026-11-16T11:09:19.1899518Z Artifact webkit-ort-init-diagnostic has been successfully uploaded! Final size is 80212 bytes. Artifact ID is 14220647114"
+  ],
+  "limitation": "Only selected log excerpts retained; diagnostic success is not root-cause proof. cgroupCurrent was null in progress rows."
+}

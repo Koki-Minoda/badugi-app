@@ -1,0 +1,125 @@
+{
+  "purpose": "Official sources read through web tool; subsequent HTTP content hashes record retrieval identity only. Mutable upstream main/master and website pages are not approved dependency versions.",
+  "sources": [
+    {
+      "requestedUrl": "https://raw.githubusercontent.com/google-deepmind/open_spiel/master/LICENSE",
+      "observedAt": "2026-12-28T02:52:59.014976+00:00",
+      "finalUrl": "https://raw.githubusercontent.com/google-deepmind/open_spiel/master/LICENSE",
+      "httpStatus": 200,
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "requestedUrl": "https://raw.githubusercontent.com/google/adk-python/main/LICENSE",
+      "observedAt": "2026-12-28T02:52:59.015409+00:00",
+      "finalUrl": "https://raw.githubusercontent.com/google/adk-python/main/LICENSE",
+      "httpStatus": 200,
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "requestedUrl": "https://raw.githubusercontent.com/ollama/ollama/main/LICENSE",
+      "observedAt": "2026-12-28T02:52:59.015529+00:00",
+      "finalUrl": "https://raw.githubusercontent.com/ollama/ollama/main/LICENSE",
+      "httpStatus": 200,
+      "bytes": 1058,
+      "sha256": "5934ed2ce0d15154bcdb9c85203210abac0da4314af34081e36df4599f90b226"
+    },
+    {
+      "requestedUrl": "https://raw.githubusercontent.com/ml-explore/mlx/main/LICENSE",
+      "observedAt": "2026-12-28T02:52:59.015651+00:00",
+      "finalUrl": "https://raw.githubusercontent.com/ml-explore/mlx/main/LICENSE",
+      "httpStatus": 200,
+      "bytes": 1066,
+      "sha256": "ccfab7ccb2ea306f71531c8ca77bb55507606cd90768b1e32b8b52ab5b48cf01"
+    },
+    {
+      "requestedUrl": "https://gemma.ai/models/gemma-4/model-card/",
+      "observedAt": "2026-12-28T02:52:59.015746+00:00",
+      "finalUrl": "https://gemma.ai/models/gemma-4/model-card/",
+      "httpStatus": 200,
+      "bytes": 145391,
+      "sha256": "c26b53e38d8c0eaf7efb55bdf2e718114c29e4cba2fdde9d702538cf845b3e25"
+    },
+    {
+      "requestedUrl": "https://gemma.ai/resources/apache-2/",
+      "observedAt": "2026-12-28T02:52:59.246215+00:00",
+      "finalUrl": "https://gemma.ai/resources/apache-2/",
+      "httpStatus": 200,
+      "bytes": 128721,
+      "sha256": "3b9788d5b955219dbd39532eb1e632e3e84113e9dc275d9388490071905f9415"
+    },
+    {
+      "requestedUrl": "https://docs.ollama.com/faq",
+      "observedAt": "2026-12-28T02:52:59.285221+00:00",
+      "finalUrl": "https://docs.ollama.com/faq",
+      "httpStatus": 200,
+      "bytes": 323781,
+      "sha256": "e9ee8f464bc90be9751b64f5075bbca8cfe9908cf553afbeae2381d8fe2bc2a6"
+    },
+    {
+      "requestedUrl": "https://antigravity.google/terms/",
+      "observedAt": "2026-12-28T02:52:59.294368+00:00",
+      "finalUrl": "https://antigravity.google/terms/",
+      "httpStatus": 200,
+      "bytes": 150486,
+      "sha256": "5470dadb2c6f1c8de7741bdee33581760e27027efda661891c413c67dff365f8"
+    },
+    {
+      "requestedUrl": "https://antigravity.google/privacy/",
+      "observedAt": "2026-12-28T02:52:59.301559+00:00",
+      "finalUrl": "https://antigravity.google/privacy/",
+      "httpStatus": 200,
+      "bytes": 144010,
+      "sha256": "d26f0a48a333d272f53e262bcf4793e680efa8d530b2eb133f711b857b97afe5"
+    },
+    {
+      "requestedUrl": "https://antigravity.google/pricing/",
+      "observedAt": "2026-12-28T02:52:59.326636+00:00",
+      "finalUrl": "https://antigravity.google/pricing/",
+      "httpStatus": 200,
+      "bytes": 296305,
+      "sha256": "b516c2ca7cd1611a1c91e1ff0992cffc7d0e3bc0683a452c2e05f4b3bcf0b2cf"
+    },
+    {
+      "requestedUrl": "https://aistudio.google.com/docs/terms",
+      "observedAt": "2026-12-28T02:52:59.331883+00:00",
+      "finalUrl": "https://aistudio.google.com/docs/terms",
+      "httpStatus": 200,
+      "bytes": 65200,
+      "sha256": "38e9e84562d210c090ad958e3484ff071fb43d69f61e1e662e1e0f5a3b4fa35c"
+    },
+    {
+      "requestedUrl": "https://support.google.com/gemininotebook/answer/17004255?hl=en",
+      "observedAt": "2026-12-28T02:52:59.447109+00:00",
+      "finalUrl": "https://support.google.com/gemininotebook/answer/17004255?hl=en",
+      "httpStatus": 200,
+      "bytes": 1580712,
+      "sha256": "8958ef5b98ba8daef0ae73868f8d971c1c3ed1756c1c983c9a0b690cf988b131"
+    },
+    {
+      "requestedUrl": "https://support.google.com/docs/answer/10381817?hl=en",
+      "observedAt": "2026-12-28T02:52:59.463680+00:00",
+      "finalUrl": "https://support.google.com/docs/answer/10381817?hl=en",
+      "httpStatus": 200,
+      "bytes": 1659964,
+      "sha256": "e3d358123867d2fee1389d52fa87660a92ec201c3103e76fa08f493e4687552d"
+    },
+    {
+      "requestedUrl": "https://support.google.com/docs/answer/14615114?hl=en-NZ",
+      "observedAt": "2026-12-28T02:52:59.487369+00:00",
+      "finalUrl": "https://support.google.com/docs/answer/14615114?hl=en-NZ",
+      "httpStatus": 200,
+      "bytes": 1675504,
+      "sha256": "d10902d37ea37cf68ac5ad7fea5abdd36c7d85c32357dfa755e31907cedb1462"
+    },
+    {
+      "requestedUrl": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "observedAt": "2026-12-28T02:52:59.727079+00:00",
+      "finalUrl": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "httpStatus": 200,
+      "bytes": 1771527,
+      "sha256": "848905959a7aeb8f21de29e1dcd66150b914cbafcce46397512f0ba7c3c13655"
+    }
+  ]
+}

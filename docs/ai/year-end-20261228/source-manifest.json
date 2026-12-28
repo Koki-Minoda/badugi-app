@@ -1,0 +1,36 @@
+{
+  "observedAt": "2026-12-28T02:47:50.438047+00:00",
+  "checkout": "/Users/koki/.codex/worktrees/mgx-react-router-security-20261202/badugi-app",
+  "HEAD": "1cd8e1de0e9f5664b0745ccf823b10d80c3c237f",
+  "status": "dirty active research worktree; read only; hashes are per observation, not commit attestation",
+  "sources": [
+    {
+      "path": "/Users/koki/.codex/worktrees/mgx-react-router-security-20261202/badugi-app/docs/ai/MGX_RESEARCH_LAB.md",
+      "sha256": "4683729c1877c2c15e0bb5ad7086967927abbe9e0864ed90ae37e2623b34800e"
+    },
+    {
+      "path": "/Users/koki/.codex/worktrees/mgx-react-router-security-20261202/badugi-app/docs/ai/research-lab/ROADMAP_20270331.md",
+      "sha256": "bcccb9d0a76f7d2569aad4eda5490b0c2e7b8356c699833b3e42e481cda0e1a8"
+    },
+    {
+      "path": "/Users/koki/.codex/worktrees/mgx-react-router-security-20261202/badugi-app/docs/ai/research-lab/20261226/BADUGI_SOLVER_AUDIT.md",
+      "sha256": "212b717b421a146a070adcfdba7c95bb50971bafbfd318d431baf85539aa149f"
+    },
+    {
+      "path": "/Users/koki/.codex/worktrees/mgx-react-router-security-20261202/badugi-app/docs/ai/research-lab/20261226/cohorts/README.md",
+      "sha256": "7335d5d7d436070dbe84f84ef53455eab2fe4725eb491b8df40afd8d2f13464e"
+    },
+    {
+      "path": "/Users/koki/.codex/worktrees/mgx-react-router-security-20261202/badugi-app/docs/ai/research-lab/20261223/controller-replay/README.md",
+      "sha256": "224b090e6b2469c38752b8a6e9c444c7bf7bbf1c51bacd5d4e0900f1def58486"
+    },
+    {
+      "path": "/Users/koki/.codex/worktrees/mgx-react-router-security-20261202/badugi-app/docs/ai/research-lab/20261221/README.md",
+      "sha256": "f54837aefa677dc1159177962add2adacd567bd0090ac7a4868d2f2e9abe6e2d"
+    },
+    {
+      "path": "/Users/koki/.codex/worktrees/mgx-react-router-security-20261202/badugi-app/scripts/rl/kuhn_research.py",
+      "sha256": "ac325447ad1b5effcfd3f5fe131f288d127e6a6aa103396be6c17df4be078c99"
+    }
+  ]
+}

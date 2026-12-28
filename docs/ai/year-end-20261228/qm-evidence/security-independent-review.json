@@ -1,0 +1,20 @@
+{
+  "head": "e939701aa57c37ae957fbb2553385454674865e7",
+  "base": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "reviewer_independence": "Separate QM execution context, no implementation edits; same model family is a limitation",
+  "blocking_findings": [],
+  "independently_run": {
+    "command": "/Users/koki/.local/share/mise/installs/node/22.20.0/bin/node --test scripts/ci/*dependency-security.test.mjs",
+    "pass": 11,
+    "fail": 0,
+    "production_lock_path_records_equal": 58,
+    "changed_records_all_dev": ["node_modules/cssesc", "node_modules/entities", "node_modules/parse5", "node_modules/postcss-selector-parser"]
+  },
+  "record_count_note": "58 lock paths differ in definition from the Developer OSV report's 54 unique production packages",
+  "official_advisories_verified": [
+    {"url":"https://github.com/advisories/GHSA-wp8c-jm64-5g84","fixed":"8.1.1"},
+    {"url":"https://github.com/advisories/GHSA-67xj-gfww-g738","fixed":"7.1.8"}
+  ],
+  "ci_wiring": "Existing .github/workflows/deploy-mgx-prod-01.yml dependency-security uses scripts/ci/*dependency-security.test.mjs and includes the new test",
+  "remaining": ["completed exact-head remote CI", "separate combined #502 SHA validation", "Human CEO merge/release gate"]
+}

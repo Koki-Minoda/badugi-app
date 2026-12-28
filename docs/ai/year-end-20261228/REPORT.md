@@ -1,0 +1,88 @@
+# ENISHI-LAB 年内PR収束・役員改善実行報告 — 2026-12-28
+
+Status: CANDIDATE。Codex実行担当の集計。既存ClaudeのChief本文は別の限定要約と独立内容レビューを参照。これは12/28着手成果であり、12/31最終報告・Gate-7 Final Acceptanceではない。
+
+## 1. CEO向け総括
+
+未統合64PRを全件取得し、重複なくA〜F分類、未分類0の台帳と依存/次行動/解除条件を作成した。独立QMが元64件に1990項目照合、欠落・余分・重複0を確認。分類しただけで統合完了とは扱わない。
+
+#502の必要4fileを現mainへ実際に分離し、main共通のdev依存脆弱性2件を修正、結合候補6265db1bを作った。Coach #298の自己review空白回避を再現し、純Gateのみ別branch3328a31cで修正。実装者と別コンテキストのQM確認済み。#508は93file一括統合を行わず復元bundleと分離manifestを作成。#507顧客資料、研究/HOLD/30万条件、CEO学習案、費用/利用条件資料も作成した。
+
+main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削除・未使用評価データ消費は各0。既存定期Chief日次枠は本日朝も上限失敗していたが、今回CEOの明示承認を受け実行modelだけgpt-6.1-solへ変更・再読取した。次回実行成功は未確認。
+
+## 2. PR総数と対応状況
+
+取得完了2026-12-28 02:46 UTC前後、最終再取得 **2026-12-28 12:04:04 JST**。open64、Draft64、追加/消滅/head変更0。今回新規PR作成0。独立branchesは元PRと重複計上しない。
+
+| 状態/方針 | 件数 | 意味 |
+|---|---:|---|
+| 今回対象から統合済み | 0 | 実績。過去merge済#509はこの64件に含めない |
+| A 統合候補/優先統合 | 3 | #502/#430/#284。未承認・全Gate完了でない |
+| B 部分採用 | 12 | #263/#265/#297/#298/#300/#304/#322/#348/#350/#353/#357/#408 |
+| C 代替・統合済み | 2 | #493全delta採用済、#456制御差分は#509採用済で研究残を保全 |
+| D 研究保存 | 44 | #508等。研究完了・全原本完全保全の宣言ではない |
+| E 保留 | 3 | #266Windows条件、#281学習劣化、#283実controller評価 |
+| F 終了候補 | 0 | 不要と断定する十分な証拠を得た対象なし |
+| 未分類 | 0 | A〜F合計64、PRごと一分類 |
+
+全件のhead/base/main差分・競合・CI・依存・担当・未確認・年内見込みは [PR-INVENTORY.md](PR-INVENTORY.md)、機械可読版 [pr-inventory.json](pr-inventory.json)。個別値は本文の旧状態より取得SHAを優先。
+
+## 3. 優先PRの変更・検証・レビュー・残課題
+
+| 対象 | 実際に進めたこと | 検証と残課題 |
+|---|---|---|
+| #502/#501 | 旧head8a441faa、1ahead/11behind、4file360行を現mainへ分離。依存修正との結合head6265db1bをremote独立branchへ保存 | 同SHAローカルMTT8、security11、audit全402/prod54両0、tier13016pass1skip、safety50/54/65/66、lint/build成功。独立31assertions/257合成観測成功。GitHub standard QA/security進行中、MTT8自体はworkflow未接続でローカル実施のみ。現main publicMTT/paidTransition producer不在、実controllerbridge/学習契約/強度/正式採用は未完 |
+| #679 security | parse5 8.1.1、selector-parser7.1.8の最小dev overrideとregressionを作成e939701a。結合6265へ採用 | production lock58path完全不変（OSV54uniqueとは定義別）、Node22互換/独立11成功。旧FAIL/cancelを保全 |
+| #508 | 現82ahead/81behind・93file・競合を取得。218362byte incremental Git bundleと93file/blob依存sliceを保存 | bundle SHA/verify成功。前提commit0ab28b73は現main履歴に存在。学習/collectionなし。#493重複と#494/#496累積、Lab現作業との重複を分離。研究原本全体の完全保全や一括採用を宣言しない |
+| #417/#509/#456 | 公開main43959429一致、#509採用と#456buffer4file同blobを独立確認。最小実機計画を作成 | 12/21物理iPhoneのscripted DOM7切替/15handsは既存証拠。通常profile実指操作の原症状は未確認、#417open/blocked維持。CEOに途中E2Eを委ねず端末アクセス担当の引受を待つ |
+| #298/#295 | 旧純Gateで同一担当名の末尾空白を使う自己review回避を再現。2fileだけ3328a31cへ分離しtrim比較と8回帰を追加 | before3新規回帰fail→after28pass、独立28pass、lint/build。runtime接続・実人間識別/証拠真正性・同SHA CI・戦略認定は未完。正式Coach0/4という最新取得記録を維持 |
+| #123/#304/#350/#357 | v1完成条件、履歴→Replay→Drill/保留Gateへの貢献を対応付け。競合/旧baseを分離対象として記録 | 学習ループ完成/実機/ユーザー価値/戦略根拠の認定は未完。#304はUIとworkflowを分けるB、#350競合B、#357親#349を確認後B |
+| #284/#184 | 元PR2fileを現mainへ分離bc52b855。既存D01/S01 engineでpot0→expected3の2回帰失敗を再現して修正 | after7pass、safety50/54/65/68、build/lint成功。初回共用depsのVite拒否はtests0で保存しlocal offline install後に全回帰成功。独立QM確認中、同SHA CI/security・モデル契約/実EVは残 |
+| #430 | Aとして現main差分・依存・旧CI/未確認を記録 | MTT待機短縮は現main分離未着手。次実装担当受諾を確認し回帰を先に行う |
+
+全候補のSHA/branch/compare/CIは [candidate-evidence.json](candidate-evidence.json)。正式GitHub review投稿0、子コンテキストQMは [qm-review.md](qm-review.md)。独立性の制約も同報告に記録。
+
+## 4. AI役員別成果と未完了
+
+[EXECUTION-TRACKER.md](EXECUTION-TRACKER.md)で「候補」「引受」「着手」「作成/検証」「独立確認」を分離。AI-001/002は登録active、CTO/CMO/CFO/Legalは未登録。新役員を登録したり肩書だけで稼働実績を作らない。既存Developer/QM責務と調査文書担当が本セッションの実作業を引受済み。
+
+Chief: 全体集計と欠落検査、既存Claude実生成を実施。自由生成2稿はevidence逸脱を独立検出して不採用、原本保全。限定要約を別生成して独立確認対象にした。生成/保存/配送/定期成功を分離。Developer: #502/security/Coachの変更branch。QM: 差分・合成特性・security・台帳の独立確認。CIO観点: 研究来歴/HOLD/費用/停止線。CMO観点: #507公開SHA更新と5名計画。CFO観点: 請求1件のみ確認、月間合計未確認。Legal観点: 公式15出典、採用版/実account条件未確認。
+
+## 5. MGX v1完成への進捗
+
+完成条件の正本は[#123](https://github.com/Koki-Minoda/badugi-app/issues/123)、限定Coachは[#295](https://github.com/Koki-Minoda/badugi-app/issues/295)。本実行は品質Gateの欠陥を除き、履歴/練習PRの採用範囲を狭めた準備。公開プレイ機能・完成Gateを増やしたとは数えない。残る優先は実機安定/Cash-MTT、v1 Play/UI、根拠付き限定Coach・学習ループ、重点種目実controller評価。全37種目拡張や研究実験本数を完成指標にしない。
+
+## 6. 研究・CEO競技学習・顧客検証
+
+[研究/学習資料](mgx-research-and-learning.md)に#515/#517/#518/#619〜622を整理。Labは#676等まで進行しており同作業を重複起動しなかった。既存30万学習環境ベンチ、known HUのコスト外挿、数値15万pair（actualHands0）を実controller独立30万評価と分離。独立評価の来歴/用途/未開封/排他予約/凍結設計/資源/停止条件を準備したが新runなし。
+
+CEOはBadugi/2-7 TDを優先する既存認定教材/手動reviewによる初期測定と理由→次演習→再テストの最小票を用意。本人の学習時間/成績/効果は未取得。顧客は[#507資料](mgx-customer-validation-507.md)で開始/対局/履歴/復習/再利用を確認する5名計画、質問/観察/記録/判断基準/同意削除案を準備した。顧客試用・連絡・価格確定は未実施。AI強度と本人上達と売上を別指標にした。
+
+## 7. 12/31までにできる範囲と根拠
+
+全件の一次方針・阻害・次担当役割・次行動は今回作成/独立照合済み。12/31に新規PRとhead/CI/main/releaseを再取得し、状態を更新して最終分類を確定する。必要な4file分離・依存修正・純Gate修正は実装済みで、残CI/レビュー証拠を集約可能。設定変更で日次枠を準備したが次run成功を保証しない。研究保存/代替採用の根拠を明示し、統合不能も理由を残す。
+
+全PR統合、MGX v1全Gate、物理原症状解決、Coach認定、30万実controller独立評価、初見5名実施の年内完了を裏付ける証拠はない。期限のためGateを省略しない。
+
+## 8. 1月への持越し案
+
+#417実タッチと原因特定、#430/#284/#304等最小採用、#295の真正な独立review/evidence接続、実controller MTT producer、来歴適格化後の30万評価、顧客試用と学習測定、総事業費実績を持越す可能性が高い。理由は実機アクセス・人間戦略review・未接続契約・実account/記録欠測であり、実装者側の残作業をCEOへ押し付けない。既存研究ロードマップの2〜3月工程を無断前倒ししない。2027-01-08の残課題再点検を提案する。
+
+## 9. CEO承認・判断
+
+承認/実行済み: 日次実行model限定変更のみ。設定再読取でmodel/updated_at以外不変を確認。今の回答待ちはない。
+
+後続の判断資料: #493/#456のclose可否（採用根拠・研究保全先確認後、branch削除は不要）、5名試用の外部連絡担当/対象・日程/保管責任者/削除窓口/録画、利用可能な既存学習・契約記録の所在が解消できない場合の最小指定。追加費用案0。
+
+#502/Coach/securityのmerge/配備/モデル採用は全Gate前の承認要求にしない。[verification-status.md](verification-status.md)の17項目は全PASSでなく、Gate-7受入要求NO-GO。未確認GateをPASSと記していない。
+
+## 10. 出典・成果物・保存状態
+
+- 全PR: [#678](https://github.com/Koki-Minoda/badugi-app/issues/678)、[台帳](PR-INVENTORY.md)、[最終再取得](final-pr-recheck.json)、[独立検査](inventory-independent-check.json)、[read-only検証スクリプト](verify_snapshot.py)。
+- 実装: [#501](https://github.com/Koki-Minoda/badugi-app/issues/501)、[#502](https://github.com/Koki-Minoda/badugi-app/pull/502)、[#679](https://github.com/Koki-Minoda/badugi-app/issues/679)、[結合CI](https://github.com/Koki-Minoda/badugi-app/actions/runs/52212862067)、[準備報告](502-preparation.md)。旧失敗/cancel evidenceも保存。
+- 研究保存: [#508](https://github.com/Koki-Minoda/badugi-app/pull/508)、[manifest](508-preservation-manifest.json)、[bundle](pr508-relative-to-main.bundle)。
+- 品質/製品: [#417](https://github.com/Koki-Minoda/badugi-app/issues/417)、[#509](https://github.com/Koki-Minoda/badugi-app/pull/509)、[#123](https://github.com/Koki-Minoda/badugi-app/issues/123)、[#295](https://github.com/Koki-Minoda/badugi-app/issues/295)、[QM](qm-review.md)。
+- 公開版: [release.json](https://mgx-poker.com/release.json)、commit43959429（取得時の一致）。
+- 会社資料: canonical OS `04_Operations/SPRINT-REPORTS/CANDIDATE/CHIEF/year-end-20261228/` の役員/運用/費用/規約/Claude本文・品質レビュー。財務詳細と全local worktree一覧は内部localのみ。会社方針・Knowledge/Decisionへ自動昇格しない。
+
+既存canonical各repoはdirty、MGX155worktrees中50dirty、WE136中14dirty、OS6中1dirtyを初回確認。取得後に作成した本タスクworktreeは別増分。元変更・研究資産を保全し、専用worktree/branchへ新成果物だけ保存。remote mainはMGX43959429、WE cdd15c46、OS0903cb0。local HEADと取得日時/参照先をOS evidenceに記録し、旧localや同期mirrorを現在mainとして扱わない。保存/commit/remote反映とmain/公開/配送は別々に最終確認する。

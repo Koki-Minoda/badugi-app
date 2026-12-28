@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-28T03:04:04.537087+00:00",
+  "total_open": 64,
+  "draft": 64,
+  "added": [],
+  "removed": [],
+  "changed_head": [],
+  "new_prs_created_by_this_session": 0,
+  "qualification": "original 64 classification remains snapshot-bound; statuses and CI of independent branches are separate"
+}

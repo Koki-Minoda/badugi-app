@@ -39,7 +39,7 @@ function ModeButton({
       onMouseLeave={handleBlur}
       onBlur={handleBlur}
       data-testid={testId}
-      className={`${base} ${accentClasses} hover:-translate-y-1 hover:scale-[1.03]`}
+      className={`${base} ${accentClasses}`}
     >
       <div className="pointer-events-none absolute inset-y-0 right-0 w-1/3 bg-gradient-to-l from-white/12 via-transparent to-transparent opacity-0 transition-opacity group-hover:opacity-100" />
       <div className="text-sm lg:text-xs font-semibold uppercase tracking-[0.12em] lg:tracking-[0.35em] text-slate-200/90">

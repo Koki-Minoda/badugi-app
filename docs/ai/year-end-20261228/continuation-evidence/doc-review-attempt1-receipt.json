@@ -1,0 +1,10 @@
+{
+  "started_at": "2026-12-28T03:44:36.521411+00:00",
+  "completed_at": "2026-12-28T03:48:36.541124+00:00",
+  "target": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+  "provider": "existing Claude CLI subscription OAuth",
+  "requested_model": "claude-sonnet-4-6",
+  "exit_code": "timeout",
+  "input_sha256": "6c3de77466ea229034e79ff921ddfb345fcbe90e68aa1dea6ffb7ce8873ae3cf",
+  "review_result": "unavailable; not PASS"
+}

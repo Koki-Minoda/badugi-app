@@ -1,0 +1,122 @@
+{
+  "capturedAt": "2026-12-28T03:58:10.713286+00:00",
+  "target": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+  "qualification": "RUNNING; code findings0, doc findings remain; proposed patch not applied; no remote CI/release acceptance",
+  "files": [
+    {
+      "file": "candidate-independent-review.json",
+      "bytes": 1146,
+      "sha256": "6a878e06d9f1adf4380c39424baf46ea1bfd1c25009018b726dc972c9ea6ccb1"
+    },
+    {
+      "file": "check_draw_pot_combined.mjs",
+      "bytes": 4551,
+      "sha256": "32d17f284a3c6a45f8c1deac1ac487d629fddc599280e514cb3ff23a5b01e1ad"
+    },
+    {
+      "file": "current-open-pr-recheck.json",
+      "bytes": 14226,
+      "sha256": "ae20117b5cd1d557651ffcb66a706e04ec4f6dc2b908d8f7ca06bc5e37edd44e"
+    },
+    {
+      "file": "doc-evidence-existing-artifacts.json",
+      "bytes": 3010,
+      "sha256": "540f62c7f62f463e64fb5b9b4e132936bb78bea27dacb1522d79be0822036bf5"
+    },
+    {
+      "file": "doc-review-attempt1-receipt.json",
+      "bytes": 419,
+      "sha256": "33e972146fdb527ae8c7c52cce63c0a1759571a1ccef8a4ae351f222557d0dcb"
+    },
+    {
+      "file": "doc-review-evidence-addendum.md",
+      "bytes": 5068,
+      "sha256": "616fc67ef568af2a1d91d9ee56fb86bdc7115189d9eb9c8c7b89342707ba6541"
+    },
+    {
+      "file": "doc-review-receipt.json",
+      "bytes": 1132,
+      "sha256": "b130f757b1b2f4d29d821ce601302aa528ebf711e3c3facfedf475c2bda8e4f5"
+    },
+    {
+      "file": "doc-review.md",
+      "bytes": 5853,
+      "sha256": "5eb4cd1b39ea91d81b8861a5880f6d05c568f973316157fa96476bf1751e51de"
+    },
+    {
+      "file": "draw-pot-security-independent-result.json",
+      "bytes": 6444,
+      "sha256": "e7fd621f7544ce9c038ca81143f4e954ec6eb4e110b4f8b24fa756543351c71f"
+    },
+    {
+      "file": "followup-receipt.json",
+      "bytes": 403,
+      "sha256": "11b5feca3966609a63c3e653b114bad84abb2d7695bfe2702cec040645ca0343"
+    },
+    {
+      "file": "followup-review.md",
+      "bytes": 7432,
+      "sha256": "f3c240fd5018e6b33826566f5690146664f9acc13028c9aa43864bcf4b617262"
+    },
+    {
+      "file": "local-workflow-progress.json",
+      "bytes": 5267,
+      "sha256": "50da88f1e81146a9dd7c6c03d41f68b45c20b05f3a44ca2c529ad65d2f7acb8d"
+    },
+    {
+      "file": "node24-parser-receipt.json",
+      "bytes": 506,
+      "sha256": "22941c70ee8cd200c2a23024542f5910ee06b9a1e405e9813ff783d8775cc4ce"
+    },
+    {
+      "file": "node24-parser.log",
+      "bytes": 423,
+      "sha256": "895dccbfc2e046e50e8a1aa773fedd1ec0f7c45ca08a1762ce65b44e6d3f847a"
+    },
+    {
+      "file": "physical-access-public-summary.json",
+      "bytes": 707,
+      "sha256": "f4834718552f838be2183b278a45410fc788648a380dae19f572bc45739ee952"
+    },
+    {
+      "file": "prechecks.json",
+      "bytes": 3986,
+      "sha256": "a18622f25562ff370c526d8d0f5effff76bbe5e6170ae16103bc5a37c325b245"
+    },
+    {
+      "file": "provider-findings-reconciliation.md",
+      "bytes": 9770,
+      "sha256": "bbe735933318d683f92bbb4dd0ecea2eb084614a16e8c8e3a80442b1a126b436"
+    },
+    {
+      "file": "provider-source-evidence-manifest.json",
+      "bytes": 3034,
+      "sha256": "ec217852b8a769ef4c2a470e57c51ff49bb9245a6ef943059f2190f7942e35b0"
+    },
+    {
+      "file": "provider-source-evidence.txt",
+      "bytes": 18955,
+      "sha256": "b3392cbda3118fa3791966db5706d2b02f9681da5b72a685c043d89e92dd4168"
+    },
+    {
+      "file": "receipt.json",
+      "bytes": 552,
+      "sha256": "cb0120f066c5a334910e46d85d85aed5fceaaf9744e8d27687757843bcd77743"
+    },
+    {
+      "file": "review.md",
+      "bytes": 5482,
+      "sha256": "ef0c5d14036dafd28d3ad77e3867aca3a05f902ee7533ade605b008f6c6d8848"
+    },
+    {
+      "file": "runtime-compatibility.json",
+      "bytes": 552,
+      "sha256": "35595756bac9e31c67821c0d16781a1fe9dae2a02bbe4c3b3141d5251f5624cb"
+    },
+    {
+      "file": "security-doc-provenance.patch",
+      "bytes": 2877,
+      "sha256": "64c9d212e05f81b4206a636700b024330bde7d0d2584a393bff2adb03d3eafe2"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "step": "runtime",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "node --version && python --version",
+    "startedAt": "2026-12-28T03:27:37.939393+00:00",
+    "finishedAt": "2026-12-28T03:27:37.974388+00:00",
+    "durationSeconds": 0.03,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/runtime.log"
+  },
+  {
+    "step": "lint",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "npm run lint",
+    "startedAt": "2026-12-28T03:27:37.982879+00:00",
+    "finishedAt": "2026-12-28T03:27:43.570808+00:00",
+    "durationSeconds": 5.59,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/lint.log"
+  },
+  {
+    "step": "build",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "npm run build",
+    "startedAt": "2026-12-28T03:27:43.579892+00:00",
+    "finishedAt": "2026-12-28T03:27:47.455725+00:00",
+    "durationSeconds": 3.88,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/build.log"
+  },
+  {
+    "step": "build-onnx",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "npm run test:build:onnx",
+    "startedAt": "2026-12-28T03:27:47.465664+00:00",
+    "finishedAt": "2026-12-28T03:27:47.621704+00:00",
+    "durationSeconds": 0.16,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/build-onnx.log"
+  },
+  {
+    "step": "tier1",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "npm run test:tier1",
+    "startedAt": "2026-12-28T03:27:47.631384+00:00",
+    "finishedAt": "2026-12-28T03:28:25.636080+00:00",
+    "durationSeconds": 38.0,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/tier1.log"
+  },
+  {
+    "step": "mgx-safety",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "npm run test:mgx:safety",
+    "startedAt": "2026-12-28T03:28:25.644924+00:00",
+    "finishedAt": "2026-12-28T03:28:45.268255+00:00",
+    "durationSeconds": 19.62,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/mgx-safety.log"
+  },
+  {
+    "step": "parser-security",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "node --test scripts/ci/*dependency-security.test.mjs",
+    "startedAt": "2026-12-28T03:28:45.278566+00:00",
+    "finishedAt": "2026-12-28T03:28:46.328740+00:00",
+    "durationSeconds": 1.05,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/parser-security.log"
+  },
+  {
+    "step": "production-audit",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "node scripts/ci/audit-package-lock.mjs --omit-dev",
+    "startedAt": "2026-12-28T03:28:46.337170+00:00",
+    "finishedAt": "2026-12-28T03:28:46.948545+00:00",
+    "durationSeconds": 0.61,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/production-audit.log"
+  },
+  {
+    "step": "full-audit",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "node scripts/ci/audit-package-lock.mjs",
+    "startedAt": "2026-12-28T03:28:46.956688+00:00",
+    "finishedAt": "2026-12-28T03:28:47.728070+00:00",
+    "durationSeconds": 0.77,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/full-audit.log"
+  },
+  {
+    "step": "backend",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "python -m pytest backend/tests",
+    "startedAt": "2026-12-28T03:28:47.737272+00:00",
+    "finishedAt": "2026-12-28T03:29:12.033077+00:00",
+    "durationSeconds": 24.3,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/backend.log"
+  },
+  {
+    "step": "diff-check",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "command": "git diff --check",
+    "startedAt": "2026-12-28T03:29:12.042186+00:00",
+    "finishedAt": "2026-12-28T03:29:12.067266+00:00",
+    "durationSeconds": 0.03,
+    "exitCode": 0,
+    "log": "/tmp/enishi-yearend-next-20261228/qa/setup/diff-check.log"
+  }
+]

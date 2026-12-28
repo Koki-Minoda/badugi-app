@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-28T03:57:10.126528+00:00",
+  "initialRelativeManifestInvocation": "FAIL: Git -C changed the base used for the relative bundle path",
+  "fix": "Resolve repository and manifest arguments to absolute paths before Git -C; bundle/source unchanged",
+  "afterFix": {
+    "status": "PASS_COMMITTED_SOURCE_VERIFICATION",
+    "heads": 45,
+    "trees": 45,
+    "snapshotFiles": 442,
+    "uniqueBlobs": 194,
+    "bundleSha256AndBytesMatch": true,
+    "gitFsckExitCode": 0,
+    "networkFetch": false,
+    "researchExecution": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "observed_at": "2026-12-28T03:31:32.986331+00:00",
+  "target": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+  "base": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "provider": "existing Claude CLI subscription OAuth",
+  "requested_model": "claude-sonnet-4-6",
+  "exit_code": 0,
+  "input_sha256": "657e12551ef1da629dba32b6c1eebc73af9e1e26845154b38f64e64ceccc8cc5",
+  "output_sha256": "4ded9af99dd8debce16b4e9f16aeb969efc7495117ef1db41d57fb70265b3b58",
+  "is_error": false,
+  "models": [
+    "claude-haiku-4-5-20251001",
+    "claude-sonnet-4-6"
+  ]
+}

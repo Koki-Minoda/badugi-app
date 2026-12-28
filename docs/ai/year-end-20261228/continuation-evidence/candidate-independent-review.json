@@ -1,0 +1,31 @@
+{
+  "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+  "base": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "review_scope": "read-only independent source/lock review; separate from formal provider approval",
+  "files": [
+    "docs/security/2026-12-28-development-parser-advisories.md",
+    "package-lock.json",
+    "package.json",
+    "scripts/ci/parser-dependency-security.test.mjs",
+    "src/rl/__tests__/drawObservationSchema.test.js",
+    "src/rl/drawObservationSchema.js"
+  ],
+  "exact_six_files": true,
+  "production_lock_path_records_equal": 58,
+  "pot_two_files_identical_to": "bc52b855aed335e1468a5f4b4efffb17c1f373f1",
+  "security_four_files_identical_to": "e939701aa57c37ae957fbb2553385454674865e7",
+  "oracle": {
+    "states": 35,
+    "assertions": 151,
+    "result": "pass"
+  },
+  "full_qa_owner": "developer_mtt; not duplicated",
+  "new_CI_runs_started_by_QM": 0,
+  "blocking_code_findings": [],
+  "remaining": [
+    "same-head full E2E/security evidence from Developer",
+    "formal independent provider review",
+    "physical-device application QA before any claim that #417 is resolved",
+    "Human acceptance boundary"
+  ]
+}

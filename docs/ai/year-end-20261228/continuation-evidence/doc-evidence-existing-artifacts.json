@@ -1,0 +1,76 @@
+{
+  "observed_at": "2026-12-28T03:53:37.821986+00:00",
+  "method": "read-only hashing existing files; no build/test/browser rerun",
+  "artifacts": [
+    {
+      "label": "security-e939",
+      "worktree_HEAD": "e939701aa57c37ae957fbb2553385454674865e7",
+      "build_release_metadata": {
+        "commit": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+        "buildTime": "2026-12-28T02:50:19.433Z",
+        "appVersion": "0.0.0"
+      },
+      "css": [
+        {
+          "name": "index-BVQ__a9u.css",
+          "sha256": "143df11ce37c6be8881695ca8fb2a16a68c724875a77a462156a90b5c371407e",
+          "mtime_utc": "2026-12-28T02:50:27.048358+00:00"
+        },
+        {
+          "name": "ui-support-CGhC6wAc.css",
+          "sha256": "720decf79b8e9bfb85f11fbe2af9791c17c3a940f241bd72d55b2ae911730f31",
+          "mtime_utc": "2026-12-28T02:50:27.048335+00:00"
+        }
+      ]
+    },
+    {
+      "label": "old-MTT-preparation-750",
+      "worktree_HEAD": "750b8ed53503cdc9b9efa3e5110638ba7180ebcb",
+      "build_release_metadata": {
+        "commit": "750b8ed53503cdc9b9efa3e5110638ba7180ebcb",
+        "buildTime": "2026-12-28T02:46:43.114Z",
+        "appVersion": "0.0.0"
+      },
+      "css": [
+        {
+          "name": "index-BVQ__a9u.css",
+          "sha256": "143df11ce37c6be8881695ca8fb2a16a68c724875a77a462156a90b5c371407e",
+          "mtime_utc": "2026-12-28T02:46:45.615877+00:00"
+        },
+        {
+          "name": "ui-support-CGhC6wAc.css",
+          "sha256": "720decf79b8e9bfb85f11fbe2af9791c17c3a940f241bd72d55b2ae911730f31",
+          "mtime_utc": "2026-12-28T02:46:45.615946+00:00"
+        }
+      ]
+    },
+    {
+      "label": "combined-c598",
+      "worktree_HEAD": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+      "build_release_metadata": {
+        "commit": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+        "buildTime": "2026-12-28T03:27:43.932Z",
+        "appVersion": "0.0.0"
+      },
+      "css": [
+        {
+          "name": "index-BVQ__a9u.css",
+          "sha256": "143df11ce37c6be8881695ca8fb2a16a68c724875a77a462156a90b5c371407e",
+          "mtime_utc": "2026-12-28T03:27:47.155089+00:00"
+        },
+        {
+          "name": "ui-support-CGhC6wAc.css",
+          "sha256": "720decf79b8e9bfb85f11fbe2af9791c17c3a940f241bd72d55b2ae911730f31",
+          "mtime_utc": "2026-12-28T03:27:47.155038+00:00"
+        }
+      ]
+    }
+  ],
+  "c598_tier1_log": "/tmp/enishi-yearend-next-20261228/qa/setup/tier1.log",
+  "c598_tier1_log_sha256": "ca4c22d6e3974803c7734942ef26d837368deb1de65c2262806d742c045a4de4",
+  "c598_tier1_count_lines": [
+    "\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[32m396 passed\u001b[39m\u001b[22m\u001b[90m (396)\u001b[39m",
+    "\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m3018 passed\u001b[39m\u001b[22m\u001b[2m | \u001b[22m\u001b[33m1 skipped\u001b[39m\u001b[90m (3019)\u001b[39m"
+  ],
+  "qualification": "dist release metadata and worktree HEAD are both shown; do not equate a build made before commit with same-head certification"
+}

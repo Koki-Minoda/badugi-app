@@ -1,0 +1,196 @@
+{
+  "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+  "at": "2026-12-28T03:57:59.837221+00:00",
+  "executionState": "WAITING_CURRENT_SEVEN_FAMILIES",
+  "reason": null,
+  "localJobScopes": [
+    {
+      "job": "quality",
+      "localStatus": "PENDING",
+      "requirements": {
+        "PRECHECK:lint": "PASS",
+        "PRECHECK:build": "PASS",
+        "PRECHECK:build-onnx": "PASS",
+        "PRECHECK:tier1": "PASS",
+        "PRECHECK:mgx-safety": "PASS",
+        "quality-remaining": "PENDING"
+      }
+    },
+    {
+      "job": "dependency-security",
+      "localStatus": "PASS",
+      "requirements": {
+        "PRECHECK:parser-security": "PASS",
+        "PRECHECK:production-audit": "PASS",
+        "PRECHECK:full-audit": "PASS",
+        "BACKEND_AUDIT:ci-upgraded-tools": "PASS"
+      }
+    },
+    {
+      "job": "backend",
+      "localStatus": "PASS",
+      "requirements": {
+        "PRECHECK:backend": "PASS"
+      }
+    },
+    {
+      "job": "tournament-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "tournament-qa": "PENDING"
+      }
+    },
+    {
+      "job": "learning-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "learning-qa": "PENDING"
+      }
+    },
+    {
+      "job": "p2p-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "p2p-qa": "PENDING"
+      }
+    },
+    {
+      "job": "history-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "history-qa": "PENDING"
+      }
+    },
+    {
+      "job": "core5-device-qa (desktop)",
+      "localStatus": "PENDING",
+      "requirements": {
+        "core5-desktop-lifecycle": "PENDING",
+        "core5-desktop-public-cash": "PENDING"
+      }
+    },
+    {
+      "job": "core5-device-qa (android)",
+      "localStatus": "PENDING",
+      "requirements": {
+        "core5-android-lifecycle": "PENDING",
+        "core5-android-public-cash": "PENDING"
+      }
+    },
+    {
+      "job": "core5-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "core5-aggregate": "PENDING"
+      }
+    },
+    {
+      "job": "cash-playability-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "cash-playability-qa": "PENDING"
+      }
+    },
+    {
+      "job": "mobile-webkit-qa",
+      "localStatus": "PASS",
+      "requirements": {
+        "mobile-webkit-qa": "PASS"
+      }
+    },
+    {
+      "job": "release-candidate-browser-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "release-candidate-beginner": "PENDING",
+        "release-candidate-pro": "PENDING",
+        "release-candidate-mix-phase": "PENDING"
+      }
+    },
+    {
+      "job": "stud-razz-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "stud-razz-qa": "PENDING"
+      }
+    },
+    {
+      "job": "nlh-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "nlh-qa": "PENDING"
+      }
+    },
+    {
+      "job": "dramaha-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "dramaha-qa": "PENDING"
+      }
+    },
+    {
+      "job": "omaha-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "omaha-qa": "PENDING"
+      }
+    },
+    {
+      "job": "chinese-qa",
+      "localStatus": "PENDING",
+      "requirements": {
+        "chinese-qa": "PENDING"
+      }
+    }
+  ],
+  "localCompletedScopeCount": 3,
+  "totalJobScopeCount": 18,
+  "cloudWorkflow": "NOT_RUN / no remote CI is authorized",
+  "deployment": "NOT_EXECUTED",
+  "limitations": [
+    "Local Mac automated equivalents, not GitHub Ubuntu CI",
+    "No physical iPhone/touch evidence",
+    "Remote CI, deployment, merge, paid service, model training and holdout consumption prohibited"
+  ],
+  "failedInitialAuditRetained": true,
+  "initialAuditClassification": "old venv pip/setuptools tooling; corrected to existing CI bootstrap before new audit",
+  "current": {
+    "step": "tournament-qa",
+    "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+    "startedAt": "2026-12-28T03:55:53.654065+00:00",
+    "at": "2026-12-28T03:57:53.683214+00:00",
+    "elapsedSeconds": 120,
+    "identities": [
+      {
+        "at": "2026-12-28T03:56:23.667779+00:00",
+        "url": "http://127.0.0.1:3000/dev/",
+        "releaseMeta": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe"
+      }
+    ]
+  },
+  "completedBrowserSteps": [
+    {
+      "step": "mobile-webkit-qa",
+      "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+      "command": "bash scripts/ci/run-with-backend.sh bash -c 'npm run test:tournament:webkit && npx playwright test --config playwright.portraits.config.js && npx playwright test --config playwright.mobile-crosscheck.config.js'",
+      "startedAt": "2026-12-28T03:30:44.482978+00:00",
+      "finishedAt": "2026-12-28T03:55:53.584703+00:00",
+      "durationSeconds": 1509.09,
+      "exitCode": 0,
+      "portsFreeAfter": {
+        "3000": true,
+        "8000": true,
+        "4177": true
+      },
+      "identities": [
+        {
+          "at": "2026-12-28T03:31:16.014450+00:00",
+          "url": "http://127.0.0.1:3000/dev/",
+          "releaseMeta": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe"
+        }
+      ],
+      "trackedChangesAfter": ""
+    }
+  ],
+  "qualification": "Local same-SHA execution progress only. Remote GitHub CI, physical-touch QA and release acceptance unperformed."
+}

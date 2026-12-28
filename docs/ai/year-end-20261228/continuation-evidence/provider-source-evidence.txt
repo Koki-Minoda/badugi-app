@@ -1,0 +1,419 @@
+Immutable source evidence from git show c598f93c8cc03b4907da75d8b4cff4f44414ebfe:<path>
+Read-only extraction; no QA rerun or source edit.
+
+=== src/games/core/models.js lines 52-87; git blob 06c480564b623add28af33988b95cdc88bf59d35 ===
+   52: export function createTableState({
+   53:   handId = `hand-${Date.now()}`,
+   54:   gameId,
+   55:   engineId,
+   56:   players = [],
+   57:   dealerIndex = 0,
+   58:   smallBlind = 0,
+   59:   bigBlind = 0,
+   60:   ante = 0,
+   61:   pots = [],
+   62:   deck = [],
+   63:   street = "INIT",
+   64:   drawRoundIndex = 0,
+   65:   actingPlayerIndex = 0,
+   66:   lastAggressorIndex = null,
+   67:   metadata = {},
+   68: } = {}) {
+   69:   if (!gameId) throw new Error("createTableState requires gameId");
+   70:   return {
+   71:     handId,
+   72:     gameId,
+   73:     engineId: engineId ?? gameId,
+   74:     players: [...players],
+   75:     dealerIndex,
+   76:     smallBlind,
+   77:     bigBlind,
+   78:     ante,
+   79:     pots: [...pots],
+   80:     deck: [...deck],
+   81:     street,
+   82:     drawRoundIndex,
+   83:     actingPlayerIndex,
+   84:     lastAggressorIndex,
+   85:     metadata: { ...metadata },
+   86:     isHandOver: false,
+   87:   };
+
+=== src/games/core/drawEngineBase.js lines 39-76; git blob 0a7852e3a55eb05df409e7dd10113aa2a493c158 ===
+   39:   applyForcedBets(state) {
+   40:     const next = cloneTableState(state);
+   41:     const anteValue = next.ante ?? 0;
+   42:     if (anteValue > 0) {
+   43:       next.players.forEach((seat) => {
+   44:         if (!isForcedBetEligible(seat)) return;
+   45:         const applied = applyChips(seat, anteValue);
+   46:         seat.bet = (seat.bet ?? 0) + applied;
+   47:         seat.lastAction = "ANTE";
+   48:         if (seat.stack === 0) seat.allIn = true;
+   49:       });
+   50:     }
+   51:     const eligibleSeatCount = countForcedBetEligibleSeats(next.players);
+   52:     const headsUp = eligibleSeatCount === 2;
+   53:     const sbIdx = headsUp
+   54:       ? nextForcedBetSeat(next.players, next.dealerIndex)
+   55:       : nextForcedBetSeat(next.players, (next.dealerIndex + 1) % next.players.length);
+   56:     const bbIdx = nextForcedBetSeat(
+   57:       next.players,
+   58:       ((sbIdx ?? next.dealerIndex) + 1) % next.players.length,
+   59:       sbIdx,
+   60:     );
+   61:     const applyBlind = (seatIdx, amount, label) => {
+   62:       if (seatIdx == null) return;
+   63:       const seat = next.players[seatIdx];
+   64:       if (!isForcedBetEligible(seat)) return;
+   65:       const applied = applyChips(seat, amount);
+   66:       seat.bet = (seat.bet ?? 0) + applied;
+   67:       seat.lastAction = label;
+   68:       if (seat.stack === 0) seat.allIn = true;
+   69:     };
+   70:     applyBlind(sbIdx, next.smallBlind ?? 0, "SB");
+   71:     applyBlind(bbIdx, next.bigBlind ?? 0, "BB");
+   72:     next.metadata = {
+   73:       ...(next.metadata ?? {}),
+   74:       lastBlinds: { sbIndex: sbIdx, bbIndex: bbIdx },
+   75:     };
+   76:     return next;
+
+=== src/games/core/applyChips.js lines 1-10; git blob 01b39f0e72e08df13472ad215c50957ff9f89d3c ===
+    1: export function applyChips(player, amount) {
+    2:   if (!player || amount <= 0) return 0;
+    3:   const stack = Math.max(0, player.stack ?? 0);
+    4:   const applied = Math.min(stack, amount);
+    5:   if (applied <= 0) return 0;
+    6:   // Example check: blinds=30 plus call/raise => totalInvested > 30, pot grows accordingly.
+    7:   player.stack = stack - applied;
+    8:   player.totalInvested = (player.totalInvested ?? 0) + applied;
+    9:   return applied;
+   10: }
+
+=== src/games/draw/DeuceToSevenTripleDrawEngine.js lines 100-121; git blob b7d4e364884d61b0ec1c7fd02299b8cc0dfe5940 ===
+  100: function settleCurrentBets(state) {
+  101:   const committed = state.players.reduce((sum, player) => sum + Math.max(0, player.bet ?? 0), 0);
+  102:   const players = state.players.map((player) => ({
+  103:     ...player,
+  104:     bet: 0,
+  105:     hasActedThisRound: false,
+  106:   }));
+  107:   const existingPots = Array.isArray(state.pots) ? state.pots.map((pot) => ({ ...pot })) : [];
+  108:   if (committed > 0) {
+  109:     if (existingPots.length) {
+  110:       existingPots[0] = {
+  111:         ...existingPots[0],
+  112:         amount: Math.max(0, existingPots[0].amount ?? 0) + committed,
+  113:       };
+  114:     } else {
+  115:       existingPots.push({
+  116:         amount: committed,
+  117:         eligiblePlayerIds: getActivePlayers(players).map((player) => player.playerId ?? player.id),
+  118:       });
+  119:     }
+  120:   }
+  121:   return { players, pots: existingPots, committed };
+
+=== src/games/draw/DeuceToSevenTripleDrawEngine.js lines 345-387; git blob b7d4e364884d61b0ec1c7fd02299b8cc0dfe5940 ===
+  345:   initHand(ctx = {}) {
+  346:     const deckManager = this.getDeckManager();
+  347:     deckManager.reset?.();
+  348:     const dealtCards = [];
+  349:     const skipDealSeats = new Set(ctx.skipDealSeatIndexes ?? []);
+  350:     const players = createPlayers(ctx).map((player, seatIndex) => {
+  351:       if (player.sittingOut || skipDealSeats.has(seatIndex)) return player;
+  352:       const hand = deckManager.draw(this.handCardCount, { activeCards: dealtCards });
+  353:       dealtCards.push(...hand);
+  354:       return {
+  355:         ...player,
+  356:         hand,
+  357:       };
+  358:     });
+  359: 
+  360:     return createTableState({
+  361:       handId: ctx.handId,
+  362:       gameId: this.id,
+  363:       engineId: this.id,
+  364:       players,
+  365:       dealerIndex: ctx.dealerIndex ?? 0,
+  366:       smallBlind: ctx.structure?.sb ?? 10,
+  367:       bigBlind: ctx.structure?.bb ?? 20,
+  368:       ante: ctx.structure?.ante ?? 0,
+  369:       street: "BET",
+  370:       drawRoundIndex: 0,
+  371:       actingPlayerIndex: null,
+  372:       lastAggressorIndex: null,
+  373:       pots: [],
+  374:       metadata: {
+  375:         variantId: this.variantId,
+  376:         bettingStructure: this.bettingStructure,
+  377:         lastFullRaiseSize: ctx.structure?.bb ?? 20,
+  378:         evaluator: this.evaluatorTag,
+  379:         maxDrawRounds: this.maxDrawRounds,
+  380:         handCardCount: this.handCardCount,
+  381:         smallBetBB: 1,
+  382:         bigBetBB: 2,
+  383:         bigBetStartsAtDrawRound: this.bigBetStartsAtDrawRound,
+  384:         raiseCap: this.bettingStructure === "no-limit" ? 999999 : 4,
+  385:         pendingDrawSeats: [],
+  386:         discardCountBySeat: {},
+  387:       },
+
+=== src/games/draw/DeuceToSevenTripleDrawEngine.js lines 391-412; git blob b7d4e364884d61b0ec1c7fd02299b8cc0dfe5940 ===
+  391:   applyForcedBets(state) {
+  392:     const next = super.applyForcedBets(state);
+  393:     const active = next.players.filter(
+  394:       (player) =>
+  395:         player &&
+  396:         !player.folded &&
+  397:         !player.sittingOut &&
+  398:         !player.seatOut &&
+  399:         !player.isBusted &&
+  400:         (typeof player.stack !== "number" || player.stack > 0 || player.allIn),
+  401:     );
+  402:     const bbIndex = next.metadata?.lastBlinds?.bbIndex;
+  403:     const nextBettingSeat =
+  404:       typeof bbIndex === "number" ? getNextBettingSeat(next, bbIndex) : null;
+  405:     next.actingPlayerIndex = active.length ? nextBettingSeat ?? findFirstActiveSeat(next.players, 0) : null;
+  406:     next.lastAggressorIndex = typeof bbIndex === "number" ? bbIndex : null;
+  407:     next.metadata = {
+  408:       ...(next.metadata ?? {}),
+  409:       currentBet: Math.max(0, ...active.map((player) => player.bet ?? 0)),
+  410:       lastAggressorIndex: next.lastAggressorIndex,
+  411:     };
+  412:     return next;
+
+=== src/games/draw/DeuceToSevenTripleDrawEngine.js lines 459-465; git blob b7d4e364884d61b0ec1c7fd02299b8cc0dfe5940 ===
+  459:       case "CALL": {
+  460:         const toCall = Math.max(0, currentBet - (player.bet ?? 0));
+  461:         const paid = applyChips(player, toCall);
+  462:         player.bet = (player.bet ?? 0) + paid;
+  463:         player.hasActedThisRound = true;
+  464:         player.lastAction = paid > 0 ? "Call" : "Check";
+  465:         if (player.stack === 0) player.allIn = true;
+
+=== src/games/draw/DeuceToSevenTripleDrawEngine.js lines 484-490; git blob b7d4e364884d61b0ec1c7fd02299b8cc0dfe5940 ===
+  484:         const toPay = Math.max(0, targetBet - (player.bet ?? 0));
+  485:         if (toPay <= 0) {
+  486:           throw new IllegalActionError("Raise target must exceed current bet", { seatIndex });
+  487:         }
+  488:         const paid = applyChips(player, toPay);
+  489:         player.bet = (player.bet ?? 0) + paid;
+  490:         player.hasActedThisRound = true;
+
+=== src/games/draw/DeuceToSevenTripleDrawEngine.js lines 551-573; git blob b7d4e364884d61b0ec1c7fd02299b8cc0dfe5940 ===
+  551:   advanceAfterBet(state) {
+  552:     if (!state) {
+  553:       throw new IllegalActionError("Table state is required");
+  554:     }
+  555:     const next = cloneTableState(state);
+  556:     const { players, pots, committed } = settleCurrentBets(next);
+  557:     next.players = players;
+  558:     next.pots = pots;
+  559: 
+  560:     const nextDrawRound = (next.drawRoundIndex ?? 0) + 1;
+  561:     next.metadata = {
+  562:       ...(next.metadata ?? {}),
+  563:       currentBet: 0,
+  564:       raiseCountThisRound: 0,
+  565:       lastCommittedToPot: committed,
+  566:       potAmount: pots.reduce((sum, pot) => sum + Math.max(0, pot.amount ?? 0), 0),
+  567:     };
+  568: 
+  569:     if (nextDrawRound > this.maxDrawRounds) {
+  570:       return this.resolveShowdown(next).state;
+  571:     }
+  572: 
+  573:     return this.transitionToDraw(next, nextDrawRound);
+
+=== src/games/draw/DeuceToSevenSingleDrawEngine.js lines 1-20; git blob 2d6ec0d2e9c085d964853cb9fef775e8930cde41 ===
+    1: import { DeuceToSevenTripleDrawEngine } from "./DeuceToSevenTripleDrawEngine.js";
+    2: 
+    3: export class DeuceToSevenSingleDrawEngine extends DeuceToSevenTripleDrawEngine {
+    4:   constructor({ deckManager = null } = {}) {
+    5:     super({
+    6:       deckManager,
+    7:       gameId: "deuce_to_seven_single_draw",
+    8:       displayName: "2-7 Single Draw",
+    9:       variantId: "S01",
+   10:       evaluatorTag: "low-27",
+   11:       bettingStructure: "no-limit",
+   12:       lowType: "27",
+   13:       cpuStrategy: "ruleBasedS01",
+   14:       maxDrawRounds: 1,
+   15:       bigBetStartsAtDrawRound: 1,
+   16:     });
+   17:   }
+   18: }
+   19: 
+   20: export default DeuceToSevenSingleDrawEngine;
+
+=== src/games/draw/DeuceToSevenTripleDrawController.js lines 233-238; git blob fac47fdd1ef25bc71d759ba5fcc7778b53f44592 ===
+  233: function getSnapshotPot(state = {}, metadata = {}) {
+  234:   if (state?.isHandOver || metadata?.showdownSummary) {
+  235:     return Math.max(0, metadata.potAmount ?? sumPots(state?.pots ?? []));
+  236:   }
+  237:   return Math.max(0, (metadata.potAmount ?? sumPots(state?.pots ?? [])) + sumStreetBets(state?.players ?? []));
+  238: }
+
+=== src/games/draw/DeuceToSevenTripleDrawController.js lines 585-605; git blob fac47fdd1ef25bc71d759ba5fcc7778b53f44592 ===
+  585:   getUiSnapshot(state = null) {
+  586:     const source = state?.engineState ?? state ?? this._lastState?.engineState ?? null;
+  587:     if (!source) {
+  588:       return {
+  589:         gameId: this.gameId,
+  590:         variantId: this.variantId,
+  591:         phase: "IDLE",
+  592:         street: "IDLE",
+  593:         drawRound: 0,
+  594:         drawRoundIndex: 0,
+  595:         players: [],
+  596:         pot: 0,
+  597:         pots: [],
+  598:         turn: null,
+  599:         nextTurn: null,
+  600:         actingPlayerIndex: null,
+  601:         maxDiscardCount: this.engine?.handCardCount ?? 5,
+  602:         handCardCount: this.engine?.handCardCount ?? 5,
+  603:         lastHandResult: null,
+  604:         metadata: {},
+  605:       };
+
+=== src/games/draw/DeuceToSevenTripleDrawController.js lines 617-628; git blob fac47fdd1ef25bc71d759ba5fcc7778b53f44592 ===
+  617:     return normalizeTurnState({
+  618:       ...cloned,
+  619:       gameId: cloned.gameId,
+  620:       variantId: metadata.variantId ?? this.variantId,
+  621:       phase: cloned.street,
+  622:       street: cloned.street,
+  623:       drawRound: cloned.drawRoundIndex ?? 0,
+  624:       drawRoundIndex: cloned.drawRoundIndex ?? 0,
+  625:       players: cloned.players.map(toUiPlayer),
+  626:       pot: getSnapshotPot(cloned, metadata),
+  627:       pots: cloned.pots.map((pot) => ({ ...pot })),
+  628:       turn: cloned.actingPlayerIndex,
+
+=== src/games/draw/DeuceToSevenTripleDrawController.js lines 693-701; git blob fac47fdd1ef25bc71d759ba5fcc7778b53f44592 ===
+  693:   async getCpuActionAsync(state = {}, seatIndex = null, options = {}) {
+  694:     const engineState = state?.engineState ?? this._lastState?.engineState ?? state;
+  695:     const targetSeat = typeof seatIndex === "number" ? seatIndex : engineState?.actingPlayerIndex;
+  696:     const player = engineState?.players?.[targetSeat];
+  697:     if (!player?.isCPU) return null;
+  698: 
+  699:     const tierId = options?.tierConfig?.id ?? "standard";
+  700:     const phase = String(engineState?.street ?? "BET").toUpperCase();
+  701:     const legalActionsRaw = deriveLegalActions(engineState ?? {}, targetSeat);
+
+=== src/games/draw/DeuceToSevenTripleDrawController.js lines 715-728; git blob fac47fdd1ef25bc71d759ba5fcc7778b53f44592 ===
+  715:     if (phase === "DRAW") {
+  716:       const drawLegalActions = ["draw_0", "draw_1", "draw_2", "draw_3", "draw_4", "draw_5"];
+  717:       const observation = buildDrawObservationPayload({
+  718:         state: engineState,
+  719:         seatIndex: targetSeat,
+  720:         variantId: this.variantId,
+  721:         legalActions: drawLegalActions,
+  722:       });
+  723:       const inference = await runTracedOnnxInferenceWithDeadline(inferDrawDecisionWithOnnx, {
+  724:         variantId: this.variantId,
+  725:         tierId,
+  726:         phase,
+  727:         observation,
+  728:         legalActions: drawLegalActions,
+
+=== src/games/draw/DeuceToSevenTripleDrawController.js lines 755-770; git blob fac47fdd1ef25bc71d759ba5fcc7778b53f44592 ===
+  755:     if (phase === "BET") {
+  756:       const betLegalStrings = legalActionsRaw
+  757:         .map((a) => (typeof a === "string" ? a.toUpperCase() : (a?.type ?? "").toUpperCase()))
+  758:         .filter(Boolean);
+  759:       const observation = buildDrawObservationPayload({
+  760:         state: engineState,
+  761:         seatIndex: targetSeat,
+  762:         variantId: this.variantId,
+  763:         legalActions: betLegalStrings.map((a) => a.toLowerCase()),
+  764:       });
+  765:       const inference = await runTracedOnnxInferenceWithDeadline(inferBetActionWithOnnx, {
+  766:         variantId: this.variantId,
+  767:         tierId,
+  768:         phase,
+  769:         observation,
+  770:         legalActions: betLegalStrings,
+
+=== src/rl/drawObservationSchema.js lines 125-140; git blob 6ea6f2accdbb02a6f06f2b50791b7fc42dccc632 ===
+  125: function sumPot(state = {}) {
+  126:   if (state.pot != null && Number.isFinite(Number(state.pot))) {
+  127:     return Math.max(0, Number(state.pot));
+  128:   }
+  129:   const collected = state.metadata?.potAmount != null && Number.isFinite(Number(state.metadata.potAmount))
+  130:     ? Math.max(0, Number(state.metadata.potAmount))
+  131:     : (Array.isArray(state.pots) ? state.pots : []).reduce(
+  132:       (sum, pot) => sum + Math.max(0, Number(pot?.amount) || 0),
+  133:       0,
+  134:     );
+  135:   const streetBets = (Array.isArray(state.players) ? state.players : []).reduce(
+  136:     (sum, player) => sum + Math.max(0, Number(player?.bet ?? player?.betThisRound) || 0),
+  137:     0,
+  138:   );
+  139:   return collected + streetBets;
+  140: }
+
+=== src/rl/drawObservationSchema.js lines 160-168; git blob 6ea6f2accdbb02a6f06f2b50791b7fc42dccc632 ===
+  160:   const actor = getActor(state, seatIndex);
+  161:   const hand = Array.isArray(actor?.hand) ? actor.hand : [];
+  162:   const shape =
+  163:     config.family === "badugi" ? evaluateBadugiShape(hand) : evaluateLowballShape(hand, config.family);
+  164:   const players = Array.isArray(state.players) ? state.players : [];
+  165:   const maxStack = Math.max(1, ...players.map((player) => Number(player?.stack) || 0), Number(actor?.stack) || 0);
+  166:   const pot = sumPot(state);
+  167:   const drawRound = Number(state.drawRoundIndex ?? state.drawRound ?? 0) || 0;
+  168:   const phase = String(state.street ?? state.phase ?? "BET").toUpperCase();
+
+=== src/rl/drawObservationSchema.js lines 224-233; git blob 6ea6f2accdbb02a6f06f2b50791b7fc42dccc632 ===
+  224:   vector[18] = norm(features.duplicateRanks, 4);
+  225:   vector[19] = norm(features.duplicateSuits, 4);
+  226:   vector[20] = features.straight ? 1 : 0;
+  227:   vector[21] = features.flush ? 1 : 0;
+  228:   vector[22] = norm(features.stack, features.maxStack || 1);
+  229:   vector[23] = norm(features.betThisRound, features.maxStack || 1);
+  230:   vector[24] = norm(features.pot, Math.max(1, (features.maxStack || 1) * 6));
+  231:   vector[25] = norm(features.currentBet, features.maxStack || 1);
+  232:   vector[26] = norm(features.raiseCount, 4);
+  233:   vector[40] = features.badugi ? 1 : 0;
+
+=== src/rl/__tests__/drawObservationSchema.test.js lines 14-48; git blob ddffe5285eddb503f6acc375ab7a522b2090a62d ===
+   14: describe("draw observation schema", () => {
+   15:   it.each([
+   16:     ["D01", DeuceToSevenTripleDrawEngine],
+   17:     ["S01", DeuceToSevenSingleDrawEngine],
+   18:   ])("includes live street bets in the %s engine-state pot input", (variantId, Engine) => {
+   19:     const engine = new Engine();
+   20:     const raw = engine.initHand({
+   21:       handId: "observation-opening",
+   22:       seatConfig: ["HUMAN", "CPU"],
+   23:       startingStack: 100,
+   24:       dealerIndex: 0,
+   25:       structure: { sb: 1, bb: 2 },
+   26:     });
+   27:     const state = engine.applyForcedBets(raw);
+   28:     const payload = buildDrawObservationPayload({ state, seatIndex: 0, variantId });
+   29:     const vector = buildDrawObservationVector(payload);
+   30: 
+   31:     expect(state.pots).toEqual([]);
+   32:     expect(state.players.map((player) => player.bet)).toEqual([1, 2]);
+   33:     expect(payload.features.pot).toBe(3);
+   34:     expect(vector[24]).toBeCloseTo(3 / (99 * 6));
+   35: 
+   36:     const snapshotPayload = buildDrawObservationPayload({
+   37:       state: { ...state, pot: 3 },
+   38:       seatIndex: 0,
+   39:       variantId,
+   40:     });
+   41:     expect(snapshotPayload.features.pot).toBe(3);
+   42:     const collectedPayload = buildDrawObservationPayload({
+   43:       state: { ...state, metadata: { ...state.metadata, potAmount: 8 } },
+   44:       seatIndex: 0,
+   45:       variantId,
+   46:     });
+   47:     expect(collectedPayload.features.pot).toBe(11);
+   48:   });
+

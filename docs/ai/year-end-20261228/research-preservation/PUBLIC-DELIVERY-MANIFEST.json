@@ -1,0 +1,42 @@
+{
+  "preparedAt": "2026-12-28T03:57:10.126846+00:00",
+  "scope": "Public-safe derivative of committed-source preservation. Does not include full external research assets.",
+  "existing508Bundle": "../pr508-relative-to-main.bundle (reused, not copied into derivative)",
+  "files": [
+    {
+      "path": "RESTORE.md",
+      "bytes": 5640,
+      "sha256": "29eb9adf495132cb03d89c8a4b22eb857522554fdfada9470a6f6b204e784a7c"
+    },
+    {
+      "path": "additional-D10-C456-relative-to-main-and-pr508.bundle",
+      "bytes": 362040,
+      "sha256": "a06ad3c8d133bb39af8802c9022dbae2f9d18296eed3bbedddf3d81be4cfb032"
+    },
+    {
+      "path": "integration-verification.json",
+      "bytes": 544,
+      "sha256": "b6e5eff21d89f11594ecebe84cde975621799f946c80fa75371841becd10634d"
+    },
+    {
+      "path": "lfs-submodule-scan.json",
+      "bytes": 22710,
+      "sha256": "9cbddd2694928bed4fcca3a49babed76a4ab8e7d39cd71054a80cec086ccc846"
+    },
+    {
+      "path": "preservation-manifest.json",
+      "bytes": 189631,
+      "sha256": "fe72fe216f2f61ecdb90a40a4ab3afb76537b0a2bc65cbee5bf933a236858c19"
+    },
+    {
+      "path": "verification-results.json",
+      "bytes": 1742,
+      "sha256": "9d72893adcf0c81f3c8c831d2fd85f1dc79c68603a6f7a206949e78263c26147"
+    },
+    {
+      "path": "verify_preserved_sources.py",
+      "bytes": 2013,
+      "sha256": "84ba81bb8a9377b22c527ce151eb30043c60913a3f3b7b1ce5c514ba3b7c8f27"
+    }
+  ]
+}

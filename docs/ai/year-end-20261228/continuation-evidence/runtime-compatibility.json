@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-28T03:33:04.869Z",
+  "node": "v22.24.0",
+  "parse5Version": "8.1.1",
+  "exports": {
+    ".": {
+      "default": "./dist/index.js"
+    }
+  },
+  "jsdomVersion": "23.2.0",
+  "jsdomRequires": "^7.1.2",
+  "resolvedParse5": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-draw-pot-security-20261228/node_modules/parse5/dist/index.js",
+  "requireModuleFeature": true,
+  "parseFunction": "function",
+  "paragraph": "before\udc00\udc00after",
+  "qualification": "same candidate installed deps; read-only runtime probe; not remote CI"
+}

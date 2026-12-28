@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-12-28T03:28:49.545522+00:00",
+  "physicalDevice": {
+    "model": "iPhone 16",
+    "os": "iOS 27.2.1"
+  },
+  "access": {
+    "existingCoreDeviceConnection": "success over existing local network tunnel",
+    "SafariWebDriverSession": "failed before application navigation; HTTP500 could not connect to device",
+    "applicationChecks": 0,
+    "physicalFingerActions": 0,
+    "USBVisibleIPhones": 0
+  },
+  "interpretation": "access blocker only; neither freeze reproduction nor application pass; #417 remains unresolved",
+  "cleanup": "only own driver stopped; no setting/pairing/profile changes",
+  "rawEvidence": "local only; hardware identifiers omitted from this public summary"
+}

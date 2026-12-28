@@ -1,0 +1,11 @@
+{
+  "startedAt": "2026-12-28T03:55:10.583900+00:00",
+  "finishedAt": "2026-12-28T03:55:10.956064+00:00",
+  "head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+  "headAfter": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+  "node": "v24.18.0",
+  "command": "node --test scripts/ci/parser-dependency-security.test.mjs",
+  "exitCode": 0,
+  "logSha256": "895dccbfc2e046e50e8a1aa773fedd1ec0f7c45ca08a1762ce65b44e6d3f847a",
+  "scope": "parser regressions only, not Node24 full product qualification or remote CI"
+}

@@ -1,0 +1,682 @@
+{
+  "observedAt": "2026-12-28T03:51:38.908040+00:00",
+  "scope": "45 selected committed heads only. LFS pointers/submodule links are metadata, not downloaded payloads. External ignored or dirty artifacts are not scanned or archived.",
+  "headCount": 45,
+  "headsWithLfsPointers": 0,
+  "headsWithSubmodules": 0,
+  "newLfsDownload": false,
+  "newResearchRun": false,
+  "rawIndependentEvaluationOpened": false,
+  "rows": [
+    {
+      "pr": 18,
+      "head": "f1ea656d575c5c3168688f021d9746e2e0e310e0",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 331,
+      "head": "912ff79388e9587a0a5b8ffde3d15eeff97eb889",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 341,
+      "head": "53f1e99c1fd141d12547d0897e5f40138cf41045",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 344,
+      "head": "c5512cb93acb0e5140f359adbe92c948c4367b62",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 346,
+      "head": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 347,
+      "head": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 351,
+      "head": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 358,
+      "head": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 359,
+      "head": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 360,
+      "head": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 361,
+      "head": "a22722dc79d59717750da1e65e8f242d72602c35",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 386,
+      "head": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 387,
+      "head": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 390,
+      "head": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 391,
+      "head": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 392,
+      "head": "9217041d6187fe31054e43d4e0694d8829a75e14",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 394,
+      "head": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 395,
+      "head": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 397,
+      "head": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 398,
+      "head": "f545cd182b8bfce177a026ae7ecab85e50443369",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 399,
+      "head": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 401,
+      "head": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 403,
+      "head": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 406,
+      "head": "f343ecc3df11efa2999a6766ef9b9df5397309ec",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 412,
+      "head": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 413,
+      "head": "b6f01cbdaac5c4a1697bd3adc1f1a4beb7676444",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 456,
+      "head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 460,
+      "head": "e334f28aec72060eb8ebd52f94ce3cd703c45c6e",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 475,
+      "head": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 477,
+      "head": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 480,
+      "head": "6e3f249f5c70037378f86e2c403bfac11855b68a",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 481,
+      "head": "0434de04a9b655a7fdb7f9da2ad94a3cf429e9ab",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 482,
+      "head": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 484,
+      "head": "17f337c1c9206758ad96c0233deaa4619483c896",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 485,
+      "head": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 486,
+      "head": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 487,
+      "head": "8eeda5ef253846946f941418869f490f8179eee6",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 488,
+      "head": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 489,
+      "head": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 490,
+      "head": "a2f8e0439a2e6da96128cd9d2b8082fe1b4ed2db",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 492,
+      "head": "6dab89665d04b35b35c81993aad3d40b8571be36",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 494,
+      "head": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 495,
+      "head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 496,
+      "head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    },
+    {
+      "pr": 508,
+      "head": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756",
+      "lfsPointerCount": 0,
+      "lfsPointerMetadata": [],
+      "submoduleCount": 0,
+      "submoduleGitlinks": [],
+      "gitattributes": [
+        {
+          "path": ".gitattributes",
+          "blob": "72b19a13b342fdeb03afd76fc07ac9c52faa07ce"
+        }
+      ],
+      "method": "git lfs ls-files --long --json <head> plus ls-tree mode 160000 in isolated restored repository; no lfs fetch/pull/checkout"
+    }
+  ]
+}

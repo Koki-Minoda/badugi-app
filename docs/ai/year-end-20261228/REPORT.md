@@ -2,6 +2,8 @@
 
 Status: CANDIDATE。Codex実行担当の集計。既存ClaudeのChief本文は別の限定要約と独立内容レビューを参照。これは12/28着手成果であり、12/31最終報告・Gate-7 Final Acceptanceではない。
 
+**12:43 JST 継続実行:** CEOの一任指示を受け、security＋Draw potだけの6file候補c598f93cを作成。同headでtier1 3018pass/1skip、backend138、parser11、safety50/54/65/68、build/lint/auditを実行した。別provider Claudeのコードレビューを実施し、同headの全量browser QAを開始。旧headのCI成功は転記しない。実機接続はアプリ起動前にblockedで#417未解決。詳細と実証/未実施の区別は[継続実行記録](EXECUTION-CONTINUATION.md)。以下の旧head結果はそのSHAの履歴証拠として残す。
+
 ## 1. CEO向け総括
 
 未統合64PRを全件取得し、重複なくA〜F分類、未分類0の台帳と依存/次行動/解除条件を作成した。独立QMが元64件に1990項目照合、欠落・余分・重複0を確認。分類しただけで統合完了とは扱わない。
@@ -12,7 +14,7 @@ main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削�
 
 ## 2. PR総数と対応状況
 
-取得完了2026-12-28 02:46 UTC前後、最終再取得 **2026-12-28 12:19:33 JST**。open64、Draft64、追加/消滅/head変更0。今回新規PR作成0。独立branchesは元PRと重複計上しない。
+取得完了2026-12-28 02:46 UTC前後、最終再取得 **2026-12-28 12:52:32 JST**。open64、Draft64、追加/消滅/head/base変更0（[再照合](continuation-evidence/current-open-pr-recheck.json)）。今回新規PR作成0。独立branchesは元PRと重複計上しない。
 
 | 状態/方針 | 件数 | 意味 |
 |---|---:|---|
@@ -33,8 +35,8 @@ main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削�
 |---|---|---|
 | #502/#501 | 旧head8a441faa、1ahead/11behind、4file360行を現mainへ分離。依存修正との結合head6265db1bをremote独立branchへ保存 | 同SHAローカルMTT8、security11、audit全402/prod54両0、tier13016pass1skip、safety50/54/65/66、lint/build成功。独立31assertions/257合成観測成功。GitHub standard QAは10success/8cancelled/1取消由来aggregateFAILで未完。無料枠の課金なし証拠を取得できず停止。MTT8自体はworkflow未接続でローカル実施のみ。現main publicMTT/paidTransition producer不在、実controllerbridge/学習契約/強度/正式採用は未完 |
 | #679 security | parse5 8.1.1、selector-parser7.1.8の最小dev overrideとregressionを作成e939701a。結合6265へ採用 | production lock58path完全不変（OSV54uniqueとは定義別）、Node22互換/独立11成功。旧FAIL/cancelを保全 |
-| #508 | 現82ahead/81behind・93file・競合を取得。218362byte incremental Git bundleと93file/blob依存sliceを保存 | bundle SHA/verify成功。前提commit0ab28b73は現main履歴に存在。学習/collectionなし。#493重複と#494/#496累積、Lab現作業との重複を分離。研究原本全体の完全保全や一括採用を宣言しない |
-| #417/#509/#456 | 公開main43959429一致、#509採用と#456buffer4file同blobを独立確認。最小実機計画を作成 | 12/21物理iPhoneのscripted DOM7切替/15handsは既存証拠。通常profile実指操作の原症状は未確認、#417open/blocked維持。CEOに途中E2Eを委ねず端末アクセス担当の引受を待つ |
+| #508 / D44 | 現82ahead/81behind・93file・競合を取得。218362byte既存bundleをD34件に再利用し、362040byte追加bundleで残D10＋#456を保存 | 隔離bare repoで45head/45全tree・442file参照/194blob一致、fsck成功。[保全と復元手順](research-preservation/RESTORE.md)。元main/dirty/研究作業不変、学習/collectionなし。未commit/外部研究原本全体の完全保全や一括採用ではない |
+| #417/#509/#456 | 公開main43959429一致、#509採用と#456buffer4file同blobを独立確認。実際の物理iPhone16サービス照会に成功、Safari session作成も試行 | Safari接続はMGX navigate前にHTTP500で失敗。アプリ検査/実指操作0、#417open/blocked維持。12/21のscripted DOM証拠と分離し、今回のアクセス失敗をアプリfreeze再現や解消としない |
 | #298/#295 | 旧純Gateで同一担当名の末尾空白を使う自己review回避を再現。2fileだけ3328a31cへ分離しtrim比較と8回帰を追加 | before3新規回帰fail→after28pass、独立28pass、lint/build。runtime接続・実人間識別/証拠真正性・同SHA CI・戦略認定は未完。正式Coach0/4という最新取得記録を維持 |
 | #123/#304/#350/#357 | v1完成条件、履歴→Replay→Drill/保留Gateへの貢献を対応付け。競合/旧baseを分離対象として記録 | 学習ループ完成/実機/ユーザー価値/戦略根拠の認定は未完。#304はUIとworkflowを分けるB、#350競合B、#357親#349を確認後B |
 | #284/#184 | 元PR2fileを現mainへ分離bc52b855。既存D01/S01 engineでpot0→expected3の2回帰失敗を再現して修正 | after7pass、safety50/54/65/68、build/lint成功。初回共用depsのVite拒否はtests0で保存しlocal offline install後に全回帰成功。独立QM35状態/151assertions、既存schema/TDcontroller36pass、同SHA CI/security・モデル契約/実EVは残 |

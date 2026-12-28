@@ -3,6 +3,12 @@
 Related: [Issue #679](https://github.com/Koki-Minoda/badugi-app/issues/679).
 Prepared by Codex Developer; independent QM review and Human CEO acceptance are separate.
 
+Scope: this note records the isolated four-file security preparation
+`e939701aa57c37ae957fbb2553385454674865e7`, later reused in combined candidate
+`c598f93c8cc03b4907da75d8b4cff4f44414ebfe`. Its historical tier1/safety counts
+below do not certify the combined candidate. Combination results and review
+limitations are recorded in [the continuation report](../ai/year-end-20261228/EXECUTION-CONTINUATION.md).
+
 ## Observed baseline
 
 Base main: `43959429993f9d6cc7a1c6369b1b185a37852d55`.
@@ -29,20 +35,24 @@ advisories) and #409 (picomatch): none tracks these two new advisories.
   does not itself establish a browser runtime exposure.
 
 All production package-lock records are byte-equivalent after parsing.
-No audit suppression, source patch, registry/model, application, or runtime
-package change is included. Production OSV audit remains 54/0; full lock becomes
+Within that isolated security delta, no audit suppression, source patch,
+registry/model, application, or runtime package change is included. Production OSV audit remains 54/0; full lock becomes
 402/0.
 
 ## Verification
 
-- Old parse5 reproduced `RangeError: Invalid code point 1114112` on consecutive
-  low surrogates. New direct document/fragment parsing and jsdom integration pass.
-- Old selector-parser's upstream parenthesis regression exceeded a bounded
-  10-second child process and was terminated. The fixed version completes all
-  four upstream quadratic cases within the same bound.
+- Developer reported an old-parse5 `RangeError: Invalid code point 1114112` on
+  consecutive low surrogates and an old-selector-parser child exceeding a
+  10-second bound during the original preparation. Those observations were in
+  the original tool output; separate raw reproduction logs were not retained.
+  They are not newly reproduced combined-head results. The fixed dependency
+  document/fragment/jsdom and four bounded quadratic regression cases pass;
+  retained combined-head logs are linked from the continuation report.
 - Dependency security regressions: 11/11 on Node 22.24.0 (CI major version),
   including CommonJS jsdom 23.2.0 calling ESM parse5 8.1.1, template fragment
-  operations and serialization. The new cases also pass on Node 24.18.0.
+  operations and serialization. A retained run on combined head c598f93c
+  passes the three new parser cases on Node 24.18.0; this is not full Node24
+  product qualification. See the [receipt](../ai/year-end-20261228/continuation-evidence/node24-parser-receipt.json).
 - Local tier1: 396 files, 3016 passed / 1 existing skipped.
 - Build passes; lint has 0 errors / 3 existing warnings.
 - Generated CSS is byte-identical to baseline:

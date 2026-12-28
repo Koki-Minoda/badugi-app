@@ -1,0 +1,33 @@
+{
+  "started_at": "2026-12-28T07:07:18.008134+00:00",
+  "target": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "provider": "existing Claude CLI subscription OAuth",
+  "requested_model": "claude-sonnet-4-6",
+  "tools": [],
+  "mcp_servers": {},
+  "input_sha256": "4cf6c75737a0a7e920fba53321419b8faf64b49712d286a54da6d4283e47f491",
+  "input_chars": 19286,
+  "previous_attempt": {
+    "started_at": "2026-12-28T07:01:47.496684+00:00",
+    "target": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "provider": "existing Claude CLI subscription OAuth",
+    "requested_model": "claude-sonnet-4-6",
+    "tools": [],
+    "mcp_servers": {},
+    "input_sha256": "cb0bb0baba3aa3a1e5a67fe01c07650cfc7e97a51352b9134298360c73c79875",
+    "scope": "final six-file static review, corrected document and final-head local evidence; not release approval",
+    "new_CI_runs": 0,
+    "completed_at": "2026-12-28T07:05:47.512750+00:00",
+    "exit_code": "timeout",
+    "result": "unavailable; not PASS"
+  },
+  "new_CI_runs": 0,
+  "exit_code": 0,
+  "is_error": false,
+  "output_sha256": "9771ea0fbd32bf537c492a561ef6bff09f5aec61296a3b665d0b0795e035cb4f",
+  "models": [
+    "claude-haiku-4-5-20251001",
+    "claude-sonnet-4-6"
+  ],
+  "completed_at": "2026-12-28T07:10:06.871469+00:00"
+}

@@ -1,0 +1,119 @@
+{
+  "observedAt": "2026-12-28 07:25:25 UTC",
+  "source": "GitHub PR metadata and latest-attempt workflow jobs; acquisition completed before this UTC timestamp",
+  "pr": 284,
+  "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "base": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "draft": false,
+  "state": "open",
+  "merged": false,
+  "workflow": {
+    "id": 52244822910,
+    "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52244822910",
+    "jobs": [
+      {
+        "id": 161562350770,
+        "name": "learning-qa",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 161562351024,
+        "name": "quality",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 161562351025,
+        "name": "core5-device-qa (android)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 161562351046,
+        "name": "dramaha-qa",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 161562351111,
+        "name": "history-qa",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 161562351153,
+        "name": "p2p-qa",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 161562351157,
+        "name": "tournament-qa",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 161562351162,
+        "name": "mobile-webkit-qa",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 161562351171,
+        "name": "chinese-qa",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 161562351183,
+        "name": "release-candidate-browser-qa",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 161562351185,
+        "name": "cash-playability-qa",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 161562351206,
+        "name": "stud-razz-qa",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 161562351208,
+        "name": "backend",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 161562351280,
+        "name": "core5-device-qa (desktop)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 161562351291,
+        "name": "nlh-qa",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 161562351371,
+        "name": "omaha-qa",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 161562351384,
+        "name": "dependency-security",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "qualification": "Running snapshot; no merge/deployment/full-CI success claimed."
+}

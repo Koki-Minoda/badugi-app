@@ -1,0 +1,8 @@
+{
+  "final_head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "bundle_file": "/Users/koki/Documents/Codex/Artifacts/mgx-yearend-merge-20261228/284/original-284-before-integration.bundle",
+  "bundle_sha256": "44c38bc0033558fd8304bc651d7a04034eee89e8054be2976bdf99d0b3363a4e",
+  "bundle_verify_exit": 0,
+  "bundle_heads": "8d1470c5de55504e9fcdaf7ba93da43791ef8699 refs/heads/codex/mgx-draw-runtime-pot-20261101",
+  "qualification": "read-only verified existing bundle; no refs or files modified"
+}

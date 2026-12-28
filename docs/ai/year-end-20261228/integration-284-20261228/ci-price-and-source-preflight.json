@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-28T07:05:12.477562+00:00",
+  "target": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "repoVisibility": "public",
+  "cacheStorageLimitGB": 10,
+  "workflowBlobIdenticalToMain": true,
+  "runsOnLabels": [
+    "ubuntu-24.04",
+    "ubuntu-latest"
+  ],
+  "publicPRWorkflowCannotDeploy": true,
+  "mainBeforePush": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "pricingSources": [
+    "https://docs.github.com/en/actions/concepts/billing-and-usage",
+    "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+    "https://github.com/orgs/community/discussions/26438"
+  ],
+  "costDecision": "Existing free Public/standard-runner/artifact/cache10GB conditions apply to this PR QA. No new paid service, limit increase or billing setting. Account-wide invoice/net fees remain unknown and separate.",
+  "legalReview": "../billing/PRICE-CONDITION-REVIEW.md",
+  "qualification": "No CI started by this read-only check; no claim of zero total account invoices."
+}

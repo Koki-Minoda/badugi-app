@@ -1,0 +1,20 @@
+{
+  "observedAt": "2026-12-28 07:24:23 UTC",
+  "jobId": 161562351024,
+  "job": "quality",
+  "runId": 52244822910,
+  "runHeadSha": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "source": "GitHub Actions decoded quality job logs",
+  "checkoutEvidence": [
+    "2026-12-28T07:05:42.7530984Z ##[group]Checking out the ref",
+    "2026-12-28T07:05:42.7532722Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/284/merge",
+    "2026-12-28T07:05:43.0229084Z Note: switching to 'refs/remotes/pull/284/merge'.",
+    "2026-12-28T07:05:43.0229907Z ",
+    "2026-12-28T07:05:43.0230750Z You are in 'detached HEAD' state. You can look around, make experimental",
+    "2026-12-28T07:05:43.0291420Z [command]/usr/bin/git log -1 --format=%H",
+    "2026-12-28T07:05:43.0313394Z 1f988d7aa0b4e0f258f403232d35596d5c0b0c66",
+    "2026-12-28T07:05:43.0606146Z ##[group]Run actions/setup-node@v6",
+    "2026-12-28T07:05:43.0606421Z with:"
+  ],
+  "qualification": "PR workflow checkout evidence; run head, synthetic merge checkout and later deployed main SHA are recorded separately."
+}

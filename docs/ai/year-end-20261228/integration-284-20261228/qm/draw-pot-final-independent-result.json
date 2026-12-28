@@ -1,0 +1,293 @@
+{
+  "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "result": "pass",
+  "assertions": 151,
+  "decisionStates": 35,
+  "oracle": "initial chips minus remaining stacks before payout",
+  "rows": [
+    {
+      "variantId": "D01",
+      "label": "forced bets",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 3,
+      "observed": 3
+    },
+    {
+      "variantId": "D01",
+      "label": "raise before automatic collection",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 6,
+      "observed": 6
+    },
+    {
+      "variantId": "D01",
+      "label": "raise after transition",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 6,
+      "observed": 6
+    },
+    {
+      "variantId": "D01",
+      "label": "reraise before automatic collection",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 10,
+      "observed": 10
+    },
+    {
+      "variantId": "D01",
+      "label": "reraise after transition",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 10,
+      "observed": 10
+    },
+    {
+      "variantId": "D01",
+      "label": "call collected before automatic collection",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "D01",
+      "label": "call collected after transition",
+      "street": "DRAW",
+      "drawRound": 1,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "D01",
+      "label": "pat draw transition",
+      "street": "DRAW",
+      "drawRound": 1,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "D01",
+      "label": "pat draw transition",
+      "street": "BET",
+      "drawRound": 1,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "D01",
+      "label": "postdraw bet on collected pot",
+      "street": "BET",
+      "drawRound": 1,
+      "expected": 14,
+      "observed": 14
+    },
+    {
+      "variantId": "D01",
+      "label": "postdraw call collected",
+      "street": "DRAW",
+      "drawRound": 2,
+      "expected": 16,
+      "observed": 16
+    },
+    {
+      "variantId": "D02",
+      "label": "forced bets",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 3,
+      "observed": 3
+    },
+    {
+      "variantId": "D02",
+      "label": "raise before automatic collection",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 6,
+      "observed": 6
+    },
+    {
+      "variantId": "D02",
+      "label": "raise after transition",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 6,
+      "observed": 6
+    },
+    {
+      "variantId": "D02",
+      "label": "reraise before automatic collection",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 10,
+      "observed": 10
+    },
+    {
+      "variantId": "D02",
+      "label": "reraise after transition",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 10,
+      "observed": 10
+    },
+    {
+      "variantId": "D02",
+      "label": "call collected before automatic collection",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "D02",
+      "label": "call collected after transition",
+      "street": "DRAW",
+      "drawRound": 1,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "D02",
+      "label": "pat draw transition",
+      "street": "DRAW",
+      "drawRound": 1,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "D02",
+      "label": "pat draw transition",
+      "street": "BET",
+      "drawRound": 1,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "D02",
+      "label": "postdraw bet on collected pot",
+      "street": "BET",
+      "drawRound": 1,
+      "expected": 14,
+      "observed": 14
+    },
+    {
+      "variantId": "D02",
+      "label": "postdraw call collected",
+      "street": "DRAW",
+      "drawRound": 2,
+      "expected": 16,
+      "observed": 16
+    },
+    {
+      "variantId": "S01",
+      "label": "forced bets",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 3,
+      "observed": 3
+    },
+    {
+      "variantId": "S01",
+      "label": "raise before automatic collection",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 6,
+      "observed": 6
+    },
+    {
+      "variantId": "S01",
+      "label": "raise after transition",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 6,
+      "observed": 6
+    },
+    {
+      "variantId": "S01",
+      "label": "reraise before automatic collection",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 10,
+      "observed": 10
+    },
+    {
+      "variantId": "S01",
+      "label": "reraise after transition",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 10,
+      "observed": 10
+    },
+    {
+      "variantId": "S01",
+      "label": "call collected before automatic collection",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "S01",
+      "label": "call collected after transition",
+      "street": "DRAW",
+      "drawRound": 1,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "S01",
+      "label": "pat draw transition",
+      "street": "DRAW",
+      "drawRound": 1,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "S01",
+      "label": "pat draw transition",
+      "street": "BET",
+      "drawRound": 1,
+      "expected": 12,
+      "observed": 12
+    },
+    {
+      "variantId": "S01",
+      "label": "postdraw bet on collected pot",
+      "street": "BET",
+      "drawRound": 1,
+      "expected": 14,
+      "observed": 14
+    },
+    {
+      "variantId": "D01",
+      "label": "three-seat CALL",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 5,
+      "observed": 5
+    },
+    {
+      "variantId": "D01",
+      "label": "three-seat FOLD",
+      "street": "BET",
+      "drawRound": 0,
+      "expected": 5,
+      "observed": 5
+    },
+    {
+      "variantId": "D01",
+      "label": "three-seat CHECK",
+      "street": "DRAW",
+      "drawRound": 1,
+      "expected": 5,
+      "observed": 5
+    }
+  ],
+  "limits": [
+    "No ONNX inference, model-strength/chip-EV experiment, browser/physical-device run, or deployment",
+    "Controller source/static dispatch reviewed separately; direct Node controller import is unsuitable due existing ONNX WASM loader"
+  ]
+}

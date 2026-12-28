@@ -1,0 +1,131 @@
+[
+  {
+    "step": "runtime",
+    "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "command": [
+      "node",
+      "--version"
+    ],
+    "startedAt": "2026-12-28T06:59:02.594205+00:00",
+    "finishedAt": "2026-12-28T06:59:02.615397+00:00",
+    "durationSeconds": 0.02,
+    "exitCode": 0,
+    "log": "runtime.log"
+  },
+  {
+    "step": "install",
+    "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "command": [
+      "npm",
+      "ci",
+      "--offline",
+      "--legacy-peer-deps",
+      "--no-audit"
+    ],
+    "startedAt": "2026-12-28T06:59:02.615703+00:00",
+    "finishedAt": "2026-12-28T06:59:05.324999+00:00",
+    "durationSeconds": 2.71,
+    "exitCode": 0,
+    "log": "install.log"
+  },
+  {
+    "step": "lint",
+    "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "command": [
+      "npm",
+      "run",
+      "lint"
+    ],
+    "startedAt": "2026-12-28T06:59:05.325498+00:00",
+    "finishedAt": "2026-12-28T06:59:10.015717+00:00",
+    "durationSeconds": 4.69,
+    "exitCode": 0,
+    "log": "lint.log"
+  },
+  {
+    "step": "build",
+    "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "startedAt": "2026-12-28T06:59:10.016416+00:00",
+    "finishedAt": "2026-12-28T06:59:13.556815+00:00",
+    "durationSeconds": 3.54,
+    "exitCode": 0,
+    "log": "build.log"
+  },
+  {
+    "step": "onnx-build",
+    "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "command": [
+      "npm",
+      "run",
+      "test:build:onnx"
+    ],
+    "startedAt": "2026-12-28T06:59:13.557238+00:00",
+    "finishedAt": "2026-12-28T06:59:13.736710+00:00",
+    "durationSeconds": 0.18,
+    "exitCode": 0,
+    "log": "onnx-build.log"
+  },
+  {
+    "step": "tier1",
+    "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "command": [
+      "npm",
+      "run",
+      "test:tier1"
+    ],
+    "startedAt": "2026-12-28T06:59:13.737062+00:00",
+    "finishedAt": "2026-12-28T06:59:45.272508+00:00",
+    "durationSeconds": 31.54,
+    "exitCode": 0,
+    "log": "tier1.log"
+  },
+  {
+    "step": "safety",
+    "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "command": [
+      "npm",
+      "run",
+      "test:mgx:safety"
+    ],
+    "startedAt": "2026-12-28T06:59:45.273000+00:00",
+    "finishedAt": "2026-12-28T07:00:03.109773+00:00",
+    "durationSeconds": 17.84,
+    "exitCode": 0,
+    "log": "safety.log"
+  },
+  {
+    "step": "parser",
+    "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "command": [
+      "bash",
+      "-c",
+      "node --test scripts/ci/*dependency-security.test.mjs"
+    ],
+    "startedAt": "2026-12-28T07:00:03.110148+00:00",
+    "finishedAt": "2026-12-28T07:00:04.076295+00:00",
+    "durationSeconds": 0.97,
+    "exitCode": 0,
+    "log": "parser.log"
+  },
+  {
+    "step": "diff-check",
+    "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "command": [
+      "git",
+      "diff",
+      "--check",
+      "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0"
+    ],
+    "startedAt": "2026-12-28T07:00:04.076755+00:00",
+    "finishedAt": "2026-12-28T07:00:04.111296+00:00",
+    "durationSeconds": 0.03,
+    "exitCode": 0,
+    "log": "diff-check.log"
+  }
+]

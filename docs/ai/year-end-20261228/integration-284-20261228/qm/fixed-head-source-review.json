@@ -1,0 +1,57 @@
+{
+  "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "base": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "prior_reviewed_head": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+  "original_PR284_head": "8d1470c5de55504e9fcdaf7ba93da43791ef8699",
+  "original_head_is_ancestor": true,
+  "base_is_ancestor": true,
+  "original_audit_ref": "8d1470c5de55504e9fcdaf7ba93da43791ef8699",
+  "changed_files": [
+    "docs/security/2026-12-28-development-parser-advisories.md",
+    "package-lock.json",
+    "package.json",
+    "scripts/ci/parser-dependency-security.test.mjs",
+    "src/rl/__tests__/drawObservationSchema.test.js",
+    "src/rl/drawObservationSchema.js"
+  ],
+  "functional_blobs": [
+    {
+      "path": "package-lock.json",
+      "blob": "fc48cedd152fae5156db5ce58db27b27427f91bb",
+      "matches_c598": true
+    },
+    {
+      "path": "package.json",
+      "blob": "93d2b845d1a259e0f22a726ffb35fba3e8f41472",
+      "matches_c598": true
+    },
+    {
+      "path": "scripts/ci/parser-dependency-security.test.mjs",
+      "blob": "2f517a5d50ad8cc3899fdb7071867181611d4ee1",
+      "matches_c598": true
+    },
+    {
+      "path": "src/rl/__tests__/drawObservationSchema.test.js",
+      "blob": "ddffe5285eddb503f6acc375ab7a522b2090a62d",
+      "matches_c598": true
+    },
+    {
+      "path": "src/rl/drawObservationSchema.js",
+      "blob": "6ea6f2accdbb02a6f06f2b50791b7fc42dccc632",
+      "matches_c598": true
+    }
+  ],
+  "only_difference_from_c598": [
+    "docs/security/2026-12-28-development-parser-advisories.md"
+  ],
+  "doc_blob": "b90bbaae705799e52108f64fe23693c3e235bf65",
+  "doc_urls": [
+    "https://github.com/Koki-Minoda/badugi-app/issues/679",
+    "https://github.com/Koki-Minoda/badugi-app/blob/771d23b4d7feaa9f394bd12d6dad9be067d62cd2/docs/ai/year-end-20261228/EXECUTION-CONTINUATION.md",
+    "https://github.com/Koki-Minoda/badugi-app/actions/runs/52212093496",
+    "https://github.com/advisories/GHSA-wp8c-jm64-5g84",
+    "https://github.com/advisories/GHSA-67xj-gfww-g738",
+    "https://github.com/Koki-Minoda/badugi-app/blob/771d23b4d7feaa9f394bd12d6dad9be067d62cd2/docs/ai/year-end-20261228/continuation-evidence/node24-parser-receipt.json"
+  ],
+  "observed_at": "2026-12-28T06:59:25.562413+00:00"
+}

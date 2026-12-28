@@ -4,6 +4,8 @@
 
 12:43 JSTの[継続実行](EXECUTION-CONTINUATION.md)で、新しいsecurity+pot候補c598f93cの同headローカル検証と別providerレビューを追加した。全量browser QAは進行中、remote CIは未実行。下表の6265db1b等の結果をc598f93cの成功として転用しない。新headでも全17項目PASSや受入GOとはしていない。
 
+16:25の[PR#284統合記録](PR284-INTEGRATION.md)で最終head467d7cb3を別途検証・別provider review、GitHub CI52244822910を開始した。以下は初期の跨project検証状態の履歴であり、MGX最終headの現在判定は新記録に従う。MGXのAGENTS/CLAUDE、全社OPS-004、既存main保護とMGX workflowを満たすことを条件にCEOがmain統合を委任した。WEのSupabase/Discord/Runtime変更は今回0で、未実施のWE検査をPASSとしたり、MGX成果からWE本番品質を認定したりしない。
+
 | 17項目 | 状態 | 証拠/制約 |
 |---|---|---|
 | Gate-0 Build | 部分実施 | MTT結合6265db1b/Coach3328a31cのbuild成功。WE全Python/import全体は今回未検証。 |

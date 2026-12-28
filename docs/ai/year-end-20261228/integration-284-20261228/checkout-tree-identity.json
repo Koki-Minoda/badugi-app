@@ -1,0 +1,15 @@
+{
+  "observedAt": "2026-12-28T07:25:01.905763+00:00",
+  "reviewedPRHead": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "runId": 52244822910,
+  "workflowRunHead": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "actualPRCheckout": "1f988d7aa0b4e0f258f403232d35596d5c0b0c66",
+  "checkoutParents": [
+    "43959429993f9d6cc7a1c6369b1b185a37852d55",
+    "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0"
+  ],
+  "reviewedTree": "737d4828f68dfd64bde5a1ceb49fda84c10615de",
+  "checkoutTree": "737d4828f68dfd64bde5a1ceb49fda84c10615de",
+  "treeIdentical": true,
+  "releaseQualification": "Not deployed. After merge, main workflow must validate and deploy its own new main commit, verified separately. No old-head CI substituted."
+}

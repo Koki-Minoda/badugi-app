@@ -1,0 +1,20 @@
+{
+  "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "observed_at": "2026-12-28T07:02:40.533940+00:00",
+  "method": "read-only inspect final-head existing build artifacts; no build rerun",
+  "release": {
+    "commit": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "buildTime": "2026-12-28T06:59:10.376Z",
+    "appVersion": "0.0.0"
+  },
+  "css": [
+    {
+      "filename": "index-BVQ__a9u.css",
+      "sha256": "143df11ce37c6be8881695ca8fb2a16a68c724875a77a462156a90b5c371407e"
+    },
+    {
+      "filename": "ui-support-CGhC6wAc.css",
+      "sha256": "720decf79b8e9bfb85f11fbe2af9791c17c3a940f241bd72d55b2ae911730f31"
+    }
+  ]
+}

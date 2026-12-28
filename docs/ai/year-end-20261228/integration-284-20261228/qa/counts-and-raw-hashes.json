@@ -1,0 +1,70 @@
+{
+  "runtime": "Node22.24.0",
+  "tier1": {
+    "files": 396,
+    "pass": 3018,
+    "skip": 1
+  },
+  "safety": {
+    "known": 50,
+    "oneHand": 54,
+    "EV": 65,
+    "RL": 68
+  },
+  "parser": {
+    "pass": 11
+  },
+  "independentOracle": {
+    "states": 35,
+    "assertions": 151
+  },
+  "target": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "rawLogPublication": "Raw local test logs kept internally; only checksums/counts are published to avoid auth/fixture data leakage.",
+  "rawLogs": [
+    {
+      "file": "build.log",
+      "bytes": 3017,
+      "sha256": "b3e48d4a2666ddc6528dca885e33e43e9ae8e309f4f8febff0bd1caed69e36e0"
+    },
+    {
+      "file": "diff-check.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "install.log",
+      "bytes": 1151,
+      "sha256": "55ae5ec4d5e500c8fec87b53321a644d0937d1ccf08dc24b444078e99e992154"
+    },
+    {
+      "file": "lint.log",
+      "bytes": 754,
+      "sha256": "8684d920ae0b70099abd025b7d1c5a559d976be77e3bbf2596eb45eb41fce066"
+    },
+    {
+      "file": "onnx-build.log",
+      "bytes": 129,
+      "sha256": "d936db8a066a52d3d514bf7a34a7c32ff1c745734029bdc8cead8a04ac52bedc"
+    },
+    {
+      "file": "parser.log",
+      "bytes": 2526,
+      "sha256": "d0d84ba6161e58ada7ddc1abec9e739c3ba0ff16d767072633bf2dc3bd6911f4"
+    },
+    {
+      "file": "runtime.log",
+      "bytes": 9,
+      "sha256": "b36f7c4d8fb16d88a0a85cf2795a20c609a2f0db7a037dbe37caf5e02fff801e"
+    },
+    {
+      "file": "safety.log",
+      "bytes": 7810,
+      "sha256": "c08b1f35784056a0c084dd363a680a26a6d6708963f89d266446f72f2a3b1cf4"
+    },
+    {
+      "file": "tier1.log",
+      "bytes": 341468,
+      "sha256": "eb065ea3bffe527335b1a965e15df4e87b20952e1b0dff9e5738e6472bd1d643"
+    }
+  ]
+}

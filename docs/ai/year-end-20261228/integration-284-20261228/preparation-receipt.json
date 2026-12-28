@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-28T06:58:06.715106+00:00",
+  "pr": 284,
+  "originalHead": "8d1470c5de55504e9fcdaf7ba93da43791ef8699",
+  "main": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "localQaHead": "c598f93c8cc03b4907da75d8b4cff4f44414ebfe",
+  "finalPreparedHead": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "branch": "codex/mgx-draw-runtime-pot-20261101",
+  "filesFromMain": [
+    "docs/security/2026-12-28-development-parser-advisories.md",
+    "package-lock.json",
+    "package.json",
+    "scripts/ci/parser-dependency-security.test.mjs",
+    "src/rl/__tests__/drawObservationSchema.test.js",
+    "src/rl/drawObservationSchema.js"
+  ],
+  "diffFromLocalQaHead": [
+    "docs/security/2026-12-28-development-parser-advisories.md"
+  ],
+  "originalHistoryPreserved": true,
+  "rebaseOrForcePush": false,
+  "worktreeClean": true,
+  "originalBundle": {
+    "bytes": 1543,
+    "sha256": "44c38bc0033558fd8304bc651d7a04034eee89e8054be2976bdf99d0b3363a4e"
+  },
+  "qualification": "Local preparation only; final-head tests, independent review, PR checks and merge still pending. Does not change active c598 QA or production."
+}

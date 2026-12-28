@@ -2,6 +2,8 @@
 
 Status: CANDIDATE。Codex実行担当の集計。既存ClaudeのChief本文は別の限定要約と独立内容レビューを参照。これは12/28着手成果であり、12/31最終報告・Gate-7 Final Acceptanceではない。
 
+**16:25 JST 統合実行:** CEOから検証・独立レビュー完了対象のmain統合まで明示委任を受領。既存#284を再利用し、最終head467d7cb3へ通常mergeで更新、同head基本QAと別providerレビューを完了（code/doc blocking0）。Draft解除、GitHub全QAを実行中。[現在の統合記録](PR284-INTEGRATION.md)。main統合/配備はまだ0。mainに連動する既存自動本番配備の範囲だけCEOへ確認中。古い準備head/元snapshotを現在headに置き換えて解釈しない。
+
 **12:43 JST 継続実行:** CEOの一任指示を受け、security＋Draw potだけの6file候補c598f93cを作成。同headでtier1 3018pass/1skip、backend138、parser11、safety50/54/65/68、build/lint/auditを実行した。別provider Claudeのコードレビューを実施し、同headの全量browser QAを開始。旧headのCI成功は転記しない。実機接続はアプリ起動前にblockedで#417未解決。詳細と実証/未実施の区別は[継続実行記録](EXECUTION-CONTINUATION.md)。以下の旧head結果はそのSHAの履歴証拠として残す。
 
 ## 1. CEO向け総括
@@ -14,12 +16,12 @@ main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削�
 
 ## 2. PR総数と対応状況
 
-取得完了2026-12-28 02:46 UTC前後、最終再取得 **2026-12-28 12:52:32 JST**。open64、Draft64、追加/消滅/head/base変更0（[再照合](continuation-evidence/current-open-pr-recheck.json)）。今回新規PR作成0。独立branchesは元PRと重複計上しない。
+取得完了2026-12-28 02:46 UTC前後、最終全件再取得 **2026-12-28 16:22:32 JST**。open64、Draft63/Ready1、追加/消滅0、head/base変更は#284（既存PR更新）。[現在の全件照合](integration-284-20261228/current-open-prs.json)、[12:52の履歴照合](continuation-evidence/current-open-pr-recheck.json)。今回新規PR作成0。独立branchesは元PRと重複計上しない。
 
 | 状態/方針 | 件数 | 意味 |
 |---|---:|---|
 | 今回対象から統合済み | 0 | 実績。過去merge済#509はこの64件に含めない |
-| A 統合候補/優先統合 | 3 | #502/#430/#284。未承認・全Gate完了でない |
+| A 統合候補/優先統合 | 3 | #502/#430/#284。検証・review完了後のmain統合は委任済み、各Gateは未完。モデル正式採用は別 |
 | B 部分採用 | 12 | #263/#265/#297/#298/#300/#304/#322/#348/#350/#353/#357/#408 |
 | C 代替・統合済み | 2 | #493全delta採用済、#456制御差分は#509採用済で研究残を保全 |
 | D 研究保存 | 44 | #508等。研究完了・全原本完全保全の宣言ではない |
@@ -28,6 +30,8 @@ main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削�
 | 未分類 | 0 | A〜F合計64、PRごと一分類 |
 
 全件のhead/base/main差分・競合・CI・依存・担当・未確認・年内見込みは [PR-INVENTORY.md](PR-INVENTORY.md)、機械可読版 [pr-inventory.json](pr-inventory.json)。個別値は本文の旧状態より取得SHAを優先。
+
+元台帳のsnapshotは保全manifestの参照元として不変に保持する。#284は現在6file/head467d7cb3/同head CI52244822910へ進んだため、現在値は[統合記録](PR284-INTEGRATION.md)と実PRを優先。旧headのテスト成功を最終headへ転記しない。
 
 ## 3. 優先PRの変更・検証・レビュー・残課題
 
@@ -39,7 +43,7 @@ main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削�
 | #417/#509/#456 | 公開main43959429一致、#509採用と#456buffer4file同blobを独立確認。実際の物理iPhone16サービス照会に成功、Safari session作成も試行 | Safari接続はMGX navigate前にHTTP500で失敗。アプリ検査/実指操作0、#417open/blocked維持。12/21のscripted DOM証拠と分離し、今回のアクセス失敗をアプリfreeze再現や解消としない |
 | #298/#295 | 旧純Gateで同一担当名の末尾空白を使う自己review回避を再現。2fileだけ3328a31cへ分離しtrim比較と8回帰を追加 | before3新規回帰fail→after28pass、独立28pass、lint/build。runtime接続・実人間識別/証拠真正性・同SHA CI・戦略認定は未完。正式Coach0/4という最新取得記録を維持 |
 | #123/#304/#350/#357 | v1完成条件、履歴→Replay→Drill/保留Gateへの貢献を対応付け。競合/旧baseを分離対象として記録 | 学習ループ完成/実機/ユーザー価値/戦略根拠の認定は未完。#304はUIとworkflowを分けるB、#350競合B、#357親#349を確認後B |
-| #284/#184 | 元PR2fileを現mainへ分離bc52b855。既存D01/S01 engineでpot0→expected3の2回帰失敗を再現して修正 | after7pass、safety50/54/65/68、build/lint成功。初回共用depsのVite拒否はtests0で保存しlocal offline install後に全回帰成功。独立QM35状態/151assertions、既存schema/TDcontroller36pass、同SHA CI/security・モデル契約/実EVは残 |
+| #284/#184 | 元2fileをbc52b855へ分離後、既存PRを最終467d7cb3へ通常mergeで更新。security/docを含む6fileで元履歴保全、Draft解除 | 最終headでtier1 3018pass/1skip、安全50/54/65/68、parser11、build/lint/ONNX成功。独立35状態151検査と別provider code/doc0。CI52244822910は進行中。モデル契約/実EV/物理確認は別Gate |
 | #430/#433 | 元4fileを現mainへ分離69ab348d。MTT180ms、Cash450/Board380保持。unit5とsafety50/54/65/66、build/lint成功 | 独立16assertions+unit5。local production buildのSHA一致、45entrant開始callback2.7ms/firstHand12ms/firstHero720ms/pageErrors0（単発Chromium）。実機readability/長時間切替/sameSHA CI/securityは未完 |
 
 全候補のSHA/branch/compare/CIは [candidate-evidence.json](candidate-evidence.json)。正式GitHub review投稿0、子コンテキストQMは [qm-review.md](qm-review.md)。独立性の制約も同報告に記録。
@@ -48,7 +52,7 @@ main統合・配備・モデル採用・顧客連絡・既存PRclose/branch削�
 
 [EXECUTION-TRACKER.md](EXECUTION-TRACKER.md)で「候補」「引受」「着手」「作成/検証」「独立確認」を分離。AI-001/002は登録active、CTO/CMO/CFO/Legalは未登録。新役員を登録したり肩書だけで稼働実績を作らない。既存Developer/QM責務と調査文書担当が本セッションの実作業を引受済み。
 
-Chief: 全体集計と欠落検査、既存Claude実生成を実施。自由生成2稿はevidence逸脱を独立検出して不採用、原本保全。限定要約を別生成して独立確認対象にした。生成/保存/配送/定期成功を分離。Developer: #502/security/Coachの変更branch。QM: 差分・合成特性・security・台帳の独立確認。CIO観点: 研究来歴/HOLD/費用/停止線。CMO観点: #507公開SHA更新と5名計画。CFO観点: 請求1件のみ確認、月間合計未確認。CI開始前の無料枠確認が不足していたため、請求API権限不足が判明した時点で残CIをcancel・追加CI停止。Actions従量額は未確認で、追加費用0円を実証したとは報告しない。Legal観点: 公式15出典、採用版/実account条件未確認。
+Chief: 全体集計と欠落検査、既存Claude実生成を実施。自由生成2稿はevidence逸脱を独立検出して不採用、原本保全。限定要約を別生成して独立確認対象にした。生成/保存/配送/定期成功を分離。Developer: #502/security/Coachの変更branch、#284最終PR更新。QM: 差分・合成特性・security・台帳の独立確認と最終head別provider review。CIO観点: 研究来歴/HOLD/費用/停止線、45head実復元。CMO観点: #507公開SHA更新と5名計画。CFO観点: 請求1件のみ確認、月間合計未確認。初回CIは費用確認不足から取消したが、追加調査でPUBLIC標準runner/通常artifact/cache10GB固定の無償条件を確認し、全社請求未取得を今回CIの一律停止へ拡張した判断を修正。最終#284 CIを再開した。全口座のActions請求0を確認したとはしない。Legal観点: 公式15出典、採用版/実account条件未確認。
 
 ## 5. MGX v1完成への進捗
 
@@ -62,7 +66,7 @@ CEOはBadugi/2-7 TDを優先する既存認定教材/手動reviewによる初期
 
 ## 7. 12/31までにできる範囲と根拠
 
-全件の一次方針・阻害・次担当役割・次行動は今回作成/独立照合済み。12/31に新規PRとhead/CI/main/releaseを再取得し、状態を更新して最終分類を確定する。必要な4file分離・依存修正・純Gate修正は実装済みで、残レビュー証拠を集約可能。リモートCI再開は既存無料枠/課金なし条件の証拠取得後に限定する。設定変更で日次枠を準備したが次run成功を保証しない。研究保存/代替採用の根拠を明示し、統合不能も理由を残す。
+全件の一次方針・阻害・次担当役割・次行動は今回作成/独立照合済み。12/31に新規PRとhead/CI/main/releaseを再取得し、状態を更新して最終分類を確定する。必要な4file分離・依存修正・純Gate修正は実装済み。#284の最終head検証・独立reviewとGitHub QAへ進み、委任された通常mergeを順次実行する。公開repoの無償条件を対象workflowで確認しCIを再開した。設定変更で日次枠を準備したが次run成功を保証しない。研究保存/代替採用の根拠を明示し、統合不能も理由を残す。
 
 全PR統合、MGX v1全Gate、物理原症状解決、Coach認定、30万実controller独立評価、初見5名実施の年内完了を裏付ける証拠はない。期限のためGateを省略しない。
 
@@ -72,13 +76,13 @@ CEOはBadugi/2-7 TDを優先する既存認定教材/手動reviewによる初期
 
 ## 9. CEO承認・判断
 
-承認/実行済み: 日次実行model限定変更のみ。設定再読取でmodel/updated_at以外不変を確認。今の回答待ちはない。
+承認/実行済み: 日次実行model限定変更を適用し、model/updated_at以外不変を確認。追加で、検証・独立レビュー完了対象のmain統合までCEOが明示委任した（merge実行はまだ0）。通常mergeの再承認は求めない。現在の回答待ちはmainに連動する既存自動本番配備の追加作用1点。
 
-未解決の外部条件: GitHub billing読取はHTTP404/user scope不足。既存無料枠または課金なし条件の証拠が得られるまでリモートCIを再開しない。新規課金設定操作/契約は0だが、今回開始した3runの実際の請求額は未確認。予算増額は提案しない。
+費用: GitHub account billing読取のHTTP404/user scope不足はそのまま。対象PUBLIC repo/standard Ubuntu/通常artifact/cache10GB固定に適用する無償条件は別途確認し、今回PR CIを再開した。新規課金設定操作/契約0、全口座の当月請求額と旧run実額は未確認で、MGXへ誤帰属しない。予算増額は提案しない。
 
 後続の判断資料: #493/#456のclose可否（採用根拠・研究保全先確認後、branch削除は不要）、5名試用の外部連絡担当/対象・日程/保管責任者/削除窓口/録画、利用可能な既存学習・契約記録の所在が解消できない場合の最小指定。追加費用案0。
 
-#502/Coach/securityのmerge/配備/モデル採用は全Gate前の承認要求にしない。[verification-status.md](verification-status.md)の17項目は全PASSでなく、Gate-7受入要求NO-GO。未確認GateをPASSと記していない。
+#502/Coach/モデル採用の未完Gateを省略した受入要求は行わない。#284のmain統合は委任済み条件に従いMGXのprotected checks/全QA/独立reviewを確認する。[verification-status.md](verification-status.md)のWEを含む初期17項目を全PASSとはせず、WEのRuntime/本番品質やモデル採用まで承認されたとはしない。
 
 ## 10. 出典・成果物・保存状態
 

@@ -2,6 +2,8 @@
 
 対象Issue: [#678](https://github.com/Koki-Minoda/badugi-app/issues/678)。実装状態はGitHub Issue/PR、承認は既存Decisionが正本。このファイルは2026-12-28の候補実績と12/31までの作業案であり、新しい承認規約ではない。
 
+16:25更新: CEOより検証・独立レビューを終えた対象のmain統合まで委任を受領。既存#284を最終467d7cb3へ通常mergeで更新・基本検証・別provider review code/doc0を完了、Draft解除しGitHub CI実行中。[現在の進行](PR284-INTEGRATION.md)。本番自動配備の追加作用だけ確認中、通常mergeの再承認待ちにしない。元snapshotを上書きせず現在のhead/QAを優先する。
+
 ## 担当の引受と成果
 
 | 責務 | 実在・担当 | 今回の引受/着手/成果/独立確認 | 残作業/期限 |

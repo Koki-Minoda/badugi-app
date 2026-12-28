@@ -1,0 +1,108 @@
+{
+  "at": "2026-12-28T07:26:55.385281+00:00",
+  "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+  "scope": "PR284 final-head implementation, local validation and independent review; remote QA still running",
+  "rawProviderPublication": "provider-final-review.md.gz retains saved provider bytes; Markdown display normalized only at line ends. Original body receipt may omit added final newline. Financial modelUsage costs/private stdout not copied.",
+  "files": [
+    {
+      "file": "checkout-proof.json",
+      "bytes": 1078,
+      "sha256": "d7f48b4141e2123a218a17880ce6d057f34792293fefd23178feca1c5560b55b"
+    },
+    {
+      "file": "checkout-tree-identity.json",
+      "bytes": 715,
+      "sha256": "0d69fc87da5fd7df7a25e9cb9c19e440d3d47288bef3bd769bfd6a813f79dc44"
+    },
+    {
+      "file": "ci-price-and-source-preflight.json",
+      "bytes": 989,
+      "sha256": "9d3c92250303268436349d10e1a30a05c998a44f4618637e220fe0717ace973e"
+    },
+    {
+      "file": "current-open-prs.json",
+      "bytes": 16893,
+      "sha256": "8f0a7c63295aa85917b50fa0874cc362e32a810d9ae61b727333a7385c67da32"
+    },
+    {
+      "file": "github-progress.json",
+      "bytes": 2955,
+      "sha256": "0d3d9a01ea107ccd0ea1b2fe1a464f6ecba9a2ca38a49821fd14df4cd1524533"
+    },
+    {
+      "file": "original-284-before-integration.bundle",
+      "bytes": 1543,
+      "sha256": "44c38bc0033558fd8304bc651d7a04034eee89e8054be2976bdf99d0b3363a4e"
+    },
+    {
+      "file": "preparation-receipt.json",
+      "bytes": 1116,
+      "sha256": "d96185a793717147fe4dd7d34cd954b47019fea053b97b1a3b26cc253c209f07"
+    },
+    {
+      "file": "public-release-before-merge.json",
+      "bytes": 286,
+      "sha256": "f4bed5d8d918f95ca1a10bdd14a69d9720ecc935b9352093fa4c0f0360ee78d9"
+    },
+    {
+      "file": "qa/counts-and-raw-hashes.json",
+      "bytes": 1800,
+      "sha256": "8c5a3b4fe78e72e794d0236aa06bb9e9fa05166bb236fc39adebdb6775642c76"
+    },
+    {
+      "file": "qa/prechecks.json",
+      "bytes": 3204,
+      "sha256": "20b5a14affd3e3532e706e959907594c4d8c20a881ca56f38f7e4677201d1b8f"
+    },
+    {
+      "file": "qm/QM-FINAL-HEAD-REVIEW.md",
+      "bytes": 4855,
+      "sha256": "74877ee3b92012283de6caa60ddc00a882e0f30fa013f73190b60d64e9d9aaee"
+    },
+    {
+      "file": "qm/check_draw_pot_final.mjs",
+      "bytes": 4547,
+      "sha256": "555dac65111d69eed8e5560ba2a695fcda993c8eee481ad6b487f7721f27c1c5"
+    },
+    {
+      "file": "qm/draw-pot-final-independent-result.json",
+      "bytes": 6444,
+      "sha256": "cffc1a95f71b0d99ff68e97a09b6a85ed26ddd239ba8bc7811192bd9fcb0b134"
+    },
+    {
+      "file": "qm/final-build-readonly-evidence.json",
+      "bytes": 635,
+      "sha256": "e6f5ce330ca6ec2b78ab861ff1efcbe0357d465392cbd5c9aaa4b46246783a41"
+    },
+    {
+      "file": "qm/fixed-head-source-review.json",
+      "bytes": 2221,
+      "sha256": "2c29ec51e88c5bc15c7aa12484cc49a29d02838e94ddf5e1ef62ae31bfa85d4d"
+    },
+    {
+      "file": "qm/original-preservation-proof.json",
+      "bytes": 497,
+      "sha256": "d804ab563ae1c3389895e12225a613c9694a903639b33094ebf900de79c390a4"
+    },
+    {
+      "file": "qm/provider-final-attempt1-receipt.json",
+      "bytes": 582,
+      "sha256": "64eff0ff16f52ed400219b56989d5b369ebeabe64e6a431ebe4833b5656e4f5e"
+    },
+    {
+      "file": "qm/provider-final-receipt.json",
+      "bytes": 1262,
+      "sha256": "2dfc90fff62d207fdc10cbaa1829cb724918c3b9a50318b6a2a6e1543f8017cf"
+    },
+    {
+      "file": "qm/provider-final-review.md",
+      "bytes": 3441,
+      "sha256": "2f653f82ee54376f14ce0a91405cb6906eae8b3c16ee1113d5d27bc977e6494c"
+    },
+    {
+      "file": "qm/provider-final-review.md.gz",
+      "bytes": 2094,
+      "sha256": "ced81d72cc20aac0fc121a765ee9e508124ad5a77bf07a90605ffe1c5db6835c"
+    }
+  ]
+}

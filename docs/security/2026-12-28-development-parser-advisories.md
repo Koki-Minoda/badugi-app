@@ -7,7 +7,7 @@ Scope: this note records the isolated four-file security preparation
 `e939701aa57c37ae957fbb2553385454674865e7`, later reused in combined candidate
 `c598f93c8cc03b4907da75d8b4cff4f44414ebfe`. Its historical tier1/safety counts
 below do not certify the combined candidate. Combination results and review
-limitations are recorded in [the continuation report](../ai/year-end-20261228/EXECUTION-CONTINUATION.md).
+limitations are recorded in [the continuation report](https://github.com/Koki-Minoda/badugi-app/blob/771d23b4d7feaa9f394bd12d6dad9be067d62cd2/docs/ai/year-end-20261228/EXECUTION-CONTINUATION.md).
 
 ## Observed baseline
 
@@ -52,7 +52,7 @@ registry/model, application, or runtime package change is included. Production O
   including CommonJS jsdom 23.2.0 calling ESM parse5 8.1.1, template fragment
   operations and serialization. A retained run on combined head c598f93c
   passes the three new parser cases on Node 24.18.0; this is not full Node24
-  product qualification. See the [receipt](../ai/year-end-20261228/continuation-evidence/node24-parser-receipt.json).
+  product qualification. See the [receipt](https://github.com/Koki-Minoda/badugi-app/blob/771d23b4d7feaa9f394bd12d6dad9be067d62cd2/docs/ai/year-end-20261228/continuation-evidence/node24-parser-receipt.json).
 - Local tier1: 396 files, 3016 passed / 1 existing skipped.
 - Build passes; lint has 0 errors / 3 existing warnings.
 - Generated CSS is byte-identical to baseline:

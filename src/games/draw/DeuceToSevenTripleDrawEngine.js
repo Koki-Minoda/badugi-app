@@ -237,8 +237,10 @@ function getDrawIndexesForLowball(hand = [], evaluation = null, options = {}) {
 
 function hasBettingRoundCompleted(state) {
   const bettingPlayers = getBettingPlayers(state.players);
-  if (bettingPlayers.length <= 1) return true;
+  if (bettingPlayers.length === 0) return true;
   const currentBet = getCurrentBet(state);
+  // A lone player has no one to bet against, but must still answer an unmatched all-in.
+  if (bettingPlayers.length === 1) return (bettingPlayers[0].bet ?? 0) >= currentBet;
   return bettingPlayers.every(
     (player) => player.hasActedThisRound && (player.allIn || (player.bet ?? 0) === currentBet),
   );
@@ -344,8 +346,9 @@ export class DeuceToSevenTripleDrawEngine extends DrawEngineBase {
     const deckManager = this.getDeckManager();
     deckManager.reset?.();
     const dealtCards = [];
-    const players = createPlayers(ctx).map((player) => {
-      if (player.sittingOut) return player;
+    const skipDealSeats = new Set(ctx.skipDealSeatIndexes ?? []);
+    const players = createPlayers(ctx).map((player, seatIndex) => {
+      if (player.sittingOut || skipDealSeats.has(seatIndex)) return player;
       const hand = deckManager.draw(this.handCardCount, { activeCards: dealtCards });
       dealtCards.push(...hand);
       return {
@@ -771,7 +774,10 @@ export class DeuceToSevenTripleDrawEngine extends DrawEngineBase {
     const playerBet = player.bet ?? 0;
     const facingBet = currentBet > playerBet;
     const raiseCount = Number(state.metadata?.raiseCountThisRound) || 0;
-    const canRaise = (player.stack ?? 0) > 0 && raiseCount < getRaiseCap(state);
+    const toCall = Math.max(0, currentBet - playerBet);
+    const noLimitRaiseAvailable = state.metadata?.bettingStructure !== "no-limit" ||
+      ((player.stack ?? 0) > toCall && !player.hasActedThisRound);
+    const canRaise = (player.stack ?? 0) > 0 && raiseCount < getRaiseCap(state) && noLimitRaiseAvailable;
     const strongPat = cleanLow && highestRank <= this.drawHeuristic.raiseHighRank;
     const strongOneDraw = drawCount <= 1 && highestRank <= this.drawHeuristic.patHighRank;
     const weakLateDraw =

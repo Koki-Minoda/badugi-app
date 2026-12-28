@@ -113,8 +113,17 @@ async function driveHandLikePlayer(page: Page, hand: number) {
       if (hand % 3 === 0 && !selectedDrawCard) {
         const firstCard = page.getByTestId("player-0-card-0").first();
         if (await firstCard.isVisible().catch(() => false)) {
-          await firstCard.click({ timeout: 5_000 });
-          selectedDrawCard = true;
+          try {
+            await firstCard.click({ timeout: 1_000 });
+            selectedDrawCard = true;
+          } catch (error) {
+            // The hand can settle between reading the DRAW controls and this click.
+            // A result overlay legitimately prevents further card interaction.
+            if (await page.getByTestId("hand-result-overlay").first().isVisible().catch(() => false)) {
+              return { trace, heroButtonClicks, drawClicks };
+            }
+            throw error;
+          }
         }
       }
       target = "action-draw-selected";
@@ -231,10 +240,12 @@ async function runHands(page: Page, handCount: number) {
       const resultOverlay = page.getByTestId("hand-result-overlay").first();
       if (await resultOverlay.isVisible()) {
         // A short-stacked Hero can post the blind and settle the new hand
-        // before the overlay has time to disappear. It must show that new hand.
-        await expect.poll(async () => (await resultOverlay.textContent())?.toLowerCase(), {
-          timeout: 5_000,
-        }).toContain(newHandId.toLowerCase());
+        // before the overlay has time to disappear. Its visible text intentionally
+        // omits internal IDs, so verify the overlay's ID and the settled history.
+        await expect(resultOverlay).toHaveAttribute("data-hand-id", newHandId, { timeout: 5_000 });
+        await expect.poll(async () => page.evaluate((handId) =>
+          window.__BADUGI_E2E__?.getHandHistory()?.some((entry) => entry.handId === handId),
+        newHandId), { timeout: 5_000 }).toBe(true);
       } else {
         await expect(page.getByTestId("decision-panel")).toBeVisible({ timeout: 20_000 });
       }
@@ -321,7 +332,7 @@ test.describe("production cash playability", () => {
     }
   });
 
-  test("busted Hero can explicitly rebuy and complete the next hand", async ({ page }) => {
+  test("busted Hero can rebuy after a stale betting phase and complete the next hand", async ({ page }) => {
     const session = await openAuthenticatedGame(
       page,
       `${APP_URL}?variant=badugi&mode=cash&mgxQa=rebuy`,
@@ -344,6 +355,15 @@ test.describe("production cash playability", () => {
         name: /rebuy & next hand|再購入して次のハンドへ/i,
       });
       await expect(rebuy).toBeVisible({ timeout: 10_000 });
+      await rebuy.evaluate((button) => {
+        const driver = (window as typeof window & {
+          __BADUGI_E2E__?: { forceStaleCashResultPhaseForTest?: () => void };
+        }).__BADUGI_E2E__;
+        if (!driver?.forceStaleCashResultPhaseForTest) {
+          throw new Error("stale cash result fixture is unavailable");
+        }
+        button.addEventListener("click", driver.forceStaleCashResultPhaseForTest, { once: true });
+      });
       await rebuy.click();
       await expect(page.getByTestId("hand-result-overlay").first()).toBeHidden({ timeout: 15_000 });
       await expect(page.getByTestId("decision-panel")).toBeVisible({ timeout: 20_000 });

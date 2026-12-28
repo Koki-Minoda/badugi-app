@@ -1,7 +1,7 @@
 import { buildNonModelDecisionTrace } from "../ai/qa/nonModelDecisionTrace.js";
 import { PUBLIC_PLAYABLE_VARIANTS } from '../games/config/variantAvailability.js';
 import { applyCustomStructure } from './tournament/customStructure.js';
-import { useLanguageState } from './preferences/language.js';
+import { useLanguage, useLanguageState } from './preferences/language.js';
 import SaveFailureNotice from './components/SaveFailureNotice.jsx';
 import { MixedGameContext } from "./mixed/mixedGameContext.js";
 import { shiftDealerChoiceVariant, setDealerChoiceModeActive } from './dealersChoice/dealerChoiceManager.js';
@@ -9,6 +9,7 @@ import { multiGameVariantForTable, recordMultiGameResult } from './multigame/mul
 import { computeUnlockState } from "./utils/playerProgress.js";
 import { getPlayerProgressFromConsolidated } from "./utils/consolidatedProgress.js";
 import LearningGameLaunch from "./learning/LearningGameLaunch.jsx";
+import { getCashLaunchRequest } from "./game/cashLaunchRequest.js";
 // src/ui/App.jsx
 import React, {
   useCallback,
@@ -31,6 +32,7 @@ import {
 import { formatComment } from "./utils/commentCatalog.js";
 import GameRegistry from "../games/_core/GameRegistry";
 import { DEBUG_TOURNAMENT, logMTT } from "../config/debugFlags.js";
+import { appendBoundedDiagnosticLog } from "./utils/boundedDiagnosticBuffer.js";
 import { BUILD_INFO } from "../config/buildInfo.js";
 import { exposeBrowserGameplayState } from "./qa/exposeBrowserGameplayState.js";
 import MobileQaDebugPanel from "./qa/MobileQaDebugPanel.jsx";
@@ -51,6 +53,7 @@ import {
   recordBadugiBetToDrawTransitionTrace,
 } from "../games/badugi/auditBadugiBetToDrawTransition.js";
 import { recordBrowserCpuDecisionTrace } from "../ai/qa/cpuDecisionTraceCore.js";
+import { buildControllerRaiseFallbackPayload } from "../ai/qa/controllerRaiseFallback.js";
 import {
   buildCpuDecisionTelemetry,
   mergeCpuDecisionTelemetry,
@@ -66,8 +69,9 @@ import {
   shouldSyncLegacyTurnToController,
   shouldPreferControllerActionActor,
 } from "./utils/actorSourceOfTruth.js";
-import { runNpcDrawAllInAutoFastPath } from "./utils/npcAutoActionTiming.js";
+import { BOARD_NPC_AUTO_ACTION_DELAY_MS, NPC_AUTO_ACTION_DELAY_MS, runNpcDrawAllInAutoFastPath } from "./utils/npcAutoActionTiming.js";
 import { resolveControllerDrawHistory } from "./utils/controllerDrawHistory.js";
+import { resolveBadugiBetControls } from "./app/badugiBetControls.js";
 
 import {
   nextAliveFrom,
@@ -101,6 +105,7 @@ import {
   isBetRoundComplete,
   needsActionForBet,
 } from "../games/badugi/flow/betRoundUtils.js";
+import { hasSingleShowdownContender } from "../games/core/turn/actorEligibility.js";
 import { GAME_VARIANTS } from "../games/core/variants.js";
 import { GAME_VARIANTS as VARIANT_CATALOG } from "../games/config/variantCatalog.js";
 import { canLaunchVariant } from "../games/config/canLaunchVariant.js";
@@ -196,10 +201,25 @@ import {
   inferDrawDecisionWithOnnx,
 } from "../ai/onnxPolicyAdapter.js";
 import {
+  inferBadugiBeginnerControllerV2Bet,
+  inferBadugiBeginnerControllerV2Draw,
+} from "../ai/badugiBeginnerControllerV2.js";
+import {
+  inferBadugiStandardControllerV2Bet,
+  inferBadugiStandardControllerV2Draw,
+} from "../ai/badugiStandardControllerV2.js";
+import {
+  inferBadugiProControllerV2Bet,
+  inferBadugiProControllerV2Draw,
+} from "../ai/badugiProControllerV2.js";
+import {
   matchesPendingOnnxInference,
   runTracedOnnxInferenceWithDeadline,
 } from "../ai/onnxInferenceDeadline.js";
 import { buildBadugiObservationPayload } from "../rl/badugiObservationSchema.js";
+import { selectBadugiTrainingDiscardIndexes } from "../rl/badugiTrainingDrawSelection.js";
+import { selectBadugiControllerDrawIndexesV2Draft } from "../rl/badugiControllerDrawIndexesV2Draft.js";
+import { canBadugiTrainingModelIncreaseBet } from "../rl/badugiTrainingBetEligibility.js";
 import { chooseProAction } from "../ai/pro/proDecisionOverlay.js";
 import { useGameEngine } from "./engine/useGameEngine.js";
 import { mergeEngineSnapshot } from "./utils/engineSnapshotUtils.js";
@@ -428,6 +448,7 @@ function readStoredAuthIdentity() {
 export default function App() {
   const location = useLocation();
   const trialVariant = new URLSearchParams(location.search).get('variant');
+  const cashLaunchRequestRef = useRef(getCashLaunchRequest(location));
   const guestTrial = !new URLSearchParams(location.search).get('mode') && new URLSearchParams(location.search).get('trial') === '1' && PUBLIC_PLAYABLE_VARIANTS.some(v => v.availabilityKey === trialVariant);
   const mixedGame = useContext(MixedGameContext);
   const mixedGameRef = useRef(mixedGame);
@@ -448,10 +469,11 @@ export default function App() {
   const modeRef = useRef(initialModeRef.current);
   const [language, setLanguage] = useLanguageState();
   // MGX branding: kitsune title screen + title → menu → game flow (2025-11-28)
-  const [currentScreen, setCurrentScreen] = useState(() => (guestTrial || location.state?.learningVariant || location.state?.mixedProfileId || location.state?.multiGameConfig || location.state?.multiGameResume) ? "menu" : "title");
+  const [currentScreen, setCurrentScreen] = useState(() => (cashLaunchRequestRef.current || guestTrial || location.state?.learningVariant || location.state?.mixedProfileId || location.state?.multiGameConfig || location.state?.multiGameResume) ? "menu" : "title");
   const [hubActiveSnapshot, setHubActiveSnapshot] = useState(null);
   const [gameUtilityModal, setGameUtilityModal] = useState(null);
   const pendingRingStartRef = useRef(false);
+  const [ringStartRequest, setRingStartRequest] = useState(0);
   const [debugScale, setDebugScale] = useState(null);
   const [authIsAuthenticated, setAuthIsAuthenticated] = useState(null);
   const [replayHandId, setReplayHandId] = useState(null);
@@ -945,8 +967,9 @@ export default function App() {
         baseBet: BB,
         drawRound,
         betRound: betRoundIndex,
+        firstBigBetRound: normalizedDrawVariantForRounds === APP_VARIANT_IDS.BADUGI ? 2 : 1,
       }),
-    [BB, drawRound, betRoundIndex],
+    [BB, drawRound, betRoundIndex, normalizedDrawVariantForRounds],
   );
   const FAST_FORWARD_SLEEP_MS = 5;
   const [players, setPlayers] = useState(() =>
@@ -1153,6 +1176,10 @@ export default function App() {
         blindStructure: activeBlindStructure,
         lastStructureIndex,
         structure: { sb: SB, bb: BB, ante: currentAnte },
+        evaluateHand:
+          normalizedVariant === APP_VARIANT_IDS.BADUGI
+            ? evaluateBadugi
+            : undefined,
       };
       const controllerFactory =
         normalizedVariant === APP_VARIANT_IDS.BADUGI
@@ -1185,6 +1212,7 @@ export default function App() {
     BB,
     activeBlindStructure,
     currentAnte,
+    evaluateBadugi,
     gameVariant,
     heroProfile,
     lastStructureIndex,
@@ -1763,13 +1791,17 @@ export default function App() {
   const [devTierOverride, setDevTierOverride] = useState(() =>
     loadAiTierOverride(),
   );
+  const [cashTierChoice, setCashTierChoice] = useState(null);
   const cashAiTierConfig = useMemo(
     () =>
       resolveAiTierForGameContext({
         mode: "cash",
         devTierOverride,
+        cashTierId: normalizedGameVariant === APP_VARIANT_IDS.BADUGI
+          ? (cashTierChoice ?? new URLSearchParams(location.search).get("aiTier"))
+          : null,
       }),
-    [devTierOverride],
+    [cashTierChoice, devTierOverride, location.search, normalizedGameVariant],
   );
   const [tournamentStageTierConfig, setTournamentStageTierConfig] = useState(
     () =>
@@ -2326,6 +2358,18 @@ export default function App() {
           ),
         );
         const sourceSnapshot = controller.getUiSnapshot(controllerState) ?? {};
+        if (normalizedGameVariant === APP_VARIANT_IDS.BADUGI &&
+            typeof controller.updateConfig === "function") {
+          const levelIndex = Math.max(0, Number(sourceSnapshot.blindLevelIndex) || 0);
+          const blindStructure = [...(controller.config?.blindStructure ?? [])];
+          blindStructure[levelIndex] = {
+            ...(blindStructure[levelIndex] ?? {}),
+            sb: SB,
+            bb: BB,
+            ante: currentAnte,
+          };
+          controller.updateConfig({ betSize: BB, blindStructure });
+        }
         const liveSnapshot = {
           ...sourceSnapshot,
           variantId: normalizedGameVariant,
@@ -2337,6 +2381,9 @@ export default function App() {
           dealerIdx,
           dealerSeat: dealerIdx,
           currentBet: liveCurrentBet,
+          drawRound,
+          drawRoundIndex: drawRound,
+          betRoundIndex,
           currentActor: liveActor,
           actingPlayerIndex: liveActor,
           nextTurn: liveActor,
@@ -2344,6 +2391,8 @@ export default function App() {
           metadata: {
             ...(sourceSnapshot.metadata ?? {}),
             currentBet: liveCurrentBet,
+            drawRoundIndex: drawRound,
+            betRoundIndex,
             actingPlayerIndex: liveActor,
           },
         };
@@ -2445,6 +2494,11 @@ export default function App() {
       currentBet,
       dealerIdx,
       betSize,
+      SB,
+      BB,
+      currentAnte,
+      drawRound,
+      betRoundIndex,
       mode,
       normalizedGameVariant,
       phase,
@@ -2906,15 +2960,15 @@ export default function App() {
       return `[${level}] phase=${context.phase} drawRound=${context.drawRound} betRound=${context.betRoundIndex} turn=${context.turn} ${payload}`;
     };
     console.log = (...args) => {
-      consoleLogBuffer.current.push(formatConsoleEntry("LOG", args));
+      appendBoundedDiagnosticLog(consoleLogBuffer.current, formatConsoleEntry("LOG", args));
       original.log(...args);
     };
     console.warn = (...args) => {
-      consoleLogBuffer.current.push(formatConsoleEntry("WARN", args));
+      appendBoundedDiagnosticLog(consoleLogBuffer.current, formatConsoleEntry("WARN", args));
       original.warn(...args);
     };
     console.error = (...args) => {
-      consoleLogBuffer.current.push(formatConsoleEntry("ERROR", args));
+      appendBoundedDiagnosticLog(consoleLogBuffer.current, formatConsoleEntry("ERROR", args));
       original.error(...args);
     };
     return () => {
@@ -3148,11 +3202,12 @@ export default function App() {
         hand: me.hand,
       });
       const onnxTier = activeAiTierConfig?.id;
-      const shouldUseOnnx = onnxTier === "beginner" || onnxTier === "standard";
+      const shouldUseOnnx = ["beginner", "standard", "pro"].includes(onnxTier);
       const drawDecisionStartedAt = Date.now();
       let drawInferenceTrace = null;
       let onnxDrawDecision = null;
       let onnxDrawTimedOut = false;
+      let onnxDrawSelectionFailed = false;
       if (shouldUseOnnx) {
         const inferenceHandId = handIdRef.current;
         const pendingInference = {
@@ -3169,7 +3224,9 @@ export default function App() {
           return true;
         }
         onnxInferencePendingRef.current = pendingInference;
-        const drawLegalActions = ["draw_0", "draw_1", "draw_2", "draw_3"];
+        const drawLegalActions = ["beginner", "standard", "pro"].includes(onnxTier)
+          ? ["draw_0", "draw_1", "draw_2", "draw_3", "draw_4"]
+          : ["draw_0", "draw_1", "draw_2", "draw_3"];
         const observation = buildBadugiObservationPayload({
           state: {
             variantId: "D03",
@@ -3189,13 +3246,24 @@ export default function App() {
           legalActions: drawLegalActions,
         });
         const inferenceResult = await runTracedOnnxInferenceWithDeadline(
-          inferDrawDecisionWithOnnx, {
+          onnxTier === "beginner"
+            ? inferBadugiBeginnerControllerV2Draw
+            : onnxTier === "standard"
+              ? inferBadugiStandardControllerV2Draw
+              : onnxTier === "pro"
+                ? inferBadugiProControllerV2Draw
+                : inferDrawDecisionWithOnnx, {
             phase: "DRAW",
             variantId: "D03",
             tierId: onnxTier,
             characterId: me?.characterId ?? me?.cpuCharacterId ?? null,
             observation,
             legalActions: drawLegalActions,
+            v2Controller: sessionControllerRef.current,
+            v2State: sessionControllerStateRef.current,
+            v2SeatIndex: seatToAct,
+            v2Events: handHistoryRef.current?.events ?? [],
+            v2Tournament: isTournament,
           },
         );
         if (onnxInferencePendingRef.current === pendingInference) {
@@ -3207,6 +3275,29 @@ export default function App() {
         drawInferenceTrace = inferenceResult.inferenceTrace;
         onnxDrawDecision = inferenceResult.decision;
         onnxDrawTimedOut = inferenceResult.timedOut;
+        if (onnxDrawDecision) {
+          try {
+            onnxDrawDecision = {
+              ...onnxDrawDecision,
+              discardIndexes: (["beginner", "standard", "pro"].includes(onnxTier)
+                ? selectBadugiControllerDrawIndexesV2Draft
+                : selectBadugiTrainingDiscardIndexes)(
+                me.hand,
+                onnxDrawDecision.drawCount,
+              ),
+            };
+          } catch (error) {
+            console.warn("[ONNX] invalid Badugi draw card selection", error);
+            onnxDrawSelectionFailed = true;
+            onnxDrawDecision = null;
+            drawInferenceTrace = {
+              ...drawInferenceTrace,
+              usedModelId: null,
+              status: "fallback",
+              reason: "draw-card-selection-invalid",
+            };
+          }
+        }
         const liveSeat = playersRef.current?.[seatToAct];
         if (
           phaseRef.current !== "DRAW" ||
@@ -3219,7 +3310,7 @@ export default function App() {
         }
       }
       const aiDrawDecision =
-        activeAiTierConfig?.id === "pro"
+        activeAiTierConfig?.id === "pro" && !shouldUseOnnx
           ? chooseProAction({
               variantId: "D03",
               family: "badugi",
@@ -3259,7 +3350,9 @@ export default function App() {
                   tierId: onnxTier,
                   fallbackReason: onnxDrawTimedOut
                     ? "ONNX_INFERENCE_TIMEOUT"
-                    : "ONNX_INFERENCE_UNAVAILABLE",
+                    : onnxDrawSelectionFailed
+                      ? "ONNX_DRAW_CARD_SELECTION_INVALID"
+                      : "ONNX_INFERENCE_UNAVAILABLE",
                 }
               : standardDrawDecision;
       const fallbackDrawCount = npcAutoDrawCount(drawEvaluator);
@@ -3553,6 +3646,7 @@ export default function App() {
     getAiDecisionContextForActor,
     activeAiTierConfig,
     isDrawLowballControllerGame,
+    isTournament,
     isSingleTableDramaha,
     controllerTurn,
     tryControllerBetAction,
@@ -4340,6 +4434,9 @@ export default function App() {
         : Number.isFinite(metadata?.paid)
           ? metadata.paid
           : Math.max(0, (resolvedBetAfter ?? 0) - (resolvedBetBefore ?? 0));
+    const resolvedHandId =
+      handIdRef.current ?? currentHandHistoryRef.current?.handId ??
+      metadata?.handId ?? null;
     const resolvedToCall = Number.isFinite(metadata?.toCall)
       ? metadata.toCall
       : null;
@@ -4353,7 +4450,7 @@ export default function App() {
       drawRound: resolvedDrawRound,
       betRound: resolvedBetRound,
       actionType: type,
-      metadata: mergedMeta,
+      metadata: { ...mergedMeta, handId: resolvedHandId },
       toCall: resolvedToCall,
       currentBet,
       pot: potAfter ?? totalPotRef.current,
@@ -4384,7 +4481,7 @@ export default function App() {
     );
 
     const nextEntry = {
-      handId: handIdRef.current ?? metadata?.handId ?? null,
+      handId: resolvedHandId,
       playerId:
         seatSnapshot?.playerId ??
         seatSnapshot?.tournamentPlayerId ??
@@ -4426,10 +4523,9 @@ export default function App() {
     let canonicalActionMetadata = nextEntry.metadata;
     if (idx !== null && currentHandHistoryRef.current) {
       const historyType = normalizeHandHistoryType(type);
-      const amountDelta = Math.max(
-        0,
-        (resolvedBetAfter ?? 0) - (resolvedBetBefore ?? 0),
-      );
+      // The controller can reset betThisRound when this action closes a round.
+      // Stack movement still records the chips actually paid by this action.
+      const amountDelta = resolvedPaid;
       const totalInvestedValue =
         seatSnapshot?.totalInvested ??
         playerState?.totalInvested ??
@@ -4461,7 +4557,7 @@ export default function App() {
               (seatSnapshot?.allIn ?? playerState?.allIn) !== true,
           };
       const historyMetadata = normalizedDrawInfo
-        ? { drawInfo: normalizedDrawInfo, ...decisionProvenanceForHistory(persistedMeta) }
+        ? { drawInfo: normalizedDrawInfo, drawRound: resolvedDrawRound, ...decisionProvenanceForHistory(persistedMeta) }
         : { betInfo, ...decisionProvenanceForHistory(persistedMeta) };
       canonicalActionMetadata = historyMetadata;
       historyAction = appendHandHistoryAction({
@@ -4507,6 +4603,8 @@ export default function App() {
         appendCanonicalHandEvent({
           type: "DRAW_ACTION",
           seat: idx,
+          drawRoundIndex: drawRoundTracker.current,
+          betRoundIndex: betRoundTracker.current,
           actionSeq: historyAction?.seq ?? null,
           drawCount: normalizedDrawInfo.drawCount ?? 0,
           discarded: Array.isArray(normalizedDrawInfo.drawIndexes)
@@ -4532,13 +4630,12 @@ export default function App() {
         });
       } else {
         const normalizedType = normalizeHandHistoryType(type);
-        const amountDelta = Math.max(
-          0,
-          (resolvedBetAfter ?? 0) - (resolvedBetBefore ?? 0),
-        );
+        const amountDelta = resolvedPaid;
         appendCanonicalHandEvent({
           type: "BET_ACTION",
           seat: idx,
+          drawRoundIndex: drawRoundTracker.current,
+          betRoundIndex: betRoundTracker.current,
           action: normalizedType,
           actionSeq: historyAction?.seq ?? null,
           amount: amountDelta,
@@ -4594,19 +4691,24 @@ export default function App() {
         return false;
       const snap = roster.map(clonePlayerState).filter(Boolean);
       const seatBefore = snap[seat] ? { ...snap[seat] } : null;
-      if (isControllerDrivenSingleTable || isDrawLowballControllerGame) {
+      const forcedCurrentBet = snap.reduce(
+        (max, player) => Math.max(max, Number(player?.betThisRound) || 0),
+        0,
+      );
+      const forcedToCall = Math.max(
+        0,
+        forcedCurrentBet - Math.max(0, Number(seatBefore?.betThisRound) || 0),
+      );
+      const useBadugiMttController =
+        normalizedGameVariant === APP_VARIANT_IDS.BADUGI &&
+        modeRef.current === "tournament-mtt" &&
+        Boolean(sessionControllerRef.current && sessionControllerStateRef.current);
+      if (isControllerDrivenSingleTable || isDrawLowballControllerGame ||
+          useBadugiMttController) {
         const actionType = payload?.type ?? "call";
-        const forcedCurrentBet = snap.reduce(
-          (max, player) => Math.max(max, Number(player?.betThisRound) || 0),
-          0,
-        );
         const callAmount =
           String(actionType).toLowerCase() === "call" && payload?.amount == null
-            ? Math.max(
-                0,
-                forcedCurrentBet -
-                  Math.max(0, Number(seatBefore?.betThisRound) || 0),
-              )
+            ? forcedToCall
             : (payload?.amount ?? 0);
         const controllerOutcome = helpers.tryControllerBetAction({
           actionType,
@@ -4645,6 +4747,7 @@ export default function App() {
             metadata: {
               ...(payload?.metadata ?? {}),
               ...payload,
+              toCall: forcedToCall,
             },
             playersAfterSnapshot: actionPlayers,
           });
@@ -4652,13 +4755,23 @@ export default function App() {
           helpers.syncLegacyFromControllerSnapshot(controllerOutcome.snapshot, {
             seatIndex: seat,
           });
+          lastControllerActionFailureRef.current = null;
           return true;
         }
         if (controllerOutcome?.rejected) {
+          lastControllerActionFailureRef.current = {
+            seat,
+            payload,
+            code: controllerOutcome.code ?? "controller-action-rejected",
+            message: controllerOutcome.message ?? "action rejected",
+            events: Array.isArray(controllerOutcome.events)
+              ? controllerOutcome.events : [],
+          };
           const isForcedInstantFold =
             payload?.__forceInstant === true &&
             String(actionType).toLowerCase() === "fold";
-          if (!isForcedInstantFold || isDrawLowballControllerGame) {
+          if (!isForcedInstantFold || isDrawLowballControllerGame ||
+              useBadugiMttController) {
             forcedSeatActionsRef.current.delete(seat);
             return false;
           }
@@ -4666,7 +4779,7 @@ export default function App() {
             `forced instant fold fallback seat=${seat} code=${controllerOutcome.code ?? "unknown"}`,
           );
         }
-        if (isDrawLowballControllerGame) return false;
+        if (isDrawLowballControllerGame || useBadugiMttController) return false;
         if (isSingleTableBadugi) {
           warnLegacySingleTablePath(`forced-bet fallback seat=${seat}`);
         }
@@ -4677,7 +4790,10 @@ export default function App() {
           ? controller.applyPlayerAction({
               seatIndex: seat,
               payload,
-              betSize,
+              // Badugi's legacy controller accepts the base blind and applies
+              // the larger fixed-limit unit on later streets itself.
+              betSize:
+                normalizedGameVariant === APP_VARIANT_IDS.BADUGI ? BB : betSize,
               players: snap,
             })
           : applyForcedBetActionSnapshot({
@@ -4687,6 +4803,13 @@ export default function App() {
               betSize,
             });
       if (!result.success) {
+        lastControllerActionFailureRef.current = {
+          seat,
+          payload,
+          code: result.code ?? result.reason ?? "legacy-action-rejected",
+          message: result.error ?? result.reason ?? "legacy action rejected",
+          events: [],
+        };
         forcedSeatActionsRef.current.delete(seat);
         return false;
       }
@@ -4720,6 +4843,7 @@ export default function App() {
         metadata: {
           ...(payload?.metadata ?? {}),
           ...payload,
+          toCall: forcedToCall,
         },
       });
 
@@ -4732,11 +4856,14 @@ export default function App() {
       }
 
       helpers.afterBetActionWithSnapshot(updatedPlayers, seat);
+      lastControllerActionFailureRef.current = null;
       return true;
     },
     [
       phase,
       betSize,
+      BB,
+      normalizedGameVariant,
       raiseCountThisRound,
       setBetHead,
       setLastAggressor,
@@ -6509,20 +6636,13 @@ export default function App() {
   }
   goShowdownNowRef.current = goShowdownNow;
 
-  // ANALYSIS: (B) 行動可能者がいないケースでは active.length===1 判定で
-  //           goShowdownNow() を直接呼び出し、BET/DRAW を飛ばして強制ショーダウン。
-  //           all-in プレイヤーは active フィルタから外れるため、
-  //           「全員 all-in」の場合はここを通らず scheduleFinish が DRAW→SHOWDOWN を選択する。
   const checkIfOneLeftThenEnd = useCallback(
     (snapOpt) => {
       const base =
         Array.isArray(snapOpt) && snapOpt.length > 0
           ? snapOpt
           : (playersRef.current ?? players);
-      if (!base || base.length === 0) return false;
-
-      const active = base.filter((p) => !isFoldedOrOut(p) && !p.allIn);
-      if (active.length === 1) {
+      if (hasSingleShowdownContender(base)) {
         const showdownSnap = base.map(clonePlayerState).filter(Boolean);
         // A fold-to-one result has no showdown decision left for the engine.
         // Resolve it directly so a stale variant engine cannot re-award the pot.
@@ -7107,7 +7227,7 @@ export default function App() {
 
   const handleSelectRing = (
     variantId = gameVariantRef.current ?? DEFAULT_GAME_VARIANT,
-    { keepMixed = false } = {},
+    { keepMixed = false, cashTierId = null } = {},
   ) => {
     if (!keepMixed) {
       dealerChoiceActiveRef.current = false;
@@ -7119,6 +7239,9 @@ export default function App() {
       variantId,
       DEFAULT_GAME_VARIANT,
     );
+    setCashTierChoice(normalizedVariant === APP_VARIANT_IDS.BADUGI
+      ? (["beginner", "standard", "pro"].includes(cashTierId) ? cashTierId : "standard")
+      : null);
     const gate = canLaunchVariant(normalizedVariant);
     if (!gate.canLaunch) {
       console.warn("[VARIANT_GATE] launch blocked", {
@@ -7149,6 +7272,8 @@ export default function App() {
     modeRef.current = "cash";
     setMode("cash");
     pendingRingStartRef.current = true;
+    // Cash-out → New Table can keep both the screen and variant unchanged.
+    setRingStartRequest(request => request + 1);
     resetTableStateToSafeDefaults({
       reason: "menu-ring-start",
       preserveHandCount: false,
@@ -8154,12 +8279,15 @@ export default function App() {
       // settlement for this exact hand is authoritative, and resets on deal.
       const tournamentHandSettled = modeRef.current === "tournament-mtt" &&
         handIdRef.current && tournamentCompletedHandIdRef.current === handIdRef.current;
-      // A late draw-controller callback can publish BET after a cash result is
-      // saved. The visible, saved result still belongs to the current hand, so
-      // its Next Hand button must remain usable. dealNewHand resets the saved
-      // marker before another click can start a second hand.
+      // A late draw callback can restore BET after the hand settles. The
+      // settlement is recorded here even when legacy history has yet to save.
+      // dealNewHand replaces the hand ID and clears the timestamp.
+      const cashHandMetadata = tableMetadataRef.current;
       const cashHandSettled = modeRef.current !== "tournament-mtt" &&
-        handResultVisible && handSavedRef.current && Boolean(handIdRef.current);
+        handResultVisible && Boolean(handIdRef.current) &&
+        (handSavedRef.current ||
+          (cashHandMetadata?.handId === handIdRef.current &&
+            cashHandMetadata.endTimestamp != null));
       if (!canStartNextHand({
         currentPhase,
         handCount: handCountRef.current,
@@ -8371,7 +8499,7 @@ export default function App() {
     if (currentScreen !== "gameRing") return;
     pendingRingStartRef.current = false;
     startNextHandRef.current({ dealerOverride: 0 });
-  }, [currentScreen, gameVariant]);
+  }, [currentScreen, gameVariant, ringStartRequest]);
 
   const runTournamentBackgroundSimulation = useCallback(
     (iterations = 1) => {
@@ -8528,20 +8656,6 @@ export default function App() {
 
   const drawSelectedRef = useRef(() => {});
   drawSelectedRef.current = drawSelected;
-
-  useEffect(() => {
-    if (!handResultVisible) return undefined;
-    // Cash results remain visible until the player explicitly chooses Next
-    // Hand. Auto-advancing made the result, history and replay controls vanish
-    // while mobile players were still reading them.
-    if (mode !== "tournament-mtt" || tournamentStateRef.current?.isFinished) {
-      return undefined;
-    }
-    const timer = setTimeout(() => {
-      startNextHand();
-    }, 5000);
-    return () => clearTimeout(timer);
-  }, [handResultVisible, mode, startNextHand]);
 
   useEffect(() => {
     const forceHeroDraw = () => drawSelectedRef.current();
@@ -9708,6 +9822,10 @@ export default function App() {
       },
       resolveHandNow: resolveHandImmediately,
       dealNewHandNow: startNextHand,
+      forceStaleCashResultPhaseForTest: () => {
+        phaseRef.current = "BET";
+        handSavedRef.current = false;
+      },
       forceStaleTournamentRosterForTest: () => {
         const authority = tournamentStateRef.current;
         if (modeRef.current !== "tournament-mtt" || !authority || !handResultVisible) {
@@ -11857,16 +11975,19 @@ export default function App() {
       typeof liveControllerSnapshot.players[0] === "object"
         ? liveControllerSnapshot.players[0]
         : null;
-    const maxNow = Number.isFinite(Number(liveControllerSnapshot?.currentBet))
+    const badugiActionBet = normalizedGameVariant === APP_VARIANT_IDS.BADUGI
+      ? resolveBadugiBetControls(liveControllerSnapshot)
+      : null;
+    const maxNow = badugiActionBet?.currentBet ?? (Number.isFinite(Number(liveControllerSnapshot?.currentBet))
       ? Number(liveControllerSnapshot.currentBet)
-      : maxBetThisRound(snap);
-    const heroCommitted = Number.isFinite(Number(controllerHero?.betThisStreet))
+      : maxBetThisRound(snap));
+    const heroCommitted = badugiActionBet?.heroBet ?? (Number.isFinite(Number(controllerHero?.betThisStreet))
       ? Number(controllerHero.betThisStreet)
       : Number.isFinite(Number(controllerHero?.betThisRound))
         ? Number(controllerHero.betThisRound)
         : Number.isFinite(Number(me.betThisRound))
           ? Number(me.betThisRound)
-          : 0;
+          : 0);
     const toCall = Math.max(0, maxNow - heroCommitted);
     const pay = toCall;
     const raiseCountBeforeControllerAction =
@@ -11973,17 +12094,27 @@ export default function App() {
       typeof liveControllerSnapshot.players[0] === "object"
         ? liveControllerSnapshot.players[0]
         : null;
-    const maxNow = Number.isFinite(Number(liveControllerSnapshot?.currentBet))
+    const badugiActionBet = normalizedGameVariant === APP_VARIANT_IDS.BADUGI
+      ? resolveBadugiBetControls(liveControllerSnapshot)
+      : null;
+    const maxNow = badugiActionBet?.currentBet ?? (Number.isFinite(Number(liveControllerSnapshot?.currentBet))
       ? Number(liveControllerSnapshot.currentBet)
-      : maxBetThisRound(snap);
-    const heroCommitted = Number.isFinite(Number(controllerHero?.betThisStreet))
+      : maxBetThisRound(snap));
+    const heroCommitted = badugiActionBet?.heroBet ?? (Number.isFinite(Number(controllerHero?.betThisStreet))
       ? Number(controllerHero.betThisStreet)
       : Number.isFinite(Number(controllerHero?.betThisRound))
         ? Number(controllerHero.betThisRound)
         : Number.isFinite(Number(me.betThisRound))
           ? Number(me.betThisRound)
-          : 0;
+          : 0);
     if (isControllerDrivenSingleTable && maxNow > heroCommitted) {
+      if (isSingleTableBadugi) {
+        console.warn("[CTRL][BET] stale Badugi check rejected", {
+          currentBet: maxNow,
+          heroBet: heroCommitted,
+        });
+        return;
+      }
       playerCall();
       return;
     }
@@ -12078,10 +12209,13 @@ export default function App() {
       return;
     }
 
-    const maxNow = Number.isFinite(Number(liveControllerSnapshot?.currentBet))
+    const badugiActionBet = normalizedGameVariant === APP_VARIANT_IDS.BADUGI
+      ? resolveBadugiBetControls(liveControllerSnapshot)
+      : null;
+    const maxNow = badugiActionBet?.currentBet ?? (Number.isFinite(Number(liveControllerSnapshot?.currentBet))
       ? Number(liveControllerSnapshot.currentBet)
-      : maxBetThisRound(snap);
-    const heroCommitted = Number(
+      : maxBetThisRound(snap));
+    const heroCommitted = badugiActionBet?.heroBet ?? Number(
       liveControllerSnapshot?.players?.[0]?.betThisStreet ??
         liveControllerSnapshot?.players?.[0]?.betThisRound ??
         me.betThisRound ??
@@ -12161,6 +12295,10 @@ export default function App() {
     }
     if (controllerOutcome?.rejected) {
       if (controllerOutcome.code === "FL_RAISE_CAP") {
+        if (isSingleTableBadugi) {
+          console.warn("[CTRL][BET] stale Badugi raise rejected at cap");
+          return;
+        }
         playerCall();
         return;
       }
@@ -12832,7 +12970,7 @@ export default function App() {
             phase: "BET", reason: "automatic-check-call", startedAt: decisionStartedAt,
           }),
         });
-      }, 180);
+      }, BOARD_NPC_AUTO_ACTION_DELAY_MS);
       return () => clearTimeout(timer);
     }
 
@@ -12873,7 +13011,9 @@ export default function App() {
         if (!me) return;
         if (
           sessionControllerRef.current &&
-          typeof sessionControllerRef.current.getCpuAction === "function"
+          typeof sessionControllerRef.current.getCpuAction === "function" &&
+          !(normalizedGameVariant === APP_VARIANT_IDS.BADUGI &&
+            activeAiTierConfig?.id === "beginner")
         ) {
           const controller = sessionControllerRef.current;
           const controllerState = sessionControllerStateRef.current;
@@ -13021,7 +13161,6 @@ export default function App() {
         const madeCards = Array.isArray(evalResult?.ranks)
           ? evalResult.ranks.length
           : 0;
-        const canRaise = !me.allIn && raiseCountThisRound < 4;
         const activeOpponents = snap.filter(
           (player, seatIndex) =>
             seatIndex !== activeSeat &&
@@ -13029,6 +13168,21 @@ export default function App() {
             !isFoldedOrOut(player) &&
             !player.allIn,
         ).length;
+        const badugiControllerSnapshot =
+          normalizedGameVariant === APP_VARIANT_IDS.BADUGI
+            ? sessionControllerRef.current?.getUiSnapshot?.(
+                sessionControllerStateRef.current,
+              )
+            : null;
+        const effectiveRaiseCount = badugiControllerSnapshot
+          ? Number(badugiControllerSnapshot.raiseCountThisRound ?? 0)
+          : raiseCountThisRound;
+        const effectiveRaiseCap = badugiControllerSnapshot
+          ? Number(badugiControllerSnapshot.raiseCap ?? 4)
+          : 4;
+        const canRaise =
+          !me.allIn && me.stack > 0 && activeOpponents > 0 &&
+          effectiveRaiseCount < effectiveRaiseCap;
         const standardBetDecision = computeBetDecision({
           context: getAiDecisionContextForActor(me),
           toCall,
@@ -13042,7 +13196,7 @@ export default function App() {
           betRound: betRoundIndex,
         });
         const onnxTier = activeAiTierConfig?.id;
-        const shouldUseOnnx = onnxTier === "beginner" || onnxTier === "standard";
+        const shouldUseOnnx = ["beginner", "standard", "pro"].includes(onnxTier);
         const betDecisionStartedAt = Date.now();
         let betInferenceTrace = null;
         let onnxBetDecision = null;
@@ -13064,9 +13218,13 @@ export default function App() {
             return;
           }
           onnxInferencePendingRef.current = pendingInference;
+          const canModelIncreaseBet = canBadugiTrainingModelIncreaseBet({
+            stack: me.stack, toCall, liveBetSize: betSize,
+            trainerBetSize: drawRound >= 2 ? BB * 2 : BB, canRaise,
+          });
           const onnxLegalActions = toCall > 0
-            ? ["FOLD", "CALL", ...(canRaise ? ["RAISE"] : [])]
-            : ["CHECK", ...(canRaise ? ["BET"] : [])];
+            ? ["FOLD", "CALL", ...(canModelIncreaseBet ? ["RAISE"] : [])]
+            : ["CHECK", ...(canModelIncreaseBet ? ["BET"] : [])];
           const observation = buildBadugiObservationPayload({
             state: {
               variantId: "D03",
@@ -13086,7 +13244,13 @@ export default function App() {
             legalActions: onnxLegalActions,
           });
           const inferenceResult = await runTracedOnnxInferenceWithDeadline(
-            inferBetActionWithOnnx, {
+            onnxTier === "beginner"
+              ? inferBadugiBeginnerControllerV2Bet
+              : onnxTier === "standard"
+                ? inferBadugiStandardControllerV2Bet
+                : onnxTier === "pro"
+                  ? inferBadugiProControllerV2Bet
+                  : inferBetActionWithOnnx, {
               phase: "BET",
               variantId: "D03",
               tierId: onnxTier,
@@ -13094,6 +13258,11 @@ export default function App() {
               observation,
               legalActions: onnxLegalActions,
               betSize,
+              v2Controller: sessionControllerRef.current,
+              v2State: sessionControllerStateRef.current,
+              v2SeatIndex: activeSeat,
+              v2Events: handHistoryRef.current?.events ?? [],
+              v2Tournament: isTournament,
             },
           );
           if (onnxInferencePendingRef.current === pendingInference) {
@@ -13121,7 +13290,7 @@ export default function App() {
           }
         }
         const betDecision =
-          activeAiTierConfig?.id === "pro"
+          activeAiTierConfig?.id === "pro" && !shouldUseOnnx
             ? chooseProAction({
                 variantId: "D03",
                 family: "badugi",
@@ -13236,15 +13405,16 @@ export default function App() {
           ...badugiValueTelemetry,
         };
 
+        lastControllerActionFailureRef.current = null;
         if (applyForcedBetAction(activeSeat, actionPayload)) {
           return;
         }
         if (actionPayload?.type === "raise") {
-          const fallbackPayload = {
-            type: toCall === 0 ? "check" : "call",
-            amount: toCall,
-            __forceInstant: true,
-          };
+          const fallbackPayload = buildControllerRaiseFallbackPayload(
+            actionPayload,
+            toCall,
+            lastControllerActionFailureRef.current?.code ?? null,
+          );
           if (applyForcedBetAction(activeSeat, fallbackPayload)) {
             return;
           }
@@ -13258,7 +13428,7 @@ export default function App() {
         autoResolveCpuDrawIfNeeded();
         return;
       }
-    }, 250);
+    }, NPC_AUTO_ACTION_DELAY_MS);
 
     return () => clearTimeout(timer);
   }, [
@@ -13278,6 +13448,8 @@ export default function App() {
     debugLog,
     getAiDecisionContextForActor,
     activeAiTierConfig,
+    isTournament,
+    normalizedGameVariant,
     applyForcedBetAction,
     autoResolveCpuDrawIfNeeded,
     checkIfOneLeftThenEnd,
@@ -13399,7 +13571,8 @@ export default function App() {
         }
         if (
           (activeAiTierConfig?.id === "beginner" ||
-            activeAiTierConfig?.id === "standard") &&
+            activeAiTierConfig?.id === "standard" ||
+            activeAiTierConfig?.id === "pro") &&
           matchesPendingOnnxInference(onnxInferencePendingRef.current, {
             handId: handIdRef.current,
             phase: "BET",
@@ -13485,7 +13658,8 @@ export default function App() {
         }
         if (
           (activeAiTierConfig?.id === "beginner" ||
-            activeAiTierConfig?.id === "standard") &&
+            activeAiTierConfig?.id === "standard" ||
+            activeAiTierConfig?.id === "pro") &&
           matchesPendingOnnxInference(onnxInferencePendingRef.current, {
             handId: handIdRef.current,
             phase: "DRAW",
@@ -13866,12 +14040,18 @@ export default function App() {
       "-",
   };
   const heroSeatView = seatViews.find((seat) => seat?.seatIndex === 0) ?? null;
-  const heroPlayerForControls = heroSeatView
+  const badugiBetControls = normalizedGameVariant === APP_VARIANT_IDS.BADUGI
+    ? resolveBadugiBetControls(effectiveControllerSnapshot)
+    : null;
+  const heroPlayerForControlsBase = heroSeatView
     ? {
         ...(playersSrc[0] ? clonePlayerState(playersSrc[0]) : {}),
         ...heroSeatView,
       }
     : (playersSrc[0] ?? null);
+  const heroPlayerForControls = badugiBetControls && heroPlayerForControlsBase
+    ? { ...heroPlayerForControlsBase, betThisRound: badugiBetControls.heroBet, stack: badugiBetControls.heroStack }
+    : heroPlayerForControlsBase;
   const controllerRaiseCountForUi =
     (isSingleTableBoardGame || isSingleTableBadugi) &&
     typeof gameControllerRef.current?.raiseCountThisStreet === "number"
@@ -13880,7 +14060,7 @@ export default function App() {
 
   const controlsPhase =
     effectiveControllerSnapshot?.phase ?? controlsConfig?.phase ?? tablePhase;
-  const controlsCurrentBet = resolveActionCurrentBet({
+  const controlsCurrentBet = badugiBetControls?.currentBet ?? resolveActionCurrentBet({
     preferController: preferControllerActionActor,
     controllerCurrentBet: effectiveControllerSnapshot?.currentBet,
     legacyCurrentBet: controlsConfig?.currentBet ?? currentBetSrc,
@@ -13888,7 +14068,8 @@ export default function App() {
   const heroBetThisRound = Math.max(
     0,
     Number(
-      heroPlayerForControls?.betThisStreet ??
+      badugiBetControls?.heroBet ??
+        heroPlayerForControls?.betThisStreet ??
         heroPlayerForControls?.betThisRound,
     ) || 0,
   );
@@ -13930,6 +14111,7 @@ export default function App() {
       effectiveControllerSnapshot?.betRoundIndex ??
       effectiveControllerSnapshot?.metadata?.betRoundIndex ??
       betRoundIndexSrc,
+    firstBigBetRound: normalizedGameVariant === APP_VARIANT_IDS.BADUGI ? 2 : 1,
   });
   const variableBettingStructure = getVariableBettingStructure(
     normalizedGameVariant,
@@ -13948,6 +14130,11 @@ export default function App() {
   });
   const heroSeatIndex =
     typeof heroSeatView?.seatIndex === "number" ? heroSeatView.seatIndex : 0;
+  const badugiLegalActions = badugiBetControls
+    ? (sessionControllerRef.current ?? gameControllerRef.current)?.getLegalActions?.(
+        { snapshot: effectiveControllerSnapshot }, heroSeatIndex,
+      ) ?? null
+    : null;
   const currentActorSeat =
     typeof controllerTurn === "number" ? controllerTurn : null;
   const currentActorView =
@@ -14222,9 +14409,11 @@ export default function App() {
             onAuthenticated={handleAuthSuccess}
             onAuthStateChange={handleAuthStateChange}
           >
-            {(guestTrial || location.state?.learningVariant || location.state?.mixedProfileId || location.state?.multiGameConfig || location.state?.multiGameResume) ? <LearningGameLaunch
-              variantId={guestTrial ? trialVariant : location.state.learningVariant ?? location.state.mixedProfileId ?? 'multi-game'}
+            {(cashLaunchRequestRef.current || guestTrial || location.state?.learningVariant || location.state?.mixedProfileId || location.state?.multiGameConfig || location.state?.multiGameResume) ? <LearningGameLaunch
+              variantId={guestTrial ? trialVariant : location.state?.learningVariant ?? cashLaunchRequestRef.current?.variantId ?? location.state?.mixedProfileId ?? 'multi-game'}
               onLaunch={(variantId) => {
+                const cashTierId = cashLaunchRequestRef.current?.cashTierId;
+                cashLaunchRequestRef.current = null;
                 navigate(`${location.pathname}${location.search}`, { replace: true, state: null });
                 if (guestTrial) { handleSelectRing(trialVariant); return; }
                 if (location.state?.multiGameConfig || location.state?.multiGameResume) {
@@ -14250,7 +14439,7 @@ export default function App() {
                   dealerChoiceActiveRef.current = Boolean(location.state?.dealerChoice);
                   if (dealerChoiceActiveRef.current) shiftDealerChoiceVariant();
                   handleSelectRing(normalizeAppVariantId(result.gameId), { keepMixed: true });
-                } else handleSelectRing(variantId);
+                } else handleSelectRing(variantId, { cashTierId });
               }}
             /> : <MenuScreenWithLogout
               language={language}
@@ -14293,24 +14482,9 @@ export default function App() {
   if (currentScreen === "settings") {
     return (
       <>
-        <div className="flex min-h-screen flex-col items-center justify-center bg-slate-950 px-6 text-center text-slate-100">
-          <p className="text-xs uppercase tracking-[0.4em] text-amber-400">
-            MGX
-          </p>
-          <h2 className="mt-2 text-4xl font-semibold">
-            {MGX_LOCALES[language]?.modal?.settingsTitle ?? "Settings"}
-          </h2>
-          <p className="mt-4 max-w-xl text-sm text-slate-400">
-            {MGX_LOCALES[language]?.modal?.settingsBody ??
-              "Settings will be added later. Return to the main menu to jump into your preferred mode."}
-          </p>
-          <button
-            type="button"
-            onClick={handleBackToMenu}
-            className="mt-8 rounded-full border border-amber-300/60 px-8 py-3 text-xs uppercase tracking-[0.4em] text-amber-100 hover:bg-amber-300/10"
-          >
-            {MGX_LOCALES[language]?.common?.backToMenu ?? "Back to Menu"}
-          </button>
+        <div className="min-h-screen bg-slate-950">
+          <TitleSettingsScreen embedded onClose={handleBackToMenu}
+            backLabel={language === "ja" ? "メニューへ戻る" : "Back to menu"} />
         </div>
         <SaveFailureNotice language={language} />
         <DebugHud
@@ -14470,7 +14644,9 @@ export default function App() {
     language,
     ratingState,
     rankInfo,
-    gameTitle: guestTrial ? `${currentGameTitle} · ${language === 'ja' ? '体験' : 'Trial'}` : currentGameTitle,
+    gameTitle: guestTrial
+      ? `${currentGameTitle} · ${language === 'ja' ? '体験' : 'Trial'}${currentGameVariantId === APP_VARIANT_IDS.BADUGI ? ` · ${language === 'ja' ? 'CPU設定' : 'CPU setting'} ${activeAiTierConfig?.label ?? activeAiTierConfig?.id ?? 'Standard'}` : ''}`
+      : currentGameTitle,
     labels: headerLabels,
     onNavigateTitle: handleBackToMenu,
     onNavigateLeaderboard: () => navigate("/leaderboard"),
@@ -14554,6 +14730,14 @@ export default function App() {
     layoutProfile,
   };
 
+  const resultHandId = handIdRef.current;
+  const canAutoAdvanceResult = !guestTrial && Boolean(resultHandId) &&
+    (sessionSnapshot?.overlays?.showNextButton ?? showNextButton) &&
+    (mode === "cash" || mode === "tournament-mtt") &&
+    !cashRebuyRequired &&
+    (mode !== "tournament-mtt" || (!tournamentBreakState && !tournamentStateRef.current?.isFinished)) &&
+    Number(playersSrc?.[heroSeatIndex]?.stack) > 0 && canContinueGame(playersSrc);
+
   const overlaysProps = {
     guestTrial,
     reviewHandId: guestTrial ? null : handIdRef.current,
@@ -14563,6 +14747,9 @@ export default function App() {
     handResultSummary:
       sessionSnapshot?.overlays?.handResult?.summary ?? handResultSummary,
     onNextHand: guestTrial ? () => navigate('/try') : startNextHand,
+    onAutoNextHand: canAutoAdvanceResult ? () =>
+      handIdRef.current === resultHandId && !dealingRef.current && startNextHand() : undefined,
+    autoNextBlocked: Boolean(gameUtilityModal || cashOutSummary),
     nextHandLabel: guestTrial ? (language === 'ja' ? '体験を終了・種目を選ぶ' : 'Finish trial / choose a game') : nextHandLabel,
     onReplayTarget: handleOpenReplayTarget,
     mode,
@@ -14583,6 +14770,7 @@ export default function App() {
     heroPlayerForControls,
     controlsPhase,
     controlsCurrentBet,
+    legalActions: badugiLegalActions,
     actionPanelInfo,
     betSizingModel,
     playerFold,
@@ -14780,6 +14968,7 @@ function GameUtilityModal({ modalName, language, onClose, onReplay }) {
 }
 
 function CashOutResultModal({ summary, onClose, onBackToMenu, onNewSession }) {
+  const ja = useLanguage() === "ja";
   const net = Number(summary?.net ?? 0);
   const netLabel = net >= 0 ? `+${net}` : `${net}`;
   const netClass = net >= 0 ? "text-emerald-300" : "text-red-300";
@@ -14788,38 +14977,38 @@ function CashOutResultModal({ summary, onClose, onBackToMenu, onNewSession }) {
       className="fixed inset-0 z-[320] flex items-center justify-center bg-black/70 px-4 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
-      aria-label="Cash out result"
+      aria-label={ja ? "精算結果" : "Cash out result"}
     >
       <div className="w-full max-w-md rounded-3xl border border-emerald-300/20 bg-slate-950 p-6 text-white shadow-2xl">
         <div className="mb-5">
           <p className="text-[11px] font-black uppercase tracking-[0.24em] text-emerald-300">
-            Cash Out
+            {ja ? "精算結果" : "Cash Out"}
           </p>
           <h2 className="mt-2 text-2xl font-black">
-            {summary?.variantName ?? "Cash Game"}
+            {summary?.variantName ?? (ja ? "キャッシュゲーム" : "Cash Game")}
           </h2>
           <p className="mt-1 text-sm text-slate-400">
-            今回のキャッシュゲーム結果です。続行するか、ゲーム選択へ戻れます。
+            {ja ? "今回のキャッシュゲーム結果です。続行するか、ゲーム選択へ戻れます。" : "Review this cash session, continue playing or return to game selection."}
           </p>
         </div>
 
         <div className="grid grid-cols-2 gap-3 text-sm">
           <div className="rounded-2xl border border-white/10 bg-white/5 p-3">
-            <p className="text-slate-500">Buy-in</p>
+            <p className="text-slate-500">{ja ? "参加時の持ち点" : "Buy-in"}</p>
             <p className="text-xl font-black">{summary?.buyIn ?? 0}</p>
           </div>
           <div className="rounded-2xl border border-white/10 bg-white/5 p-3">
-            <p className="text-slate-500">Cash out stack</p>
+            <p className="text-slate-500">{ja ? "精算時の持ち点" : "Cash out stack"}</p>
             <p className="text-xl font-black">{summary?.stack ?? 0}</p>
           </div>
           <div className="rounded-2xl border border-white/10 bg-white/5 p-3">
-            <p className="text-slate-500">Hands</p>
+            <p className="text-slate-500">{ja ? "ハンド数" : "Hands"}</p>
             <p className="text-xl font-black" data-testid="cash-out-hands">
               {summary?.hands ?? 0}
             </p>
           </div>
           <div className="rounded-2xl border border-white/10 bg-white/5 p-3">
-            <p className="text-slate-500">Net</p>
+            <p className="text-slate-500">{ja ? "収支" : "Net"}</p>
             <p className={`text-xl font-black ${netClass}`}>{netLabel}</p>
           </div>
         </div>
@@ -14830,21 +15019,21 @@ function CashOutResultModal({ summary, onClose, onBackToMenu, onNewSession }) {
             onClick={onClose}
             className="rounded-xl border border-white/15 px-3 py-2 text-sm font-bold text-slate-200 hover:bg-white/10"
           >
-            続行
+            {ja ? "続行" : "Continue"}
           </button>
           <button
             type="button"
             onClick={onNewSession}
             className="rounded-xl bg-emerald-500 px-3 py-2 text-sm font-black text-slate-950 hover:bg-emerald-400"
           >
-            新しい卓
+            {ja ? "新しい卓" : "New table"}
           </button>
           <button
             type="button"
             onClick={onBackToMenu}
             className="rounded-xl bg-yellow-400 px-3 py-2 text-sm font-black text-slate-950 hover:bg-yellow-300"
           >
-            ゲーム選択
+            {ja ? "ゲーム選択" : "Select game"}
           </button>
         </div>
       </div>

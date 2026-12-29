@@ -1,0 +1,265 @@
+[
+  {
+    "step": "node-version",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "node",
+      "--version"
+    ],
+    "startedAt": "2026-12-29T02:05:03.776412+00:00",
+    "endedAt": "2026-12-29T02:05:03.818118+00:00",
+    "seconds": 0.041,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/node-version.log",
+    "sha256": "b36f7c4d8fb16d88a0a85cf2795a20c609a2f0db7a037dbe37caf5e02fff801e"
+  },
+  {
+    "step": "own-offline-install",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "npm",
+      "ci",
+      "--offline",
+      "--legacy-peer-deps",
+      "--no-audit"
+    ],
+    "startedAt": "2026-12-29T02:05:03.818412+00:00",
+    "endedAt": "2026-12-29T02:05:05.533844+00:00",
+    "seconds": 1.715,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/own-offline-install.log",
+    "sha256": "f1151f0cfef66f09757afa39d622f29097bf384406ad7b3ad183ccfa379c9c75"
+  },
+  {
+    "step": "source-contract",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "node",
+      "--test",
+      "scripts/quality/next-cash-hand-state.test.mjs"
+    ],
+    "startedAt": "2026-12-29T02:05:05.534173+00:00",
+    "endedAt": "2026-12-29T02:05:05.637194+00:00",
+    "seconds": 0.103,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/source-contract.log",
+    "sha256": "9a4e159fba64b78267a38e3142ecbee3c0b0d471d7be2e1a254d35416843d911"
+  },
+  {
+    "step": "replay-safety",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "node",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "--project=tier1",
+      "src/ui/screens/__tests__/ReplayScreen.legacySafety.test.jsx"
+    ],
+    "startedAt": "2026-12-29T02:05:05.637518+00:00",
+    "endedAt": "2026-12-29T02:05:07.015879+00:00",
+    "seconds": 1.378,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/replay-safety.log",
+    "sha256": "e757ebd55686057e709fb3ec13c477bb67354fbf44e26c7f7b08078c973f3a5e"
+  },
+  {
+    "step": "existing-replay-review",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "node",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "--project=tier2",
+      "src/ui/screens/__tests__/ReplayScreen.review.test.jsx"
+    ],
+    "startedAt": "2026-12-29T02:05:07.016214+00:00",
+    "endedAt": "2026-12-29T02:05:07.641073+00:00",
+    "seconds": 0.625,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/existing-replay-review.log",
+    "sha256": "eb5dc980371982ac52c578a3364c4006a5a91ae95c6ce50e40374c79160774b8"
+  },
+  {
+    "step": "history-entry",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "npm",
+      "run",
+      "test:history:contract"
+    ],
+    "startedAt": "2026-12-29T02:05:07.641418+00:00",
+    "endedAt": "2026-12-29T02:05:08.432839+00:00",
+    "seconds": 0.791,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/history-entry.log",
+    "sha256": "e36d193b5a768ed1b8d080561a0934b488d0fe1ada9a68dd2ac282914cc86a9a"
+  },
+  {
+    "step": "tier1",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "npm",
+      "run",
+      "test:tier1"
+    ],
+    "startedAt": "2026-12-29T02:05:08.433173+00:00",
+    "endedAt": "2026-12-29T02:05:30.982861+00:00",
+    "seconds": 22.55,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/tier1.log",
+    "sha256": "3ccd53f1827454386ca3ce993344ec5636742d5c2938b53be501846679d6440e"
+  },
+  {
+    "step": "known-bugs",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "npm",
+      "run",
+      "test:game:known-bugs"
+    ],
+    "startedAt": "2026-12-29T02:05:30.983356+00:00",
+    "endedAt": "2026-12-29T02:05:31.775830+00:00",
+    "seconds": 0.792,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/known-bugs.log",
+    "sha256": "bea693de545fcc6971f9cfc5d920159ade7c614c55acce41cbaa4c5af5617d6f"
+  },
+  {
+    "step": "rl-safety",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "npm",
+      "run",
+      "test:rl:safety"
+    ],
+    "startedAt": "2026-12-29T02:05:31.776184+00:00",
+    "endedAt": "2026-12-29T02:05:32.918363+00:00",
+    "seconds": 1.142,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/rl-safety.log",
+    "sha256": "15e75ff785ba5d081f4561cb8c426ec4f7c518322d0699fd39622f5c1799aa50"
+  },
+  {
+    "step": "lint",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "npm",
+      "run",
+      "lint"
+    ],
+    "startedAt": "2026-12-29T02:05:32.918740+00:00",
+    "endedAt": "2026-12-29T02:05:36.368267+00:00",
+    "seconds": 3.45,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/lint.log",
+    "sha256": "2c386dbc6a19632df93198a8a6b4532def58a6c122c3491b02d3753c2a9191e8"
+  },
+  {
+    "step": "build",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "startedAt": "2026-12-29T02:05:36.368635+00:00",
+    "endedAt": "2026-12-29T02:05:39.065046+00:00",
+    "seconds": 2.696,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/build.log",
+    "sha256": "85f533f61dac1d043c396c6843f82a245f44945f2a9a06a893e8b309d1e34f82"
+  },
+  {
+    "step": "onnx-assets",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "npm",
+      "run",
+      "test:build:onnx"
+    ],
+    "startedAt": "2026-12-29T02:05:39.065402+00:00",
+    "endedAt": "2026-12-29T02:05:39.169811+00:00",
+    "seconds": 0.104,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/onnx-assets.log",
+    "sha256": "d936db8a066a52d3d514bf7a34a7c32ff1c745734029bdc8cead8a04ac52bedc"
+  },
+  {
+    "step": "parser-security",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "node",
+      "--test",
+      "scripts/ci/css-dependency-security.test.mjs",
+      "scripts/ci/dependency-security.test.mjs",
+      "scripts/ci/parser-dependency-security.test.mjs"
+    ],
+    "startedAt": "2026-12-29T02:05:39.170151+00:00",
+    "endedAt": "2026-12-29T02:05:39.901761+00:00",
+    "seconds": 0.732,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/parser-security.log",
+    "sha256": "5c8f6dfc7c448a6f7c617bb7e7d6fd92e28421bf52ab5ce3015ed592319d3695"
+  },
+  {
+    "step": "prod-dependency-audit",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "node",
+      "scripts/ci/audit-package-lock.mjs",
+      "--omit-dev"
+    ],
+    "startedAt": "2026-12-29T02:05:39.902252+00:00",
+    "endedAt": "2026-12-29T02:05:40.596077+00:00",
+    "seconds": 0.694,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/prod-dependency-audit.log",
+    "sha256": "70d27d1476cdf20c410664354e70f8ba5e8fc959c9ce1a3630c4402f69a18378"
+  },
+  {
+    "step": "all-dependency-audit",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "node",
+      "scripts/ci/audit-package-lock.mjs"
+    ],
+    "startedAt": "2026-12-29T02:05:40.597055+00:00",
+    "endedAt": "2026-12-29T02:05:41.332772+00:00",
+    "seconds": 0.736,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/all-dependency-audit.log",
+    "sha256": "e865927553e8098f3619ad0209a756674e0d6a3d2e3e27db53ce003b2bb3f922"
+  },
+  {
+    "step": "deploy-static",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "npm",
+      "run",
+      "test:deploy:static"
+    ],
+    "startedAt": "2026-12-29T02:05:41.333880+00:00",
+    "endedAt": "2026-12-29T02:05:41.769347+00:00",
+    "seconds": 0.435,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/deploy-static.log",
+    "sha256": "9dd962b130634bc75e2c9e9abc821306f8ebc86ceaf772a748214bd5e0fcdafa"
+  },
+  {
+    "step": "committed-diff",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "command": [
+      "git",
+      "diff",
+      "--check",
+      "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "HEAD"
+    ],
+    "startedAt": "2026-12-29T02:05:41.769738+00:00",
+    "endedAt": "2026-12-29T02:05:41.785719+00:00",
+    "seconds": 0.016,
+    "exitCode": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/qa/committed-diff.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

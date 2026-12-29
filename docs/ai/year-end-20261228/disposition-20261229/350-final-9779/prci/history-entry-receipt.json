@@ -1,0 +1,33 @@
+{
+  "observedAt": "2026-12-29T02:15:10.673237+00:00",
+  "run": 52430747292,
+  "job": 162189311660,
+  "jobName": "history-qa",
+  "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "base": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "jobConclusion": "success",
+  "actualNodeVersions": [
+    "v22.23.5"
+  ],
+  "actualNpmVersions": [
+    "10.9.9"
+  ],
+  "checks": {
+    "actualEntryCommand": true,
+    "existingVitestSuitesAndNode14Connected": true,
+    "vitest32Passed": true,
+    "vitest3FilesPassed": true,
+    "nodeTests14": true,
+    "nodePass14": true,
+    "nodeFail0": true,
+    "expectedCheckoutLogSequence": false
+  },
+  "allEntryEvidenceConfirmed": false,
+  "rawBytes": 165821,
+  "rawSha256": "8fdb33f9bbeb70ca5be827571c5ff113b457f8a6a199a2fbc15f48e4c753c379",
+  "curatedSha256": "ff88a7f39a258d2cf28ead474f11ef6792c493e66f5501568109666bd5509278",
+  "rawPrivate": true,
+  "newTestsExecutedByQM": 0,
+  "githubMutations": 0,
+  "limits": "This job and this head only. Real browser and all18 QA conclusions are not inherited."
+}

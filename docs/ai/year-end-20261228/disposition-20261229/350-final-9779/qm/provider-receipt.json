@@ -1,0 +1,25 @@
+{
+  "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "base": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "started_at_utc": "2026-12-29T02:07:58.600080+00:00",
+  "provider": "existing Claude CLI subscription OAuth",
+  "requested_model": "claude-sonnet-4-6",
+  "tools": [],
+  "mcp_servers": {},
+  "input_sha256": "258b27ed25ad744f116e521112450e12b90e679f4e1aea2e07e8a47fa3a37259",
+  "input_chars": 79364,
+  "authorized_attempts": 1,
+  "timeout_limit_seconds": 240,
+  "exit_code": 0,
+  "is_error": false,
+  "models": [
+    "claude-haiku-4-5-20251001",
+    "claude-sonnet-4-6"
+  ],
+  "raw_result_utf8_sha256": "18925fbfb76e60d96f88a3fcae1d8979e6649089143459e88a5717c4fa8c5be7",
+  "rendered_markdown_sha256": "bcbb300cd8bb144146acafe848d7c50fa8609cd6662e53e14856a185e2fb1974",
+  "render_transform": "result UTF8 plus one LF; trailing spaces preserved",
+  "completed_at_utc": "2026-12-29T02:09:11.819690+00:00",
+  "head_after": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "status_after": ""
+}

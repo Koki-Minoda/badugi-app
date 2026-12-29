@@ -1,0 +1,60 @@
+{
+  "frozenAt": "2026-12-29T02:04:28.587426+00:00",
+  "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "tree": "d6fbeddd038a09e69380abb9053c655409b041a9",
+  "parents": [
+    "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+    "b63837e23060b2e42651a873c44a4a01853e9d39"
+  ],
+  "baseM1": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "original350": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+  "trackedStatus": "",
+  "allStatus": "",
+  "changedPaths": [
+    {
+      "path": "package.json",
+      "baseBlob": "93d2b845d1a259e0f22a726ffb35fba3e8f41472",
+      "candidateBlob": "48de2636ee43be3f0028f45ef3d031192d143716",
+      "sha256": "7329f97a66c05df57bddae619d3fa69ff11dc1291c380150ec7db5c2c814b745"
+    },
+    {
+      "path": "scripts/quality/next-cash-hand-state.test.mjs",
+      "baseBlob": null,
+      "candidateBlob": "35dc9a1597c79fab1b48611f1caa9a8c7727c3a9",
+      "sha256": "4d30b6c658bc0a5a264b450f92c7573482ad91ff0bd8a6bc369baf5499b29bb1"
+    },
+    {
+      "path": "src/ui/App.jsx",
+      "baseBlob": "585b791075567e5d2380d5d596d33b9f4072fa1a",
+      "candidateBlob": "d7ee53f57bf01a35a3c9fb1e52bbb38c3e54af4f",
+      "sha256": "0e7eb48122b7945229fb845d9a9bf62e5cec9ba6effc8838ae7ed709a8081c3b"
+    },
+    {
+      "path": "src/ui/screens/ReplayScreen.jsx",
+      "baseBlob": "5dd8035e6bfb6236d24506b97af66b004417a3ab",
+      "candidateBlob": "954e12cada2f79f94fa523bd0e4fdbac334f1491",
+      "sha256": "5ba218d3ba167d96d4c3156a10150adb3df8022f952ae7a36875caf95185c0a2"
+    },
+    {
+      "path": "src/ui/screens/__tests__/ReplayScreen.legacySafety.test.jsx",
+      "baseBlob": null,
+      "candidateBlob": "3244171b734fcf9977971a98fb7d16f54061250d",
+      "sha256": "8b99d9b8e5be6f304ec5d716cb2c1e13dde34392f99333c5d01b13ed79f785d9"
+    },
+    {
+      "path": "tests/e2e/all-live-core5-cash-production.spec.ts",
+      "baseBlob": "790de3bc50764aa7b65d5c6cec6d4fa775195a96",
+      "candidateBlob": "2497a7fab7e7c3b2d17a53c4744337208235d51a",
+      "sha256": "e983fc71fe26e431ca24f433aa8808b71fd7daff3d174bf19b017fa7eadbefed"
+    },
+    {
+      "path": "tests/e2e/helpers/nextCashHandState.js",
+      "baseBlob": null,
+      "candidateBlob": "1051231de3eea323024adeb5f96fcf9aefe056cc",
+      "sha256": "c7a4481655e9c3821881e5b3548d5e611b27404c30a371fb69a67fb4f8eda185"
+    }
+  ],
+  "originalBranchLocalStill": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+  "independentGitdir": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr350-final-main-20261229/.git",
+  "remoteMutations": 0
+}

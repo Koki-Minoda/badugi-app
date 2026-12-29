@@ -1,0 +1,171 @@
+{
+  "createdAt": "2026-12-29T02:17:06.573896+00:00",
+  "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "mainBase": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "files": [
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/REPORT.md",
+      "bytes": 7865,
+      "sourceSha256": "138790fef39e9c3cb14c041650574a5cbc295e7dec6577a98bf8fcb5ef3f3961",
+      "publishedSha256": "138790fef39e9c3cb14c041650574a5cbc295e7dec6577a98bf8fcb5ef3f3961",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/candidate.json",
+      "bytes": 2501,
+      "sourceSha256": "2f82c5700b938b4fe9a92988a289f66e6a0e884d5ce3128708f2212c703bdcee",
+      "publishedSha256": "2f82c5700b938b4fe9a92988a289f66e6a0e884d5ce3128708f2212c703bdcee",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/receipt.json",
+      "bytes": 4453,
+      "sourceSha256": "aff8b153ae46e5f8e45e49d88be20597ffbb59961739ffc20152232413ea0618",
+      "publishedSha256": "aff8b153ae46e5f8e45e49d88be20597ffbb59961739ffc20152232413ea0618",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/M1-PREFLIGHT.json",
+      "bytes": 1865,
+      "sourceSha256": "d7b53352f198886d6c56adfbd7503eebcc24b1155e37207c1b581f4ea5b25401",
+      "publishedSha256": "d7b53352f198886d6c56adfbd7503eebcc24b1155e37207c1b581f4ea5b25401",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/SLICE-EQUALITY.json",
+      "bytes": 1988,
+      "sourceSha256": "68b2b6b8fd7d7df4017b23c5783a060d0de43686c4604390cab8e65833359dd5",
+      "publishedSha256": "68b2b6b8fd7d7df4017b23c5783a060d0de43686c4604390cab8e65833359dd5",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/root-source-publication-preflight.json",
+      "bytes": 718,
+      "sourceSha256": "d2351f792e043fdcf1c5f5ac7f8b275640c6823d6e29b7c0a75cc7ed28c720e1",
+      "publishedSha256": "d2351f792e043fdcf1c5f5ac7f8b275640c6823d6e29b7c0a75cc7ed28c720e1",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/root-source-publication.json",
+      "bytes": 604,
+      "sourceSha256": "e590219d696d4480d2d390441c03d4e51c920372e1b002f0931768d8d0bf1dd0",
+      "publishedSha256": "e590219d696d4480d2d390441c03d4e51c920372e1b002f0931768d8d0bf1dd0",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/local-qa-checks.json",
+      "bytes": 9275,
+      "sourceSha256": "74c6f6af34415186a4da794456c715dd5b5c1a6038b980084a08709f44df8a8f",
+      "publishedSha256": "74c6f6af34415186a4da794456c715dd5b5c1a6038b980084a08709f44df8a8f",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/before-M1-checks.json",
+      "bytes": 2889,
+      "sourceSha256": "5c8be85924c529a5529ca1d3755a4b7af34ac88cf826fe61e18d8d488cd03792",
+      "publishedSha256": "5c8be85924c529a5529ca1d3755a4b7af34ac88cf826fe61e18d8d488cd03792",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/qm/QM-FINAL-REVIEW.md",
+      "bytes": 6123,
+      "sourceSha256": "b98c895bf30f0afdab9700c39748294c48c734941f66998cc0a122b985cf94a8",
+      "publishedSha256": "b98c895bf30f0afdab9700c39748294c48c734941f66998cc0a122b985cf94a8",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/qm/provider-review.md",
+      "bytes": 2775,
+      "sourceSha256": "bcbb300cd8bb144146acafe848d7c50fa8609cd6662e53e14856a185e2fb1974",
+      "publishedSha256": "bcbb300cd8bb144146acafe848d7c50fa8609cd6662e53e14856a185e2fb1974",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/qm/provider-receipt.json",
+      "bytes": 996,
+      "sourceSha256": "ee0b1b3fc43cc31e466fdd1603b14d2d77c222c1e803fdb643693f99cb267ef3",
+      "publishedSha256": "ee0b1b3fc43cc31e466fdd1603b14d2d77c222c1e803fdb643693f99cb267ef3",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/qm/publication-hashes.json",
+      "bytes": 668,
+      "sourceSha256": "58a7e3f64fe0f9e3ca965000328a44a3bb9f33b1e62cf5809a764f2adee5ec8b",
+      "publishedSha256": "58a7e3f64fe0f9e3ca965000328a44a3bb9f33b1e62cf5809a764f2adee5ec8b",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/qm/independent-review-receipt.json",
+      "bytes": 2368,
+      "sourceSha256": "ef3fbdec78a073d083c1cdecb4fae25e06dec21e6f1b93c05fba48fecc3f533c",
+      "publishedSha256": "ef3fbdec78a073d083c1cdecb4fae25e06dec21e6f1b93c05fba48fecc3f533c",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/qm/blob-map.json",
+      "bytes": 908,
+      "sourceSha256": "31c86ffd72dab3101c30cf48d3d897da6e45216cbe65b4a85dd7fda52e9a2931",
+      "publishedSha256": "31c86ffd72dab3101c30cf48d3d897da6e45216cbe65b4a85dd7fda52e9a2931",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/qm/qa-log-verification.json",
+      "bytes": 4439,
+      "sourceSha256": "18d7c087a75847fd40d76f03d244131439439b3e8a3daad43870a513b62a5c36",
+      "publishedSha256": "18d7c087a75847fd40d76f03d244131439439b3e8a3daad43870a513b62a5c36",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/qm/baseline-log-verification.json",
+      "bytes": 925,
+      "sourceSha256": "4dce60d76fd627d0eabb4ccf31c7ed5d1a564d96bd4c3a9c644d42b94fec272f",
+      "publishedSha256": "4dce60d76fd627d0eabb4ccf31c7ed5d1a564d96bd4c3a9c644d42b94fec272f",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/qm/selected-source-blob-verification.json",
+      "bytes": 1138,
+      "sourceSha256": "56181616313ca26d8ae117adb41f0b6dfc620fe6cd8accbfacad72edcdb63528",
+      "publishedSha256": "56181616313ca26d8ae117adb41f0b6dfc620fe6cd8accbfacad72edcdb63528",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/prci/history-entry-receipt.json",
+      "bytes": 1036,
+      "sourceSha256": "abf3c420bb3d612d1a3047bc8e5f19e1f7126c3079440c40c71ad8e49dc08c42",
+      "publishedSha256": "abf3c420bb3d612d1a3047bc8e5f19e1f7126c3079440c40c71ad8e49dc08c42",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/prci/history-checkout-source-proof.json",
+      "bytes": 594,
+      "sourceSha256": "ae09c18f383091bf6a8c994dea8ee0b49e79b5cf67daf376b0d1343524239f54",
+      "publishedSha256": "ae09c18f383091bf6a8c994dea8ee0b49e79b5cf67daf376b0d1343524239f54",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/seven-file.diff.gz",
+      "bytes": 7533,
+      "sourceSha256": "77dbb084df0862622aebd94b502f85651a26062a2e0125fe6f7748fd8492b32a",
+      "publishedSha256": "f7608ccd5ed24571f3afd8f6fc0f23cccf25403cb54accaad26b4ce326dfeea2",
+      "representation": "gzip of original bytes, decompressed identity verified; required diff whitespace preserved"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/rollback-to-M1.patch.gz",
+      "bytes": 7527,
+      "sourceSha256": "5810db0baa727cdc8ffed89ec1e217363d35f412bc9929ae9e88067a95dbef75",
+      "publishedSha256": "f85f80c8c5483b3d07b3745aa208779d7eee155c6f07b5b449fd55767a259706",
+      "representation": "gzip of original bytes, decompressed identity verified; required diff whitespace preserved"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/README.md",
+      "bytes": 2679,
+      "publishedSha256": "344fc7e5583d42b2ebcb11e747293d3a5328abfc49654423212dbcc65204f38e",
+      "representation": "new root explanatory record"
+    }
+  ],
+  "all18CI": "PENDING",
+  "local100hand": "PENDING",
+  "mainDeployment": "PENDING",
+  "privateRawPublished": false
+}

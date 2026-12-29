@@ -1,0 +1,31 @@
+[
+  {
+    "step": "own-offline-install",
+    "productSourceCommit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "exit": 0,
+    "sha256": "f1151f0cfef66f09757afa39d622f29097bf384406ad7b3ad183ccfa379c9c75",
+    "counts": []
+  },
+  {
+    "step": "old-history",
+    "productSourceCommit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "exit": 1,
+    "sha256": "4d91abe59ca1c9b4f46f0be360674dce2ca3aeceebb46bd0d669f62d15d448e1",
+    "counts": [
+      "# tests 14",
+      "# pass 8",
+      "# fail 6"
+    ]
+  },
+  {
+    "step": "old-replay",
+    "productSourceCommit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "exit": 1,
+    "sha256": "b829888156f6aceaec6471c297de3fd33fcfb53a02c7295d0f1ffc74b0e211fa",
+    "counts": [
+      "\u23af\u23af\u23af\u23af\u23af\u23af Failed Tests 14 \u23af\u23af\u23af\u23af\u23af\u23af\u23af",
+      " Test Files  1 failed (1)",
+      "      Tests  14 failed | 1 passed (15)"
+    ]
+  }
+]

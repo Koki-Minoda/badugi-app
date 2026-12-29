@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-29T02:10:50.960085+00:00",
+  "sourceHead": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "remoteBranch": "codex/badugi-unscored-replay-release",
+  "remoteTrackingHead": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "base": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "pullRequest": 350,
+  "files": 7,
+  "newRun": 52430747292,
+  "localQA17AllExit0": true,
+  "independentProvider": "1 call completed02:09:11Z code/design blocking0; QM final supplement pending",
+  "PRCI": "PENDING",
+  "100Hand": "NOT YET EXECUTED / local-only3case plan in preparation",
+  "main357Public": "PENDING"
+}

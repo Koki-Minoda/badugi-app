@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-29T02:07:45.335299+00:00",
+  "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "baseM1": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "sixSliceBlobsEqual": [
+    {
+      "path": "scripts/quality/next-cash-hand-state.test.mjs",
+      "finalBlob": "35dc9a1597c79fab1b48611f1caa9a8c7727c3a9",
+      "sliceHead": "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+      "sliceBlob": "35dc9a1597c79fab1b48611f1caa9a8c7727c3a9",
+      "equal": true
+    },
+    {
+      "path": "src/ui/App.jsx",
+      "finalBlob": "d7ee53f57bf01a35a3c9fb1e52bbb38c3e54af4f",
+      "sliceHead": "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+      "sliceBlob": "d7ee53f57bf01a35a3c9fb1e52bbb38c3e54af4f",
+      "equal": true
+    },
+    {
+      "path": "tests/e2e/all-live-core5-cash-production.spec.ts",
+      "finalBlob": "2497a7fab7e7c3b2d17a53c4744337208235d51a",
+      "sliceHead": "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+      "sliceBlob": "2497a7fab7e7c3b2d17a53c4744337208235d51a",
+      "equal": true
+    },
+    {
+      "path": "tests/e2e/helpers/nextCashHandState.js",
+      "finalBlob": "1051231de3eea323024adeb5f96fcf9aefe056cc",
+      "sliceHead": "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+      "sliceBlob": "1051231de3eea323024adeb5f96fcf9aefe056cc",
+      "equal": true
+    },
+    {
+      "path": "src/ui/screens/ReplayScreen.jsx",
+      "finalBlob": "954e12cada2f79f94fa523bd0e4fdbac334f1491",
+      "sliceHead": "c6fa0091450772c74137acc80ae8206a54a63ad7",
+      "sliceBlob": "954e12cada2f79f94fa523bd0e4fdbac334f1491",
+      "equal": true
+    },
+    {
+      "path": "src/ui/screens/__tests__/ReplayScreen.legacySafety.test.jsx",
+      "finalBlob": "3244171b734fcf9977971a98fb7d16f54061250d",
+      "sliceHead": "c6fa0091450772c74137acc80ae8206a54a63ad7",
+      "sliceBlob": "3244171b734fcf9977971a98fb7d16f54061250d",
+      "equal": true
+    }
+  ],
+  "packageOnlyChange": "test:history:contract appends node14; all other parsed fields identical",
+  "packageLockEqual": true
+}

@@ -1,0 +1,18 @@
+{
+  "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "base": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "parents": [
+    "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+    "b63837e23060b2e42651a873c44a4a01853e9d39"
+  ],
+  "tree": "d6fbeddd038a09e69380abb9053c655409b041a9",
+  "blobs": {
+    "package.json": "48de2636ee43be3f0028f45ef3d031192d143716",
+    "scripts/quality/next-cash-hand-state.test.mjs": "35dc9a1597c79fab1b48611f1caa9a8c7727c3a9",
+    "src/ui/App.jsx": "d7ee53f57bf01a35a3c9fb1e52bbb38c3e54af4f",
+    "src/ui/screens/ReplayScreen.jsx": "954e12cada2f79f94fa523bd0e4fdbac334f1491",
+    "src/ui/screens/__tests__/ReplayScreen.legacySafety.test.jsx": "3244171b734fcf9977971a98fb7d16f54061250d",
+    "tests/e2e/all-live-core5-cash-production.spec.ts": "2497a7fab7e7c3b2d17a53c4744337208235d51a",
+    "tests/e2e/helpers/nextCashHandState.js": "1051231de3eea323024adeb5f96fcf9aefe056cc"
+  }
+}

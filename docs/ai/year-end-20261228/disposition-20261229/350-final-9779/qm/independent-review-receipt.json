@@ -1,0 +1,47 @@
+{
+  "scope": "fixed-head source Implementation Gate only",
+  "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "base": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "codeBlocking": 0,
+  "designBlocking": 0,
+  "independentProviderReview": "PASS_STATIC_SCOPE",
+  "providerInfoCount": 5,
+  "providerCalls": 1,
+  "localQA": "17 author logs hashchecked, not rerun by QM",
+  "remoteCI": "not confirmed in this review",
+  "browser100handPhysicalCoach": "not certified",
+  "sourceEdits": 0,
+  "githubMutations": 0,
+  "researchDataReads": 0,
+  "evidence": {
+    "QM-FINAL-REVIEW.md": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/pr350-final-review/qm/QM-FINAL-REVIEW.md",
+      "sha256": "b98c895bf30f0afdab9700c39748294c48c734941f66998cc0a122b985cf94a8"
+    },
+    "provider-review.md": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/pr350-final-review/qm/provider-review.md",
+      "sha256": "bcbb300cd8bb144146acafe848d7c50fa8609cd6662e53e14856a185e2fb1974"
+    },
+    "provider-receipt.json": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/pr350-final-review/qm/provider-receipt.json",
+      "sha256": "ee0b1b3fc43cc31e466fdd1603b14d2d77c222c1e803fdb643693f99cb267ef3"
+    },
+    "blob-map.json": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/pr350-final-review/qm/blob-map.json",
+      "sha256": "31c86ffd72dab3101c30cf48d3d897da6e45216cbe65b4a85dd7fda52e9a2931"
+    },
+    "qa-log-verification.json": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/pr350-final-review/qm/qa-log-verification.json",
+      "sha256": "18d7c087a75847fd40d76f03d244131439439b3e8a3daad43870a513b62a5c36"
+    },
+    "baseline-log-verification.json": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/pr350-final-review/qm/baseline-log-verification.json",
+      "sha256": "4dce60d76fd627d0eabb4ccf31c7ed5d1a564d96bd4c3a9c644d42b94fec272f"
+    },
+    "selected-source-blob-verification.json": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/pr350-final-review/qm/selected-source-blob-verification.json",
+      "sha256": "56181616313ca26d8ae117adb41f0b6dfc620fe6cd8accbfacad72edcdb63528"
+    }
+  },
+  "at": "2026-12-29T02:10:25.279354+00:00"
+}

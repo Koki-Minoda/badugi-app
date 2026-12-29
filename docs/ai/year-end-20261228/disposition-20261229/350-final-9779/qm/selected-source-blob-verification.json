@@ -1,0 +1,32 @@
+{
+  "scripts/quality/next-cash-hand-state.test.mjs": {
+    "sourceCommit": "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+    "blob": "35dc9a1597c79fab1b48611f1caa9a8c7727c3a9",
+    "same": true
+  },
+  "src/ui/App.jsx": {
+    "sourceCommit": "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+    "blob": "d7ee53f57bf01a35a3c9fb1e52bbb38c3e54af4f",
+    "same": true
+  },
+  "src/ui/screens/ReplayScreen.jsx": {
+    "sourceCommit": "c6fa0091450772c74137acc80ae8206a54a63ad7",
+    "blob": "954e12cada2f79f94fa523bd0e4fdbac334f1491",
+    "same": true
+  },
+  "src/ui/screens/__tests__/ReplayScreen.legacySafety.test.jsx": {
+    "sourceCommit": "c6fa0091450772c74137acc80ae8206a54a63ad7",
+    "blob": "3244171b734fcf9977971a98fb7d16f54061250d",
+    "same": true
+  },
+  "tests/e2e/all-live-core5-cash-production.spec.ts": {
+    "sourceCommit": "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+    "blob": "2497a7fab7e7c3b2d17a53c4744337208235d51a",
+    "same": true
+  },
+  "tests/e2e/helpers/nextCashHandState.js": {
+    "sourceCommit": "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+    "blob": "1051231de3eea323024adeb5f96fcf9aefe056cc",
+    "same": true
+  }
+}

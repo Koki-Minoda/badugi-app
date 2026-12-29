@@ -1,0 +1,90 @@
+[
+  {
+    "step": "own-offline-install",
+    "command": [
+      "npm",
+      "ci",
+      "--offline",
+      "--legacy-peer-deps",
+      "--no-audit"
+    ],
+    "productSourceCommit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "fixtureAdditions": [
+      [
+        "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+        "scripts/quality/next-cash-hand-state.test.mjs"
+      ],
+      [
+        "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+        "tests/e2e/helpers/nextCashHandState.js"
+      ],
+      [
+        "c6fa0091450772c74137acc80ae8206a54a63ad7",
+        "src/ui/screens/__tests__/ReplayScreen.legacySafety.test.jsx"
+      ]
+    ],
+    "startedAt": "2026-12-29T02:03:25.610154+00:00",
+    "seconds": 1.77,
+    "exit": 0,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/M1-baseline/own-offline-install.log",
+    "sha256": "f1151f0cfef66f09757afa39d622f29097bf384406ad7b3ad183ccfa379c9c75"
+  },
+  {
+    "step": "old-history",
+    "command": [
+      "node",
+      "--test",
+      "scripts/quality/next-cash-hand-state.test.mjs"
+    ],
+    "productSourceCommit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "fixtureAdditions": [
+      [
+        "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+        "scripts/quality/next-cash-hand-state.test.mjs"
+      ],
+      [
+        "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+        "tests/e2e/helpers/nextCashHandState.js"
+      ],
+      [
+        "c6fa0091450772c74137acc80ae8206a54a63ad7",
+        "src/ui/screens/__tests__/ReplayScreen.legacySafety.test.jsx"
+      ]
+    ],
+    "startedAt": "2026-12-29T02:03:27.380206+00:00",
+    "seconds": 0.102,
+    "exit": 1,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/M1-baseline/old-history.log",
+    "sha256": "4d91abe59ca1c9b4f46f0be360674dce2ca3aeceebb46bd0d669f62d15d448e1"
+  },
+  {
+    "step": "old-replay",
+    "command": [
+      "node",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "--project=tier1",
+      "src/ui/screens/__tests__/ReplayScreen.legacySafety.test.jsx"
+    ],
+    "productSourceCommit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "fixtureAdditions": [
+      [
+        "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+        "scripts/quality/next-cash-hand-state.test.mjs"
+      ],
+      [
+        "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+        "tests/e2e/helpers/nextCashHandState.js"
+      ],
+      [
+        "c6fa0091450772c74137acc80ae8206a54a63ad7",
+        "src/ui/screens/__tests__/ReplayScreen.legacySafety.test.jsx"
+      ]
+    ],
+    "startedAt": "2026-12-29T02:03:27.482471+00:00",
+    "seconds": 1.185,
+    "exit": 1,
+    "log": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/350-integration-final/M1-baseline/old-replay.log",
+    "sha256": "b829888156f6aceaec6471c297de3fd33fcfb53a02c7295d0f1ffc74b0e211fa"
+  }
+]

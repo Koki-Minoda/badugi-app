@@ -1,5 +1,7 @@
 # 年内実行台帳・Decision Packet — 2026-12-28
 
+> **現況は12/29の証拠を優先:** [全10項目報告](disposition-20261229/PROGRESS-20261229-1100.md) / [350の最小7file・独立レビュー](disposition-20261229/350-final-9779/README.md) / [実装状態の正本#678](https://github.com/Koki-Minoda/badugi-app/issues/678)。旧493/456の承認待ち・681未合格・未統合の記述は下記各取得時点の履歴。通常merge/既存自動配備とPR整理は委任済み。
+
 **最新現況: 17:22:32 JST** — [current-state overlay](CURRENT-STATE-20261228T082232Z.md)を優先。#284 Draft/HOLD、#681 CI未合格。以下の旧取得値は履歴として保持。
 
 対象Issue: [#678](https://github.com/Koki-Minoda/badugi-app/issues/678)。実装状態はGitHub Issue/PR、承認は既存Decisionが正本。このファイルは2026-12-28の候補実績と12/31までの作業案であり、新しい承認規約ではない。

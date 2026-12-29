@@ -1,0 +1,15 @@
+{
+  "observedAt": "2026-12-29 02:15:51 UTC",
+  "source": "GitHub connector GET git/commits fixed PR synthetic merge",
+  "sha": "14fa7f2aef22b2f110f391518a26008aef2cc40f",
+  "tree": "d6fbeddd038a09e69380abb9053c655409b041a9",
+  "parents": [
+    "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "977959822a8effe935ad4ec64a3ea28f5d718bdd"
+  ],
+  "expectedHead": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "expectedBase": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "expectedHeadTree": "d6fbeddd038a09e69380abb9053c655409b041a9",
+  "treeMatchesReviewedHead": true,
+  "parentSetMatches": true
+}

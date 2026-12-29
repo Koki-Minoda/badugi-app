@@ -1,0 +1,59 @@
+{
+  "fetchedAt": "2026-12-29T02:01:48.601795+00:00",
+  "source": "dedicated clone read-only GitHub origin fetch",
+  "fetchedMain": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "expectedM1": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "tree": "ae15113b121692f54e70cc45dfd2263d63f13796",
+  "parents": [
+    "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+    "24f512877d8365de01f559d955edf7defed9dc52"
+  ],
+  "targetBlobs": [
+    {
+      "path": "package.json",
+      "CF1": "93d2b845d1a259e0f22a726ffb35fba3e8f41472",
+      "M1": "93d2b845d1a259e0f22a726ffb35fba3e8f41472",
+      "same": true
+    },
+    {
+      "path": "scripts/quality/next-cash-hand-state.test.mjs",
+      "CF1": null,
+      "M1": null,
+      "same": true
+    },
+    {
+      "path": "src/ui/App.jsx",
+      "CF1": "585b791075567e5d2380d5d596d33b9f4072fa1a",
+      "M1": "585b791075567e5d2380d5d596d33b9f4072fa1a",
+      "same": true
+    },
+    {
+      "path": "src/ui/screens/ReplayScreen.jsx",
+      "CF1": "5dd8035e6bfb6236d24506b97af66b004417a3ab",
+      "M1": "5dd8035e6bfb6236d24506b97af66b004417a3ab",
+      "same": true
+    },
+    {
+      "path": "src/ui/screens/__tests__/ReplayScreen.legacySafety.test.jsx",
+      "CF1": null,
+      "M1": null,
+      "same": true
+    },
+    {
+      "path": "tests/e2e/all-live-core5-cash-production.spec.ts",
+      "CF1": "790de3bc50764aa7b65d5c6cec6d4fa775195a96",
+      "M1": "790de3bc50764aa7b65d5c6cec6d4fa775195a96",
+      "same": true
+    },
+    {
+      "path": "tests/e2e/helpers/nextCashHandState.js",
+      "CF1": null,
+      "M1": null,
+      "same": true
+    }
+  ],
+  "localCloneGitdir": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr350-final-main-20261229/.git",
+  "localCloneOrigin": "existing authorized GitHub repository; no credential/scope change",
+  "sourceCheckoutStarted": false,
+  "sourceOriginalWorktreesTouched": false
+}

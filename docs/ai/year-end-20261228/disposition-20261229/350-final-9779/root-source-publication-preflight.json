@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-29T02:08:26.894254+00:00",
+  "sourceHead": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "sourceBranch": "codex/badugi-unscored-replay-release",
+  "oldOriginalHead": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+  "candidateBranchPreserved": true,
+  "originalHeadInParentsAndBundle": true,
+  "localQA17LogHashesVerified": true,
+  "worktreeClean": true,
+  "sourceBytesChanged": false,
+  "baselineDetachedWorktreePreserved": true,
+  "operation": "FF update unoccupied owned-clone branch with expectedold CAS, then switch same commit; no remote force",
+  "earlierPreflight": "Blocked before mutation because independent M1 baseline worktree was also present. Rechecked originalbranch is not occupied."
+}

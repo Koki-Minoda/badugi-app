@@ -1,0 +1,17 @@
+{
+  "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "raw_result_utf8_sha256": "18925fbfb76e60d96f88a3fcae1d8979e6649089143459e88a5717c4fa8c5be7",
+  "original": {
+    "file": "provider-review.md",
+    "bytes": 2775,
+    "sha256": "bcbb300cd8bb144146acafe848d7c50fa8609cd6662e53e14856a185e2fb1974",
+    "transform": "result UTF8 plus one LF; trailing spaces preserved"
+  },
+  "normalized": {
+    "file": "provider-review.normalized.md",
+    "bytes": 2775,
+    "sha256": "bcbb300cd8bb144146acafe848d7c50fa8609cd6662e53e14856a185e2fb1974",
+    "transform": "original splitlines; strip trailing SPACE/TAB; join LF plus one LF"
+  },
+  "raw_private_published": false
+}

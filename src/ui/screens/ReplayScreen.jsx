@@ -1,3 +1,4 @@
+import { normalizeAppVariantId } from "../game/appVariantRouting.js";
 import React, { useMemo, useState, useCallback, useEffect, useRef } from "react";
 import BadugiEquityCalculator from "../tools/BadugiEquityCalculator.jsx";
 import { badugiReplaySpot } from "../personalResults/badugiReplayReview.js";
@@ -113,6 +114,20 @@ function deriveAnalysis(frame, handHistory) {
     eventType: frame?.event?.type ?? frame?.eventType ?? null,
     fallbackOnly: true,
   };
+}
+
+// A missing or conflicting label must not enable inferred advice.
+function legacyReplayVariant(hand) {
+  const labels = [hand?.variantId, hand?.gameVariant, hand?.gameId, hand?.ruleKey,
+    hand?.metadata?.variantId, hand?.metadata?.ruleKey].filter(value => value != null && value !== "");
+  const variants = labels.map(value => normalizeAppVariantId(value, null));
+  return variants.length && variants.every(value => value && value === variants[0]) ? variants[0] : null;
+}
+function legacyIndexHands(buffer) {
+  return (Array.isArray(buffer) ? buffer : []).filter(hand => {
+    const variant = legacyReplayVariant(hand);
+    return variant && variant !== "badugi";
+  });
 }
 
 function buildBufferKey(buffer) {
@@ -412,11 +427,15 @@ export default function ReplayScreen({
   const maxFrameIndex = Math.max(frames.length - 1, 0);
   const clampedIndex = Math.min(Math.max(frameIndex, 0), maxFrameIndex);
   const currentFrame = frames[clampedIndex] ?? null;
+  const legacyVariant = legacyReplayVariant(handSnapshot);
+  const pendingSnapshot = (initialHandSnapshot && initialHandSnapshot !== handSnapshot)
+    || (handId && handSnapshot?.handId !== handId);
+  const legacyAnalysisAllowed = !pendingSnapshot && Boolean(legacyVariant) && legacyVariant !== "badugi";
   const analysis = useMemo(
-    () => deriveAnalysis(currentFrame, handSnapshot),
-    [currentFrame, handSnapshot],
+    () => legacyAnalysisAllowed ? deriveAnalysis(currentFrame, handSnapshot) : null,
+    [currentFrame, handSnapshot, legacyAnalysisAllowed],
   );
-  const trainingIndex = trainingState?.index ?? null;
+  const trainingIndex = legacyAnalysisAllowed && trainingState.variant === legacyVariant ? trainingState.index : null;
   const candidateResults = useMemo(() => {
     if (!analysis || analysis.fallbackOnly || !analysis.signature) return null;
     if (!trainingIndex) return null;
@@ -485,22 +504,29 @@ export default function ReplayScreen({
   );
 
   useEffect(() => {
+    if (!legacyAnalysisAllowed) {
+      trainingCacheRef.current = { key: null, index: null };
+      setTrainingState({ status: "idle", index: null, metadata: null });
+      setShowAnalysis(false);
+      return undefined;
+    }
     let cancelled = false;
-    const buffer = getHandHistoryBufferSnapshot();
-    const bufferKey = buildBufferKey(buffer);
+    const buffer = legacyIndexHands(getHandHistoryBufferSnapshot());
+    const bufferKey = `${legacyVariant}:${buildBufferKey(buffer)}`;
     const cached = trainingCacheRef.current;
     if (cached.key === bufferKey && cached.index) {
-      setTrainingState({ status: "ready", index: cached.index, metadata: cached.index.metadata });
+      setTrainingState({ status: "ready", variant: legacyVariant, index: cached.index, metadata: cached.index.metadata });
       return undefined;
     }
     setTrainingState((prev) => ({ ...prev, status: "building" }));
     const runBuild = () => {
-      const snapshot = getHandHistoryBufferSnapshot();
-      const key = buildBufferKey(snapshot);
+      if (cancelled) return;
+      const snapshot = legacyIndexHands(getHandHistoryBufferSnapshot());
+      const key = `${legacyVariant}:${buildBufferKey(snapshot)}`;
       const built = buildTrainingIndex(snapshot);
       if (cancelled) return;
       trainingCacheRef.current = { key, index: built };
-      setTrainingState({ status: "ready", index: built, metadata: built.metadata });
+      setTrainingState({ status: "ready", variant: legacyVariant, index: built, metadata: built.metadata });
     };
     if (typeof window !== "undefined" && typeof window.requestIdleCallback === "function") {
       const idleId = window.requestIdleCallback(runBuild);
@@ -514,7 +540,7 @@ export default function ReplayScreen({
       cancelled = true;
       clearTimeout(timeoutId);
     };
-  }, [trainingRequestKey]);
+  }, [trainingRequestKey, legacyAnalysisAllowed, legacyVariant]);
 
   const refreshSnapshot = useCallback(() => {
     if (initialHandSnapshot && (!handId || initialHandSnapshot.handId === handId)) {
@@ -816,7 +842,11 @@ export default function ReplayScreen({
               }
             />
           ) : null}
-          <div className="flex flex-wrap items-center gap-3">
+          {!legacyAnalysisAllowed && <p className="text-sm text-slate-300" data-testid="replay-analysis-held">
+            {language === "ja" ? "この履歴では推定の助言を表示していません。記録の再生と手動の確認は続けられます。"
+              : "Estimated advice is unavailable for this hand. Replay and manual checks remain available."}
+          </p>}
+          {legacyAnalysisAllowed && <div className="flex flex-wrap items-center gap-3">
             <button
               type="button"
               onClick={() => setShowAnalysis((value) => !value)}
@@ -824,8 +854,8 @@ export default function ReplayScreen({
             >
               {showAnalysis ? "Hide Analysis" : "Show Analysis"}
             </button>
-          </div>
-          {showAnalysis && (
+          </div>}
+          {legacyAnalysisAllowed && showAnalysis && (
             <div className="rounded-2xl border border-white/10 bg-black/20 p-4 text-sm text-white/80">
               <div className="flex items-center justify-between">
                 <p className="text-xs uppercase tracking-[0.4em] text-slate-400">Analysis</p>

@@ -9,8 +9,7 @@ describe("third-draw decision model", () => {
       cards: ["AS", "3H", "5D", "10C"], pot: 3, range: "balanced", opponentDraw: 0,
       knownDead: ["7H", "4D"],
     });
-    // Independent full enumeration: this fixture distinguishes the intended
-    // T-high threshold (1.50) from the off-by-one J-high model (1.18).
+    // Regression for the stated hypothetical T-high model, not strategy qualification.
     expect(result.actions.find(action => action.id === "pat").ev).toBeCloseTo(1.5, 10);
   });
 

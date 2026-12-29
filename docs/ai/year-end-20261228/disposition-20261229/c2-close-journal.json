@@ -1,0 +1,32 @@
+[
+  {
+    "pr": 493,
+    "expected_head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+    "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+    "evidence": "https://github.com/Koki-Minoda/badugi-app/blob/1dbd10c2621cf17295e7c483d04a1e9e09670379/docs/ai/year-end-20261228/disposition-20261229",
+    "at_utc": "2026-12-29T00:19:49.536Z",
+    "stage": "closed_verified",
+    "branch_deleted": false,
+    "source_or_research_data_deleted": false,
+    "reason": "唯一の変更ファイル tests/e2e/hand-review.spec.ts が現mainと同blob（4663ac84）。既に採用済みで二重統合は不要です。",
+    "comment_id": 8168967227,
+    "closed_at": "2026-12-29T00:19:51Z",
+    "post_head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+    "merged": false
+  },
+  {
+    "pr": 456,
+    "expected_head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+    "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+    "evidence": "https://github.com/Koki-Minoda/badugi-app/blob/1dbd10c2621cf17295e7c483d04a1e9e09670379/docs/ai/year-end-20261228/disposition-20261229",
+    "at_utc": "2026-12-29T00:19:53.562Z",
+    "stage": "closed_verified",
+    "branch_deleted": false,
+    "source_or_research_data_deleted": false,
+    "reason": "制御4ファイルが#509経由で現mainと同blob。App.jsxの元2hunk（bounded buffer importとLOG/WARN/ERRORの置換）も全て現mainに存在することを独立照合しました。残る診断runner/config/probe・当時の測定は保全し、本番へ一括採用しません。",
+    "comment_id": 8168968704,
+    "closed_at": "2026-12-29T00:19:55Z",
+    "post_head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+    "merged": false
+  }
+]

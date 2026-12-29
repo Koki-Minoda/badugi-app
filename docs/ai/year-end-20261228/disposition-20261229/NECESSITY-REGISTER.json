@@ -1,0 +1,1653 @@
+{
+  "source_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+  "count": 62,
+  "rows": [
+    {
+      "number": 508,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/508",
+      "purpose": "Verify the Badugi M2 high-price pilot on the main-based CI",
+      "initial_head": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "旧M2高価格pilotの累積93file carrier。製品統合を除外し、collection/audit codeだけ将来slice再利用候補。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/badugi-controller-belief-v3-bridge.mjs",
+        "scripts/badugi-entry-m2-bridge-draft.mjs",
+        "scripts/badugi-entry-m2-priority-screen.mjs",
+        "scripts/badugi-entry-m2-screen-draft.mjs",
+        "scripts/badugi-five-low-initial-screen-draft.mjs",
+        "scripts/badugi-four-card-range-screen-draft.mjs",
+        "src/rl/__tests__/badugiControllerBeliefInteractiveV3Draft.test.js",
+        "src/rl/__tests__/badugiControllerOccupiedSeatObservationV3Draft.test.js",
+        "src/rl/__tests__/badugiFiveLowInitialScreenDraft.test.js",
+        "src/rl/__tests__/badugiFourCardRangeScreenDraft.test.js",
+        "src/rl/__tests__/badugiPredrawSeedScreenDraft.test.js",
+        "src/rl/__tests__/test_badugi_action_ev_draft.py",
+        "src/rl/__tests__/test_badugi_conditional_action_model_draft.py",
+        "src/rl/__tests__/test_badugi_controller_v2_bootstrap.py",
+        "src/rl/__tests__/test_badugi_direct_range_features_draft.py",
+        "src/rl/__tests__/test_badugi_iron_phase2_training_gate.py",
+        "src/rl/__tests__/test_badugi_pat_signal_opponents_draft.py",
+        "src/rl/__tests__/test_badugi_profiled_action_model_draft.py",
+        "src/rl/__tests__/test_badugi_public_range_belief_draft.py",
+        "src/rl/__tests__/test_badugi_public_range_calibration_draft.py",
+        "src/rl/__tests__/test_badugi_public_style_draft.py",
+        "src/rl/__tests__/test_badugi_public_style_weight_fit_draft.py",
+        "src/rl/__tests__/test_badugi_range_blend_draft.py",
+        "src/rl/__tests__/test_entry_m2_bridge_draft.py",
+        "src/rl/__tests__/test_entry_m2_collector_draft.py",
+        "src/rl/__tests__/test_entry_m2_experiment_index.py",
+        "src/rl/__tests__/test_entry_m2_handtrace_index.py",
+        "src/rl/__tests__/test_entry_m2_last_source_index.py",
+        "src/rl/__tests__/test_entry_m2_priority_reconcile.py",
+        "src/rl/__tests__/test_entry_m2_priority_recount.py",
+        "src/rl/__tests__/test_entry_m2_priority_reservation.py",
+        "src/rl/__tests__/test_entry_m2_priority_runner.py",
+        "src/rl/__tests__/test_entry_m2_priority_screen_design.py",
+        "src/rl/__tests__/test_entry_m2_priority_screen_runner.py",
+        "src/rl/__tests__/test_entry_m2_root50_expansion.py",
+        "src/rl/__tests__/test_entry_m2_sampling_contract.py",
+        "src/rl/__tests__/test_entry_m2_seed_inventory.py",
+        "src/rl/__tests__/test_entry_m2_unmatched_source_audit.py",
+        "src/rl/__tests__/test_hand_aware_known_badugi_opponents_draft.py",
+        "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+        "src/rl/__tests__/test_sequential_gate.py",
+        "src/rl/__tests__/test_summarize_badugi_entry_m2_gaps.py",
+        "src/rl/__tests__/test_summarize_badugi_entry_m2_priority_attempts.py",
+        "src/rl/__tests__/test_unknown_badugi_opponents.py",
+        "src/rl/badugiControllerBeliefInteractiveV3Draft.js",
+        "src/rl/badugiControllerOccupiedSeatObservationV3Draft.js",
+        "src/rl/badugiFiveLowInitialScreenDraft.js",
+        "src/rl/badugiFourCardRangeScreenDraft.js",
+        "src/rl/evaluation/badugi_action_ev_draft.py",
+        "src/rl/evaluation/run_frozen_badugi_eval.py",
+        "src/rl/evaluation/sequential_gate.py",
+        "src/rl/training/audit_badugi_entry_m2_priority_reservation.py",
+        "src/rl/training/audit_badugi_entry_m2_unmatched.py",
+        "src/rl/training/badugi_conditional_action_model_draft.py",
+        "src/rl/training/badugi_direct_range_features_draft.py",
+        "src/rl/training/badugi_pat_signal_opponents_draft.py",
+        "src/rl/training/badugi_profiled_action_model_draft.py",
+        "src/rl/training/badugi_public_range_belief_draft.py",
+        "src/rl/training/badugi_public_range_calibration_draft.py",
+        "src/rl/training/badugi_public_style_draft.py",
+        "src/rl/training/badugi_public_style_weight_fit_draft.py",
+        "src/rl/training/badugi_range_blend_draft.py",
+        "src/rl/training/build_badugi_entry_m2_experiment_index.py",
+        "src/rl/training/build_badugi_entry_m2_handtrace_index.py",
+        "src/rl/training/build_badugi_entry_m2_last_source_index.py",
+        "src/rl/training/build_badugi_entry_m2_root50_expansion.py",
+        "src/rl/training/collect_badugi_entry_m2_draft.py",
+        "src/rl/training/collect_badugi_entry_m2_priority.py",
+        "src/rl/training/entry_m2_sampling_contract.py",
+        "src/rl/training/export_badugi_controller_v2_candidate.py",
+        "src/rl/training/finalize_badugi_entry_m2_plan.py",
+        "src/rl/training/hand_aware_known_badugi_opponents_draft.py",
+        "src/rl/training/inventory_badugi_entry_m2_prior_seeds.py",
+        "src/rl/training/plan_badugi_entry_m2_priority_screen.py",
+        "src/rl/training/prepare_badugi_entry_m2_screen.py",
+        "src/rl/training/reconcile_badugi_entry_m2_priority_run.py",
+        "src/rl/training/recount_badugi_entry_m2_priority_screen.py",
+        "src/rl/training/screen_badugi_entry_m2_priority.py",
+        "src/rl/training/screen_badugi_predraw_range_seeds.mjs",
+        "src/rl/training/summarize_badugi_entry_m2_gaps.py",
+        "src/rl/training/summarize_badugi_entry_m2_priority_attempts.py",
+        "src/rl/training/train_badugi_controller_v2_draft.py",
+        "src/rl/training/unknown_badugi_opponents.py",
+        "src/rl/training/validate_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 496,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/496",
+      "purpose": "[Draft] Validate the Badugi M2 priority pilot pipeline on main-base CI",
+      "initial_head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "495同headのmain-base CI carrier。508が累積後継、研究履歴を二重採用しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/badugi-controller-belief-v3-bridge.mjs",
+        "scripts/badugi-entry-m2-bridge-draft.mjs",
+        "scripts/badugi-entry-m2-priority-screen.mjs",
+        "scripts/badugi-entry-m2-screen-draft.mjs",
+        "scripts/badugi-five-low-initial-screen-draft.mjs",
+        "scripts/badugi-four-card-range-screen-draft.mjs",
+        "src/rl/__tests__/badugiControllerBeliefInteractiveV3Draft.test.js",
+        "src/rl/__tests__/badugiControllerOccupiedSeatObservationV3Draft.test.js",
+        "src/rl/__tests__/badugiFiveLowInitialScreenDraft.test.js",
+        "src/rl/__tests__/badugiFourCardRangeScreenDraft.test.js",
+        "src/rl/__tests__/badugiPredrawSeedScreenDraft.test.js",
+        "src/rl/__tests__/test_badugi_action_ev_draft.py",
+        "src/rl/__tests__/test_badugi_conditional_action_model_draft.py",
+        "src/rl/__tests__/test_badugi_controller_v2_bootstrap.py",
+        "src/rl/__tests__/test_badugi_direct_range_features_draft.py",
+        "src/rl/__tests__/test_badugi_iron_phase2_training_gate.py",
+        "src/rl/__tests__/test_badugi_pat_signal_opponents_draft.py",
+        "src/rl/__tests__/test_badugi_profiled_action_model_draft.py",
+        "src/rl/__tests__/test_badugi_public_range_belief_draft.py",
+        "src/rl/__tests__/test_badugi_public_range_calibration_draft.py",
+        "src/rl/__tests__/test_badugi_public_style_draft.py",
+        "src/rl/__tests__/test_badugi_public_style_weight_fit_draft.py",
+        "src/rl/__tests__/test_badugi_range_blend_draft.py",
+        "src/rl/__tests__/test_entry_m2_bridge_draft.py",
+        "src/rl/__tests__/test_entry_m2_collector_draft.py",
+        "src/rl/__tests__/test_entry_m2_experiment_index.py",
+        "src/rl/__tests__/test_entry_m2_handtrace_index.py",
+        "src/rl/__tests__/test_entry_m2_last_source_index.py",
+        "src/rl/__tests__/test_entry_m2_priority_reconcile.py",
+        "src/rl/__tests__/test_entry_m2_priority_recount.py",
+        "src/rl/__tests__/test_entry_m2_priority_reservation.py",
+        "src/rl/__tests__/test_entry_m2_priority_runner.py",
+        "src/rl/__tests__/test_entry_m2_priority_screen_design.py",
+        "src/rl/__tests__/test_entry_m2_priority_screen_runner.py",
+        "src/rl/__tests__/test_entry_m2_root50_expansion.py",
+        "src/rl/__tests__/test_entry_m2_sampling_contract.py",
+        "src/rl/__tests__/test_entry_m2_seed_inventory.py",
+        "src/rl/__tests__/test_entry_m2_unmatched_source_audit.py",
+        "src/rl/__tests__/test_hand_aware_known_badugi_opponents_draft.py",
+        "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+        "src/rl/__tests__/test_sequential_gate.py",
+        "src/rl/__tests__/test_summarize_badugi_entry_m2_gaps.py",
+        "src/rl/__tests__/test_summarize_badugi_entry_m2_priority_attempts.py",
+        "src/rl/__tests__/test_unknown_badugi_opponents.py",
+        "src/rl/badugiControllerBeliefInteractiveV3Draft.js",
+        "src/rl/badugiControllerOccupiedSeatObservationV3Draft.js",
+        "src/rl/badugiFiveLowInitialScreenDraft.js",
+        "src/rl/badugiFourCardRangeScreenDraft.js",
+        "src/rl/evaluation/badugi_action_ev_draft.py",
+        "src/rl/evaluation/run_frozen_badugi_eval.py",
+        "src/rl/evaluation/sequential_gate.py",
+        "src/rl/training/audit_badugi_entry_m2_priority_reservation.py",
+        "src/rl/training/audit_badugi_entry_m2_unmatched.py",
+        "src/rl/training/badugi_conditional_action_model_draft.py",
+        "src/rl/training/badugi_direct_range_features_draft.py",
+        "src/rl/training/badugi_pat_signal_opponents_draft.py",
+        "src/rl/training/badugi_profiled_action_model_draft.py",
+        "src/rl/training/badugi_public_range_belief_draft.py",
+        "src/rl/training/badugi_public_range_calibration_draft.py",
+        "src/rl/training/badugi_public_style_draft.py",
+        "src/rl/training/badugi_public_style_weight_fit_draft.py",
+        "src/rl/training/badugi_range_blend_draft.py",
+        "src/rl/training/build_badugi_entry_m2_experiment_index.py",
+        "src/rl/training/build_badugi_entry_m2_handtrace_index.py",
+        "src/rl/training/build_badugi_entry_m2_last_source_index.py",
+        "src/rl/training/build_badugi_entry_m2_root50_expansion.py",
+        "src/rl/training/collect_badugi_entry_m2_draft.py",
+        "src/rl/training/collect_badugi_entry_m2_priority.py",
+        "src/rl/training/entry_m2_sampling_contract.py",
+        "src/rl/training/export_badugi_controller_v2_candidate.py",
+        "src/rl/training/finalize_badugi_entry_m2_plan.py",
+        "src/rl/training/hand_aware_known_badugi_opponents_draft.py",
+        "src/rl/training/inventory_badugi_entry_m2_prior_seeds.py",
+        "src/rl/training/plan_badugi_entry_m2_priority_screen.py",
+        "src/rl/training/prepare_badugi_entry_m2_screen.py",
+        "src/rl/training/reconcile_badugi_entry_m2_priority_run.py",
+        "src/rl/training/recount_badugi_entry_m2_priority_screen.py",
+        "src/rl/training/screen_badugi_entry_m2_priority.py",
+        "src/rl/training/screen_badugi_predraw_range_seeds.mjs",
+        "src/rl/training/summarize_badugi_entry_m2_gaps.py",
+        "src/rl/training/summarize_badugi_entry_m2_priority_attempts.py",
+        "src/rl/training/train_badugi_controller_v2_draft.py",
+        "src/rl/training/unknown_badugi_opponents.py",
+        "src/rl/training/validate_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 495,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/495",
+      "purpose": "[Draft] Record attempts and later predraw decisions for Badugi M2 pilot",
+      "initial_head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "旧62condition pilot plan/attempt instrumentationを保存。496同headで重複。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/badugi-entry-m2-priority-screen.mjs",
+        "src/rl/__tests__/test_entry_m2_priority_reconcile.py",
+        "src/rl/__tests__/test_entry_m2_priority_recount.py",
+        "src/rl/__tests__/test_entry_m2_priority_reservation.py",
+        "src/rl/__tests__/test_entry_m2_priority_runner.py",
+        "src/rl/__tests__/test_entry_m2_priority_screen_design.py",
+        "src/rl/__tests__/test_entry_m2_priority_screen_runner.py",
+        "src/rl/__tests__/test_summarize_badugi_entry_m2_priority_attempts.py",
+        "src/rl/training/audit_badugi_entry_m2_priority_reservation.py",
+        "src/rl/training/collect_badugi_entry_m2_draft.py",
+        "src/rl/training/collect_badugi_entry_m2_priority.py",
+        "src/rl/training/plan_badugi_entry_m2_priority_screen.py",
+        "src/rl/training/reconcile_badugi_entry_m2_priority_run.py",
+        "src/rl/training/recount_badugi_entry_m2_priority_screen.py",
+        "src/rl/training/screen_badugi_entry_m2_priority.py",
+        "src/rl/training/summarize_badugi_entry_m2_priority_attempts.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 494,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/494",
+      "purpose": "[Draft] Run main-base CI for Badugi M2 opportunity collection and seed audits",
+      "initial_head": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "main-base CI carrierは累積の75file。個別研究差分を508保存headから参照し一括製品統合しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/badugi-controller-belief-v3-bridge.mjs",
+        "scripts/badugi-entry-m2-bridge-draft.mjs",
+        "scripts/badugi-entry-m2-screen-draft.mjs",
+        "scripts/badugi-five-low-initial-screen-draft.mjs",
+        "scripts/badugi-four-card-range-screen-draft.mjs",
+        "src/rl/__tests__/badugiControllerBeliefInteractiveV3Draft.test.js",
+        "src/rl/__tests__/badugiControllerOccupiedSeatObservationV3Draft.test.js",
+        "src/rl/__tests__/badugiFiveLowInitialScreenDraft.test.js",
+        "src/rl/__tests__/badugiFourCardRangeScreenDraft.test.js",
+        "src/rl/__tests__/badugiPredrawSeedScreenDraft.test.js",
+        "src/rl/__tests__/test_badugi_action_ev_draft.py",
+        "src/rl/__tests__/test_badugi_conditional_action_model_draft.py",
+        "src/rl/__tests__/test_badugi_controller_v2_bootstrap.py",
+        "src/rl/__tests__/test_badugi_direct_range_features_draft.py",
+        "src/rl/__tests__/test_badugi_iron_phase2_training_gate.py",
+        "src/rl/__tests__/test_badugi_pat_signal_opponents_draft.py",
+        "src/rl/__tests__/test_badugi_profiled_action_model_draft.py",
+        "src/rl/__tests__/test_badugi_public_range_belief_draft.py",
+        "src/rl/__tests__/test_badugi_public_range_calibration_draft.py",
+        "src/rl/__tests__/test_badugi_public_style_draft.py",
+        "src/rl/__tests__/test_badugi_public_style_weight_fit_draft.py",
+        "src/rl/__tests__/test_badugi_range_blend_draft.py",
+        "src/rl/__tests__/test_entry_m2_bridge_draft.py",
+        "src/rl/__tests__/test_entry_m2_collector_draft.py",
+        "src/rl/__tests__/test_entry_m2_experiment_index.py",
+        "src/rl/__tests__/test_entry_m2_handtrace_index.py",
+        "src/rl/__tests__/test_entry_m2_last_source_index.py",
+        "src/rl/__tests__/test_entry_m2_root50_expansion.py",
+        "src/rl/__tests__/test_entry_m2_sampling_contract.py",
+        "src/rl/__tests__/test_entry_m2_seed_inventory.py",
+        "src/rl/__tests__/test_entry_m2_unmatched_source_audit.py",
+        "src/rl/__tests__/test_hand_aware_known_badugi_opponents_draft.py",
+        "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+        "src/rl/__tests__/test_sequential_gate.py",
+        "src/rl/__tests__/test_summarize_badugi_entry_m2_gaps.py",
+        "src/rl/__tests__/test_unknown_badugi_opponents.py",
+        "src/rl/badugiControllerBeliefInteractiveV3Draft.js",
+        "src/rl/badugiControllerOccupiedSeatObservationV3Draft.js",
+        "src/rl/badugiFiveLowInitialScreenDraft.js",
+        "src/rl/badugiFourCardRangeScreenDraft.js",
+        "src/rl/evaluation/badugi_action_ev_draft.py",
+        "src/rl/evaluation/run_frozen_badugi_eval.py",
+        "src/rl/evaluation/sequential_gate.py",
+        "src/rl/training/audit_badugi_entry_m2_unmatched.py",
+        "src/rl/training/badugi_conditional_action_model_draft.py",
+        "src/rl/training/badugi_direct_range_features_draft.py",
+        "src/rl/training/badugi_pat_signal_opponents_draft.py",
+        "src/rl/training/badugi_profiled_action_model_draft.py",
+        "src/rl/training/badugi_public_range_belief_draft.py",
+        "src/rl/training/badugi_public_range_calibration_draft.py",
+        "src/rl/training/badugi_public_style_draft.py",
+        "src/rl/training/badugi_public_style_weight_fit_draft.py",
+        "src/rl/training/badugi_range_blend_draft.py",
+        "src/rl/training/build_badugi_entry_m2_experiment_index.py",
+        "src/rl/training/build_badugi_entry_m2_handtrace_index.py",
+        "src/rl/training/build_badugi_entry_m2_last_source_index.py",
+        "src/rl/training/build_badugi_entry_m2_root50_expansion.py",
+        "src/rl/training/collect_badugi_entry_m2_draft.py",
+        "src/rl/training/entry_m2_sampling_contract.py",
+        "src/rl/training/export_badugi_controller_v2_candidate.py",
+        "src/rl/training/finalize_badugi_entry_m2_plan.py",
+        "src/rl/training/hand_aware_known_badugi_opponents_draft.py",
+        "src/rl/training/inventory_badugi_entry_m2_prior_seeds.py",
+        "src/rl/training/prepare_badugi_entry_m2_screen.py",
+        "src/rl/training/screen_badugi_predraw_range_seeds.mjs",
+        "src/rl/training/summarize_badugi_entry_m2_gaps.py",
+        "src/rl/training/train_badugi_controller_v2_draft.py",
+        "src/rl/training/unknown_badugi_opponents.py",
+        "src/rl/training/validate_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 493,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/493",
+      "purpose": "test: keep hand-review result open during save E2E",
+      "initial_head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "採用済み重複",
+      "reason": "唯一の差分fileがcurrent mainと同blob。再統合は重複。",
+      "required_delta": "0。採用済みの差分を再統合しない。",
+      "future_reusable_paths": [],
+      "references": [
+        "archive-closure-packet.json",
+        "C493-C456-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "closed_verified"
+    },
+    {
+      "number": 492,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/492",
+      "purpose": "[MGX D03] Expand residual M2 root seeds across recorded hands",
+      "initial_head": "6dab89665d04b35b35c81993aad3d40b8571be36",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "旧root-seed展開器を保存。未解決sourceが残るため新規予約の許可ではない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_entry_m2_root50_expansion.py",
+        "src/rl/training/build_badugi_entry_m2_root50_expansion.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 490,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/490",
+      "purpose": "Summarize Badugi M2 opportunity deficits after safety collection",
+      "initial_head": "a2f8e0439a2e6da96128cd9d2b8082fe1b4ed2db",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "旧collection機会不足の集計は歴史的結論。zero rowsをAI強度と解釈しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_summarize_badugi_entry_m2_gaps.py",
+        "src/rl/training/collect_badugi_entry_m2_draft.py",
+        "src/rl/training/summarize_badugi_entry_m2_gaps.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 489,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/489",
+      "purpose": "Audit residual M2 experiment and schedule seeds",
+      "initial_head": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "残experiment/schedule indexを保存。未解決root来歴の解除後に再利用。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_entry_m2_last_source_index.py",
+        "src/rl/training/build_badugi_entry_m2_last_source_index.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 488,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/488",
+      "purpose": "Index source-aware Badugi experiment deck exclusions",
+      "initial_head": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "experiment exclusion indexのcodeを保存。旧予約unionの衝突を無視しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_entry_m2_experiment_index.py",
+        "src/rl/training/build_badugi_entry_m2_experiment_index.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 487,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/487",
+      "purpose": "Index recorded Badugi hand-trace deck seeds",
+      "initial_head": "8eeda5ef253846946f941418869f490f8179eee6",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "source-aware handtrace indexのcodeを保存。用途分離/新規利用は別Gate。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_entry_m2_handtrace_index.py",
+        "src/rl/training/build_badugi_entry_m2_handtrace_index.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 486,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/486",
+      "purpose": "Audit recorded Badugi hand-trace deck seeds",
+      "initial_head": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "recorded hand-trace deck seed監査器を保存。sample監査を全row保証としない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_entry_m2_unmatched_source_audit.py",
+        "src/rl/training/audit_badugi_entry_m2_unmatched.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 485,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/485",
+      "purpose": "[MGX D03] Classify M2 seed collisions by source format",
+      "initial_head": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "source-format別衝突auditコードを保存。旧予約は無効のまま。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_entry_m2_unmatched_source_audit.py",
+        "src/rl/training/audit_badugi_entry_m2_unmatched.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 484,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/484",
+      "purpose": "D03: freeze actor-visible three-draw policy study design",
+      "initial_head": "17f337c1c9206758ad96c0233deaa4619483c896",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "actor-visible三draw事前設計は保存。pilot未実施を完了扱いしない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 482,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/482",
+      "purpose": "[MGX D03] Add isolated M2 real-controller entry collector",
+      "initial_head": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "M2実controller entry collectorは再利用候補。旧予約衝突と来歴未完を引き継ぐ。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/badugi-entry-m2-bridge-draft.mjs",
+        "scripts/badugi-entry-m2-screen-draft.mjs",
+        "src/rl/__tests__/test_entry_m2_bridge_draft.py",
+        "src/rl/__tests__/test_entry_m2_collector_draft.py",
+        "src/rl/__tests__/test_entry_m2_sampling_contract.py",
+        "src/rl/__tests__/test_entry_m2_seed_inventory.py",
+        "src/rl/training/audit_badugi_entry_m2_unmatched.py",
+        "src/rl/training/collect_badugi_entry_m2_draft.py",
+        "src/rl/training/entry_m2_sampling_contract.py",
+        "src/rl/training/finalize_badugi_entry_m2_plan.py",
+        "src/rl/training/inventory_badugi_entry_m2_prior_seeds.py",
+        "src/rl/training/prepare_badugi_entry_m2_screen.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 481,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/481",
+      "purpose": "D03: exact one-draw distributions for all starting-hand keeps",
+      "initial_head": "0434de04a9b655a7fdb7f9da2ad94a3cf429e9ab",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "厳密一draw分布のalgorithm/sourceを保存。全streetEV/強度の証明ではない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/rl/badugi_draw1_exact/audit.py",
+        "scripts/rl/badugi_draw1_exact/audit_full.py",
+        "scripts/rl/badugi_draw1_exact/exact_draw1.cpp",
+        "scripts/rl/badugi_draw1_exact/map_catalog.py",
+        "scripts/rl/badugi_draw1_exact/prepare.py",
+        "scripts/rl/badugi_draw1_exact/run_full.py",
+        "scripts/rl/badugi_draw1_exact/test_exact_draw1.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 480,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/480",
+      "purpose": "[Draft] D03 M2 opening-hand stratification contract",
+      "initial_head": "6e3f249f5c70037378f86e2c403bfac11855b68a",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "M2 stratification契約は再利用設計候補。bridge/来歴なしの採集再開に使わない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_entry_m2_sampling_contract.py",
+        "src/rl/training/entry_m2_sampling_contract.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 477,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/477",
+      "purpose": "Draft: split rare five-low Badugi opponent range",
+      "initial_head": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "rare five-low range prototypeは校正未完。selected Pro final DRAW異常は#478へ参照。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/badugi-five-low-initial-screen-draft.mjs",
+        "scripts/badugi-four-card-range-screen-draft.mjs",
+        "src/rl/__tests__/badugiFiveLowInitialScreenDraft.test.js",
+        "src/rl/__tests__/badugiFourCardRangeScreenDraft.test.js",
+        "src/rl/__tests__/test_badugi_conditional_action_model_draft.py",
+        "src/rl/__tests__/test_badugi_public_range_belief_draft.py",
+        "src/rl/badugiFiveLowInitialScreenDraft.js",
+        "src/rl/badugiFourCardRangeScreenDraft.js",
+        "src/rl/training/badugi_conditional_action_model_draft.py",
+        "src/rl/training/badugi_public_range_belief_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 475,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/475",
+      "purpose": "Screen actor hand seeds for rare Badugi predraw ranges",
+      "initial_head": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "rare actor-hand seed screenは用途・来歴を固定してのみ再利用。既存seedを再予約しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/badugiPredrawSeedScreenDraft.test.js",
+        "src/rl/training/screen_badugi_predraw_range_seeds.mjs"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 460,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/460",
+      "purpose": "D03 Iron: candidate first-draw count guard",
+      "initial_head": "e334f28aec72060eb8ebd52f94ce3cd703c45c6e",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "first-draw count guardは研究候補ルール。自然戦評価なしで採用しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_badugi_first_draw_count_policy_draft.py",
+        "src/rl/training/badugi_first_draw_count_policy_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 456,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/456",
+      "purpose": "Bound browser diagnostics and measure repeated mobile switching",
+      "initial_head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "採用済み重複",
+      "reason": "制御4fileが#509経由でcurrent mainと同blob。残18fileは診断研究の記録/runnerであり本番freeze解消証拠ではない。研究保全後PRをcloseできる。",
+      "required_delta": "0。採用済みの差分を再統合しない。",
+      "future_reusable_paths": [
+        "playwright.mobile-performance.config.js",
+        "scripts/qa/create-physical-safari-session.mjs",
+        "scripts/qa/measure-physical-iphone.mjs",
+        "scripts/qa/summarize-mobile-performance.mjs",
+        "src/ai/__tests__/cpuDecisionTraceRetention.test.js",
+        "src/ai/qa/cpuDecisionTraceCore.js",
+        "src/ui/utils/__tests__/boundedDiagnosticBuffer.test.js",
+        "src/ui/utils/boundedDiagnosticBuffer.js"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "C493-C456-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "closed_verified"
+    },
+    {
+      "number": 413,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/413",
+      "purpose": "D03: compare fold policies across all post-draw streets",
+      "initial_head": "b6f01cbdaac5c4a1697bd3adc1f1a4beb7676444",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "post-draw fold局所比較は自然session未認定。局所勝者を製品方策にしない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/analyze-badugi-street-fold-draft.py",
+        "scripts/evaluate-badugi-street-fold-draft.py",
+        "src/rl/__tests__/test_badugi_street_fold_analysis_draft.py",
+        "src/rl/__tests__/test_badugi_street_fold_eligibility_draft.py",
+        "src/rl/training/badugi_street_fold_analysis_draft.py",
+        "src/rl/training/badugi_street_fold_eligibility_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 412,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/412",
+      "purpose": "D03: add proactive decision leak discovery audit",
+      "initial_head": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "leak discovery監査器を保存。自然対戦/独立finalとは分ける。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/audit-badugi-decision-leaks-draft.py",
+        "src/rl/__tests__/test_badugi_decision_leak_discovery_draft.py",
+        "src/rl/training/badugi_decision_leak_discovery_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 408,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/408",
+      "purpose": "D03: reject aliased deck seeds before frozen evaluation",
+      "initial_head": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "研究code保存・今回不採用",
+      "reason": "seed alias拒否候補を保存。353と結合しても全来歴独立の認定ではない。",
+      "references": [
+        "NINE-PR-NECESSITY.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 406,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/406",
+      "purpose": "Record public PAT response history for Iron diagnosis",
+      "initial_head": "f343ecc3df11efa2999a6766ef9b9df5397309ec",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "public PAT response履歴の記録器を保存。戦略改善の認定なし。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/badugi-controller-belief-v3-bridge.mjs",
+        "src/rl/__tests__/badugiControllerBeliefInteractiveV3Draft.test.js",
+        "src/rl/__tests__/test_badugi_public_pat_response_draft.py",
+        "src/rl/badugiControllerBeliefInteractiveV3Draft.js",
+        "src/rl/training/badugi_public_pat_response_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 403,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/403",
+      "purpose": "Candidate DRAW context and isolated PAT-response opponents",
+      "initial_head": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "DRAW context/PAT responseの合成相手コードを保存。公開モデルは変更しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/badugiControllerBeliefInteractiveV3Draft.test.js",
+        "src/rl/__tests__/test_badugi_pat_signal_opponents_draft.py",
+        "src/rl/badugiControllerBeliefInteractiveV3Draft.js",
+        "src/rl/training/badugi_pat_signal_opponents_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 401,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/401",
+      "purpose": "Isolate hand-aware opponent curriculum for Iron training",
+      "initial_head": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "旧hand-aware curriculum計画。現CASH再開planへ無断統合しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_badugi_iron_phase2_training_gate.py",
+        "src/rl/training/train_badugi_controller_v2_draft.py",
+        "src/rl/training/validate_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 399,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/399",
+      "purpose": "D03 Iron: isolated paired legal-action EV diagnostics",
+      "initial_head": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "paired legal-action EV診断は再利用可。自然session/未知相手強度の代替ではない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_badugi_action_ev_draft.py",
+        "src/rl/evaluation/badugi_action_ev_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 398,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/398",
+      "purpose": "D03 candidate public-history profiled action likelihood",
+      "initial_head": "f545cd182b8bfce177a026ae7ecab85e50443369",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "profiled action likelihoodとdirect range/blendを399のEV診断と分離して再利用。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_badugi_direct_range_features_draft.py",
+        "src/rl/__tests__/test_badugi_profiled_action_model_draft.py",
+        "src/rl/__tests__/test_badugi_range_blend_draft.py",
+        "src/rl/training/badugi_direct_range_features_draft.py",
+        "src/rl/training/badugi_profiled_action_model_draft.py",
+        "src/rl/training/badugi_public_range_belief_draft.py",
+        "src/rl/training/badugi_range_blend_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 397,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/397",
+      "purpose": "D03 candidate conditional action likelihood (development only)",
+      "initial_head": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "条件付き行動尤度の開発実装を保存。自然対戦強度は未証明。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/badugiControllerBeliefInteractiveV3Draft.test.js",
+        "src/rl/__tests__/test_badugi_conditional_action_model_draft.py",
+        "src/rl/badugiControllerBeliefInteractiveV3Draft.js",
+        "src/rl/training/badugi_conditional_action_model_draft.py",
+        "src/rl/training/badugi_public_range_belief_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 395,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/395",
+      "purpose": "Draft: add actor-visible Badugi range belief prototype",
+      "initial_head": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "uncalibrated actor-visible belief prototypeを保存。製品採用は校正と独立評価後。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/badugi-controller-belief-v3-bridge.mjs",
+        "src/rl/__tests__/badugiControllerBeliefInteractiveV3Draft.test.js",
+        "src/rl/__tests__/test_badugi_public_range_belief_draft.py",
+        "src/rl/__tests__/test_badugi_public_range_calibration_draft.py",
+        "src/rl/__tests__/test_badugi_public_style_draft.py",
+        "src/rl/__tests__/test_badugi_public_style_weight_fit_draft.py",
+        "src/rl/badugiControllerBeliefInteractiveV3Draft.js",
+        "src/rl/training/badugi_public_range_belief_draft.py",
+        "src/rl/training/badugi_public_range_calibration_draft.py",
+        "src/rl/training/badugi_public_style_draft.py",
+        "src/rl/training/badugi_public_style_weight_fit_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 394,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/394",
+      "purpose": "Draft: add hand-aware known-development Badugi opponents",
+      "initial_head": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "hand-aware既知開発相手のコードは再利用候補。独立評価相手と混同しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_hand_aware_known_badugi_opponents_draft.py",
+        "src/rl/training/hand_aware_known_badugi_opponents_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 392,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/392",
+      "purpose": "D03: isolate nine-low first-street value raise diagnosis",
+      "initial_head": "9217041d6187fe31054e43d4e0694d8829a75e14",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "nine-low診断の旧相手は手札無視・foldなし。結論を現在AI戦略へ採用しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_badugi_controller_v2_bootstrap.py",
+        "src/rl/training/validate_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 391,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/391",
+      "purpose": "D03: isolate K-high pat first-street raise diagnosis",
+      "initial_head": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "K-high初手raise局所診断で負cellあり。全局面の正解ルールに昇格しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_badugi_controller_v2_bootstrap.py",
+        "src/rl/training/validate_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 390,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/390",
+      "purpose": "Draft: normalize occupied-seat Badugi observations for Iron candidates",
+      "initial_head": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "occupied-seat観測v3 prototypeの契約/回帰だけ再利用候補。学習/推論へ未接続。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/badugiControllerOccupiedSeatObservationV3Draft.test.js",
+        "src/rl/badugiControllerOccupiedSeatObservationV3Draft.js"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 387,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/387",
+      "purpose": "D03 Iron: freeze low-rate Pro-anchor diagnostic",
+      "initial_head": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "旧Pro-anchor低LR原因実験。現在の四腕比較へ無断混入しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 386,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/386",
+      "purpose": "D03 Iron: freeze constrained continuation rate",
+      "initial_head": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "低LR比較はcash劣化によりcheckpoint31維持。旧constrained planを現在へ適用しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_badugi_iron_phase2_training_gate.py",
+        "src/rl/training/train_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 361,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/361",
+      "purpose": "D03 Iron: add unseen-opponent controller evaluation suite",
+      "initial_head": "a22722dc79d59717750da1e65e8f242d72602c35",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "unknown-v1は後続でrejected holdoutとして閉鎖。再開・独立finalとして再利用しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+        "src/rl/__tests__/test_sequential_gate.py",
+        "src/rl/__tests__/test_unknown_badugi_opponents.py",
+        "src/rl/evaluation/run_frozen_badugi_eval.py",
+        "src/rl/evaluation/sequential_gate.py",
+        "src/rl/training/unknown_badugi_opponents.py",
+        "src/rl/training/validate_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 360,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/360",
+      "purpose": "D03 Iron: isolate no-anchor 5k cause experiment",
+      "initial_head": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "no-anchor原因実験は旧既知相手局所診断。実戦採用条件なし。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 359,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/359",
+      "purpose": "Freeze next isolated Badugi Iron 20k cycle from checkpoint31",
+      "initial_head": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "旧継続の劣化により同curriculum停止、checkpoint31維持の結論を保全。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 358,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/358",
+      "purpose": "D03 Iron: freeze next isolated cycle from checkpoint27",
+      "initial_head": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "checkpoint27開始planは359のcheckpoint31継続planが後継。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 357,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/357",
+      "purpose": "Make the final-draw drill use the stated T-high betting threshold",
+      "initial_head": "32d93ccdc0b3277f42596cc170bb99339cf07ff2",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "必要差分・同head CI中",
+      "reason": "T/J境界とrank単位の4fileのみ。local12check/独立175assertions/別providerblocking0。",
+      "references": [
+        "UI-NECESSITY-MAP.md"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close",
+      "current_candidate_head": "d1290f8455bdbc5ae5ee9c42865b86eab3d9675b"
+    },
+    {
+      "number": 353,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/353",
+      "purpose": "Iron evaluation: scan recorded training hand seeds",
+      "initial_head": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "研究code保存・今回不採用",
+      "reason": "seed監査の再利用価値は保存。完全な独立性の証明は未達。",
+      "references": [
+        "NINE-PR-NECESSITY.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 351,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/351",
+      "purpose": "D03 Iron: freeze next balanced 20k training continuation",
+      "initial_head": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "run25 collisionを含む旧継続plan。seedを再利用せず履歴保存。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 350,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/350",
+      "purpose": "公開用のBadugi Replayと開始手札の練習を追加",
+      "initial_head": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "必要安全部分のみ抽出・残り不採用",
+      "reason": "既存starting-hand機能は代替済み。Badugi legacy推定助言の抑制だけ抽出し、新table/Practice置換は採らない。",
+      "references": [
+        "UI-NECESSITY-MAP.md"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 348,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/348",
+      "purpose": "Iron gate: add precommitted per-cell conservation bounds",
+      "initial_head": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "研究code保存・今回不採用",
+      "reason": "未来の事前登録Gate候補。過去試験の再採点や製品強度認定に使わない。",
+      "references": [
+        "NINE-PR-NECESSITY.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 347,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/347",
+      "purpose": "D03 Iron: freeze alternative RL curriculum from 100k checkpoint",
+      "initial_head": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "旧alternative curriculumは後続351/358/359で更新。現採用planとして統合しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_badugi_iron_phase2_training_gate.py",
+        "src/rl/training/train_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 346,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/346",
+      "purpose": "D03 Iron: exact checkpoint handoff for next 100k isolated hands",
+      "initial_head": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "旧100k handoff/checkpoint連鎖は過去来歴。現学習再開承認の代替にならない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_badugi_controller_v2_bootstrap.py",
+        "src/rl/__tests__/test_badugi_iron_phase2_training_gate.py",
+        "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+        "src/rl/evaluation/run_frozen_badugi_eval.py",
+        "src/rl/training/export_badugi_controller_v2_candidate.py",
+        "src/rl/training/train_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 344,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/344",
+      "purpose": "Resume isolated Badugi Iron learning with sealed continuation gates",
+      "initial_head": "c5512cb93acb0e5140f359adbe92c948c4367b62",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "旧Iron継続Gate/評価runnerは研究コードとして保全。凍結planの自動再実行はしない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_badugi_iron_phase2_training_gate.py",
+        "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+        "src/rl/evaluation/run_frozen_badugi_eval.py",
+        "src/rl/training/train_badugi_controller_v2_draft.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 341,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/341",
+      "purpose": "Diagnose intermittent WebKit ONNX initialization failure",
+      "initial_head": "53f1e99c1fd141d12547d0897e5f40138cf41045",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "再利用可能研究コード・製品未採用",
+      "reason": "ORT初期化の診断workflowは原因を確定していない。実機#417の修正として採用しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/ci/diagnose-webkit-ort-init.mjs"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 331,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/331",
+      "purpose": "Measure D03 Phase 0 controller throughput and compute budget",
+      "initial_head": "912ff79388e9587a0a5b8ffde3d15eeff97eb889",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "旧controller throughput/費用外挿の測定手順だけ再利用可。現在資源見積を旧数値で固定しない。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [
+        "scripts/benchmark_badugi_phase0.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 322,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/322",
+      "purpose": "Stabilize draw-phase browser QA across BET to DRAW transition",
+      "initial_head": "63b4ea15a369534315bca7315dc324d479fce7f7",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "代替済み",
+      "reason": "現mainの別実装でBETボタン消失/短timeout対応。旧hunkを重複追加しない。",
+      "references": [
+        "NINE-PR-NECESSITY.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 304,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/304",
+      "purpose": "Move the current hand line into a shared Decision First history sheet",
+      "initial_head": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "必要差分のみ採用予定・残り不採用",
+      "reason": "canonical handHistoryRef参照1行は履歴整合候補へ移す。dialog/focus/autoNext新UIのbulk採用なし。",
+      "references": [
+        "UI-NECESSITY-MAP.md"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 300,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/300",
+      "purpose": "Verify immediate next-hand results by overlay identity and saved history",
+      "initial_head": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "必要差分・候補作成",
+      "reason": "表示overlay IDと同じHAND_END履歴へQA判定を束縛。旧source6FAIL→候補14PASS。",
+      "references": [
+        "NINE-PR-NECESSITY.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 298,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/298",
+      "purpose": "Establish MGX v1 Core gates, Play comparisons and scoped Coach qualification",
+      "initial_head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧提案不採用",
+      "reason": "Coach contractはmainに存在しない未接続candidate。現製品修理とせずprototype/旧記録を保存。",
+      "references": [
+        "NINE-PR-NECESSITY.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 297,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/297",
+      "purpose": "Serialize production deployment and live nightly QA",
+      "initial_head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "必要差分・設定承認別",
+      "reason": "旧dispatch-only変更はmain pushを落とすので採らず、現配備+nightly共有lockの最小候補へ分離。",
+      "references": [
+        "NINE-PR-NECESSITY.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 284,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/284",
+      "purpose": "Fix live draw pot input for uncollected street bets",
+      "initial_head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "阻害により今回不採用",
+      "reason": "live slot24=pot、参照Python slot24=draw履歴。active artifact provenance未固定、adoption Gate HOLD",
+      "required_delta": "0。未達Gateを省略して製品へ取り込まない。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/drawObservationSchema.test.js",
+        "src/rl/drawObservationSchema.js"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 283,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/283",
+      "purpose": "Align isolated draw training observations with browser input",
+      "initial_head": "9c69707ac5fd2946431b98c88bb450ea8c97671d",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "阻害により今回不採用",
+      "reason": "browser/Python 96slot意味不一致。実controller/EV/deadline評価とactive学習来歴未固定",
+      "required_delta": "0。未達Gateを省略して製品へ取り込まない。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_draw_browser_observation_contract.py",
+        "src/rl/env/draw_lowball_env.py",
+        "src/rl/training/evaluate_selfplay_draw.py",
+        "src/rl/training/train_draw_dqn.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 281,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/281",
+      "purpose": "Align board RL fixture replay with evaluation context",
+      "initial_head": "94f620690736818a8e5313b3887cbce963b9550a",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "阻害により今回不採用",
+      "reason": "固定flop replay候補が教師一致/fold recallで劣化。修正実験は別未push保全",
+      "required_delta": "0。未達Gateを省略して製品へ取り込まない。",
+      "future_reusable_paths": [
+        "src/rl/__tests__/test_board_fixture_replay.py",
+        "src/rl/training/train_board_dqn.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 266,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/266",
+      "purpose": "Gate bounded Windows 10-Game training probes",
+      "initial_head": "578daa15cf6882ead917b13c184e60710f3cf227",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "阻害により今回不採用",
+      "reason": "Windows probeの保存先/RAM/実PowerShell確認が不足",
+      "required_delta": "0。未達Gateを省略して製品へ取り込まない。",
+      "future_reusable_paths": [
+        "scripts/windows-10game-f04-preflight.ps1",
+        "src/rl/__tests__/test_ten_game_f04_preflight.py",
+        "src/rl/training/ten_game_f04_preflight.py"
+      ],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 265,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/265",
+      "purpose": "Derive partial live 10-Game board and Stud betting context",
+      "initial_head": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "研究code保存・今回不採用",
+      "reason": "read-only contextはreadyForModel=false、正式学習/推論接続は不適格。",
+      "references": [
+        "NINE-PR-NECESSITY.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 263,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/263",
+      "purpose": "Audit 10-Game Beginner and Standard model usage",
+      "initial_head": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "研究code保存・今回不採用",
+      "reason": "部分adapterと未接続routeを製品認定せず研究参照へ移す。",
+      "references": [
+        "NINE-PR-NECESSITY.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    },
+    {
+      "number": 18,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/18",
+      "purpose": "Document MGX-SEC-001 dependency triage",
+      "initial_head": "f1ea656d575c5c3168688f021d9746e2e0e310e0",
+      "main_at_necessity_review": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "initial_snapshot_completed_at_utc": "2026-12-29T00:07:04.415931+00:00",
+      "necessity": "旧計画・後継済み・棄却実験",
+      "reason": "8月の依存監査は現security#681の代替でなく、履歴証拠。再採用不要。",
+      "required_delta": "0。研究用コード・履歴を保存し、現製品PRの統合対象から外す。",
+      "future_reusable_paths": [],
+      "references": [
+        "archive-closure-packet.json",
+        "ARCHIVE48-INDEPENDENT-CLOSE-REVIEW.json"
+      ],
+      "preservation": "CUMULATIVE62-VERIFICATION.json",
+      "branch_deletion": false,
+      "research_evidence_deletion": false,
+      "operation": "pending_gate_or_close"
+    }
+  ],
+  "qualification": "Necessity and operation state are separate. No planned close/merge is counted as completed. Refer live GitHub/journals for post-snapshot operations."
+}

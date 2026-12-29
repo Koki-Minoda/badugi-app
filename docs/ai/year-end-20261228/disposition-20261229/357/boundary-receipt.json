@@ -1,0 +1,9 @@
+{
+  "target": "d1290f8455bdbc5ae5ee9c42865b86eab3d9675b",
+  "node": "22.24.0",
+  "probe_sha256": "ff0cb5662dea9049ef06821f0f7cd20261efb3f590694b71a5698904ab7a8494",
+  "result_sha256": "7328cd2b07d53227b634ba3052896fd1bb92adeaeea68a054aca342eca1b07f8",
+  "assertions": 175,
+  "scope": "synthetic deterministic exact rank-unit fixtures only; no model training/strategy adoption or independent realEV evaluation",
+  "source_edits": 0
+}

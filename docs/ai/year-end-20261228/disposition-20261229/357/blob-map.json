@@ -1,0 +1,12 @@
+{
+  "head": "d1290f8455bdbc5ae5ee9c42865b86eab3d9675b",
+  "base": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "blobs": {
+    "src/ui/personalResults/__tests__/badugiFinalDraw.test.js": "e10022bb17466cccf8f7cdbf08cef0e4c1f3410f",
+    "src/ui/personalResults/badugiFinalDraw.js": "57e06c724d7b7b0381a7611e113a60f6f982ec9d",
+    "src/ui/tools/__tests__/badugiRange.test.js": "187986d441d7cd6758a09a5c532ed664cf48404a",
+    "src/ui/tools/badugiEquity.js": "d8b5cc73b2cd006547e2a147568dec201d1cd0b4"
+  },
+  "tree": "a0e7145073be8d2a1e655ef81b91b035c48eb2c1",
+  "developer_tree_equal": true
+}

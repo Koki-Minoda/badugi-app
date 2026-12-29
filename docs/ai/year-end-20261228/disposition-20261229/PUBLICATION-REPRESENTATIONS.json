@@ -1,0 +1,19 @@
+{
+  "representations": [
+    {
+      "source": "357/provider-review.md",
+      "original_gzip": "357/provider-review.md.original.gz",
+      "original_utf8_sha256": "9f149a7550ab7bd43f0024f716ee74c18b6d6df7bb657440c9d57f55200ab682",
+      "public_markdown_sha256": "20782852e17499b57e92a8e343dd2c7dd3165aef80057a6ea62a8d28ab0400f4",
+      "transformation": "Remove trailing horizontal whitespace and final blank lines from the public Markdown copy only; original provider/private evidence and gzip remain byte-identical."
+    },
+    {
+      "source": "CLOSURE-PACKET.md",
+      "original_gzip": "CLOSURE-PACKET.md.original.gz",
+      "original_utf8_sha256": "6f6405361a7493e5bea1d366093a72f6ed9414f7f9fa629976e7b970b7f06686",
+      "public_markdown_sha256": "5478fcb65e30a2a14a49a2e850a59c5f25b34a44e983ed8eac7296606f5865af",
+      "transformation": "Remove trailing horizontal whitespace and final blank lines from the public Markdown copy only; original provider/private evidence and gzip remain byte-identical."
+    }
+  ],
+  "qualification": "provider-receipt rendered_markdown_sha256 binds the original gzip-decoded Markdown, not the normalized public view. Original findings, arithmetic correction and context addendum are unchanged."
+}

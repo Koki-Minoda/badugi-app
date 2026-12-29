@@ -1,0 +1,1160 @@
+{
+  "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "snapshot": "../start-snapshot.json",
+  "scope": "read-only source assessment, no research-data bodies",
+  "rows": [
+    {
+      "number": 298,
+      "head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fork": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+      "base_at_snapshot": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+      "files": [
+        ".github/workflows/deploy-mgx-prod-01.yml",
+        ".gitignore",
+        "README.md",
+        "docs/design/MGX_DESIGN_CONSTITUTION.md",
+        "docs/design/MGX_V1_IPHONE_REVIEW.md",
+        "docs/design/prototypes/play-comparison.css",
+        "docs/design/prototypes/play-comparison.html",
+        "docs/design/prototypes/play-comparison.js",
+        "docs/release/MGX_V1_COACH_QUALITY.md",
+        "docs/release/MGX_V1_EXECUTION_20261102.md",
+        "docs/release/MGX_V1_RELEASE_CONTRACT.md",
+        "docs/release/coach-candidates.json",
+        "reports/production-release/v1-20261102-1302.json",
+        "reports/release-v1/browser-run-provenance.json",
+        "reports/release-v1/browser-summary.json",
+        "reports/release-v1/coach-audit.json",
+        "reports/release-v1/engine-soak-20261102.json",
+        "reports/release-v1/ledger.json",
+        "reports/release-v1/prototype-layout.json",
+        "scripts/quality/audit-v1-coach.mjs",
+        "scripts/quality/build-v1-ledger.mjs",
+        "scripts/quality/check-play-prototype.mjs",
+        "scripts/quality/run-v1-core-soak.mjs",
+        "scripts/quality/v1-browser-summary.mjs",
+        "scripts/quality/v1-browser-summary.test.mjs",
+        "scripts/quality/v1-core-contract.mjs",
+        "src/games/testing/scenario/multiHandProgression.test.js",
+        "src/games/testing/scenario/runProgressScenario.js",
+        "src/rl/env/draw_lowball_env_selfplay.py",
+        "src/rl/training/train_selfplay_badugi_dqn.py",
+        "src/rl/training/train_selfplay_draw_dqn.py",
+        "src/ui/coaching/__tests__/coachQualityGate.test.js",
+        "src/ui/coaching/coachQualityGate.js"
+      ],
+      "numstat": "2\t0\t.github/workflows/deploy-mgx-prod-01.yml\n3\t0\t.gitignore\n11\t2\tREADME.md\n94\t0\tdocs/design/MGX_DESIGN_CONSTITUTION.md\n46\t0\tdocs/design/MGX_V1_IPHONE_REVIEW.md\n11\t0\tdocs/design/prototypes/play-comparison.css\n21\t0\tdocs/design/prototypes/play-comparison.html\n74\t0\tdocs/design/prototypes/play-comparison.js\n56\t0\tdocs/release/MGX_V1_COACH_QUALITY.md\n70\t0\tdocs/release/MGX_V1_EXECUTION_20261102.md\n89\t0\tdocs/release/MGX_V1_RELEASE_CONTRACT.md\n90\t0\tdocs/release/coach-candidates.json\n270\t0\treports/production-release/v1-20261102-1302.json\n10\t0\treports/release-v1/browser-run-provenance.json\n262\t0\treports/release-v1/browser-summary.json\n180\t0\treports/release-v1/coach-audit.json\n1220\t0\treports/release-v1/engine-soak-20261102.json\n5209\t0\treports/release-v1/ledger.json\n659\t0\treports/release-v1/prototype-layout.json\n20\t0\tscripts/quality/audit-v1-coach.mjs\n24\t0\tscripts/quality/build-v1-ledger.mjs\n56\t0\tscripts/quality/check-play-prototype.mjs\n92\t0\tscripts/quality/run-v1-core-soak.mjs\n38\t0\tscripts/quality/v1-browser-summary.mjs\n27\t0\tscripts/quality/v1-browser-summary.test.mjs\n24\t0\tscripts/quality/v1-core-contract.mjs\n7\t0\tsrc/games/testing/scenario/multiHandProgression.test.js\n6\t5\tsrc/games/testing/scenario/runProgressScenario.js\n4\t4\tsrc/rl/env/draw_lowball_env_selfplay.py\n1\t1\tsrc/rl/training/train_selfplay_badugi_dqn.py\n2\t2\tsrc/rl/training/train_selfplay_draw_dqn.py\n38\t0\tsrc/ui/coaching/__tests__/coachQualityGate.test.js\n55\t0\tsrc/ui/coaching/coachQualityGate.js",
+      "main_same_files": [],
+      "code_files": [
+        ".github/workflows/deploy-mgx-prod-01.yml",
+        "docs/design/prototypes/play-comparison.js",
+        "scripts/quality/audit-v1-coach.mjs",
+        "scripts/quality/build-v1-ledger.mjs",
+        "scripts/quality/check-play-prototype.mjs",
+        "scripts/quality/run-v1-core-soak.mjs",
+        "scripts/quality/v1-browser-summary.mjs",
+        "scripts/quality/v1-browser-summary.test.mjs",
+        "scripts/quality/v1-core-contract.mjs",
+        "src/games/testing/scenario/multiHandProgression.test.js",
+        "src/games/testing/scenario/runProgressScenario.js",
+        "src/rl/env/draw_lowball_env_selfplay.py",
+        "src/rl/training/train_selfplay_badugi_dqn.py",
+        "src/rl/training/train_selfplay_draw_dqn.py",
+        "src/ui/coaching/__tests__/coachQualityGate.test.js",
+        "src/ui/coaching/coachQualityGate.js"
+      ],
+      "main_presence": [
+        {
+          "path": ".github/workflows/deploy-mgx-prod-01.yml",
+          "main_exists": true,
+          "main_lines": 664
+        },
+        {
+          "path": "docs/design/prototypes/play-comparison.js",
+          "main_exists": false,
+          "main_lines": 0
+        },
+        {
+          "path": "src/games/testing/scenario/multiHandProgression.test.js",
+          "main_exists": true,
+          "main_lines": 39
+        },
+        {
+          "path": "src/games/testing/scenario/runProgressScenario.js",
+          "main_exists": true,
+          "main_lines": 521
+        },
+        {
+          "path": "src/rl/env/draw_lowball_env_selfplay.py",
+          "main_exists": true,
+          "main_lines": 551
+        },
+        {
+          "path": "src/rl/training/train_selfplay_badugi_dqn.py",
+          "main_exists": true,
+          "main_lines": 501
+        },
+        {
+          "path": "src/rl/training/train_selfplay_draw_dqn.py",
+          "main_exists": true,
+          "main_lines": 434
+        },
+        {
+          "path": "src/ui/coaching/__tests__/coachQualityGate.test.js",
+          "main_exists": false,
+          "main_lines": 0
+        },
+        {
+          "path": "src/ui/coaching/coachQualityGate.js",
+          "main_exists": false,
+          "main_lines": 0
+        }
+      ],
+      "assessed_at_utc": "2026-12-29T00:14:14.499357+00:00",
+      "primary_class": "F",
+      "recommended_action": "不採用close候補",
+      "reason": "未接続Coach純契約・prototype・過去台帳・QA座席拡張・研究文言。現在製品の修理は未検出。3328は現main欠陥修正ではなく新規unused契約。",
+      "source_hunks": [
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -31,6 +31,8 @@ jobs:",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "prototype/過去snapshot/台帳生成/unused契約用CI。現製品修理ではなく証拠保存。"
+        },
+        {
+          "file": "docs/design/prototypes/play-comparison.js",
+          "header": "@@ -0,0 +1,74 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "prototype/過去snapshot/台帳生成/unused契約用CI。現製品修理ではなく証拠保存。"
+        },
+        {
+          "file": "scripts/quality/audit-v1-coach.mjs",
+          "header": "@@ -0,0 +1,20 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "現mainに未存在のunused契約。採用しない。3328版を含め証拠保存。"
+        },
+        {
+          "file": "scripts/quality/build-v1-ledger.mjs",
+          "header": "@@ -0,0 +1,24 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "prototype/過去snapshot/台帳生成/unused契約用CI。現製品修理ではなく証拠保存。"
+        },
+        {
+          "file": "scripts/quality/check-play-prototype.mjs",
+          "header": "@@ -0,0 +1,56 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "prototype/過去snapshot/台帳生成/unused契約用CI。現製品修理ではなく証拠保存。"
+        },
+        {
+          "file": "scripts/quality/run-v1-core-soak.mjs",
+          "header": "@@ -0,0 +1,92 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "prototype/過去snapshot/台帳生成/unused契約用CI。現製品修理ではなく証拠保存。"
+        },
+        {
+          "file": "scripts/quality/v1-browser-summary.mjs",
+          "header": "@@ -0,0 +1,38 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "prototype/過去snapshot/台帳生成/unused契約用CI。現製品修理ではなく証拠保存。"
+        },
+        {
+          "file": "scripts/quality/v1-browser-summary.test.mjs",
+          "header": "@@ -0,0 +1,27 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "prototype/過去snapshot/台帳生成/unused契約用CI。現製品修理ではなく証拠保存。"
+        },
+        {
+          "file": "scripts/quality/v1-core-contract.mjs",
+          "header": "@@ -0,0 +1,24 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "prototype/過去snapshot/台帳生成/unused契約用CI。現製品修理ではなく証拠保存。"
+        },
+        {
+          "file": "src/games/testing/scenario/multiHandProgression.test.js",
+          "header": "@@ -9,6 +9,13 @@ function dealtCards(snapshot) {",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "requested seatCountを固定6席へ落とすQA harnessの修正。製品経路非変更。非6席soak再開時の課題として保存、現優先採用しない。"
+        },
+        {
+          "file": "src/games/testing/scenario/runProgressScenario.js",
+          "header": "@@ -38,7 +38,6 @@ import { createDeterministicRng } from \"../deterministicRng.js\";",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "requested seatCountを固定6席へ落とすQA harnessの修正。製品経路非変更。非6席soak再開時の課題として保存、現優先採用しない。"
+        },
+        {
+          "file": "src/games/testing/scenario/runProgressScenario.js",
+          "header": "@@ -156,6 +155,7 @@ export function createProgressHarness(variantId, options = {}) {",
+          "hunk_index_in_file": 2,
+          "disposition": "F",
+          "reason": "requested seatCountを固定6席へ落とすQA harnessの修正。製品経路非変更。非6席soak再開時の課題として保存、現優先採用しない。"
+        },
+        {
+          "file": "src/games/testing/scenario/runProgressScenario.js",
+          "header": "@@ -191,7 +191,7 @@ export function createProgressHarness(variantId, options = {}) {",
+          "hunk_index_in_file": 3,
+          "disposition": "F",
+          "reason": "requested seatCountを固定6席へ落とすQA harnessの修正。製品経路非変更。非6席soak再開時の課題として保存、現優先採用しない。"
+        },
+        {
+          "file": "src/games/testing/scenario/runProgressScenario.js",
+          "header": "@@ -203,7 +203,7 @@ export function createProgressHarness(variantId, options = {}) {",
+          "hunk_index_in_file": 4,
+          "disposition": "F",
+          "reason": "requested seatCountを固定6席へ落とすQA harnessの修正。製品経路非変更。非6席soak再開時の課題として保存、現優先採用しない。"
+        },
+        {
+          "file": "src/games/testing/scenario/runProgressScenario.js",
+          "header": "@@ -214,7 +214,7 @@ export function createProgressHarness(variantId, options = {}) {",
+          "hunk_index_in_file": 5,
+          "disposition": "F",
+          "reason": "requested seatCountを固定6席へ落とすQA harnessの修正。製品経路非変更。非6席soak再開時の課題として保存、現優先採用しない。"
+        },
+        {
+          "file": "src/games/testing/scenario/runProgressScenario.js",
+          "header": "@@ -375,13 +375,14 @@ export function runProgressScenario({",
+          "hunk_index_in_file": 6,
+          "disposition": "F",
+          "reason": "requested seatCountを固定6席へ落とすQA harnessの修正。製品経路非変更。非6席soak再開時の課題として保存、現優先採用しない。"
+        },
+        {
+          "file": "src/rl/env/draw_lowball_env_selfplay.py",
+          "header": "@@ -63,11 +63,11 @@ class DualAgentDrawLowballEnv:",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "greedy=GTOという不適切なcomment/helpの修正のみ。training logic非変更。#301へ知識として移管、旧PR一括採用しない。"
+        },
+        {
+          "file": "src/rl/training/train_selfplay_badugi_dqn.py",
+          "header": "@@ -69,7 +69,7 @@ class SelfPlayConfig:",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "greedy=GTOという不適切なcomment/helpの修正のみ。training logic非変更。#301へ知識として移管、旧PR一括採用しない。"
+        },
+        {
+          "file": "src/rl/training/train_selfplay_draw_dqn.py",
+          "header": "@@ -73,7 +73,7 @@ class SelfPlayConfig:",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "greedy=GTOという不適切なcomment/helpの修正のみ。training logic非変更。#301へ知識として移管、旧PR一括採用しない。"
+        },
+        {
+          "file": "src/rl/training/train_selfplay_draw_dqn.py",
+          "header": "@@ -391,7 +391,7 @@ def parse_args():",
+          "hunk_index_in_file": 2,
+          "disposition": "F",
+          "reason": "greedy=GTOという不適切なcomment/helpの修正のみ。training logic非変更。#301へ知識として移管、旧PR一括採用しない。"
+        },
+        {
+          "file": "src/ui/coaching/__tests__/coachQualityGate.test.js",
+          "header": "@@ -0,0 +1,38 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "現mainに未存在のunused契約。採用しない。3328版を含め証拠保存。"
+        },
+        {
+          "file": "src/ui/coaching/coachQualityGate.js",
+          "header": "@@ -0,0 +1,55 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "現mainに未存在のunused契約。採用しない。3328版を含め証拠保存。"
+        }
+      ],
+      "opaque_preserve_files": [
+        ".gitignore",
+        "README.md",
+        "docs/design/MGX_DESIGN_CONSTITUTION.md",
+        "docs/design/MGX_V1_IPHONE_REVIEW.md",
+        "docs/design/prototypes/play-comparison.css",
+        "docs/design/prototypes/play-comparison.html",
+        "docs/release/MGX_V1_COACH_QUALITY.md",
+        "docs/release/MGX_V1_EXECUTION_20261102.md",
+        "docs/release/MGX_V1_RELEASE_CONTRACT.md",
+        "docs/release/coach-candidates.json",
+        "reports/production-release/v1-20261102-1302.json",
+        "reports/release-v1/browser-run-provenance.json",
+        "reports/release-v1/browser-summary.json",
+        "reports/release-v1/coach-audit.json",
+        "reports/release-v1/engine-soak-20261102.json",
+        "reports/release-v1/ledger.json",
+        "reports/release-v1/prototype-layout.json"
+      ],
+      "opaque_limit": "研究data/report本文は閲覧せずfile/blob metadataのみ。内容を現在品質の証明に使わない。",
+      "required_gate": "採用候補は現main必要差分限定、同SHA回帰/localQA/provider/全CI/配備公開確認。closeは独立保存/依存/freshhead/理由commentをrootが確認してから。",
+      "mutations_by_QM": 0,
+      "new_tests_CI_provider_or_research_runs": 0,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/298"
+    },
+    {
+      "number": 297,
+      "head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fork": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+      "base_at_snapshot": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+      "files": [
+        ".github/workflows/deploy-mgx-prod-01.yml",
+        ".github/workflows/production-live-nightly.yml",
+        "scripts/deploy/production-concurrency.test.mjs"
+      ],
+      "numstat": "3\t2\t.github/workflows/deploy-mgx-prod-01.yml\n3\t2\t.github/workflows/production-live-nightly.yml\n17\t0\tscripts/deploy/production-concurrency.test.mjs",
+      "main_same_files": [],
+      "code_files": [
+        ".github/workflows/deploy-mgx-prod-01.yml",
+        ".github/workflows/production-live-nightly.yml",
+        "scripts/deploy/production-concurrency.test.mjs"
+      ],
+      "main_presence": [
+        {
+          "path": ".github/workflows/deploy-mgx-prod-01.yml",
+          "main_exists": true,
+          "main_lines": 664
+        },
+        {
+          "path": ".github/workflows/production-live-nightly.yml",
+          "main_exists": true,
+          "main_lines": 344
+        }
+      ],
+      "assessed_at_utc": "2026-12-29T00:14:14.499857+00:00",
+      "primary_class": "B",
+      "recommended_action": "現仕様へ再設計して必要差分だけ採用候補",
+      "reason": "main配備とnightly共有lockは未実装。旧dispatch専用条件/push禁止testは現在の自動push配備と矛盾。設定変更のCEO判断を別に残す。",
+      "source_hunks": [
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -13,8 +13,9 @@ permissions:",
+          "hunk_index_in_file": 1,
+          "disposition": "B",
+          "reason": "main配備とnightly共有lockは未実装。旧dispatch専用条件/push禁止testは現在の自動push配備と矛盾。設定変更のCEO判断を別に残す。"
+        },
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -35,7 +36,7 @@ jobs:",
+          "hunk_index_in_file": 2,
+          "disposition": "B",
+          "reason": "main配備とnightly共有lockは未実装。旧dispatch専用条件/push禁止testは現在の自動push配備と矛盾。設定変更のCEO判断を別に残す。"
+        },
+        {
+          "file": ".github/workflows/production-live-nightly.yml",
+          "header": "@@ -11,8 +11,9 @@ permissions:",
+          "hunk_index_in_file": 1,
+          "disposition": "B",
+          "reason": "main配備とnightly共有lockは未実装。旧dispatch専用条件/push禁止testは現在の自動push配備と矛盾。設定変更のCEO判断を別に残す。"
+        },
+        {
+          "file": "scripts/deploy/production-concurrency.test.mjs",
+          "header": "@@ -0,0 +1,17 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "F",
+          "reason": "旧dispatch専用・push cannot deployという仕様前提が現main push自動配備と矛盾。現仕様testへ書き直す。"
+        }
+      ],
+      "opaque_preserve_files": [],
+      "opaque_limit": "研究data/report本文は閲覧せずfile/blob metadataのみ。内容を現在品質の証明に使わない。",
+      "required_gate": "採用候補は現main必要差分限定、同SHA回帰/localQA/provider/全CI/配備公開確認。closeは独立保存/依存/freshhead/理由commentをrootが確認してから。",
+      "mutations_by_QM": 0,
+      "new_tests_CI_provider_or_research_runs": 0,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/297"
+    },
+    {
+      "number": 300,
+      "head": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fork": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+      "base_at_snapshot": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+      "files": [
+        "scripts/quality/next-cash-hand-state.test.mjs",
+        "tests/e2e/all-live-core5-cash-production.spec.ts",
+        "tests/e2e/helpers/nextCashHandState.js"
+      ],
+      "numstat": "10\t0\tscripts/quality/next-cash-hand-state.test.mjs\n10\t12\ttests/e2e/all-live-core5-cash-production.spec.ts\n6\t0\ttests/e2e/helpers/nextCashHandState.js",
+      "main_same_files": [],
+      "code_files": [
+        "scripts/quality/next-cash-hand-state.test.mjs",
+        "tests/e2e/all-live-core5-cash-production.spec.ts",
+        "tests/e2e/helpers/nextCashHandState.js"
+      ],
+      "main_presence": [
+        {
+          "path": "tests/e2e/all-live-core5-cash-production.spec.ts",
+          "main_exists": true,
+          "main_lines": 788
+        },
+        {
+          "path": "tests/e2e/helpers/nextCashHandState.js",
+          "main_exists": false,
+          "main_lines": 0
+        }
+      ],
+      "assessed_at_utc": "2026-12-29T00:14:14.500081+00:00",
+      "primary_class": "B",
+      "recommended_action": "overlay identity判定の最小修理候補",
+      "reason": "mainに別HAND_END例外はあるが表示overlay自身のIDを結び付けない。stale overlay誤受入を排除する価値が残る。",
+      "source_hunks": [
+        {
+          "file": "scripts/quality/next-cash-hand-state.test.mjs",
+          "header": "@@ -0,0 +1,10 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "B",
+          "reason": "mainに別HAND_END例外はあるが表示overlay自身のIDを結び付けない。stale overlay誤受入を排除する価値が残る。"
+        },
+        {
+          "file": "tests/e2e/all-live-core5-cash-production.spec.ts",
+          "header": "@@ -1,3 +1,4 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "B",
+          "reason": "mainに別HAND_END例外はあるが表示overlay自身のIDを結び付けない。stale overlay誤受入を排除する価値が残る。"
+        },
+        {
+          "file": "tests/e2e/all-live-core5-cash-production.spec.ts",
+          "header": "@@ -565,18 +566,15 @@ async function runVariant(browser: Browser, variant: (typeof CORE5_VARIANTS)[num",
+          "hunk_index_in_file": 2,
+          "disposition": "B",
+          "reason": "mainに別HAND_END例外はあるが表示overlay自身のIDを結び付けない。stale overlay誤受入を排除する価値が残る。"
+        },
+        {
+          "file": "tests/e2e/helpers/nextCashHandState.js",
+          "header": "@@ -0,0 +1,6 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "B",
+          "reason": "mainに別HAND_END例外はあるが表示overlay自身のIDを結び付けない。stale overlay誤受入を排除する価値が残る。"
+        }
+      ],
+      "opaque_preserve_files": [],
+      "opaque_limit": "研究data/report本文は閲覧せずfile/blob metadataのみ。内容を現在品質の証明に使わない。",
+      "required_gate": "採用候補は現main必要差分限定、同SHA回帰/localQA/provider/全CI/配備公開確認。closeは独立保存/依存/freshhead/理由commentをrootが確認してから。",
+      "mutations_by_QM": 0,
+      "new_tests_CI_provider_or_research_runs": 0,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/300"
+    },
+    {
+      "number": 322,
+      "head": "63b4ea15a369534315bca7315dc324d479fce7f7",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fork": "b79198824bb74ca0db9c3d59b9797c3c0a23a887",
+      "base_at_snapshot": "b79198824bb74ca0db9c3d59b9797c3c0a23a887",
+      "files": [
+        "tests/e2e/trial-table-family-unity.spec.ts"
+      ],
+      "numstat": "9\t8\ttests/e2e/trial-table-family-unity.spec.ts",
+      "main_same_files": [],
+      "code_files": [
+        "tests/e2e/trial-table-family-unity.spec.ts"
+      ],
+      "main_presence": [
+        {
+          "path": "tests/e2e/trial-table-family-unity.spec.ts",
+          "main_exists": true,
+          "main_lines": 157
+        }
+      ],
+      "assessed_at_utc": "2026-12-29T00:14:14.500240+00:00",
+      "primary_class": "C",
+      "recommended_action": "代替済みclose候補",
+      "reason": "mainは短timeout・button消失/到達DRAW許容の別実装済み。旧locator置換を重ねる必要なし。",
+      "source_hunks": [
+        {
+          "file": "tests/e2e/trial-table-family-unity.spec.ts",
+          "header": "@@ -78,16 +78,17 @@ test('draw phase keeps the winning-hand cue visible beside the stand-pat action'",
+          "hunk_index_in_file": 1,
+          "disposition": "C",
+          "reason": "mainは短timeout・button消失/到達DRAW許容の別実装済み。旧locator置換を重ねる必要なし。"
+        }
+      ],
+      "opaque_preserve_files": [],
+      "opaque_limit": "研究data/report本文は閲覧せずfile/blob metadataのみ。内容を現在品質の証明に使わない。",
+      "required_gate": "採用候補は現main必要差分限定、同SHA回帰/localQA/provider/全CI/配備公開確認。closeは独立保存/依存/freshhead/理由commentをrootが確認してから。",
+      "mutations_by_QM": 0,
+      "new_tests_CI_provider_or_research_runs": 0,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/322"
+    },
+    {
+      "number": 348,
+      "head": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fork": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+      "base_at_snapshot": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+      "files": [
+        "docs/ai/MGX_IRON_PHASE1_SEQUENTIAL_GATE_CONTRACT.md",
+        "src/rl/__tests__/test_sequential_gate.py",
+        "src/rl/evaluation/sequential_gate.py"
+      ],
+      "numstat": "3\t0\tdocs/ai/MGX_IRON_PHASE1_SEQUENTIAL_GATE_CONTRACT.md\n108\t6\tsrc/rl/__tests__/test_sequential_gate.py\n28\t9\tsrc/rl/evaluation/sequential_gate.py",
+      "main_same_files": [],
+      "code_files": [
+        "src/rl/__tests__/test_sequential_gate.py",
+        "src/rl/evaluation/sequential_gate.py"
+      ],
+      "main_presence": [
+        {
+          "path": "src/rl/__tests__/test_sequential_gate.py",
+          "main_exists": true,
+          "main_lines": 221
+        },
+        {
+          "path": "src/rl/evaluation/sequential_gate.py",
+          "main_exists": true,
+          "main_lines": 342
+        }
+      ],
+      "assessed_at_utc": "2026-12-29T00:14:14.500504+00:00",
+      "primary_class": "D",
+      "recommended_action": "研究保存後close候補",
+      "reason": "数値境界ledger修正は将来の既存eval品質改善候補だが新cell bound方式と分離。現在の製品修理や過去結果の再採点には採用しない。",
+      "source_hunks": [
+        {
+          "file": "src/rl/__tests__/test_sequential_gate.py",
+          "header": "@@ -52,6 +52,15 @@ def rows(config, n, candidate_score, reference_score):",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "新scoreBoundMethod/cell_conservation/統計boundと関連tests。新事前凍結plan・独立reviewが必要、既存planへ遡及適用不可。"
+        },
+        {
+          "file": "src/rl/__tests__/test_sequential_gate.py",
+          "header": "@@ -60,7 +69,7 @@ def rows(config, n, candidate_score, reference_score):",
+          "hunk_index_in_file": 2,
+          "disposition": "D",
+          "reason": "新scoreBoundMethod/cell_conservation/統計boundと関連tests。新事前凍結plan・独立reviewが必要、既存planへ遡及適用不可。"
+        },
+        {
+          "file": "src/rl/__tests__/test_sequential_gate.py",
+          "header": "@@ -69,11 +78,11 @@ def rows(config, n, candidate_score, reference_score):",
+          "hunk_index_in_file": 3,
+          "disposition": "D",
+          "reason": "新scoreBoundMethod/cell_conservation/統計boundと関連tests。新事前凍結plan・独立reviewが必要、既存planへ遡及適用不可。"
+        },
+        {
+          "file": "src/rl/__tests__/test_sequential_gate.py",
+          "header": "@@ -104,6 +113,51 @@ class SequentialGateTest(unittest.TestCase):",
+          "hunk_index_in_file": 4,
+          "disposition": "B-future",
+          "reason": "netとledger整合を維持したscore計算の丸め境界修正。synthetic exact-boundary/真のmismatch回帰をセットで将来候補化。過去eval原本を再判定しない。"
+        },
+        {
+          "file": "src/rl/__tests__/test_sequential_gate.py",
+          "header": "@@ -216,6 +270,54 @@ class SequentialGateTest(unittest.TestCase):",
+          "hunk_index_in_file": 5,
+          "disposition": "D",
+          "reason": "新scoreBoundMethod/cell_conservation/統計boundと関連tests。新事前凍結plan・独立reviewが必要、既存planへ遡及適用不可。"
+        },
+        {
+          "file": "src/rl/evaluation/sequential_gate.py",
+          "header": "@@ -73,6 +73,8 @@ def _conservation_bounds(cell: dict, hands: int) -> tuple[float, float]:",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "新scoreBoundMethod/cell_conservation/統計boundと関連tests。新事前凍結plan・独立reviewが必要、既存planへ遡及適用不可。"
+        },
+        {
+          "file": "src/rl/evaluation/sequential_gate.py",
+          "header": "@@ -170,10 +172,6 @@ def _validate_rows(plan: dict, rows: dict[str, list[dict]]) -> tuple[int, dict]:",
+          "hunk_index_in_file": 2,
+          "disposition": "B-future",
+          "reason": "netとledger整合を維持したscore計算の丸め境界修正。synthetic exact-boundary/真のmismatch回帰をセットで将来候補化。過去eval原本を再判定しない。"
+        },
+        {
+          "file": "src/rl/evaluation/sequential_gate.py",
+          "header": "@@ -195,6 +193,13 @@ def _validate_rows(plan: dict, rows: dict[str, list[dict]]) -> tuple[int, dict]:",
+          "hunk_index_in_file": 3,
+          "disposition": "B-future",
+          "reason": "netとledger整合を維持したscore計算の丸め境界修正。synthetic exact-boundary/真のmismatch回帰をセットで将来候補化。過去eval原本を再判定しない。"
+        },
+        {
+          "file": "src/rl/evaluation/sequential_gate.py",
+          "header": "@@ -244,13 +249,24 @@ def _estimate(plan: dict, grouped: dict, n: int, metric: str) -> dict:",
+          "hunk_index_in_file": 4,
+          "disposition": "D",
+          "reason": "新scoreBoundMethod/cell_conservation/統計boundと関連tests。新事前凍結plan・独立reviewが必要、既存planへ遡及適用不可。"
+        },
+        {
+          "file": "src/rl/evaluation/sequential_gate.py",
+          "header": "@@ -259,6 +275,9 @@ def _estimate(plan: dict, grouped: dict, n: int, metric: str) -> dict:",
+          "hunk_index_in_file": 5,
+          "disposition": "D",
+          "reason": "新scoreBoundMethod/cell_conservation/統計boundと関連tests。新事前凍結plan・独立reviewが必要、既存planへ遡及適用不可。"
+        }
+      ],
+      "opaque_preserve_files": [
+        "docs/ai/MGX_IRON_PHASE1_SEQUENTIAL_GATE_CONTRACT.md"
+      ],
+      "opaque_limit": "研究data/report本文は閲覧せずfile/blob metadataのみ。内容を現在品質の証明に使わない。",
+      "required_gate": "採用候補は現main必要差分限定、同SHA回帰/localQA/provider/全CI/配備公開確認。closeは独立保存/依存/freshhead/理由commentをrootが確認してから。",
+      "mutations_by_QM": 0,
+      "new_tests_CI_provider_or_research_runs": 0,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/348"
+    },
+    {
+      "number": 353,
+      "head": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fork": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+      "base_at_snapshot": "810ad6f748c856769d4c3371b7717ef12b6d2ce2",
+      "files": [
+        "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+        "src/rl/evaluation/run_frozen_badugi_eval.py"
+      ],
+      "numstat": "15\t0\tsrc/rl/__tests__/test_run_frozen_badugi_eval.py\n22\t0\tsrc/rl/evaluation/run_frozen_badugi_eval.py",
+      "main_same_files": [],
+      "code_files": [
+        "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+        "src/rl/evaluation/run_frozen_badugi_eval.py"
+      ],
+      "main_presence": [
+        {
+          "path": "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+          "main_exists": true,
+          "main_lines": 159
+        },
+        {
+          "path": "src/rl/evaluation/run_frozen_badugi_eval.py",
+          "main_exists": true,
+          "main_lines": 515
+        }
+      ],
+      "assessed_at_utc": "2026-12-29T00:14:14.500705+00:00",
+      "primary_class": "D",
+      "recommended_action": "研究保存/研究再開前の必須課題として移管",
+      "reason": "training trace scanはmain未反映。将来の評価独立性に有益だが実データ未閲覧、現在のモデル採用には接続しない。",
+      "source_hunks": [
+        {
+          "file": "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+          "header": "@@ -130,6 +130,21 @@ class FrozenBadugiRunnerTest(unittest.TestCase):",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "training trace scanはmain未反映。将来の評価独立性に有益だが実データ未閲覧、現在のモデル採用には接続しない。"
+        },
+        {
+          "file": "src/rl/evaluation/run_frozen_badugi_eval.py",
+          "header": "@@ -163,6 +163,7 @@ def audit_seed_history(root: Path, scheduled: dict[str, list[int]],",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "training trace scanはmain未反映。将来の評価独立性に有益だが実データ未閲覧、現在のモデル採用には接続しない。"
+        },
+        {
+          "file": "src/rl/evaluation/run_frozen_badugi_eval.py",
+          "header": "@@ -178,6 +179,25 @@ def audit_seed_history(root: Path, scheduled: dict[str, list[int]],",
+          "hunk_index_in_file": 2,
+          "disposition": "D",
+          "reason": "training trace scanはmain未反映。将来の評価独立性に有益だが実データ未閲覧、現在のモデル採用には接続しない。"
+        },
+        {
+          "file": "src/rl/evaluation/run_frozen_badugi_eval.py",
+          "header": "@@ -186,6 +206,8 @@ def audit_seed_history(root: Path, scheduled: dict[str, list[int]],",
+          "hunk_index_in_file": 3,
+          "disposition": "D",
+          "reason": "training trace scanはmain未反映。将来の評価独立性に有益だが実データ未閲覧、現在のモデル採用には接続しない。"
+        }
+      ],
+      "opaque_preserve_files": [],
+      "opaque_limit": "研究data/report本文は閲覧せずfile/blob metadataのみ。内容を現在品質の証明に使わない。",
+      "required_gate": "採用候補は現main必要差分限定、同SHA回帰/localQA/provider/全CI/配備公開確認。closeは独立保存/依存/freshhead/理由commentをrootが確認してから。",
+      "mutations_by_QM": 0,
+      "new_tests_CI_provider_or_research_runs": 0,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/353"
+    },
+    {
+      "number": 408,
+      "head": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fork": "2a618d2756c9d021d5c0ed0c6da92e320a4f9b52",
+      "base_at_snapshot": "2a618d2756c9d021d5c0ed0c6da92e320a4f9b52",
+      "files": [
+        "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+        "src/rl/evaluation/run_frozen_badugi_eval.py"
+      ],
+      "numstat": "24\t0\tsrc/rl/__tests__/test_run_frozen_badugi_eval.py\n22\t0\tsrc/rl/evaluation/run_frozen_badugi_eval.py",
+      "main_same_files": [],
+      "code_files": [
+        "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+        "src/rl/evaluation/run_frozen_badugi_eval.py"
+      ],
+      "main_presence": [
+        {
+          "path": "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+          "main_exists": true,
+          "main_lines": 159
+        },
+        {
+          "path": "src/rl/evaluation/run_frozen_badugi_eval.py",
+          "main_exists": true,
+          "main_lines": 515
+        }
+      ],
+      "assessed_at_utc": "2026-12-29T00:14:14.500871+00:00",
+      "primary_class": "D",
+      "recommended_action": "研究保存/研究再開前の必須課題として移管",
+      "reason": "session→controller deck strideの跨hand alias検知はmain未反映。将来preflight用で現在のモデル強さ認定ではない。",
+      "source_hunks": [
+        {
+          "file": "src/rl/__tests__/test_run_frozen_badugi_eval.py",
+          "header": "@@ -54,6 +54,30 @@ def inputs():",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "session→controller deck strideの跨hand alias検知はmain未反映。将来preflight用で現在のモデル強さ認定ではない。"
+        },
+        {
+          "file": "src/rl/evaluation/run_frozen_badugi_eval.py",
+          "header": "@@ -29,6 +29,7 @@ GROUPS = tuple(f'{seats}/{occupied}-{mode}' for mode in (\"cash\", \"mtt\")",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "session→controller deck strideの跨hand alias検知はmain未反映。将来preflight用で現在のモデル強さ認定ではない。"
+        },
+        {
+          "file": "src/rl/evaluation/run_frozen_badugi_eval.py",
+          "header": "@@ -55,6 +56,26 @@ def expected_cells() -> dict[str, dict]:",
+          "hunk_index_in_file": 2,
+          "disposition": "D",
+          "reason": "session→controller deck strideの跨hand alias検知はmain未反映。将来preflight用で現在のモデル強さ認定ではない。"
+        },
+        {
+          "file": "src/rl/evaluation/run_frozen_badugi_eval.py",
+          "header": "@@ -102,6 +123,7 @@ def validate_preflight(plan: dict, manifests: dict[str, dict],",
+          "hunk_index_in_file": 3,
+          "disposition": "D",
+          "reason": "session→controller deck strideの跨hand alias検知はmain未反映。将来preflight用で現在のモデル強さ認定ではない。"
+        }
+      ],
+      "opaque_preserve_files": [],
+      "opaque_limit": "研究data/report本文は閲覧せずfile/blob metadataのみ。内容を現在品質の証明に使わない。",
+      "required_gate": "採用候補は現main必要差分限定、同SHA回帰/localQA/provider/全CI/配備公開確認。closeは独立保存/依存/freshhead/理由commentをrootが確認してから。",
+      "mutations_by_QM": 0,
+      "new_tests_CI_provider_or_research_runs": 0,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/408"
+    },
+    {
+      "number": 263,
+      "head": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fork": "c03ae0b47504a7960d5b3416829b1bd290824b5d",
+      "base_at_snapshot": "c03ae0b47504a7960d5b3416829b1bd290824b5d",
+      "files": [
+        ".github/workflows/deploy-mgx-prod-01.yml",
+        "docs/ai/MGX_10GAME_BOARD_STUD_F03_LIVE_AUDIT_20261028.md",
+        "docs/ai/MGX_10GAME_RUNTIME_READINESS_20261027.md",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--346ee-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--725b1-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--a026a-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--ac988-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--ca492-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--d03e2-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--f5066-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-runtime-20261027/raw/.last-run.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-bad-830af-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-bad-bc73d-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-1b4e2-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-388d1-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-42702-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-b02dc-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-flh-4fc05-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-flh-ce20a-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-nlh-ec425-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-nlh-fd95a-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-27094-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-2e253-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-79f66-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-ee397-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-raz-84c0f-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-raz-f8408-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-00842-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-7e7ad-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-ab6c4-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-f6ccb-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/readiness/ten-game-20-runtime-20261027.json",
+        "reports/readiness/ten-game-board-stud-fixtures-20261027.json",
+        "scripts/summarize-mgx-inference-evidence.mjs",
+        "src/ai/__tests__/onnxPolicyAdapter.test.js",
+        "src/ai/__tests__/onnxPolicyAdapterInference.test.js",
+        "src/ai/onnxPolicyAdapter.js",
+        "tests/e2e/board-stud-f03-live-trace.spec.ts",
+        "tests/e2e/cpu-inference-evidence.spec.ts"
+      ],
+      "numstat": "17\t13\t.github/workflows/deploy-mgx-prod-01.yml\n33\t0\tdocs/ai/MGX_10GAME_BOARD_STUD_F03_LIVE_AUDIT_20261028.md\n38\t0\tdocs/ai/MGX_10GAME_RUNTIME_READINESS_20261027.md\n60\t0\treports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--346ee-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json\n61\t0\treports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--725b1-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json\n61\t0\treports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--a026a-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json\n61\t0\treports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--ac988-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json\n61\t0\treports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--ca492-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json\n60\t0\treports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--d03e2-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json\n60\t0\treports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--f5066-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json\n4\t0\treports/10game-runtime-20261027/raw/.last-run.json\n85\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-bad-830af-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n107\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-bad-bc73d-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n74\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-1b4e2-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n118\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-388d1-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n118\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-42702-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n118\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-b02dc-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-flh-4fc05-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-flh-ce20a-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-nlh-ec425-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-nlh-fd95a-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-27094-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-2e253-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-79f66-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-ee397-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-raz-84c0f-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-raz-f8408-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-00842-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-7e7ad-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-ab6c4-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n19\t0\treports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-f6ccb-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json\n1268\t0\treports/readiness/ten-game-20-runtime-20261027.json\n531\t0\treports/readiness/ten-game-board-stud-fixtures-20261027.json\n11\t1\tscripts/summarize-mgx-inference-evidence.mjs\n51\t2\tsrc/ai/__tests__/onnxPolicyAdapter.test.js\n30\t0\tsrc/ai/__tests__/onnxPolicyAdapterInference.test.js\n40\t13\tsrc/ai/onnxPolicyAdapter.js\n55\t0\ttests/e2e/board-stud-f03-live-trace.spec.ts\n7\t2\ttests/e2e/cpu-inference-evidence.spec.ts",
+      "main_same_files": [],
+      "code_files": [
+        ".github/workflows/deploy-mgx-prod-01.yml",
+        "scripts/summarize-mgx-inference-evidence.mjs",
+        "src/ai/__tests__/onnxPolicyAdapter.test.js",
+        "src/ai/__tests__/onnxPolicyAdapterInference.test.js",
+        "src/ai/onnxPolicyAdapter.js",
+        "tests/e2e/board-stud-f03-live-trace.spec.ts",
+        "tests/e2e/cpu-inference-evidence.spec.ts"
+      ],
+      "main_presence": [
+        {
+          "path": ".github/workflows/deploy-mgx-prod-01.yml",
+          "main_exists": true,
+          "main_lines": 664
+        },
+        {
+          "path": "src/ai/__tests__/onnxPolicyAdapter.test.js",
+          "main_exists": true,
+          "main_lines": 282
+        },
+        {
+          "path": "src/ai/__tests__/onnxPolicyAdapterInference.test.js",
+          "main_exists": true,
+          "main_lines": 229
+        },
+        {
+          "path": "src/ai/onnxPolicyAdapter.js",
+          "main_exists": true,
+          "main_lines": 411
+        },
+        {
+          "path": "tests/e2e/board-stud-f03-live-trace.spec.ts",
+          "main_exists": false,
+          "main_lines": 0
+        },
+        {
+          "path": "tests/e2e/cpu-inference-evidence.spec.ts",
+          "main_exists": true,
+          "main_lines": 64
+        }
+      ],
+      "assessed_at_utc": "2026-12-29T00:14:14.501268+00:00",
+      "primary_class": "D",
+      "recommended_action": "現製品採用せず研究保存close候補",
+      "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。",
+      "source_hunks": [
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -39,8 +39,7 @@ jobs:",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -108,8 +107,8 @@ jobs:",
+          "hunk_index_in_file": 2,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -137,7 +136,7 @@ jobs:",
+          "hunk_index_in_file": 3,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -164,7 +163,7 @@ jobs:",
+          "hunk_index_in_file": 4,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -190,8 +189,8 @@ jobs:",
+          "hunk_index_in_file": 5,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -233,7 +232,7 @@ jobs:",
+          "hunk_index_in_file": 6,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -356,7 +355,8 @@ jobs:",
+          "hunk_index_in_file": 7,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -370,6 +370,8 @@ jobs:",
+          "hunk_index_in_file": 8,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -399,8 +401,8 @@ jobs:",
+          "hunk_index_in_file": 9,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": ".github/workflows/deploy-mgx-prod-01.yml",
+          "header": "@@ -464,7 +466,9 @@ jobs:",
+          "hunk_index_in_file": 10,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "scripts/summarize-mgx-inference-evidence.mjs",
+          "header": "@@ -6,7 +6,7 @@ import {parseArgs} from 'node:util';",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "scripts/summarize-mgx-inference-evidence.mjs",
+          "header": "@@ -47,6 +47,16 @@ for (const file of (await files(resolve(values.input))).sort()) {",
+          "hunk_index_in_file": 2,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "src/ai/__tests__/onnxPolicyAdapter.test.js",
+          "header": "@@ -5,6 +5,7 @@ import {",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "src/ai/__tests__/onnxPolicyAdapter.test.js",
+          "header": "@@ -173,6 +174,7 @@ describe(\"onnxPolicyAdapter Badugi schema\", () => {",
+          "hunk_index_in_file": 2,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "src/ai/__tests__/onnxPolicyAdapter.test.js",
+          "header": "@@ -180,13 +182,17 @@ describe(\"onnxPolicyAdapter Badugi schema\", () => {",
+          "hunk_index_in_file": 3,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "src/ai/__tests__/onnxPolicyAdapter.test.js",
+          "header": "@@ -218,6 +224,7 @@ describe(\"onnxPolicyAdapter Badugi schema\", () => {",
+          "hunk_index_in_file": 4,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "src/ai/__tests__/onnxPolicyAdapter.test.js",
+          "header": "@@ -226,11 +233,30 @@ describe(\"onnxPolicyAdapter Badugi schema\", () => {",
+          "hunk_index_in_file": 5,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "src/ai/__tests__/onnxPolicyAdapter.test.js",
+          "header": "@@ -244,6 +270,29 @@ describe(\"onnxPolicyAdapter Badugi schema\", () => {",
+          "hunk_index_in_file": 6,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "src/ai/__tests__/onnxPolicyAdapterInference.test.js",
+          "header": "@@ -24,6 +24,10 @@ vi.mock(\"../onnxExecutor.js\", () => ({",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "src/ai/__tests__/onnxPolicyAdapterInference.test.js",
+          "header": "@@ -78,6 +82,32 @@ describe(\"onnxPolicyAdapter inference fallback\", () => {",
+          "hunk_index_in_file": 2,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "src/ai/onnxPolicyAdapter.js",
+          "header": "@@ -77,6 +77,7 @@ export function buildDrawOnnxFeatures(entry, payload = {}) {",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "missingBoardStudInferenceInputs failclosed部分は将来接続前の防御候補。chipUnit/position/street再正規化部分はweights来歴・全slot parity Gate未達で不採用。分離必須。"
+        },
+        {
+          "file": "src/ai/onnxPolicyAdapter.js",
+          "header": "@@ -93,16 +94,18 @@ export function buildBoardBetOnnxFeatures(entry, payload = {}) {",
+          "hunk_index_in_file": 2,
+          "disposition": "D",
+          "reason": "missingBoardStudInferenceInputs failclosed部分は将来接続前の防御候補。chipUnit/position/street再正規化部分はweights来歴・全slot parity Gate未達で不採用。分離必須。"
+        },
+        {
+          "file": "src/ai/onnxPolicyAdapter.js",
+          "header": "@@ -127,13 +130,18 @@ export function buildBoardBetOnnxFeatures(entry, payload = {}) {",
+          "hunk_index_in_file": 3,
+          "disposition": "D",
+          "reason": "missingBoardStudInferenceInputs failclosed部分は将来接続前の防御候補。chipUnit/position/street再正規化部分はweights来歴・全slot parity Gate未達で不採用。分離必須。"
+        },
+        {
+          "file": "src/ai/onnxPolicyAdapter.js",
+          "header": "@@ -143,14 +151,14 @@ export function buildStudBetOnnxFeatures(entry, payload = {}) {",
+          "hunk_index_in_file": 4,
+          "disposition": "D",
+          "reason": "missingBoardStudInferenceInputs failclosed部分は将来接続前の防御候補。chipUnit/position/street再正規化部分はweights来歴・全slot parity Gate未達で不採用。分離必須。"
+        },
+        {
+          "file": "src/ai/onnxPolicyAdapter.js",
+          "header": "@@ -167,6 +175,21 @@ export function buildStudBetOnnxFeatures(entry, payload = {}) {",
+          "hunk_index_in_file": 5,
+          "disposition": "D",
+          "reason": "missingBoardStudInferenceInputs failclosed部分は将来接続前の防御候補。chipUnit/position/street再正規化部分はweights来歴・全slot parity Gate未達で不採用。分離必須。"
+        },
+        {
+          "file": "src/ai/onnxPolicyAdapter.js",
+          "header": "@@ -176,9 +199,13 @@ function buildBetFeatures(entry, payload) {",
+          "hunk_index_in_file": 6,
+          "disposition": "D",
+          "reason": "missingBoardStudInferenceInputs failclosed部分は将来接続前の防御候補。chipUnit/position/street再正規化部分はweights来歴・全slot parity Gate未達で不採用。分離必須。"
+        },
+        {
+          "file": "tests/e2e/board-stud-f03-live-trace.spec.ts",
+          "header": "@@ -0,0 +1,55 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        },
+        {
+          "file": "tests/e2e/cpu-inference-evidence.spec.ts",
+          "header": "@@ -5,8 +5,13 @@ import {clickHeroAction} from './helpers/clickHeroAction';",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "failclosed guardは将来接続前に再利用可能。chipUnit/position/street再正規化は現在active weightsの来歴/全slot parity未確定のまま採用不可。"
+        }
+      ],
+      "opaque_preserve_files": [
+        "docs/ai/MGX_10GAME_BOARD_STUD_F03_LIVE_AUDIT_20261028.md",
+        "docs/ai/MGX_10GAME_RUNTIME_READINESS_20261027.md",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--346ee-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--725b1-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--a026a-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--ac988-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--ca492-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--d03e2-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-f03-live-20261027/raw/board-stud-f03-live-trace--f5066-ting-snapshot-for-F03-audit-badugi-flow/f03-live-snapshot.json",
+        "reports/10game-runtime-20261027/raw/.last-run.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-bad-830af-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-bad-bc73d-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-1b4e2-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-388d1-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-42702-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-deu-b02dc-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-flh-4fc05-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-flh-ce20a-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-nlh-ec425-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-nlh-fd95a-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-27094-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-2e253-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-79f66-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-plo-ee397-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-raz-84c0f-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-raz-f8408-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-00842-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-7e7ad-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-ab6c4-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/10game-runtime-20261027/raw/cpu-inference-evidence-stu-f6ccb-coped-CPU-decision-evidence-badugi-flow/inference-evidence.json",
+        "reports/readiness/ten-game-20-runtime-20261027.json",
+        "reports/readiness/ten-game-board-stud-fixtures-20261027.json"
+      ],
+      "opaque_limit": "研究data/report本文は閲覧せずfile/blob metadataのみ。内容を現在品質の証明に使わない。",
+      "required_gate": "採用候補は現main必要差分限定、同SHA回帰/localQA/provider/全CI/配備公開確認。closeは独立保存/依存/freshhead/理由commentをrootが確認してから。",
+      "mutations_by_QM": 0,
+      "new_tests_CI_provider_or_research_runs": 0,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/263"
+    },
+    {
+      "number": 265,
+      "head": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fork": "43b9ead7a7dbd5ccbb6b9e46f17be3529dae3771",
+      "base_at_snapshot": "43b9ead7a7dbd5ccbb6b9e46f17be3529dae3771",
+      "files": [
+        "docs/ai/MGX_10GAME_F03_LIVE_BETTING_CONTEXT_20261028.md",
+        "src/games/nlh/NLHGameController.js",
+        "src/rl/__tests__/tenGameLiveBettingContext.test.js",
+        "src/rl/tenGameLiveBettingContext.js"
+      ],
+      "numstat": "19\t0\tdocs/ai/MGX_10GAME_F03_LIVE_BETTING_CONTEXT_20261028.md\n6\t0\tsrc/games/nlh/NLHGameController.js\n192\t0\tsrc/rl/__tests__/tenGameLiveBettingContext.test.js\n115\t0\tsrc/rl/tenGameLiveBettingContext.js",
+      "main_same_files": [],
+      "code_files": [
+        "src/games/nlh/NLHGameController.js",
+        "src/rl/__tests__/tenGameLiveBettingContext.test.js",
+        "src/rl/tenGameLiveBettingContext.js"
+      ],
+      "main_presence": [
+        {
+          "path": "src/games/nlh/NLHGameController.js",
+          "main_exists": true,
+          "main_lines": 696
+        },
+        {
+          "path": "src/rl/__tests__/tenGameLiveBettingContext.test.js",
+          "main_exists": false,
+          "main_lines": 0
+        },
+        {
+          "path": "src/rl/tenGameLiveBettingContext.js",
+          "main_exists": false,
+          "main_lines": 0
+        }
+      ],
+      "assessed_at_utc": "2026-12-29T00:14:14.501668+00:00",
+      "primary_class": "D",
+      "recommended_action": "現製品採用せず研究保存close候補",
+      "reason": "read-only context producer自体がmainに無くreadyForModel=false。新controller counterも未接続producerのためだけでは現在必要性が弱い。",
+      "source_hunks": [
+        {
+          "file": "src/games/nlh/NLHGameController.js",
+          "header": "@@ -88,6 +88,7 @@ export class NLHGameController {",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "read-only context producer自体がmainに無くreadyForModel=false。新controller counterも未接続producerのためだけでは現在必要性が弱い。"
+        },
+        {
+          "file": "src/games/nlh/NLHGameController.js",
+          "header": "@@ -194,6 +195,7 @@ export class NLHGameController {",
+          "hunk_index_in_file": 2,
+          "disposition": "D",
+          "reason": "read-only context producer自体がmainに無くreadyForModel=false。新controller counterも未接続producerのためだけでは現在必要性が弱い。"
+        },
+        {
+          "file": "src/games/nlh/NLHGameController.js",
+          "header": "@@ -422,6 +424,9 @@ export class NLHGameController {",
+          "hunk_index_in_file": 3,
+          "disposition": "D",
+          "reason": "read-only context producer自体がmainに無くreadyForModel=false。新controller counterも未接続producerのためだけでは現在必要性が弱い。"
+        },
+        {
+          "file": "src/games/nlh/NLHGameController.js",
+          "header": "@@ -576,6 +581,7 @@ export class NLHGameController {",
+          "hunk_index_in_file": 4,
+          "disposition": "D",
+          "reason": "read-only context producer自体がmainに無くreadyForModel=false。新controller counterも未接続producerのためだけでは現在必要性が弱い。"
+        },
+        {
+          "file": "src/rl/__tests__/tenGameLiveBettingContext.test.js",
+          "header": "@@ -0,0 +1,192 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "read-only context producer自体がmainに無くreadyForModel=false。新controller counterも未接続producerのためだけでは現在必要性が弱い。"
+        },
+        {
+          "file": "src/rl/tenGameLiveBettingContext.js",
+          "header": "@@ -0,0 +1,115 @@",
+          "hunk_index_in_file": 1,
+          "disposition": "D",
+          "reason": "read-only context producer自体がmainに無くreadyForModel=false。新controller counterも未接続producerのためだけでは現在必要性が弱い。"
+        }
+      ],
+      "opaque_preserve_files": [
+        "docs/ai/MGX_10GAME_F03_LIVE_BETTING_CONTEXT_20261028.md"
+      ],
+      "opaque_limit": "研究data/report本文は閲覧せずfile/blob metadataのみ。内容を現在品質の証明に使わない。",
+      "required_gate": "採用候補は現main必要差分限定、同SHA回帰/localQA/provider/全CI/配備公開確認。closeは独立保存/依存/freshhead/理由commentをrootが確認してから。",
+      "mutations_by_QM": 0,
+      "new_tests_CI_provider_or_research_runs": 0,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/265"
+    }
+  ]
+}

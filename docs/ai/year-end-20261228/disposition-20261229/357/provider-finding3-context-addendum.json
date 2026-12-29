@@ -1,0 +1,8 @@
+{
+  "head": "d1290f8455bdbc5ae5ee9c42865b86eab3d9675b",
+  "path": "src/ui/personalResults/__tests__/badugiFinalDraw.test.js",
+  "sha256": "5411c2e415b8e381df34be931b2c139b1df26428ccddd325e9fb7c4d9f29ead6",
+  "unchanged_assertions_lines25_39": "  it(\"finds a close choice and reports a loss from the best modeled action\", () => {\n    const result = evaluateFinalDraw({\n      cards: [\"AS\", \"3H\", \"QD\", \"4C\"], pot: 2, range: \"low\", opponentDraw: 0,\n    });\n    expect(result.actions).toHaveLength(5);\n    expect(result.actions[0].loss).toBe(0);\n    expect(result.actions[1].loss).toBeGreaterThan(0);\n    expect(result.actions[1].loss).toBeLessThan(CLOSE_EV);\n    expect(result.actions.at(-1).loss).toBeCloseTo(result.actions[0].ev - result.actions.at(-1).ev);\n    expect(summarizeFinalDrawAttempts([\n      { loss: 0.004, confidence: \"high\" }, { loss: 0.1, confidence: \"high\" },\n    ])).toMatchObject({ closeChoices: 1, highConfidenceMisses: 1, count: 2 });\n  });\n\n  it(\"keeps holdout hands separate and rejects invalid card assumptions\", () => {",
+  "reason": "provider saw full changed hunk but omitted unchanged tail; existing CLOSE_EV bound retained and same-head17 unit tests pass",
+  "extra_provider_or_QA_runs": 0
+}

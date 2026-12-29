@@ -1,0 +1,99 @@
+[
+  {
+    "step": "runtime",
+    "exit": 0,
+    "log_sha256": "b36f7c4d8fb16d88a0a85cf2795a20c609a2f0db7a037dbe37caf5e02fff801e",
+    "counts": []
+  },
+  {
+    "step": "install",
+    "exit": 0,
+    "log_sha256": "f1151f0cfef66f09757afa39d622f29097bf384406ad7b3ad183ccfa379c9c75",
+    "counts": []
+  },
+  {
+    "step": "rank-boundary-unit",
+    "exit": 0,
+    "log_sha256": "c392575f51dd1c64ebb0d8e5fd19c26f985e07931942c9fb9d013e83a829609e",
+    "counts": [
+      " Test Files  2 passed (2)",
+      "      Tests  17 passed (17)"
+    ]
+  },
+  {
+    "step": "lint",
+    "exit": 0,
+    "log_sha256": "59165ff43564c34d756080ac3bd57a25e60451552c32f5ecd1430c0230278316",
+    "counts": [
+      "\u2716 3 problems (0 errors, 3 warnings)"
+    ]
+  },
+  {
+    "step": "build",
+    "exit": 0,
+    "log_sha256": "e0d2389c2f2242a2f916f4b3b4c0bef5989579b43814eef2781ad3c8955b346a",
+    "counts": []
+  },
+  {
+    "step": "onnx-build",
+    "exit": 0,
+    "log_sha256": "d936db8a066a52d3d514bf7a34a7c32ff1c745734029bdc8cead8a04ac52bedc",
+    "counts": []
+  },
+  {
+    "step": "tier1",
+    "exit": 0,
+    "log_sha256": "b05f68b5264f7a5e6c40b28aba77f11800d96a87772bb5939c44d8b432a4b11c",
+    "counts": [
+      " Test Files  396 passed (396)",
+      "      Tests  3019 passed | 1 skipped (3020)"
+    ]
+  },
+  {
+    "step": "safety",
+    "exit": 0,
+    "log_sha256": "e0feddc68b09aa7ce3188be10a7afea3e3149679aeab00159b841ffa6a92b01b",
+    "counts": [
+      " Test Files  1 passed (1)",
+      "      Tests  50 passed (50)",
+      " Test Files  2 passed (2)",
+      "      Tests  54 passed (54)",
+      " Test Files  2 passed (2)",
+      "      Tests  65 passed (65)",
+      " Test Files  8 passed (8)",
+      "      Tests  66 passed (66)"
+    ]
+  },
+  {
+    "step": "parser",
+    "exit": 0,
+    "log_sha256": "436f6556cf7be47b096dbc5d0f40b074a4183d952dc52ef1d8d67d905646064c",
+    "counts": [
+      "# tests 11",
+      "# pass 11",
+      "# fail 0"
+    ]
+  },
+  {
+    "step": "production-audit",
+    "exit": 0,
+    "log_sha256": "70d27d1476cdf20c410664354e70f8ba5e8fc959c9ce1a3630c4402f69a18378",
+    "counts": [
+      "Audited 54 locked production packages: 0 known advisories."
+    ]
+  },
+  {
+    "step": "full-audit",
+    "exit": 0,
+    "log_sha256": "e865927553e8098f3619ad0209a756674e0d6a3d2e3e27db53ce003b2bb3f922",
+    "counts": [
+      "Audited 402 locked packages: 0 known advisories."
+    ]
+  },
+  {
+    "step": "diff-check",
+    "exit": 0,
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "counts": []
+  }
+]

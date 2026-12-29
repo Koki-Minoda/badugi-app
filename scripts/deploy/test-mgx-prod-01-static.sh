@@ -93,3 +93,5 @@ grep -q 'X-Content-Type-Options' infra/nginx/mgx-poker.com-ssl.conf.example
 echo "deploy static safety: PASS"
 
 node --test scripts/deploy/release-identity.test.mjs
+
+node --test scripts/deploy/production-concurrency.test.mjs

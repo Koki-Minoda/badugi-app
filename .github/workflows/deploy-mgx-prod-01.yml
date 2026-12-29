@@ -564,6 +564,9 @@ jobs:
           retention-days: 30
 
   deploy:
+    concurrency:
+      group: mgx-production-live
+      cancel-in-progress: false
     needs:
       - quality
       - learning-qa

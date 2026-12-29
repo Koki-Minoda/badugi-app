@@ -96,7 +96,8 @@ for (const mobile of [false, true]) test(`open hand line blocks auto-next on ${m
   await invokeE2E(page, 'resolveHandNow');
   const result = page.getByTestId('hand-result-overlay');
   await expect(result).toBeVisible();
-  await expect(sheet.locator('li').first()).toHaveText(firstRecordedAction);
+  // Match the same rendered text representation captured above.
+  await expect(sheet.locator('li').first()).toHaveText(firstRecordedAction, {useInnerText: true});
   const handId = await result.getAttribute('data-hand-id');
   expect(handId).toBeTruthy();
   const autoNext = page.getByTestId('hand-result-auto-next');

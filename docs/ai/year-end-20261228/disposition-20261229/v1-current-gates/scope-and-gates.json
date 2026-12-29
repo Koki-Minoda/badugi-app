@@ -1,0 +1,731 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+  "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+  "preparedAt": "2026-12-29T16:25:46.513676+00:00",
+  "projectionPreparedAt": "2026-12-29T18:06:21.042683+00:00",
+  "scopeType": "STATIC_CODE_ONLY_NOT_EXPOSURE_OR_GATE_CERTIFICATION",
+  "entries": [
+    {
+      "variantId": "B01",
+      "appId": "nlh",
+      "game": "NLH",
+      "mode": "cash",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_public_ring_catalog",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/games/config/variantAvailability.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "Static product catalog only, not current public visibility or gameplay certification"
+    },
+    {
+      "variantId": "B01",
+      "appId": "nlh",
+      "game": "NLH",
+      "mode": "tournament",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "not_in_scoped_career_selector_generic_mtt_unverified",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentUnlocks.js#L3",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/TournamentHubScreen.jsx#L394",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentStages.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/tournament/domain/tournamentRepository.js"
+      ],
+      "limits": "Five Career menu variants only; generic MTT/actual config/controller mapping is not established. Menus alone do not prove playable or unsupported MTT"
+    },
+    {
+      "variantId": "B01",
+      "appId": "nlh",
+      "game": "NLH",
+      "mode": "mix",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_existing_mixed_presets",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/proPresets.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/mixedProfiles.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "D02 occurs in Triple Draw Sampler; preset presence does not prove unlocked routing/rotation/settlement"
+    },
+    {
+      "variantId": "B01",
+      "appId": "nlh",
+      "game": "NLH",
+      "mode": "p2p",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "api_explicitly_rejects_current_variant",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/FriendMatchSetupScreen.jsx#L405",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/api/p2p.py#L185",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/p2p/manager.py#L247"
+      ],
+      "limits": "Only Badugi/A5TD/27TD allowed; other Core returns unsupported_variant HTTP422 by source, no live request made. Not a whole-Gate N/A judgment"
+    },
+    {
+      "variantId": "B05",
+      "appId": "plo",
+      "game": "PLO",
+      "mode": "cash",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_public_ring_catalog",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/games/config/variantAvailability.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "Static product catalog only, not current public visibility or gameplay certification"
+    },
+    {
+      "variantId": "B05",
+      "appId": "plo",
+      "game": "PLO",
+      "mode": "tournament",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "not_in_scoped_career_selector_generic_mtt_unverified",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentUnlocks.js#L3",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/TournamentHubScreen.jsx#L394",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentStages.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/tournament/domain/tournamentRepository.js"
+      ],
+      "limits": "Five Career menu variants only; generic MTT/actual config/controller mapping is not established. Menus alone do not prove playable or unsupported MTT"
+    },
+    {
+      "variantId": "B05",
+      "appId": "plo",
+      "game": "PLO",
+      "mode": "mix",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_existing_mixed_presets",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/proPresets.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/mixedProfiles.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "D02 occurs in Triple Draw Sampler; preset presence does not prove unlocked routing/rotation/settlement"
+    },
+    {
+      "variantId": "B05",
+      "appId": "plo",
+      "game": "PLO",
+      "mode": "p2p",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "api_explicitly_rejects_current_variant",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/FriendMatchSetupScreen.jsx#L405",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/api/p2p.py#L185",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/p2p/manager.py#L247"
+      ],
+      "limits": "Only Badugi/A5TD/27TD allowed; other Core returns unsupported_variant HTTP422 by source, no live request made. Not a whole-Gate N/A judgment"
+    },
+    {
+      "variantId": "B09",
+      "appId": "flo8",
+      "game": "FLO8",
+      "mode": "cash",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_public_ring_catalog",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/games/config/variantAvailability.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "Static product catalog only, not current public visibility or gameplay certification"
+    },
+    {
+      "variantId": "B09",
+      "appId": "flo8",
+      "game": "FLO8",
+      "mode": "tournament",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "not_in_scoped_career_selector_generic_mtt_unverified",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentUnlocks.js#L3",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/TournamentHubScreen.jsx#L394",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentStages.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/tournament/domain/tournamentRepository.js"
+      ],
+      "limits": "Five Career menu variants only; generic MTT/actual config/controller mapping is not established. Menus alone do not prove playable or unsupported MTT"
+    },
+    {
+      "variantId": "B09",
+      "appId": "flo8",
+      "game": "FLO8",
+      "mode": "mix",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_existing_mixed_presets",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/proPresets.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/mixedProfiles.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "D02 occurs in Triple Draw Sampler; preset presence does not prove unlocked routing/rotation/settlement"
+    },
+    {
+      "variantId": "B09",
+      "appId": "flo8",
+      "game": "FLO8",
+      "mode": "p2p",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "api_explicitly_rejects_current_variant",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/FriendMatchSetupScreen.jsx#L405",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/api/p2p.py#L185",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/p2p/manager.py#L247"
+      ],
+      "limits": "Only Badugi/A5TD/27TD allowed; other Core returns unsupported_variant HTTP422 by source, no live request made. Not a whole-Gate N/A judgment"
+    },
+    {
+      "variantId": "ST1",
+      "appId": "stud",
+      "game": "Stud",
+      "mode": "cash",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_public_ring_catalog",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/games/config/variantAvailability.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "Static product catalog only, not current public visibility or gameplay certification"
+    },
+    {
+      "variantId": "ST1",
+      "appId": "stud",
+      "game": "Stud",
+      "mode": "tournament",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "career_selector_listed_with_unlock_conditions",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentUnlocks.js#L3",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/TournamentHubScreen.jsx#L394",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentStages.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/tournament/domain/tournamentRepository.js"
+      ],
+      "limits": "Five Career menu variants only; generic MTT/actual config/controller mapping is not established. Menus alone do not prove playable or unsupported MTT"
+    },
+    {
+      "variantId": "ST1",
+      "appId": "stud",
+      "game": "Stud",
+      "mode": "mix",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_existing_mixed_presets",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/proPresets.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/mixedProfiles.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "D02 occurs in Triple Draw Sampler; preset presence does not prove unlocked routing/rotation/settlement"
+    },
+    {
+      "variantId": "ST1",
+      "appId": "stud",
+      "game": "Stud",
+      "mode": "p2p",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "api_explicitly_rejects_current_variant",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/FriendMatchSetupScreen.jsx#L405",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/api/p2p.py#L185",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/p2p/manager.py#L247"
+      ],
+      "limits": "Only Badugi/A5TD/27TD allowed; other Core returns unsupported_variant HTTP422 by source, no live request made. Not a whole-Gate N/A judgment"
+    },
+    {
+      "variantId": "ST2",
+      "appId": "stud8",
+      "game": "Stud8",
+      "mode": "cash",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_public_ring_catalog",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/games/config/variantAvailability.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "Static product catalog only, not current public visibility or gameplay certification"
+    },
+    {
+      "variantId": "ST2",
+      "appId": "stud8",
+      "game": "Stud8",
+      "mode": "tournament",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "not_in_scoped_career_selector_generic_mtt_unverified",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentUnlocks.js#L3",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/TournamentHubScreen.jsx#L394",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentStages.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/tournament/domain/tournamentRepository.js"
+      ],
+      "limits": "Five Career menu variants only; generic MTT/actual config/controller mapping is not established. Menus alone do not prove playable or unsupported MTT"
+    },
+    {
+      "variantId": "ST2",
+      "appId": "stud8",
+      "game": "Stud8",
+      "mode": "mix",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_existing_mixed_presets",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/proPresets.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/mixedProfiles.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "D02 occurs in Triple Draw Sampler; preset presence does not prove unlocked routing/rotation/settlement"
+    },
+    {
+      "variantId": "ST2",
+      "appId": "stud8",
+      "game": "Stud8",
+      "mode": "p2p",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "api_explicitly_rejects_current_variant",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/FriendMatchSetupScreen.jsx#L405",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/api/p2p.py#L185",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/p2p/manager.py#L247"
+      ],
+      "limits": "Only Badugi/A5TD/27TD allowed; other Core returns unsupported_variant HTTP422 by source, no live request made. Not a whole-Gate N/A judgment"
+    },
+    {
+      "variantId": "ST3",
+      "appId": "razz",
+      "game": "Razz",
+      "mode": "cash",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_public_ring_catalog",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/games/config/variantAvailability.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "Static product catalog only, not current public visibility or gameplay certification"
+    },
+    {
+      "variantId": "ST3",
+      "appId": "razz",
+      "game": "Razz",
+      "mode": "tournament",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "career_selector_listed_with_unlock_conditions",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentUnlocks.js#L3",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/TournamentHubScreen.jsx#L394",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentStages.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/tournament/domain/tournamentRepository.js"
+      ],
+      "limits": "Five Career menu variants only; generic MTT/actual config/controller mapping is not established. Menus alone do not prove playable or unsupported MTT"
+    },
+    {
+      "variantId": "ST3",
+      "appId": "razz",
+      "game": "Razz",
+      "mode": "mix",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_existing_mixed_presets",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/proPresets.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/mixedProfiles.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "D02 occurs in Triple Draw Sampler; preset presence does not prove unlocked routing/rotation/settlement"
+    },
+    {
+      "variantId": "ST3",
+      "appId": "razz",
+      "game": "Razz",
+      "mode": "p2p",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "api_explicitly_rejects_current_variant",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/FriendMatchSetupScreen.jsx#L405",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/api/p2p.py#L185",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/p2p/manager.py#L247"
+      ],
+      "limits": "Only Badugi/A5TD/27TD allowed; other Core returns unsupported_variant HTTP422 by source, no live request made. Not a whole-Gate N/A judgment"
+    },
+    {
+      "variantId": "D01",
+      "appId": "deuce_to_seven_triple_draw",
+      "game": "2-7 Triple Draw",
+      "mode": "cash",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_public_ring_catalog",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/games/config/variantAvailability.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "Static product catalog only, not current public visibility or gameplay certification"
+    },
+    {
+      "variantId": "D01",
+      "appId": "deuce_to_seven_triple_draw",
+      "game": "2-7 Triple Draw",
+      "mode": "tournament",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "career_selector_listed_with_unlock_conditions",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentUnlocks.js#L3",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/TournamentHubScreen.jsx#L394",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentStages.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/tournament/domain/tournamentRepository.js"
+      ],
+      "limits": "Five Career menu variants only; generic MTT/actual config/controller mapping is not established. Menus alone do not prove playable or unsupported MTT"
+    },
+    {
+      "variantId": "D01",
+      "appId": "deuce_to_seven_triple_draw",
+      "game": "2-7 Triple Draw",
+      "mode": "mix",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_existing_mixed_presets",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/proPresets.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/mixedProfiles.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "D02 occurs in Triple Draw Sampler; preset presence does not prove unlocked routing/rotation/settlement"
+    },
+    {
+      "variantId": "D01",
+      "appId": "deuce_to_seven_triple_draw",
+      "game": "2-7 Triple Draw",
+      "mode": "p2p",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "ui_and_api_allowlist_declared",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/FriendMatchSetupScreen.jsx#L405",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/api/p2p.py#L185",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/p2p/manager.py#L247"
+      ],
+      "limits": "Only Badugi/A5TD/27TD allowed; other Core returns unsupported_variant HTTP422 by source, no live request made. Not a whole-Gate N/A judgment"
+    },
+    {
+      "variantId": "D02",
+      "appId": "ace_to_five_triple_draw",
+      "game": "A-5 Triple Draw",
+      "mode": "cash",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_public_ring_catalog",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/games/config/variantAvailability.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "Static product catalog only, not current public visibility or gameplay certification"
+    },
+    {
+      "variantId": "D02",
+      "appId": "ace_to_five_triple_draw",
+      "game": "A-5 Triple Draw",
+      "mode": "tournament",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "career_selector_listed_with_unlock_conditions",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentUnlocks.js#L3",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/TournamentHubScreen.jsx#L394",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentStages.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/tournament/domain/tournamentRepository.js"
+      ],
+      "limits": "Five Career menu variants only; generic MTT/actual config/controller mapping is not established. Menus alone do not prove playable or unsupported MTT"
+    },
+    {
+      "variantId": "D02",
+      "appId": "ace_to_five_triple_draw",
+      "game": "A-5 Triple Draw",
+      "mode": "mix",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_existing_mixed_presets",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/proPresets.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/mixedProfiles.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "D02 occurs in Triple Draw Sampler; preset presence does not prove unlocked routing/rotation/settlement"
+    },
+    {
+      "variantId": "D02",
+      "appId": "ace_to_five_triple_draw",
+      "game": "A-5 Triple Draw",
+      "mode": "p2p",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "ui_and_api_allowlist_declared",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/FriendMatchSetupScreen.jsx#L405",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/api/p2p.py#L185",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/p2p/manager.py#L247"
+      ],
+      "limits": "Only Badugi/A5TD/27TD allowed; other Core returns unsupported_variant HTTP422 by source, no live request made. Not a whole-Gate N/A judgment"
+    },
+    {
+      "variantId": "D03",
+      "appId": "badugi",
+      "game": "Badugi",
+      "mode": "cash",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_public_ring_catalog",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/games/config/variantAvailability.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "Static product catalog only, not current public visibility or gameplay certification"
+    },
+    {
+      "variantId": "D03",
+      "appId": "badugi",
+      "game": "Badugi",
+      "mode": "tournament",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "career_selector_listed_with_unlock_conditions",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentUnlocks.js#L3",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/TournamentHubScreen.jsx#L394",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentStages.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/tournament/domain/tournamentRepository.js"
+      ],
+      "limits": "Five Career menu variants only; generic MTT/actual config/controller mapping is not established. Menus alone do not prove playable or unsupported MTT"
+    },
+    {
+      "variantId": "D03",
+      "appId": "badugi",
+      "game": "Badugi",
+      "mode": "mix",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_existing_mixed_presets",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/proPresets.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/mixedProfiles.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "D02 occurs in Triple Draw Sampler; preset presence does not prove unlocked routing/rotation/settlement"
+    },
+    {
+      "variantId": "D03",
+      "appId": "badugi",
+      "game": "Badugi",
+      "mode": "p2p",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "ui_and_api_allowlist_declared",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/FriendMatchSetupScreen.jsx#L405",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/api/p2p.py#L185",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/p2p/manager.py#L247"
+      ],
+      "limits": "Only Badugi/A5TD/27TD allowed; other Core returns unsupported_variant HTTP422 by source, no live request made. Not a whole-Gate N/A judgment"
+    },
+    {
+      "variantId": "S01",
+      "appId": "deuce_to_seven_single_draw",
+      "game": "2-7 Single Draw",
+      "mode": "cash",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_public_ring_catalog",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/games/config/variantAvailability.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "Static product catalog only, not current public visibility or gameplay certification"
+    },
+    {
+      "variantId": "S01",
+      "appId": "deuce_to_seven_single_draw",
+      "game": "2-7 Single Draw",
+      "mode": "tournament",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "not_in_scoped_career_selector_generic_mtt_unverified",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentUnlocks.js#L3",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/TournamentHubScreen.jsx#L394",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/tournamentStages.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/tournament/domain/tournamentRepository.js"
+      ],
+      "limits": "Five Career menu variants only; generic MTT/actual config/controller mapping is not established. Menus alone do not prove playable or unsupported MTT"
+    },
+    {
+      "variantId": "S01",
+      "appId": "deuce_to_seven_single_draw",
+      "game": "2-7 Single Draw",
+      "mode": "mix",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "declared_in_existing_mixed_presets",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/proPresets.js",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/config/mixed/mixedProfiles.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/GameSelectorScreen.jsx"
+      ],
+      "limits": "D02 occurs in Triple Draw Sampler; preset presence does not prove unlocked routing/rotation/settlement"
+    },
+    {
+      "variantId": "S01",
+      "appId": "deuce_to_seven_single_draw",
+      "game": "2-7 Single Draw",
+      "mode": "p2p",
+      "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+      "classification": "api_explicitly_rejects_current_variant",
+      "qualityRuntime": "not_verified",
+      "sourceRefs": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/screens/FriendMatchSetupScreen.jsx#L405",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/api/p2p.py#L185",
+        "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/backend/app/p2p/manager.py#L247"
+      ],
+      "limits": "Only Badugi/A5TD/27TD allowed; other Core returns unsupported_variant HTTP422 by source, no live request made. Not a whole-Gate N/A judgment"
+    }
+  ],
+  "counts": {
+    "core": 10,
+    "modes": 4,
+    "entries": 40,
+    "p2pAllowlistCore": 3,
+    "p2pExplicitRejectCore": 7,
+    "careerMenuListedCore": 5,
+    "genericMttUnverifiedCore": 10
+  },
+  "newFeatureRequirementsInferred": false,
+  "gateDefinitions": {
+    "G0": {
+      "definition": "Critical Stability: 公開版のP0・重大P1が0、#291の本番QA全完了。",
+      "definitionObservedAt": "2026-12-29T14:16:18.001155+00:00",
+      "issue": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "ownerAndNextAction": "README.md#G0",
+      "sameSourceWholeGatePass": false
+    },
+    "G1": {
+      "definition": "Core Game Quality: Coreごとの勝敗・合法手・チップ・カード・長時間連続QA。",
+      "definitionObservedAt": "2026-12-29T14:16:18.001155+00:00",
+      "issue": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "ownerAndNextAction": "README.md#G1",
+      "sameSourceWholeGatePass": false
+    },
+    "G2": {
+      "definition": "Tournament: 対応組合せごとのバースト、table merge、再開、Next Hand、完走。",
+      "definitionObservedAt": "2026-12-29T14:16:18.001155+00:00",
+      "issue": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "ownerAndNextAction": "README.md#G2",
+      "sameSourceWholeGatePass": false
+    },
+    "G3": {
+      "definition": "UI/UX: 手番・金額・可能action・preset・予約・History導線、実機と初見評価。",
+      "definitionObservedAt": "2026-12-29T14:16:18.001155+00:00",
+      "issue": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "ownerAndNextAction": "README.md#G3",
+      "sameSourceWholeGatePass": false
+    },
+    "G4": {
+      "definition": "Visual Design: Constitutionと優先6画面の一貫した階層・状態。",
+      "definitionObservedAt": "2026-12-29T14:16:18.001155+00:00",
+      "issue": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "ownerAndNextAction": "README.md#G4",
+      "sameSourceWholeGatePass": false
+    },
+    "G5": {
+      "definition": "Learning: 少なくとも1つのMixed代表種目の認定局面でScore→Why→Leak→Drill→Replay→成長。",
+      "definitionObservedAt": "2026-12-29T14:16:18.001155+00:00",
+      "issue": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "ownerAndNextAction": "README.md#G5",
+      "sameSourceWholeGatePass": false
+    },
+    "G6": {
+      "definition": "Coach Quality: baseline、未見評価、confidence校正、独立戦略レビュー。未認定は採点保留。",
+      "definitionObservedAt": "2026-12-29T14:16:18.001155+00:00",
+      "issue": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "ownerAndNextAction": "README.md#G6",
+      "sameSourceWholeGatePass": false
+    },
+    "G7": {
+      "definition": "Release: 同一SHAでCI、バックアップ、配備、公開QA、実機・独立レビュー。",
+      "definitionObservedAt": "2026-12-29T14:16:18.001155+00:00",
+      "issue": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "ownerAndNextAction": "README.md#G7",
+      "sameSourceWholeGatePass": false
+    }
+  },
+  "postV1": {
+    "allDifficultyRLRequiredForV1": false,
+    "additionalGamesRequiredForV1": false,
+    "references": [
+      "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "https://github.com/Koki-Minoda/badugi-app/issues/292"
+    ]
+  },
+  "limits": [
+    "Static catalog/menu/allowlist is not runtime exposure or quality certification.",
+    "Unsupported or unverified combinations do not create new development obligations.",
+    "No whole-Gate not-applicable state is inferred from a menu or API rejection."
+  ]
+}

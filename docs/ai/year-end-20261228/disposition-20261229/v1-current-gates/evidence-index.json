@@ -1,0 +1,375 @@
+{
+  "preparedAt": "2026-12-29T16:37:03.944772+00:00",
+  "projectionPreparedAt": "2026-12-29T18:06:21.042683+00:00",
+  "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+  "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+  "ledgerVersionId": "M3-local302-QAObserved-through-20261229T162902Z",
+  "entries": [
+    {
+      "id": "E01",
+      "sha256": "73f9bc49add6a1414e7d9920e3f4e0cfb27fd27217feb94b8f90799af75d2d81",
+      "bytes": 3559,
+      "sourceScope": "M3 e78/current tree58c",
+      "timeScope": "provided16:16UTC",
+      "kind": "root reported progress only",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G0",
+        "G3",
+        "G7"
+      ],
+      "limits": "M3自身CI14/17独立QA終端・3進行との16:14観測、配備/公開未完。682はPR段階。現時点を再GETしたものではない。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/issues/123#issuecomment-8191752262"
+      ],
+      "originalProofIsNotBundled": true
+    },
+    {
+      "id": "E02",
+      "sha256": "63180fc67739bf5d3962ef67a7726c6cca46b1f196c39daee0390e4d695bbf71",
+      "bytes": 1310,
+      "sourceScope": "PR4d/tree58c=M3 tree",
+      "timeScope": "datedlocal",
+      "kind": "same-code-tree narrow browser proof",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G3",
+        "G4"
+      ],
+      "limits": "57localPASSはreadonly geometry15/liveNLH1/forcedauto2等を含む特定specの束。mainSHA/run/public/physical/各320cellの完了へ転記しない。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/pull/304"
+      ],
+      "originalProofIsNotBundled": true
+    },
+    {
+      "id": "E03",
+      "sha256": "8c3a37450a96853f7ca0ee029acd5427df0f40bde9b56ecda9f9510866c20459",
+      "bytes": 3132,
+      "sourceScope": "M3-target draft",
+      "timeScope": "notexecuted",
+      "kind": "QA plan only",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G3",
+        "G7"
+      ],
+      "limits": "18case草案とconfig round1補正。actualpublic/runtimeは0。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/pull/304"
+      ],
+      "originalProofIsNotBundled": true,
+      "scopeLabel": "DATED_PLAN_NOT_RUNTIME_PROOF"
+    },
+    {
+      "id": "E04",
+      "sha256": "df9c6b5e192558f75b84d7de9ec8508f6f698d40d6a0b7a32da04618d4e99517",
+      "bytes": 3733,
+      "sourceScope": "0a/b705/PR682",
+      "timeScope": "candidate",
+      "kind": "product source binding only",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G5",
+        "G6"
+      ],
+      "limits": "samevariantと損益端点guard4file候補。現mainM3の挙動・formalCoach/戦略合格ではない。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/pull/682"
+      ],
+      "originalProofIsNotBundled": true
+    },
+    {
+      "id": "E05",
+      "sha256": "83d435ea790908ba21aa64543f6f1f8b56ba8c795e4d0ac83acff18f5c11d3c7",
+      "bytes": 1456,
+      "sourceScope": "5c062349 candidate on0a",
+      "timeScope": "candidate",
+      "kind": "QA-only harness source binding",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G1"
+      ],
+      "limits": "40回帰/progress216+skip1は局所harness候補。新100k/長時間/全独立oracleは未実行。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/pull/683"
+      ],
+      "originalProofIsNotBundled": true,
+      "referencesExplain": "PR683 is a later related continuation; its later results are not the source proof of this dated entry."
+    },
+    {
+      "id": "E06",
+      "sha256": "bbf0ba002de5f1199b1818d29101c148c7975c39f1bf3ba920b86e0b9de15faa",
+      "bytes": 26964,
+      "sourceScope": "M3 source",
+      "timeScope": "static",
+      "kind": "40game-mode code declarations",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G2"
+      ],
+      "limits": "P2P3allowlist/7reject、Career5menu、genericMTT/rotation runtime未確認。Gateやpublic exposure判定でない。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "scope-and-gates.json"
+      ],
+      "originalProofIsNotBundled": true
+    },
+    {
+      "id": "E07",
+      "sha256": "4eb9bcf0d281be9c1f0e3160c12030cd132aa163e1773bd4e0780a7267ca88aa",
+      "bytes": 218372,
+      "sourceScope": "M2 datedIssue body beforeM3",
+      "timeScope": "dated",
+      "kind": "historical M2 full QA and issue definitions",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G0",
+        "G2",
+        "G7"
+      ],
+      "limits": "M2 full7受入と291closed履歴は有効な過去証拠。M3成功へ転記せずNightly未来成功も保証しない。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/issues/123"
+      ],
+      "originalProofIsNotBundled": true
+    },
+    {
+      "id": "E08",
+      "sha256": "7b007dd4f42bf465903266f7b1ae72947a0b4323006d38ccc9873bc78536a84e",
+      "bytes": 4012,
+      "sourceScope": "296 M3-following policy candidate",
+      "timeScope": "candidate",
+      "kind": "limited offline/static evidence",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G0",
+        "G7"
+      ],
+      "limits": "actionlint queue2 FAIL/Native/別provider/同SHA実CI/新設定採用の未完を維持。恒久排他完成ではない。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/issues/296"
+      ],
+      "originalProofIsNotBundled": true
+    },
+    {
+      "id": "E09",
+      "sha256": "ce1a5a5c577a213dc05b58620128dce980a506636098fc3ea13e3e4a6f32b02a",
+      "bytes": 149647,
+      "sourceScope": "PR298 d510 generateda4cc/rows9ee",
+      "timeScope": "historical",
+      "kind": "unadopted ledger/oldsampled evidence",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G1",
+        "G4"
+      ],
+      "limits": "旧320 state254NV/10partial/56NA。旧10cashG1sampledやexposure/NAを現在へcopyしない。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/d5103943efe2ab5975d225298d23c43f3cbe3071/reports/release-v1/ledger.json"
+      ],
+      "originalProofIsNotBundled": true
+    },
+    {
+      "id": "E10",
+      "sha256": "4030e21131341d3da715d78f559c3164ff21a7660ebb31adc35888053c8458b1",
+      "bytes": 6440,
+      "sourceScope": "M2 preparation + historical sources",
+      "timeScope": "datedpreparation",
+      "kind": "known source/longrun limitations",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G1",
+        "G2"
+      ],
+      "limits": "旧100k passive/harness sourceと26/30 browser、seat propagation gapを区別。現M3 runの証拠ではない。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/issues/294"
+      ],
+      "originalProofIsNotBundled": true
+    },
+    {
+      "id": "E11",
+      "sha256": "cabd39461566d9e79ab4e67ef53e59bd8cdffc710e13f4fe1c6065b7fa36a9ab",
+      "bytes": 15385,
+      "sourceScope": "M2/source bounded executive preparation",
+      "timeScope": "datedpreparation",
+      "kind": "Coach/controller contract gaps and learning outline",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G5",
+        "G6"
+      ],
+      "limits": "正式0/4候補と証拠束、96/112未接続、学習効果未測定の整理。M3の新PASSではない。",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/issues/295"
+      ],
+      "originalProofIsNotBundled": true
+    },
+    {
+      "id": "E12",
+      "sha256": "acea43b8ba09841bdf07e3e37ca0e909d9769e229742353239b9cf20cb32ed27",
+      "bytes": 16735,
+      "sourceScope": "actualM3 e78/tree58c isolated local production build",
+      "timeScope": "2026-12-29T16:27:38.289282Z to16:28:19.694532Z; finalports16:28:41.201393Z; SQLite16:29:02.775426Z",
+      "kind": "QAObserved, independent final QM pending, not release pass",
+      "gateTopicsOnlyNotWholeGatePass": [
+        "G3"
+      ],
+      "limits": "Only four scoped partial cells; 15geometry is synthetic tournament-mtt, other3cashNLH. No public, physical, first-user or actual MTT route/engine/strategy proof.",
+      "autoAssignedToLedgerRows": false,
+      "references": [
+        "README.md#E12"
+      ],
+      "originalProofIsNotBundled": true,
+      "explicitScopedAssignments": [
+        {
+          "variantId": "B01",
+          "mode": "cash",
+          "gate": "G3",
+          "from": "not_verified",
+          "to": "partial",
+          "maturity": "QAObserved",
+          "localCases": 3,
+          "scope": "cash_nlh_live_or_forced_settlement"
+        },
+        {
+          "variantId": "B01",
+          "mode": "tournament",
+          "gate": "G3",
+          "from": "not_verified",
+          "to": "partial",
+          "maturity": "QAObserved",
+          "localCases": 5,
+          "scope": "synthetic_tournament_mtt_display_readonly"
+        },
+        {
+          "variantId": "ST2",
+          "mode": "tournament",
+          "gate": "G3",
+          "from": "not_verified",
+          "to": "partial",
+          "maturity": "QAObserved",
+          "localCases": 5,
+          "scope": "synthetic_tournament_mtt_display_readonly"
+        },
+        {
+          "variantId": "D01",
+          "mode": "tournament",
+          "gate": "G3",
+          "from": "not_verified",
+          "to": "partial",
+          "maturity": "QAObserved",
+          "localCases": 5,
+          "scope": "synthetic_tournament_mtt_display_readonly"
+        }
+      ],
+      "observedSummary": {
+        "maturity": "QAObserved",
+        "independentFinalQMAcceptanceAtOriginalTime": "PENDING",
+        "releaseGatePass": false,
+        "sourceCommit": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+        "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+        "environment": "isolated_local_production_build_NOT_PUBLIC",
+        "startedAt": "2026-12-29T16:27:38.289282+00:00",
+        "completedAt": "2026-12-29T16:28:19.694532+00:00",
+        "expected": 18,
+        "unexpected": 0,
+        "skip": 0,
+        "flaky": 0,
+        "testRetries": 0,
+        "caseGroups": {
+          "syntheticMTTReadonlyGeometry": {
+            "count": 15,
+            "variantCaseCounts": {
+              "NLH": 5,
+              "Stud8": 5,
+              "2-7 TD": 5
+            },
+            "actualMode": "tournament-mtt",
+            "readOnlyDisplayOnly": true
+          },
+          "cashNLH": {
+            "count": 3,
+            "liveRecordedLine": 1,
+            "forcedAutoNext": 2
+          }
+        },
+        "actualModeProof": {
+          "AppBlob": "907565d2a3f99a77cf0880cd0091218b6bbbdf39",
+          "sourceURL": "https://github.com/Koki-Minoda/badugi-app/blob/e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040/src/ui/App.jsx#L9497-L9498"
+        },
+        "cleanupObservationTimes": [
+          "2026-12-29T16:28:19.694532Z",
+          "2026-12-29T16:28:41.201393Z"
+        ],
+        "cleanupObservationMeaning": "Immediate process cleanup check was incomplete; separate later cleanup observation completed. Original records are retained separately.",
+        "finalIndependentQMNotRetrofitted": true
+      }
+    }
+  ],
+  "history": [
+    {
+      "id": "HISTORY-1616",
+      "version": "20261229T1616-cutoff",
+      "sha256": "1f34668630c31f036552c2fb1b75795ce43f3a938a247185e652b40aa68a2fef",
+      "counts": {
+        "rows": 320,
+        "not_verified": 320,
+        "partial": 0,
+        "pass": 0,
+        "not_applicable": 0
+      },
+      "summary": "Frozen prior version; no second active management ledger.",
+      "originalProofIsNotBundled": true
+    },
+    {
+      "id": "HISTORY-298",
+      "head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "ledgerSHA256": "ce1a5a5c577a213dc05b58620128dce980a506636098fc3ea13e3e4a6f32b02a",
+      "contractSHA256": "18269e522ff0d2adc7d53809f0570bc232a7dc489a6a33ba88e7a04a3cbc4e72",
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/d5103943efe2ab5975d225298d23c43f3cbe3071/reports/release-v1/ledger.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/d5103943efe2ab5975d225298d23c43f3cbe3071/scripts/quality/v1-core-contract.mjs"
+      ],
+      "oldCounts": {
+        "not_verified": 254,
+        "partial": 10,
+        "not_applicable": 56
+      },
+      "notCarriedForward": [
+        "old sampled outcomes",
+        "old exposure",
+        "old whole-Gate N-A"
+      ]
+    }
+  ],
+  "laterSeparateObservations": {
+    "milestone": {
+      "commit": "31f23bbd449a7d99132f179c26777c3bbb62e78f",
+      "snapshotPRCountsUTC": "2026-12-29T17:07:34Z",
+      "references": [
+        "https://github.com/Koki-Minoda/badugi-app/blob/31f23bbd449a7d99132f179c26777c3bbb62e78f/docs/ai/year-end-20261228/disposition-20261229/milestone-M3-20261229/README.md",
+        "https://github.com/Koki-Minoda/badugi-app/blob/31f23bbd449a7d99132f179c26777c3bbb62e78f/docs/ai/year-end-20261228/disposition-20261229/milestone-M3-20261229/public-state.json",
+        "https://github.com/Koki-Minoda/badugi-app/blob/31f23bbd449a7d99132f179c26777c3bbb62e78f/docs/ai/year-end-20261228/disposition-20261229/milestone-M3-20261229/scoped-qa.json"
+      ],
+      "meaning": "Later M3 CI/deploy/public acceptance and limited302/303 closure evidence; does not rewrite original local ledger maturity."
+    },
+    "checkpoint": {
+      "savedHeadingUTC": "2026-12-29T17:53:00Z",
+      "requestedCheckpointLabel": "17:55",
+      "reportedMain": "134be68955a0a2981bdf61f33748d69da2e2cb68",
+      "reportedPublicLastObservation": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "publicLastObservedUTC": "2026-12-29T17:30:02Z",
+      "M4CIAtCheckpoint": "in_progress",
+      "CI": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52573852754",
+      "issue": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "notFreshRemoteAcquisitionByProjection": true
+    },
+    "otherSourceNotApplied": {
+      "sourceCommit": "c76fd4e698d16f21d3bf67e18c601b8e2002bbcf",
+      "QA60OrLater100kAddedToThisLedger": false
+    }
+  },
+  "noGeneralCIAssignedToWholeGates": true,
+  "newQAOrResearchExecution": false
+}

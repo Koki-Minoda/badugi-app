@@ -1,0 +1,28 @@
+{
+  "startedAt": "2026-12-29T07:28:06.063853+00:00",
+  "expectedMain": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "source": "root independent HTTPS GET after fresh remote CI/deploy/main verification",
+  "scope": "release identity and immediate health; full public QA is separate",
+  "release": {
+    "status": 200,
+    "body": {
+      "commit": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+      "buildTime": "2026-12-29T07:26:21.054Z",
+      "appVersion": "0.0.0"
+    }
+  },
+  "html": {
+    "status": 200,
+    "mgxRelease": "9d6053b04220d2755ed8e3c204c9d9558df94b94"
+  },
+  "health": {
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "env": "prod",
+      "db": "ok"
+    }
+  },
+  "pass": true,
+  "verifiedAt": "2026-12-29T07:28:06.226985+00:00"
+}

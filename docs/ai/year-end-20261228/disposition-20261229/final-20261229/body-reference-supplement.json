@@ -1,0 +1,2614 @@
+{
+  "schema": "final65-body-reference-supplement-v1",
+  "repository": "Koki-Minoda/badugi-app",
+  "observedStartedAt": "2026-12-29T10:02:16.764026+00:00",
+  "observedCompletedAt": "2026-12-29T10:02:17.344481+00:00",
+  "baselineObservedAt": "2026-12-29T00:07:04.415931+00:00",
+  "source": "One narrow read-only GitHub GraphQL query through existing gh CLI",
+  "querySha256": "c896037e653baa6c86e3aa460995a72c72b735f281c66109d125688cb666a6d3",
+  "independentlyObservedMain": {
+    "name": "main",
+    "target": {
+      "oid": "9d6053b04220d2755ed8e3c204c9d9558df94b94"
+    }
+  },
+  "observedGlobalOpen": 0,
+  "finalSnapshotObservedAt": "2026-12-29T10:01:59.840451+00:00",
+  "inputSha256": {
+    "start-snapshot.json": "89f57cdd2fc723a172cddd8686bec22545ffe64b902ccd30c9e4779c1fa1569b",
+    "final-65-status-snapshot.json": "6652264cb09609e9930f2e9e795411019d3be4b807f6f19667a1cfac8a54783e"
+  },
+  "count": 65,
+  "rows": [
+    {
+      "number": 18,
+      "head": "f1ea656d575c5c3168688f021d9746e2e0e310e0",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "1f9cda793909253adc81ae63901ecf8e6b18f8f1b8a469dde4b4c3a44f62f533",
+        "characterCount": 818,
+        "shorthandReferenceIds": [
+          17
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          17
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "1f9cda793909253adc81ae63901ecf8e6b18f8f1b8a469dde4b4c3a44f62f533",
+        "characterCount": 818,
+        "shorthandReferenceIds": [
+          17
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          17
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 263,
+      "head": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "47f515c9fde9f069eae12f98c8da92d27f29085926913f7746135ad04ce25628",
+        "characterCount": 2947,
+        "shorthandReferenceIds": [
+          124,
+          125,
+          126,
+          127,
+          265,
+          266
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          124,
+          125,
+          126,
+          127,
+          265,
+          266
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "47f515c9fde9f069eae12f98c8da92d27f29085926913f7746135ad04ce25628",
+        "characterCount": 2947,
+        "shorthandReferenceIds": [
+          124,
+          125,
+          126,
+          127,
+          265,
+          266
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          124,
+          125,
+          126,
+          127,
+          265,
+          266
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 265,
+      "head": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "63d3a588b2d701ec7030f20dd88910b9ed3f353c9aa0a3b3493eb9932de40b5b",
+        "characterCount": 3902,
+        "shorthandReferenceIds": [
+          124,
+          125,
+          126,
+          127,
+          200,
+          267
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          124,
+          125,
+          126,
+          127,
+          200,
+          267
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "63d3a588b2d701ec7030f20dd88910b9ed3f353c9aa0a3b3493eb9932de40b5b",
+        "characterCount": 3902,
+        "shorthandReferenceIds": [
+          124,
+          125,
+          126,
+          127,
+          200,
+          267
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          124,
+          125,
+          126,
+          127,
+          200,
+          267
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 266,
+      "head": "578daa15cf6882ead917b13c184e60710f3cf227",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "4e2f5005e774cfd931caf45dfd551d4aaa3a507c4069579b53d8b9b6096f8b2b",
+        "characterCount": 1881,
+        "shorthandReferenceIds": [
+          124,
+          125,
+          126,
+          127
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          124,
+          125,
+          126,
+          127
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "4e2f5005e774cfd931caf45dfd551d4aaa3a507c4069579b53d8b9b6096f8b2b",
+        "characterCount": 1881,
+        "shorthandReferenceIds": [
+          124,
+          125,
+          126,
+          127
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          124,
+          125,
+          126,
+          127
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 281,
+      "head": "94f620690736818a8e5313b3887cbce963b9550a",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "1ee6b043d7e12af92a811dab6bfa324b0b4fbf12a57e6644d0502e3a23060adf",
+        "characterCount": 3717,
+        "shorthandReferenceIds": [],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "1ee6b043d7e12af92a811dab6bfa324b0b4fbf12a57e6644d0502e3a23060adf",
+        "characterCount": 3717,
+        "shorthandReferenceIds": [],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 283,
+      "head": "9c69707ac5fd2946431b98c88bb450ea8c97671d",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "fbdb96216d93ef6b45a7d7b67fa6093094fa1aff43be43d731ea58c613ae0144",
+        "characterCount": 1818,
+        "shorthandReferenceIds": [
+          123,
+          125
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          123,
+          125
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "fbdb96216d93ef6b45a7d7b67fa6093094fa1aff43be43d731ea58c613ae0144",
+        "characterCount": 1818,
+        "shorthandReferenceIds": [
+          123,
+          125
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          123,
+          125
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 284,
+      "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "4f76af846dfcee19fa27658b8eb3b93f45de451e3016fb739642094c450d8855",
+        "characterCount": 3950,
+        "shorthandReferenceIds": [
+          184,
+          417,
+          679
+        ],
+        "canonicalRepositoryReferences": [
+          {
+            "kind": "issues",
+            "number": 184
+          }
+        ],
+        "referenceIdsUnion": [
+          184,
+          417,
+          679
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "4f76af846dfcee19fa27658b8eb3b93f45de451e3016fb739642094c450d8855",
+        "characterCount": 3950,
+        "shorthandReferenceIds": [
+          184,
+          417,
+          679
+        ],
+        "canonicalRepositoryReferences": [
+          {
+            "kind": "issues",
+            "number": 184
+          }
+        ],
+        "referenceIdsUnion": [
+          184,
+          417,
+          679
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 297,
+      "head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "1bba31b6aaa70d7aacfe55b33da9d006e4aa211d91d883b5dfd737fac80362bf",
+        "characterCount": 1337,
+        "shorthandReferenceIds": [
+          123,
+          291,
+          296
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          123,
+          291,
+          296
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "1bba31b6aaa70d7aacfe55b33da9d006e4aa211d91d883b5dfd737fac80362bf",
+        "characterCount": 1337,
+        "shorthandReferenceIds": [
+          123,
+          291,
+          296
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          123,
+          291,
+          296
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 298,
+      "head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "60204b11642a6682d65ee639ede801a9f5f3f68111984040dea577145857893b",
+        "characterCount": 3727,
+        "shorthandReferenceIds": [
+          123,
+          292,
+          293,
+          294,
+          295,
+          297,
+          300,
+          301,
+          303,
+          304
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          123,
+          292,
+          293,
+          294,
+          295,
+          297,
+          300,
+          301,
+          303,
+          304
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "60204b11642a6682d65ee639ede801a9f5f3f68111984040dea577145857893b",
+        "characterCount": 3727,
+        "shorthandReferenceIds": [
+          123,
+          292,
+          293,
+          294,
+          295,
+          297,
+          300,
+          301,
+          303,
+          304
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          123,
+          292,
+          293,
+          294,
+          295,
+          297,
+          300,
+          301,
+          303,
+          304
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 300,
+      "head": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "0f7f1d7065159d22b3f5509cb7e070afe914fed6dd2172344aaa8a07c82a8b7d",
+        "characterCount": 1401,
+        "shorthandReferenceIds": [
+          123,
+          294,
+          299
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          123,
+          294,
+          299
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "0f7f1d7065159d22b3f5509cb7e070afe914fed6dd2172344aaa8a07c82a8b7d",
+        "characterCount": 1401,
+        "shorthandReferenceIds": [
+          123,
+          294,
+          299
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          123,
+          294,
+          299
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 304,
+      "head": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "11e2af7882dfa044dd7b60911edcf79f8b28a85088ce8c5ffa5ce541a0ed7f46",
+        "characterCount": 2664,
+        "shorthandReferenceIds": [
+          123,
+          293,
+          298,
+          302,
+          303,
+          340
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          123,
+          293,
+          298,
+          302,
+          303,
+          340
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "11e2af7882dfa044dd7b60911edcf79f8b28a85088ce8c5ffa5ce541a0ed7f46",
+        "characterCount": 2664,
+        "shorthandReferenceIds": [
+          123,
+          293,
+          298,
+          302,
+          303,
+          340
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          123,
+          293,
+          298,
+          302,
+          303,
+          340
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 322,
+      "head": "63b4ea15a369534315bca7315dc324d479fce7f7",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "9ad995d1545e7545d8a7d7e720034b7e7e5c5f1bbeea3abab3002bfc36518d2e",
+        "characterCount": 1606,
+        "shorthandReferenceIds": [
+          321,
+          323
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          321,
+          323
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "9ad995d1545e7545d8a7d7e720034b7e7e5c5f1bbeea3abab3002bfc36518d2e",
+        "characterCount": 1606,
+        "shorthandReferenceIds": [
+          321,
+          323
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          321,
+          323
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 331,
+      "head": "912ff79388e9587a0a5b8ffde3d15eeff97eb889",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "dd387e95f192fde8a143ac1f7c437c630754782c6508b1a9522b887d12452005",
+        "characterCount": 1392,
+        "shorthandReferenceIds": [
+          330
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          330
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "dd387e95f192fde8a143ac1f7c437c630754782c6508b1a9522b887d12452005",
+        "characterCount": 1392,
+        "shorthandReferenceIds": [
+          330
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          330
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 341,
+      "head": "53f1e99c1fd141d12547d0897e5f40138cf41045",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "9e8423f3d3155c6e92052b9d8c70898754cc16064a69d6ebc8b9c24669af6bef",
+        "characterCount": 981,
+        "shorthandReferenceIds": [
+          200
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          200
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "9e8423f3d3155c6e92052b9d8c70898754cc16064a69d6ebc8b9c24669af6bef",
+        "characterCount": 981,
+        "shorthandReferenceIds": [
+          200
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          200
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 344,
+      "head": "c5512cb93acb0e5140f359adbe92c948c4367b62",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "c93643f38e3f144dbc8f0ed731bc9289d4e39a1bccfeca732664f370076e9638",
+        "characterCount": 2006,
+        "shorthandReferenceIds": [
+          343
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          343
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "c93643f38e3f144dbc8f0ed731bc9289d4e39a1bccfeca732664f370076e9638",
+        "characterCount": 2006,
+        "shorthandReferenceIds": [
+          343
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          343
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 346,
+      "head": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "6912ad16b1c88a21f9b85e959a09999517e006d23b462709301d8fd603594b71",
+        "characterCount": 2223,
+        "shorthandReferenceIds": [
+          344
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          344
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "6912ad16b1c88a21f9b85e959a09999517e006d23b462709301d8fd603594b71",
+        "characterCount": 2223,
+        "shorthandReferenceIds": [
+          344
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          344
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 347,
+      "head": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "d9451e243611a563fdd364049d08ccf7d17578dfdb5de4a486d238c039f8fad0",
+        "characterCount": 3509,
+        "shorthandReferenceIds": [
+          346
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          346
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "d9451e243611a563fdd364049d08ccf7d17578dfdb5de4a486d238c039f8fad0",
+        "characterCount": 3509,
+        "shorthandReferenceIds": [
+          346
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          346
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 348,
+      "head": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "4d210bd6e9b1f48a4a66e29442402b93f72dad8b7077bd4b911a6e637447d948",
+        "characterCount": 2063,
+        "shorthandReferenceIds": [],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "4d210bd6e9b1f48a4a66e29442402b93f72dad8b7077bd4b911a6e637447d948",
+        "characterCount": 2063,
+        "shorthandReferenceIds": [],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 350,
+      "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+      "state": "MERGED",
+      "current": {
+        "observed": true,
+        "bodySha256": "8a70a6165d6c1db94ca642ae9fb9f7451a91864068d76fabf08096196823efe0",
+        "characterCount": 5059,
+        "shorthandReferenceIds": [
+          123,
+          295,
+          299,
+          302,
+          678
+        ],
+        "canonicalRepositoryReferences": [
+          {
+            "kind": "issues",
+            "number": 299
+          },
+          {
+            "kind": "pull",
+            "number": 300
+          },
+          {
+            "kind": "pull",
+            "number": 304
+          }
+        ],
+        "referenceIdsUnion": [
+          123,
+          295,
+          299,
+          300,
+          302,
+          304,
+          678
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "a7765109ce8373b52db22f0fccaa5d5a6c41a65b78db9907d2f07b7fa2711137",
+        "characterCount": 694,
+        "shorthandReferenceIds": [
+          295
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          295
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": true,
+      "comparisonStatus": "CHANGED_REQUIRES_ROOT_REVIEW",
+      "requiresRootReview": true,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 351,
+      "head": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "1ab30d91fe568a8ca09f49a37322ae9fdb7ee690791ec57eb0f87ded17c66f68",
+        "characterCount": 2387,
+        "shorthandReferenceIds": [
+          343,
+          347,
+          353
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          343,
+          347,
+          353
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "1ab30d91fe568a8ca09f49a37322ae9fdb7ee690791ec57eb0f87ded17c66f68",
+        "characterCount": 2387,
+        "shorthandReferenceIds": [
+          343,
+          347,
+          353
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          343,
+          347,
+          353
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 353,
+      "head": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "28a1434e832736dc8752e48c3dbe545a3c485b918eee2f330f87e87d3e516738",
+        "characterCount": 1153,
+        "shorthandReferenceIds": [
+          343,
+          352
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          343,
+          352
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "28a1434e832736dc8752e48c3dbe545a3c485b918eee2f330f87e87d3e516738",
+        "characterCount": 1153,
+        "shorthandReferenceIds": [
+          343,
+          352
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          343,
+          352
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 357,
+      "head": "24f512877d8365de01f559d955edf7defed9dc52",
+      "state": "MERGED",
+      "current": {
+        "observed": true,
+        "bodySha256": "fc39296b3c6dd558c6f6ea3a5b03575fd9448971a3c3f9312391e942b452a4b2",
+        "characterCount": 1344,
+        "shorthandReferenceIds": [
+          295,
+          354,
+          678
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          295,
+          354,
+          678
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "339f690f434679b8e493d2b3fd1dbc7926a6c8993f622045c7984e421ff1c29a",
+        "characterCount": 1297,
+        "shorthandReferenceIds": [
+          295,
+          349,
+          354,
+          357
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          295,
+          349,
+          354,
+          357
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": true,
+      "comparisonStatus": "CHANGED_REQUIRES_ROOT_REVIEW",
+      "requiresRootReview": true,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 358,
+      "head": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "98d1ef7804f9e05ecf2bdbd3a97de394bf0dd049829ea163df2fc8a885a52b43",
+        "characterCount": 1779,
+        "shorthandReferenceIds": [
+          343,
+          351
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          343,
+          351
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "98d1ef7804f9e05ecf2bdbd3a97de394bf0dd049829ea163df2fc8a885a52b43",
+        "characterCount": 1779,
+        "shorthandReferenceIds": [
+          343,
+          351
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          343,
+          351
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 359,
+      "head": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "08f6aa4f59bfa5a7be1205a87c4a61a39c4c6b447a39d30088119ea9730afb15",
+        "characterCount": 2770,
+        "shorthandReferenceIds": [
+          358
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          358
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "08f6aa4f59bfa5a7be1205a87c4a61a39c4c6b447a39d30088119ea9730afb15",
+        "characterCount": 2770,
+        "shorthandReferenceIds": [
+          358
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          358
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 360,
+      "head": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "7339aaf61bfcd15e5060cb1600a70da0bd81f0c21eefa1bcfe746432e5dba23e",
+        "characterCount": 1882,
+        "shorthandReferenceIds": [
+          348
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          348
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "7339aaf61bfcd15e5060cb1600a70da0bd81f0c21eefa1bcfe746432e5dba23e",
+        "characterCount": 1882,
+        "shorthandReferenceIds": [
+          348
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          348
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 361,
+      "head": "a22722dc79d59717750da1e65e8f242d72602c35",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "c9e84f24ca89167296e6b93517333fbe86a626ef6a28e95c55d6358efda1dcf5",
+        "characterCount": 2358,
+        "shorthandReferenceIds": [
+          348
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          348
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "c9e84f24ca89167296e6b93517333fbe86a626ef6a28e95c55d6358efda1dcf5",
+        "characterCount": 2358,
+        "shorthandReferenceIds": [
+          348
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          348
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 386,
+      "head": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "5dd7013eecaa3a79e96981ca8d6c7a3b1112d142a520081a581b8e7625795a2a",
+        "characterCount": 1416,
+        "shorthandReferenceIds": [
+          361
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          361
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "5dd7013eecaa3a79e96981ca8d6c7a3b1112d142a520081a581b8e7625795a2a",
+        "characterCount": 1416,
+        "shorthandReferenceIds": [
+          361
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          361
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 387,
+      "head": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "d1fd7aa2ba4790c9aacda8fceaca5fbcace11eeca8cf2076d7a3bd57509b9aa4",
+        "characterCount": 1056,
+        "shorthandReferenceIds": [
+          386
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          386
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "d1fd7aa2ba4790c9aacda8fceaca5fbcace11eeca8cf2076d7a3bd57509b9aa4",
+        "characterCount": 1056,
+        "shorthandReferenceIds": [
+          386
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          386
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 390,
+      "head": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "a88dba4fd5d535a5663a07bdaa55e2ae5726dca69967a940cec228e46ce04c62",
+        "characterCount": 1481,
+        "shorthandReferenceIds": [],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "a88dba4fd5d535a5663a07bdaa55e2ae5726dca69967a940cec228e46ce04c62",
+        "characterCount": 1481,
+        "shorthandReferenceIds": [],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 391,
+      "head": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "b2715511e702b2dc297fd762b46bdae3a0283b995460c42ed4984ae48291fd8c",
+        "characterCount": 1562,
+        "shorthandReferenceIds": [
+          390
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          390
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "b2715511e702b2dc297fd762b46bdae3a0283b995460c42ed4984ae48291fd8c",
+        "characterCount": 1562,
+        "shorthandReferenceIds": [
+          390
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          390
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 392,
+      "head": "9217041d6187fe31054e43d4e0694d8829a75e14",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "16369fec2e8c8b582e041868f6efb24b7047a3cd3bf1427bfc23f6f8463af652",
+        "characterCount": 2017,
+        "shorthandReferenceIds": [
+          391
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          391
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "16369fec2e8c8b582e041868f6efb24b7047a3cd3bf1427bfc23f6f8463af652",
+        "characterCount": 2017,
+        "shorthandReferenceIds": [
+          391
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          391
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 394,
+      "head": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "393c6d9b1cbd64a752ce6bdfdc0208f05b6bd7e2153824c33648daf13f18b445",
+        "characterCount": 1507,
+        "shorthandReferenceIds": [
+          392
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          392
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "393c6d9b1cbd64a752ce6bdfdc0208f05b6bd7e2153824c33648daf13f18b445",
+        "characterCount": 1507,
+        "shorthandReferenceIds": [
+          392
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          392
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 395,
+      "head": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "5c5d1cc788d2b6210b306b7e8409a589507f746ec98b13791a43c1fbf7c2369c",
+        "characterCount": 3117,
+        "shorthandReferenceIds": [
+          394,
+          396
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          394,
+          396
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "5c5d1cc788d2b6210b306b7e8409a589507f746ec98b13791a43c1fbf7c2369c",
+        "characterCount": 3117,
+        "shorthandReferenceIds": [
+          394,
+          396
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          394,
+          396
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 397,
+      "head": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "3b4fecd2871395ea67e766676f43072d8f5f449cc0c2b8ac4c22c1407cd33816",
+        "characterCount": 880,
+        "shorthandReferenceIds": [
+          395,
+          396
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          395,
+          396
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "3b4fecd2871395ea67e766676f43072d8f5f449cc0c2b8ac4c22c1407cd33816",
+        "characterCount": 880,
+        "shorthandReferenceIds": [
+          395,
+          396
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          395,
+          396
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 398,
+      "head": "f545cd182b8bfce177a026ae7ecab85e50443369",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "3b980cf454ea29ea284bca75e1bd23f44caddfc945e1cebf692aee02b3f6f4af",
+        "characterCount": 460,
+        "shorthandReferenceIds": [
+          397
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          397
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "3b980cf454ea29ea284bca75e1bd23f44caddfc945e1cebf692aee02b3f6f4af",
+        "characterCount": 460,
+        "shorthandReferenceIds": [
+          397
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          397
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 399,
+      "head": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "04f52b833b9c8ead17b322047f9ab6df61198149c6169b937ecd1648ab232b25",
+        "characterCount": 571,
+        "shorthandReferenceIds": [
+          398
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          398
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "04f52b833b9c8ead17b322047f9ab6df61198149c6169b937ecd1648ab232b25",
+        "characterCount": 571,
+        "shorthandReferenceIds": [
+          398
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          398
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 401,
+      "head": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "91288ed452e84a1b738c8c8e4f87e2b5f9ed4addbfdec92641f0cbcd8d6d9941",
+        "characterCount": 2550,
+        "shorthandReferenceIds": [
+          398,
+          399,
+          400
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          398,
+          399,
+          400
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "91288ed452e84a1b738c8c8e4f87e2b5f9ed4addbfdec92641f0cbcd8d6d9941",
+        "characterCount": 2550,
+        "shorthandReferenceIds": [
+          398,
+          399,
+          400
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          398,
+          399,
+          400
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 403,
+      "head": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "7a03d82ad019ed50c7ff38bb12086e2b75880a951eaef8ffcd461c7db51c1a42",
+        "characterCount": 1252,
+        "shorthandReferenceIds": [
+          401,
+          402
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          401,
+          402
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "7a03d82ad019ed50c7ff38bb12086e2b75880a951eaef8ffcd461c7db51c1a42",
+        "characterCount": 1252,
+        "shorthandReferenceIds": [
+          401,
+          402
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          401,
+          402
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 406,
+      "head": "f343ecc3df11efa2999a6766ef9b9df5397309ec",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "d2ae09c70f1f124ac4a6a60db96d98fa6facb14de12eef0756319f33a1a24ac6",
+        "characterCount": 3330,
+        "shorthandReferenceIds": [
+          402,
+          403
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          402,
+          403
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "d2ae09c70f1f124ac4a6a60db96d98fa6facb14de12eef0756319f33a1a24ac6",
+        "characterCount": 3330,
+        "shorthandReferenceIds": [
+          402,
+          403
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          402,
+          403
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 408,
+      "head": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "0b333ce339af8b121356cab20a853a17b7acbf29d350232f95fe2ee056a8e9be",
+        "characterCount": 845,
+        "shorthandReferenceIds": [
+          407
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          407
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "0b333ce339af8b121356cab20a853a17b7acbf29d350232f95fe2ee056a8e9be",
+        "characterCount": 845,
+        "shorthandReferenceIds": [
+          407
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          407
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 412,
+      "head": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "285fff50dad23dd2b30178277344402efce5b573d0f9c0cb2d26efbfb671cacb",
+        "characterCount": 1349,
+        "shorthandReferenceIds": [
+          403,
+          411
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          403,
+          411
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "285fff50dad23dd2b30178277344402efce5b573d0f9c0cb2d26efbfb671cacb",
+        "characterCount": 1349,
+        "shorthandReferenceIds": [
+          403,
+          411
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          403,
+          411
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 413,
+      "head": "b6f01cbdaac5c4a1697bd3adc1f1a4beb7676444",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "fbd10950fa687276ca901fe2bf8b2dbe0e82a55aa0ae0a1a2db0d5a0d8b69b2c",
+        "characterCount": 3231,
+        "shorthandReferenceIds": [
+          411,
+          412
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          411,
+          412
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "fbd10950fa687276ca901fe2bf8b2dbe0e82a55aa0ae0a1a2db0d5a0d8b69b2c",
+        "characterCount": 3231,
+        "shorthandReferenceIds": [
+          411,
+          412
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          411,
+          412
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 430,
+      "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+      "state": "MERGED",
+      "current": {
+        "observed": true,
+        "bodySha256": "3dcaf552d0d45fca4e577fe056818030824f6ea979fe4bc6e58d10cff10ebfc5",
+        "characterCount": 2725,
+        "shorthandReferenceIds": [
+          417,
+          433,
+          681
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          417,
+          433,
+          681
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": false,
+        "bodySha256": null,
+        "characterCount": null,
+        "shorthandReferenceIds": null,
+        "canonicalRepositoryReferences": null,
+        "referenceIdsUnion": null,
+        "status": "UNCONFIRMED_BODY_MISSING"
+      },
+      "bodyChanged": null,
+      "comparisonStatus": "BASELINE_UNCONFIRMED",
+      "requiresRootReview": true,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 456,
+      "head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "5abc68382fd35f99fa8beb5abc2ae242258b75d33dd0b8986aff49d3781493f4",
+        "characterCount": 1241,
+        "shorthandReferenceIds": [
+          417,
+          423,
+          433
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          417,
+          423,
+          433
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "5abc68382fd35f99fa8beb5abc2ae242258b75d33dd0b8986aff49d3781493f4",
+        "characterCount": 1241,
+        "shorthandReferenceIds": [
+          417,
+          423,
+          433
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          417,
+          423,
+          433
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 460,
+      "head": "e334f28aec72060eb8ebd52f94ce3cd703c45c6e",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "daa4425ecdf34633b1e0c7589edc1c55d6cd6a8a366fb2d2a7cd055d45d6fc5b",
+        "characterCount": 1828,
+        "shorthandReferenceIds": [
+          459
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          459
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "daa4425ecdf34633b1e0c7589edc1c55d6cd6a8a366fb2d2a7cd055d45d6fc5b",
+        "characterCount": 1828,
+        "shorthandReferenceIds": [
+          459
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          459
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 475,
+      "head": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "97be46cd5c7aa8f4bc79de11e63fdb09b3630b46fe61277e4499de842c2bd588",
+        "characterCount": 1830,
+        "shorthandReferenceIds": [
+          403,
+          476
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          403,
+          476
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "97be46cd5c7aa8f4bc79de11e63fdb09b3630b46fe61277e4499de842c2bd588",
+        "characterCount": 1830,
+        "shorthandReferenceIds": [
+          403,
+          476
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          403,
+          476
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 477,
+      "head": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "e66e6da710c454074b68cd9e960d1a99895e46ac9a386e5b62d27a8f7021a695",
+        "characterCount": 4299,
+        "shorthandReferenceIds": [
+          396,
+          475,
+          476,
+          478
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          396,
+          475,
+          476,
+          478
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "e66e6da710c454074b68cd9e960d1a99895e46ac9a386e5b62d27a8f7021a695",
+        "characterCount": 4299,
+        "shorthandReferenceIds": [
+          396,
+          475,
+          476,
+          478
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          396,
+          475,
+          476,
+          478
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 480,
+      "head": "6e3f249f5c70037378f86e2c403bfac11855b68a",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "57edaa5a09f4c4034e2465d9d9e94d7f3e4b7703bd42a246161715d26eddb121",
+        "characterCount": 1490,
+        "shorthandReferenceIds": [
+          476
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "57edaa5a09f4c4034e2465d9d9e94d7f3e4b7703bd42a246161715d26eddb121",
+        "characterCount": 1490,
+        "shorthandReferenceIds": [
+          476
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 481,
+      "head": "0434de04a9b655a7fdb7f9da2ad94a3cf429e9ab",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "e9c44c367ef5f0ebadd88717324bfbd05ca3160fd62879340e4db2bd98a32bd0",
+        "characterCount": 1693,
+        "shorthandReferenceIds": [
+          476,
+          479
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          479
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "e9c44c367ef5f0ebadd88717324bfbd05ca3160fd62879340e4db2bd98a32bd0",
+        "characterCount": 1693,
+        "shorthandReferenceIds": [
+          476,
+          479
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          479
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 482,
+      "head": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "71b24496537d6eb439ce92679e01382e8dd208363b91f16896dc5cec5a688d9e",
+        "characterCount": 2507,
+        "shorthandReferenceIds": [
+          476,
+          477,
+          480
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          477,
+          480
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "71b24496537d6eb439ce92679e01382e8dd208363b91f16896dc5cec5a688d9e",
+        "characterCount": 2507,
+        "shorthandReferenceIds": [
+          476,
+          477,
+          480
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          477,
+          480
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 484,
+      "head": "17f337c1c9206758ad96c0233deaa4619483c896",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "68000de6d1b8fccd9035ee48dc8ed9f7ddc094182f221d51c1c809abe7699269",
+        "characterCount": 2116,
+        "shorthandReferenceIds": [
+          476,
+          477,
+          479,
+          481,
+          483
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          477,
+          479,
+          481,
+          483
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "68000de6d1b8fccd9035ee48dc8ed9f7ddc094182f221d51c1c809abe7699269",
+        "characterCount": 2116,
+        "shorthandReferenceIds": [
+          476,
+          477,
+          479,
+          481,
+          483
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          477,
+          479,
+          481,
+          483
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 485,
+      "head": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "08f3318b0c7a0952029875dcf673a7c45fbf48c0a896646a09219666ff8df681",
+        "characterCount": 951,
+        "shorthandReferenceIds": [
+          476,
+          482
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          482
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "08f3318b0c7a0952029875dcf673a7c45fbf48c0a896646a09219666ff8df681",
+        "characterCount": 951,
+        "shorthandReferenceIds": [
+          476,
+          482
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          482
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 486,
+      "head": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "3be524270aa904988a4af01a8ed73f7d075a8a317b5c58aef6bbfd6e5b3dbe65",
+        "characterCount": 1345,
+        "shorthandReferenceIds": [
+          476,
+          485
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          485
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "3be524270aa904988a4af01a8ed73f7d075a8a317b5c58aef6bbfd6e5b3dbe65",
+        "characterCount": 1345,
+        "shorthandReferenceIds": [
+          476,
+          485
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          485
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 487,
+      "head": "8eeda5ef253846946f941418869f490f8179eee6",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "2898a0cb3957b38defa2847b62e49d86723c51618334aa7deb0a76f29516f95c",
+        "characterCount": 1740,
+        "shorthandReferenceIds": [
+          476,
+          486
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          486
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "2898a0cb3957b38defa2847b62e49d86723c51618334aa7deb0a76f29516f95c",
+        "characterCount": 1740,
+        "shorthandReferenceIds": [
+          476,
+          486
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          486
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 488,
+      "head": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "3ac7e1ba63279c2a010cf9041dd13ed21759d6bfc5df4710fff2f6cdc352b7d6",
+        "characterCount": 2032,
+        "shorthandReferenceIds": [
+          487
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          487
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "3ac7e1ba63279c2a010cf9041dd13ed21759d6bfc5df4710fff2f6cdc352b7d6",
+        "characterCount": 2032,
+        "shorthandReferenceIds": [
+          487
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          487
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 489,
+      "head": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "ebd8d4fa7c8ff893c1a00ca2c1304f2944fe20c95d37ad0eb3b2d01c77451f35",
+        "characterCount": 1090,
+        "shorthandReferenceIds": [
+          488
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          488
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "ebd8d4fa7c8ff893c1a00ca2c1304f2944fe20c95d37ad0eb3b2d01c77451f35",
+        "characterCount": 1090,
+        "shorthandReferenceIds": [
+          488
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          488
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 490,
+      "head": "a2f8e0439a2e6da96128cd9d2b8082fe1b4ed2db",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "1841ba222037cead86da0ea5f769b0bbe7e59574bbd624e1af31a136365d26f2",
+        "characterCount": 2218,
+        "shorthandReferenceIds": [
+          476,
+          482
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          482
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "1841ba222037cead86da0ea5f769b0bbe7e59574bbd624e1af31a136365d26f2",
+        "characterCount": 2218,
+        "shorthandReferenceIds": [
+          476,
+          482
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          476,
+          482
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 492,
+      "head": "6dab89665d04b35b35c81993aad3d40b8571be36",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "2831764e0f19d3ac39c3f8f04508807f4c32bb83f190c26b65911123e539a21e",
+        "characterCount": 948,
+        "shorthandReferenceIds": [
+          489,
+          491
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          489,
+          491
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "2831764e0f19d3ac39c3f8f04508807f4c32bb83f190c26b65911123e539a21e",
+        "characterCount": 948,
+        "shorthandReferenceIds": [
+          489,
+          491
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          489,
+          491
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 493,
+      "head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "4e7fd510f613135e272e50de91b07c7c2694aa3542afa429a709028be15873e1",
+        "characterCount": 1493,
+        "shorthandReferenceIds": [
+          480
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          480
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "4e7fd510f613135e272e50de91b07c7c2694aa3542afa429a709028be15873e1",
+        "characterCount": 1493,
+        "shorthandReferenceIds": [
+          480
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          480
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 494,
+      "head": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "d8829c13c198f7f6851bdee30cb38d5d02bb49bc0f7a07118a6b49c7b2ed53e9",
+        "characterCount": 1029,
+        "shorthandReferenceIds": [
+          480,
+          490,
+          492,
+          493
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          480,
+          490,
+          492,
+          493
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "d8829c13c198f7f6851bdee30cb38d5d02bb49bc0f7a07118a6b49c7b2ed53e9",
+        "characterCount": 1029,
+        "shorthandReferenceIds": [
+          480,
+          490,
+          492,
+          493
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          480,
+          490,
+          492,
+          493
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 495,
+      "head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "a3da2b5ea82e700ee3656e6caafb4d10d1f503158ac05da5c4dba7e6fa4067a9",
+        "characterCount": 956,
+        "shorthandReferenceIds": [
+          496
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          496
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "a3da2b5ea82e700ee3656e6caafb4d10d1f503158ac05da5c4dba7e6fa4067a9",
+        "characterCount": 956,
+        "shorthandReferenceIds": [
+          496
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          496
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 496,
+      "head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "b7480031149f6841d99bf4258ec985d4220f5d6fe3b3610081a1f635f9d69a86",
+        "characterCount": 763,
+        "shorthandReferenceIds": [
+          494,
+          495
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          494,
+          495
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "b7480031149f6841d99bf4258ec985d4220f5d6fe3b3610081a1f635f9d69a86",
+        "characterCount": 763,
+        "shorthandReferenceIds": [
+          494,
+          495
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          494,
+          495
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 502,
+      "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+      "state": "MERGED",
+      "current": {
+        "observed": true,
+        "bodySha256": "79b58b113c1b7f5016badfd1bca09f4e48991d8555a70bb371372c36ff9a0794",
+        "characterCount": 3224,
+        "shorthandReferenceIds": [
+          184,
+          417,
+          501
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          184,
+          417,
+          501
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": false,
+        "bodySha256": null,
+        "characterCount": null,
+        "shorthandReferenceIds": null,
+        "canonicalRepositoryReferences": null,
+        "referenceIdsUnion": null,
+        "status": "UNCONFIRMED_BODY_MISSING"
+      },
+      "bodyChanged": null,
+      "comparisonStatus": "BASELINE_UNCONFIRMED",
+      "requiresRootReview": true,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 508,
+      "head": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756",
+      "state": "CLOSED",
+      "current": {
+        "observed": true,
+        "bodySha256": "80fe039ae7f5a97ad12e009e02e7b38465a641d00e7e15d598b083149fa61142",
+        "characterCount": 878,
+        "shorthandReferenceIds": [
+          496
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          496
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": true,
+        "bodySha256": "80fe039ae7f5a97ad12e009e02e7b38465a641d00e7e15d598b083149fa61142",
+        "characterCount": 878,
+        "shorthandReferenceIds": [
+          496
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          496
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "bodyChanged": false,
+      "comparisonStatus": "SAME_BODY_HASH",
+      "requiresRootReview": false,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    },
+    {
+      "number": 681,
+      "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+      "state": "MERGED",
+      "current": {
+        "observed": true,
+        "bodySha256": "a21c50559deb89bf1f4f1a8378e6fb62919ec535b702cc93d364a44022642376",
+        "characterCount": 3905,
+        "shorthandReferenceIds": [
+          284,
+          417,
+          433,
+          679
+        ],
+        "canonicalRepositoryReferences": [],
+        "referenceIdsUnion": [
+          284,
+          417,
+          433,
+          679
+        ],
+        "status": "OBSERVED_HASH_AND_LEXICAL_IDS_ONLY"
+      },
+      "baseline": {
+        "observed": false,
+        "bodySha256": null,
+        "characterCount": null,
+        "shorthandReferenceIds": null,
+        "canonicalRepositoryReferences": null,
+        "referenceIdsUnion": null,
+        "status": "UNCONFIRMED_BODY_MISSING"
+      },
+      "bodyChanged": null,
+      "comparisonStatus": "BASELINE_UNCONFIRMED",
+      "requiresRootReview": true,
+      "qualification": "Lexical reference IDs are not dependency edges. Hash equality does not certify correctness, quality, or adoption."
+    }
+  ],
+  "summary": {
+    "sameBodyHash": 60,
+    "changedBody": 2,
+    "baselineMissingUnconfirmed": 3,
+    "requiresRootReview": [
+      350,
+      357,
+      430,
+      502,
+      681
+    ]
+  },
+  "semanticDependencies": "UNCONFIRMED_BY_THIS_HELPER. Reconcile lexical IDs with dated initial explicit dependencies and existing priority-PR investigations.",
+  "privacy": "Body memory-only: no body/excerpts/actors/URLs/raw stderr saved. Hash is original UTF-8 string; length is Python Unicode code-point count; no normalization.",
+  "limits": "Non-transactional observation interval. Changed/missing-baseline bodies are not automatically approved or classified. No inference of gates PASS or dependency satisfaction.",
+  "githubMutations": 0,
+  "automaticRetries": 0,
+  "rawBodyFilesWritten": 0
+}

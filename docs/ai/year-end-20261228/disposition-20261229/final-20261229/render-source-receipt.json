@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-29T10:04:19.503702+00:00",
+  "sourceHeadValidation": 65,
+  "exclusiveClassified": 65,
+  "outputs": {
+    "overlay.csv": "cc87b9593e993f03c5466cc57cc66878f50d141667ec89b3f71900333a51c7cf",
+    "overlay.json": "75fb6696b080e3988595b2a4a9a5aa4723ffac31abbfe3d6cb43a43cd3939f08",
+    "overlay.md": "af357e13be385855dcbfc8cdf68f35b8c990f378da6c87d82048f04ddc26e3ed"
+  },
+  "remoteReads": 0,
+  "sourceEdits": 0,
+  "unperformedChecksMarkedPass": 0
+}

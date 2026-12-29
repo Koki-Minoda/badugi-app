@@ -1,0 +1,28 @@
+{
+  "source": "Fresh root connector GETs after observed M2 run completion",
+  "main": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "tree": "d6fbeddd038a09e69380abb9053c655409b041a9",
+  "parents": [
+    "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "977959822a8effe935ad4ec64a3ea28f5d718bdd"
+  ],
+  "runId": 52461532929,
+  "event": "push",
+  "runAttempt": 1,
+  "qaSuccess": 18,
+  "deployJobId": 162327709520,
+  "deploySteps": {
+    "Set up job": "success",
+    "Run actions/checkout@v6": "success",
+    "Validate deploy inputs and secrets": "success",
+    "Configure pinned SSH identity": "success",
+    "Production preflight": "success",
+    "Back up and verify the current production release": "success",
+    "Deploy selected production branch": "success",
+    "Verify production health": "success",
+    "Post Run actions/checkout@v6": "success",
+    "Complete job": "success"
+  },
+  "source350BranchPreserved": true,
+  "public": "PENDING_ROOT_INDEPENDENT_HTTP"
+}

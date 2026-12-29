@@ -1,0 +1,76 @@
+{
+  "reviewed_at_utc": "2026-12-29T09:44:57.103201+00:00",
+  "verdict": "ACCEPT_M2_FULL_PRODUCTION_NIGHTLY_THIS_RUN_ONLY",
+  "run_id": 52473624266,
+  "run_attempt": 1,
+  "source": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "main_at_fresh_get": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "total_terminal_jobs": 8,
+  "success_jobs": 8,
+  "actual_qa_success": 7,
+  "notifier_success": 1,
+  "release_html_health_match": true,
+  "workflow_id": 344312706,
+  "event": "workflow_dispatch",
+  "branch": "main",
+  "job_case_counts": {
+    "DesktopAndroidPublicRing": 70,
+    "iPhoneWebKitPublicRing": 35,
+    "coldWebKitModelSessions": 3,
+    "ChineseOFC": 12,
+    "tournamentCommands": [
+      2,
+      2,
+      2
+    ],
+    "productCommands": [
+      6,
+      5,
+      1
+    ],
+    "telemetryStandard": 1,
+    "telemetryPro": 1
+  },
+  "precheckCountsNotAddedToBrowserUniqueTests": [
+    2,
+    15
+  ],
+  "qa7_actual_node": "22.23.5",
+  "notifier_node_or_checkout_not_inferred": true,
+  "fresh_public_times": [
+    "2026-12-29T09:44:05.187014+00:00",
+    "2026-12-29T09:44:05.236979+00:00",
+    "2026-12-29T09:44:05.290677+00:00"
+  ],
+  "fresh_main_after_public": "2026-12-29T09:44:57.061Z",
+  "issue291": {
+    "state": "closed",
+    "state_reason": "completed",
+    "updated_at": "2026-12-29T06:01:21Z",
+    "closed_at": "2026-12-29T06:01:21Z",
+    "comments": 5,
+    "html_url": "https://github.com/Koki-Minoda/badugi-app/issues/291"
+  },
+  "notifier_effect": "SUCCESS_NOTICE_NO_OPEN_INCIDENT; no newcomment/close action. Existing291 closedatM1recovery06:01:21Z and5commentsunchanged. M1recoverynotattributedtoM2.",
+  "current_run_related_comment_count": 0,
+  "old_run_52434230698_failure_preserved": true,
+  "old_502_cause_resolved": false,
+  "old_POST_persistence_confirmed": false,
+  "physical417_Coach_model302_restore_unverified": true,
+  "scope": "Thisrun publishedM2 fullmatrix only. Not permanentstability/strength/allcontrollers/physicaltouch/restorecertificate.",
+  "supports_next_root_actions": "freshrefs/heads/branches/source+acceptancebound30minsignal thenpartial300304close/299limitedDone/final65collection withseparategates",
+  "new_tests_provider_GitHub_source_mutations": 0,
+  "evidence_sha256": {
+    "final-independent-native-metadata.json": "705460aa2cd6e5322d9c413961b2209818555dc5dbad5730139ac6d10afef821",
+    "all-eight-log-verification.json": "94064bebe8c55ceed335906e2237fee00e22db6af02de08f5e10133cb6c28aa8",
+    "final-independent-public-identity.json": "320b13748d161e880867c2d9db09f101223672a118f59072d5b3bd4cfb1eb2cf",
+    "final-main-after-public.json": "74c7e8859165675db0cd0c6812c648d9b7a3e17a7fe805f8f26ba455c7b0bec5"
+  },
+  "executive_curated_references": {
+    "291-notification-effect.json": "764044b633072e20e1b803d911aa393308966660ed36491c5ee4f61d5c713495",
+    "case-counts-and-source-metadata.json": "3db9a45833c99c0927cd157c36234f05b533a8c4c73baf1e36a0aa13c6d800cf",
+    "final-source-public-check.json": "0a8121c7e4860efc540a2a5f7edc809b09396a74a93e4f856fc49546b3c4bbc0",
+    "SNAPSHOT-MANIFEST.json": "08bade4bc086f45a6837c70dfc38b498357f7f2801f6b60fd3837f8e89e8ca12",
+    "DELIVERY-MANIFEST.json": "8a20751938fb0b45caa031e9be1e42de15b379c52f14aa909e7b535320a0f5a7"
+  }
+}

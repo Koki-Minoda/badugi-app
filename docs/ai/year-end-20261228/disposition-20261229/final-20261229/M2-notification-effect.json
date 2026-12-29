@@ -1,0 +1,34 @@
+{
+  "observed_at_utc": "2026-12-29T09:41:25.462951+00:00",
+  "run_id": 52473624266,
+  "notifier_job_id": 162396332105,
+  "notifier_conclusion": "success",
+  "runtime_no_open_incident_notice_seen": true,
+  "runtime_updated_existing_incident_error_seen": false,
+  "runtime_opened_incident_error_seen": false,
+  "issue291_before": {
+    "number": 291,
+    "state": "closed",
+    "state_reason": "completed",
+    "created_at": "2026-11-01T23:53:30Z",
+    "updated_at": "2026-12-29T06:01:21Z",
+    "closed_at": "2026-12-29T06:01:21Z",
+    "comments": 5
+  },
+  "issue291_after": {
+    "number": 291,
+    "state": "closed",
+    "state_reason": "completed",
+    "created_at": "2026-11-01T23:53:30Z",
+    "updated_at": "2026-12-29T06:01:21Z",
+    "closed_at": "2026-12-29T06:01:21Z",
+    "comments": 5
+  },
+  "current_run_related_comments_on_last_page": [],
+  "comment_page_index": 1,
+  "comment_page_size": 5,
+  "limits": [
+    "Current-run notifier effect only; historical M1 recovery or failures not reclassified.",
+    "No issue/comment mutation by monitor."
+  ]
+}

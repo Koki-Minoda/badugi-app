@@ -1,0 +1,27 @@
+{
+  "startedAt": "2026-12-29T09:42:45.984288+00:00",
+  "expectedMain": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "scope": "root independent post-full-success release/html/health GET only; case counts and independent QM separate",
+  "release": {
+    "status": 200,
+    "body": {
+      "commit": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+      "buildTime": "2026-12-29T07:26:21.054Z",
+      "appVersion": "0.0.0"
+    }
+  },
+  "html": {
+    "status": 200,
+    "mgxRelease": "9d6053b04220d2755ed8e3c204c9d9558df94b94"
+  },
+  "health": {
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "env": "prod",
+      "db": "ok"
+    }
+  },
+  "pass": true,
+  "verifiedAt": "2026-12-29T09:42:46.227046+00:00"
+}

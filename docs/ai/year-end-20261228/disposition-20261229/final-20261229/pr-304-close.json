@@ -1,0 +1,69 @@
+{
+  "pr": 304,
+  "expected_head": "a34aade7195867656aad1149815625fbcb7d78f0",
+  "main": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "sourceAdoption": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "classification": "B",
+  "reason": "必要hunkのみPR350/M2へ採用。原PR304全体は未merge。",
+  "stage": "closed_verified",
+  "at_utc": "2026-12-29T09:46:45.430310+00:00",
+  "before": {
+    "at": "2026-12-29T09:46:45.430143+00:00",
+    "pr": 304,
+    "head": "a34aade7195867656aad1149815625fbcb7d78f0",
+    "state": "OPEN",
+    "isDraft": true,
+    "main": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+    "branchHead": "a34aade7195867656aad1149815625fbcb7d78f0",
+    "activeCI": 0,
+    "public": {
+      "at": "2026-12-29T09:46:45.430116+00:00",
+      "releaseCommit": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+      "htmlRelease": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+      "health": {
+        "status": "ok",
+        "env": "prod",
+        "db": "ok"
+      }
+    },
+    "acceptedNightly": 52473624266,
+    "mainRun": 52461532929
+  },
+  "acceptance": {
+    "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/M2-public-nightly/qm-acceptance/FINAL-LIMITED-ACCEPTANCE.json",
+    "sha256": "e3b01046bc41ce5c92fcb5b7868dfb7eb56103c2a7def1b19d1c2df469090e81",
+    "run": 52473624266,
+    "source": "9d6053b04220d2755ed8e3c204c9d9558df94b94"
+  },
+  "commentSha256": "4285c4552880bc06318ce5544f9032e2981f1fc28ce65e2e3cffc40e6049b07d",
+  "branch_deleted": false,
+  "source_or_research_data_deleted": false,
+  "merged": false,
+  "comment_id": 8181404381,
+  "closeIntentAt": "2026-12-29T09:46:54.367450+00:00",
+  "post_head": "a34aade7195867656aad1149815625fbcb7d78f0",
+  "closed_at": "2026-12-29T09:46:58Z",
+  "verifiedAt": "2026-12-29T09:47:03.524489+00:00",
+  "after": {
+    "at": "2026-12-29T09:47:03.524329+00:00",
+    "pr": 304,
+    "head": "a34aade7195867656aad1149815625fbcb7d78f0",
+    "state": "CLOSED",
+    "isDraft": true,
+    "main": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+    "branchHead": "a34aade7195867656aad1149815625fbcb7d78f0",
+    "activeCI": 0,
+    "public": {
+      "at": "2026-12-29T09:47:03.524300+00:00",
+      "releaseCommit": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+      "htmlRelease": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+      "health": {
+        "status": "ok",
+        "env": "prod",
+        "db": "ok"
+      }
+    },
+    "acceptedNightly": 52473624266,
+    "mainRun": 52461532929
+  }
+}

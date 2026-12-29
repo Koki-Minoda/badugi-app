@@ -1,0 +1,187 @@
+{
+  "reviewed_at_utc": "2026-12-29T10:12:58.808841+00:00",
+  "verdict": "ACCEPT_EXPLICIT23_PUBLIC_PROJECT_PACKET_BYTES_AND_SCOPE__FINAL_MANIFEST_AND_QM_ADDITIONS_ROOT_BIND_SEPARATELY",
+  "actualFileCount": 23,
+  "plan22plusREADMEexact": true,
+  "byteIdentical21CopiesAndCSVLFOnly": true,
+  "CSV": {
+    "originalSHA256": "cc87b9593e993f03c5466cc57cc66878f50d141667ec89b3f71900333a51c7cf",
+    "publicSHA256": "62fc124459f8341b8856587ca084242b57995b06da66699480964f5bca69267f",
+    "CRLFtoLF66records": true,
+    "headerPlus65AllFieldsIdentical": true,
+    "publicREADMEsourceReceiptMeaningDisclosed": true
+  },
+  "README_scope": "5merged/public60closed;B2C3D28F27;508F+preservationsecondary;source/publicM2full8limited;allremainingissuesseparate;futurechecksnotPASS",
+  "publicPrivacy": "rawbody/actors/provider/auth/finance/personalanswers/teacherholdoutweights/DBtracepayload excluded; bodykeys onlysafeHTTP release/healthdicts",
+  "sourceDataReview": "FINAL65-OUTPUT-REVIEW.json all65checked; rootfivebodysemanticreview notQMfullbodyread; referencesIDsnotdependencycertification",
+  "localVersusRemote": "includedlocalidentity09:59:11Z mainbranchHEAD9a931c dirty86 preserved; actualremoteM2 via datedsnapshot/ownedcomparison andfullQA; localnotnewmainauthority",
+  "relativeMarkdownLinks": [
+    {
+      "file": "README.md",
+      "target": "overlay.json",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "overlay.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "overlay.csv",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "M2-full-QM.json",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "M2-cases.json",
+      "exists": true
+    }
+  ],
+  "currentREADMEsha256": "55b39836d3d4a776afdec274befd1f00a5fc9f51ff1e0efb17b08b8622821c13",
+  "fileProofs": [
+    {
+      "file": "overlay.json",
+      "sha256": "75fb6696b080e3988595b2a4a9a5aa4723ffac31abbfe3d6cb43a43cd3939f08",
+      "sourceSHA256": "75fb6696b080e3988595b2a4a9a5aa4723ffac31abbfe3d6cb43a43cd3939f08",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "overlay.md",
+      "sha256": "af357e13be385855dcbfc8cdf68f35b8c990f378da6c87d82048f04ddc26e3ed",
+      "sourceSHA256": "af357e13be385855dcbfc8cdf68f35b8c990f378da6c87d82048f04ddc26e3ed",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "overlay.csv",
+      "sha256": "62fc124459f8341b8856587ca084242b57995b06da66699480964f5bca69267f",
+      "sourceSHA256": "cc87b9593e993f03c5466cc57cc66878f50d141667ec89b3f71900333a51c7cf",
+      "representation": "CRLF_TO_LF_ONLY; renderer source hash is prior representation; CSV fields preserved"
+    },
+    {
+      "file": "render-source-receipt.json",
+      "sha256": "e0839fff7a5ee7faa7f4ef648ded9f99cff9e645f1f914466f253be2a8b23f4c",
+      "sourceSHA256": "e0839fff7a5ee7faa7f4ef648ded9f99cff9e645f1f914466f253be2a8b23f4c",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "pr-status-snapshot.json",
+      "sha256": "6652264cb09609e9930f2e9e795411019d3be4b807f6f19667a1cfac8a54783e",
+      "sourceSHA256": "6652264cb09609e9930f2e9e795411019d3be4b807f6f19667a1cfac8a54783e",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "pr-state-reconciliation.json",
+      "sha256": "e7edf525665ea386d4e9bf77d5cc23c067e2d9a415974e951bb5360beea9341c",
+      "sourceSHA256": "e7edf525665ea386d4e9bf77d5cc23c067e2d9a415974e951bb5360beea9341c",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "pr-main-comparison.json",
+      "sha256": "a885bb25a459595294bfc6d09c9a59564d4ed980c86044d5070c833f8abfa364",
+      "sourceSHA256": "a885bb25a459595294bfc6d09c9a59564d4ed980c86044d5070c833f8abfa364",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "body-reference-supplement.json",
+      "sha256": "9f6a3ee58cb04e75c055b06c4751a96f3962af6dc27d64f0b82cf9f9783a4004",
+      "sourceSHA256": "9f6a3ee58cb04e75c055b06c4751a96f3962af6dc27d64f0b82cf9f9783a4004",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "body-reference-root-review.json",
+      "sha256": "6655276a16b84a9825b43db67182f547c5c6b8b4a5aeb8628be39cef8123a379",
+      "sourceSHA256": "6655276a16b84a9825b43db67182f547c5c6b8b4a5aeb8628be39cef8123a379",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "pr-300-close.json",
+      "sha256": "2ca66082ee204c223a0f48cc6d6842dd4e0616660f06911ca4fcc44fa750b91c",
+      "sourceSHA256": "2ca66082ee204c223a0f48cc6d6842dd4e0616660f06911ca4fcc44fa750b91c",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "pr-304-close.json",
+      "sha256": "e0f0999087724c759357c8d8316d993fb163eb3c34a8c454b17d265aae399d34",
+      "sourceSHA256": "e0f0999087724c759357c8d8316d993fb163eb3c34a8c454b17d265aae399d34",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "M2-full-QM.md",
+      "sha256": "579705226dfe0ee41ec0eff3a63754e87f3685e6814c0d27eac0e95e16b6aae4",
+      "sourceSHA256": "579705226dfe0ee41ec0eff3a63754e87f3685e6814c0d27eac0e95e16b6aae4",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "M2-full-QM.json",
+      "sha256": "e3b01046bc41ce5c92fcb5b7868dfb7eb56103c2a7def1b19d1c2df469090e81",
+      "sourceSHA256": "e3b01046bc41ce5c92fcb5b7868dfb7eb56103c2a7def1b19d1c2df469090e81",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "M2-full-root-terminal.json",
+      "sha256": "92a865950801d547704a36bb21f930b894a3df9696e5010962968b56f19e60e8",
+      "sourceSHA256": "92a865950801d547704a36bb21f930b894a3df9696e5010962968b56f19e60e8",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "M2-postfull-public.json",
+      "sha256": "38ef145eb10e1f2919cfc9abea91a547aed29d29224d1e9d2c419a6a2cc60ccb",
+      "sourceSHA256": "38ef145eb10e1f2919cfc9abea91a547aed29d29224d1e9d2c419a6a2cc60ccb",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "M2-cases.json",
+      "sha256": "3db9a45833c99c0927cd157c36234f05b533a8c4c73baf1e36a0aa13c6d800cf",
+      "sourceSHA256": "3db9a45833c99c0927cd157c36234f05b533a8c4c73baf1e36a0aa13c6d800cf",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "M2-notification-effect.json",
+      "sha256": "764044b633072e20e1b803d911aa393308966660ed36491c5ee4f61d5c713495",
+      "sourceSHA256": "764044b633072e20e1b803d911aa393308966660ed36491c5ee4f61d5c713495",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "M2-main-CI.json",
+      "sha256": "fe617de6db3bcbd8f36e98e9705224032c7c820fb4aa8127ef68c9b3112fdba6",
+      "sourceSHA256": "fe617de6db3bcbd8f36e98e9705224032c7c820fb4aa8127ef68c9b3112fdba6",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "M2-main-public.json",
+      "sha256": "31032000dd03b056a5e614eaa994a0b1800b1b2293eb2d528ab3d558253eb083",
+      "sourceSHA256": "31032000dd03b056a5e614eaa994a0b1800b1b2293eb2d528ab3d558253eb083",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "M2-object-verification.json",
+      "sha256": "3aa39f9ace2470780a4463dceb0b48b1a323522d0687a7bc73306e53fbcd45a0",
+      "sourceSHA256": "3aa39f9ace2470780a4463dceb0b48b1a323522d0687a7bc73306e53fbcd45a0",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "issue-pr-update-receipt.json",
+      "sha256": "d510853114fc2663c3c3459eb2832735b05d9fe92024f1f916de618695c52b61",
+      "sourceSHA256": "d510853114fc2663c3c3459eb2832735b05d9fe92024f1f916de618695c52b61",
+      "representation": "BYTE_IDENTICAL"
+    },
+    {
+      "file": "canonical-local-mgx-identity.json",
+      "sha256": "31bfc231bee5308b7b597621bb445d31b71c39b81bf359824665bd94e3cb7ab2",
+      "sourceSHA256": "31bfc231bee5308b7b597621bb445d31b71c39b81bf359824665bd94e3cb7ab2",
+      "representation": "BYTE_IDENTICAL"
+    }
+  ],
+  "source_copyplan_sha256": "ae535f261e147c092b29883bd7734241a47ed6c90d644dad7e6e983bed91371d",
+  "limits": [
+    "No blanketapprovalofunlistedfuturefiles; rootmustmanifestfinalcopiesandreviewreceipts afteraddition",
+    "companywideofficerfinanceCEOgoalreportsstayprivateCompanyOS; notincludedhere",
+    "metadataacceptance notnewfeature/model/strategy/physicalcertification"
+  ],
+  "QM_source_tests_provider_remote_GitHub_mutations": 0
+}

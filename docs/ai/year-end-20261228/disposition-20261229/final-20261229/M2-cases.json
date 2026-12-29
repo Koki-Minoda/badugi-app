@@ -1,0 +1,231 @@
+{
+  "observed_at_utc": "2026-12-29T09:42:09.225647+00:00",
+  "run_id": 52473624266,
+  "source_sha": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "rows": [
+    {
+      "job_id": 162330980399,
+      "name": "live-product",
+      "conclusion": "success",
+      "started_at": "2026-12-29T07:32:29Z",
+      "completed_at": "2026-12-29T07:35:45Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T07:34:36.7257870Z",
+          "count": 6,
+          "result": "passed",
+          "step": "Opponent portraits on desktop and iPhone WebKit",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        },
+        {
+          "timestamp": "2026-12-29T07:35:27.2073080Z",
+          "count": 5,
+          "result": "passed",
+          "step": "Core5 cash and tournament production smoke",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        },
+        {
+          "timestamp": "2026-12-29T07:35:43.0496539Z",
+          "count": 1,
+          "result": "passed",
+          "step": "P2P production create-to-cleanup smoke",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        }
+      ],
+      "release_audit_metadata": [
+        {
+          "status": "PASS",
+          "publishedCommit": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+          "sourceCommit": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+          "requests": 43,
+          "portraits": 20
+        }
+      ],
+      "explicit_test_retry_markers": 0,
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "raw_bytes": 213649,
+      "raw_sha256": "d945265fc737304e517672119ddd85f50e3262203ebf12f9552266cb03657c6b"
+    },
+    {
+      "job_id": 162330980675,
+      "name": "public-cash-webkit-qm",
+      "conclusion": "success",
+      "started_at": "2026-12-29T07:32:30Z",
+      "completed_at": "2026-12-29T08:39:45Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T08:39:15.4629409Z",
+          "count": 35,
+          "result": "passed",
+          "step": "Play every public cash game for ten hands on iPhone WebKit",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        },
+        {
+          "timestamp": "2026-12-29T08:39:40.1061629Z",
+          "count": 3,
+          "result": "passed",
+          "step": "Verify three cold WebKit sessions use the published CPU model",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "raw_bytes": 165611,
+      "raw_sha256": "c9924ac518eab8b3f043075262d68fca8d9d825db128edfa8e41c861aefa6ba2"
+    },
+    {
+      "job_id": 162330980762,
+      "name": "public-cash-qm",
+      "conclusion": "success",
+      "started_at": "2026-12-29T07:32:28Z",
+      "completed_at": "2026-12-29T09:40:15Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T09:40:11.2914368Z",
+          "count": 70,
+          "result": "passed",
+          "step": "Play every public cash game for ten hands on desktop and Android",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "raw_bytes": 52966,
+      "raw_sha256": "8ef0773669fe60d4a4ff961123a786e3a35a4844985297ccb93f94d5a2383a95"
+    },
+    {
+      "job_id": 162330980803,
+      "name": "live-ai-telemetry (standard)",
+      "conclusion": "success",
+      "started_at": "2026-12-29T07:32:29Z",
+      "completed_at": "2026-12-29T07:33:41Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T07:33:37.8077850Z",
+          "count": 1,
+          "result": "passed",
+          "step": "Validate live Badugi decision telemetry",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "raw_bytes": 49929,
+      "raw_sha256": "59935a4e261411d4d498237e05bda8cd2303c080c032bda6b0a3b5f8f6f42736"
+    },
+    {
+      "job_id": 162330980864,
+      "name": "live-ai-telemetry (pro)",
+      "conclusion": "success",
+      "started_at": "2026-12-29T07:32:29Z",
+      "completed_at": "2026-12-29T07:33:23Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T07:33:19.4537079Z",
+          "count": 1,
+          "result": "passed",
+          "step": "Validate live Badugi decision telemetry",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "raw_bytes": 49978,
+      "raw_sha256": "8ce00146b7c19b07154ab8670a507f2fbe2a0e2c34e0f1b1eae488259357d6f6"
+    },
+    {
+      "job_id": 162330980900,
+      "name": "live-tournament-qm",
+      "conclusion": "success",
+      "started_at": "2026-12-29T07:32:29Z",
+      "completed_at": "2026-12-29T07:36:45Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T07:35:04.3851829Z",
+          "count": 2,
+          "result": "passed",
+          "step": "Complete Store and Local tournaments on production",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        },
+        {
+          "timestamp": "2026-12-29T07:35:36.9345017Z",
+          "count": 2,
+          "result": "passed",
+          "step": "Complete NLH Store and Local tournaments on production desktop",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        },
+        {
+          "timestamp": "2026-12-29T07:36:40.9888793Z",
+          "count": 2,
+          "result": "passed",
+          "step": "Complete NLH Store and Local tournaments on production WebKit",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "raw_bytes": 175499,
+      "raw_sha256": "6667ced4b40959bb4ef461d65d112f1f3786d0d98787bc7e153c40ce79397cc7"
+    },
+    {
+      "job_id": 162330980918,
+      "name": "chinese-cash-qm",
+      "conclusion": "success",
+      "started_at": "2026-12-29T07:32:29Z",
+      "completed_at": "2026-12-29T07:35:50Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T07:35:46.7580560Z",
+          "count": 12,
+          "result": "passed",
+          "step": "Verify Classic and Open-Face Chinese Poker on all production device engines",
+          "mapping_basis": "Original log timestamp within recorded step interval, allowing subsecond remainder of truncated completed_at; preceding matching step chosen."
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "raw_bytes": 171562,
+      "raw_sha256": "bf8fdf7149382f6ef682981aa64da00c7c813dca454ca6dc1730eeb55e72765f"
+    },
+    {
+      "job_id": 162396332105,
+      "name": "notify-production-qm",
+      "conclusion": "success",
+      "started_at": "2026-12-29T09:40:23Z",
+      "completed_at": "2026-12-29T09:40:29Z",
+      "test_summary_by_step": [],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "actual_node_versions": [],
+      "raw_bytes": 5979,
+      "raw_sha256": "44c24fc24c255c654202d130a8b871746b6803398604eab7b6dd417e80c078d0"
+    }
+  ],
+  "telemetry_scope_receipt": "telemetry-scope-receipt.json",
+  "limits": [
+    "Per-step counts are not summed as unique tests; repeated prechecks are separate.",
+    "No per-hand/card/account/DB bodies copied.",
+    "No explicit retry marker does not prove absence of internal helper polling/retries."
+  ],
+  "step_timestamp_precision_note": "GitHub job step timestamps have whole-second precision; raw log timestamps include fractional seconds. Corrected mapping includes that final fractional second. Counts and CI outcomes unchanged."
+}

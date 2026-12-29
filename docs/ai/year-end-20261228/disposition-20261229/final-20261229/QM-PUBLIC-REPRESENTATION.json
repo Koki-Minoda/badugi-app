@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-29T10:14:45.030129+00:00",
+  "qualification": "Three selectedQM representations omit only references to an internal company report outcome; original private review bytes retained. All MGX scope/verdict/data unchanged.",
+  "files": [
+    {
+      "path": "FINAL65-OUTPUT-REVIEW.md",
+      "originalSourceSha256": "7f16e7ffea37ccedff7996727c0262be19998cd2504063d6a33a5856554ac697",
+      "publicProjectionSha256": "552cf7ebb174abeb430284be9ce987c3f2b42919306d8cca77d3b3252aabe4d5",
+      "transform": "One exact internal-report-outcome reference removed; original reviewer bytes kept privately"
+    },
+    {
+      "path": "PUBLIC23-SCOPE-AND-BYTES-REVIEW.md",
+      "originalSourceSha256": "094189082cf2069a2140475808bd15d1daf5ec4124f9c5331b4287f071d02581",
+      "publicProjectionSha256": "3a910a69f1e2efeeddf42dc60351da2576623828e51bc7ab912f8c0ce55c9744",
+      "transform": "One exact internal-report-outcome reference removed; original reviewer bytes kept privately"
+    },
+    {
+      "path": "PUBLIC23-SCOPE-AND-BYTES-REVIEW.json",
+      "originalSourceSha256": "41002f6f404fc0089819ced13e63c07dea69d7bb111df714cd6c99577f55dc67",
+      "publicProjectionSha256": "c06973693de397a35a2a35b7b8602461ec1037ff655bcf2d113f6246af01c273",
+      "transform": "One exact internal-report-outcome reference removed; original reviewer bytes kept privately"
+    }
+  ]
+}

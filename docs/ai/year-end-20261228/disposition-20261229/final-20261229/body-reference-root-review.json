@@ -1,0 +1,71 @@
+{
+  "reviewedAt": "2026-12-29T10:02:59.029983+00:00",
+  "reviewer": "root Codex (not implementation-independent QM)",
+  "scope": "Fresh GitHub connector full bodies for five changed/missing-baseline PRs, compared to one-shot body projection and existing investigated sources",
+  "rows": [
+    {
+      "number": 350,
+      "bodySha256": "8a70a6165d6c1db94ca642ae9fb9f7451a91864068d76fabf08096196823efe0",
+      "referenceIds": [
+        123,
+        295,
+        299,
+        300,
+        302,
+        304,
+        678
+      ],
+      "semanticScopeReview": "採用元300/304は全体mergeではない。299限定QA完了、302 B全UI/295Coach/417実機/184来歴/501モデル/296排他は別残Gate。本文上部の進行中記録を最終追補で置換しないままdated historyとして区別。",
+      "verdict": "CONSISTENT_WITH_LIMITED_DISPOSITION_AND_REMAINING_ISSUES"
+    },
+    {
+      "number": 357,
+      "bodySha256": "fc39296b3c6dd558c6f6ea3a5b03575fd9448971a3c3f9312391e942b452a4b2",
+      "referenceIds": [
+        295,
+        354,
+        678
+      ],
+      "semanticScopeReview": "354数値境界、295戦略認定、678管理への参照。本文は固定source時の記録であり、現在MERGED/stateと実main/public証拠は別join。range/強度/学習効果の認定なし。",
+      "verdict": "CONSISTENT_WITH_LIMITED_DISPOSITION_AND_REMAINING_ISSUES"
+    },
+    {
+      "number": 430,
+      "bodySha256": "3dcaf552d0d45fca4e577fe056818030824f6ea979fe4bc6e58d10cff10ebfc5",
+      "referenceIds": [
+        417,
+        433,
+        681
+      ],
+      "semanticScopeReview": "433MTT速度と417実機を参照。4timerfiles採用。過去のremote pending/merge前記述はdated evidence。ベンチ条件・物理未認定を維持。",
+      "verdict": "CONSISTENT_WITH_LIMITED_DISPOSITION_AND_REMAINING_ISSUES"
+    },
+    {
+      "number": 502,
+      "bodySha256": "79b58b113c1b7f5016badfd1bca09f4e48991d8555a70bb371372c36ff9a0794",
+      "referenceIds": [
+        184,
+        417,
+        501
+      ],
+      "semanticScopeReview": "501接続、184/284来歴HOLD、417実機を参照。未接続4Pythonのみ、8localは固定GHA選択対象でない。正式model採用/データ利用を許可しない。",
+      "verdict": "CONSISTENT_WITH_LIMITED_DISPOSITION_AND_REMAINING_ISSUES"
+    },
+    {
+      "number": 681,
+      "bodySha256": "a21c50559deb89bf1f4f1a8378e6fb62919ec535b702cc93d364a44022642376",
+      "referenceIds": [
+        284,
+        417,
+        433,
+        679
+      ],
+      "semanticScopeReview": "679開発parser依存と433hover、184/284入力来歴、417実機を参照。旧sourceCIpending/clarificationは過去の記録で現state/CI/publicとは別。全脆弱性/実機/Coach完了へ拡張しない。",
+      "verdict": "CONSISTENT_WITH_LIMITED_DISPOSITION_AND_REMAINING_ISSUES"
+    }
+  ],
+  "other60": "Same body hash as dated baseline, previously investigated; hash equality alone does not certify dependencies or gates",
+  "allDependenciesResolved": false,
+  "researchSamplesReadOrEvaluated": 0,
+  "mutations": 0
+}

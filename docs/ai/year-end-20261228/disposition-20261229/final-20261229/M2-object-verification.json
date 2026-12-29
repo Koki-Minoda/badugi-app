@@ -1,0 +1,30 @@
+{
+  "observedAt": "2026-12-29T07:46:36.107640+00:00",
+  "source": "owned clone fetch --no-tags origin main / actual M2 object, no checkout/reset/push",
+  "main": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "parents": [
+    "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "977959822a8effe935ad4ec64a3ea28f5d718bdd"
+  ],
+  "tree": "d6fbeddd038a09e69380abb9053c655409b041a9",
+  "source350": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "sourceM2TreeEqual": true,
+  "currentLocalHEADUnchanged": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "workingTreeClean": true,
+  "originalPRHeadLocalQueries": {
+    "300": {
+      "originalHead": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "exitCode": 128,
+      "localResult": "UNCONFIRMED_OBJECT_ABSENT_OR_LOCAL_LOOKUP_ERROR"
+    },
+    "304": {
+      "originalHead": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "exitCode": 128,
+      "localResult": "UNCONFIRMED_OBJECT_ABSENT_OR_LOCAL_LOOKUP_ERROR"
+    }
+  },
+  "limits": [
+    "Local fetched object identity independently compared with earlier fresh GitHub authority; not future remote main proof",
+    "First local receipt attempt correctly stopped on missing original300/304 objects; absence does not prove ancestry. No additional fetch or source/quality failure. Existing QM ancestry proof remains separate."
+  ]
+}

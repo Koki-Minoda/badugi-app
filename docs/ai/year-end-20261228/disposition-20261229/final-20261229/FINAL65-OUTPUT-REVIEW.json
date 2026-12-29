@@ -1,0 +1,661 @@
+{
+  "reviewed_at_utc": "2026-12-29T10:10:35.594834+00:00",
+  "verdict": "ACCEPT_FINAL65_V2_DATED_STATE_DISPOSITION_AND_METADATA_OVERLAY_ONLY",
+  "sourceObservation": {
+    "snapshotCompleted": "2026-12-29T10:01:59.840451+00:00",
+    "collectorStarted": "2026-12-29T10:02:15.594516+00:00",
+    "collectorCompleted": "2026-12-29T10:02:24.346727+00:00",
+    "bodyStarted": "2026-12-29T10:02:16.764026+00:00",
+    "bodyCompleted": "2026-12-29T10:02:17.344481+00:00"
+  },
+  "currentMain": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "currentMainTree": "d6fbeddd038a09e69380abb9053c655409b041a9",
+  "count65": true,
+  "classes": {
+    "F": 27,
+    "D": 28,
+    "B": 2,
+    "C": 3,
+    "MERGED": 5
+  },
+  "states": {
+    "CLOSED": 60,
+    "MERGED": 5
+  },
+  "globalOpen": 0,
+  "unclassified": 0,
+  "all65SnapshotRawPolicyBodyHeadStateAndComparisonJoin": true,
+  "independent65GitMetadataRecomputed": true,
+  "closed60JournalHashesHeadStagesMatched": true,
+  "mergedOnly5NoWholeProposalInference": true,
+  "bodyCounts": {
+    "sameBodyHash": 60,
+    "changedBody": 2,
+    "baselineMissingUnconfirmed": 3,
+    "requiresRootReview": [
+      350,
+      357,
+      430,
+      502,
+      681
+    ]
+  },
+  "fiveChangedMissingSemanticReviews": "rootnotQM; exacthash/IDsverifiedagainstsafeprojection; no independentfreshbodyreadbyQM",
+  "allDependenciesResolved": false,
+  "missingEvidence": {
+    "nullHeadCIRollups": 34,
+    "incompleteCIcontexts": 0,
+    "zeroFormalGitHubReviews": 65,
+    "latestReviewOnDifferentCommit": 0
+  },
+  "noMainPublicStatusSynthesized": "separateactualM2own19/full8receipts required andavailable; rowUNCONFIRMED_IN_THIS_COLLECTOR preserved",
+  "508": "F only; researchpreservationsecondary;82ahead108behind93proposalFiles",
+  "CSVsource65AllFieldsEqualJSON": true,
+  "privacyScan": "no rawbody/actors/auth/mail/provider/finance/personalanswers/teacherpayload fields; safeCIURLprojection only",
+  "scopeLimits": [
+    "metadata/rulesofdisposition not productquality/certification",
+    "no future12-30/31dailychecks/providerquota/owneracceptancePASS",
+    "oldQA/CI/SHA/reviews/historicalreasoncounts notcurrentresults",
+    "canonicalmain local9a931c dirty86 at09:59:11Z differsremoteM2 andnotcurrentmainauthority",
+    "no newappresearchtest/model/provider/GitHubactions"
+  ],
+  "rows65": [
+    {
+      "number": 18,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "f1ea656d575c5c3168688f021d9746e2e0e310e0",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 263,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 265,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 266,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "578daa15cf6882ead917b13c184e60710f3cf227",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 281,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "94f620690736818a8e5313b3887cbce963b9550a",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 283,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "9c69707ac5fd2946431b98c88bb450ea8c97671d",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 284,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 297,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 298,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 300,
+      "classification": "B",
+      "actualState": "CLOSED",
+      "head": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 304,
+      "classification": "B",
+      "actualState": "CLOSED",
+      "head": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 322,
+      "classification": "C",
+      "actualState": "CLOSED",
+      "head": "63b4ea15a369534315bca7315dc324d479fce7f7",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 331,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "912ff79388e9587a0a5b8ffde3d15eeff97eb889",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 341,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "53f1e99c1fd141d12547d0897e5f40138cf41045",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 344,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "c5512cb93acb0e5140f359adbe92c948c4367b62",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 346,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 347,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 348,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 350,
+      "classification": "MERGED",
+      "actualState": "MERGED",
+      "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "CHANGED_REQUIRES_ROOT_REVIEW",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 351,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 353,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 357,
+      "classification": "MERGED",
+      "actualState": "MERGED",
+      "head": "24f512877d8365de01f559d955edf7defed9dc52",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "CHANGED_REQUIRES_ROOT_REVIEW",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 358,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 359,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 360,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 361,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "a22722dc79d59717750da1e65e8f242d72602c35",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 386,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 387,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 390,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 391,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 392,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "9217041d6187fe31054e43d4e0694d8829a75e14",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 394,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 395,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 397,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 398,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "f545cd182b8bfce177a026ae7ecab85e50443369",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 399,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 401,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 403,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 406,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "f343ecc3df11efa2999a6766ef9b9df5397309ec",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 408,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 412,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 413,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "b6f01cbdaac5c4a1697bd3adc1f1a4beb7676444",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 430,
+      "classification": "MERGED",
+      "actualState": "MERGED",
+      "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "BASELINE_UNCONFIRMED",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 456,
+      "classification": "C",
+      "actualState": "CLOSED",
+      "head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 460,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "e334f28aec72060eb8ebd52f94ce3cd703c45c6e",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 475,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 477,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 480,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "6e3f249f5c70037378f86e2c403bfac11855b68a",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 481,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "0434de04a9b655a7fdb7f9da2ad94a3cf429e9ab",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 482,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 484,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "17f337c1c9206758ad96c0233deaa4619483c896",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 485,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 486,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 487,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "8eeda5ef253846946f941418869f490f8179eee6",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 488,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 489,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 490,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "a2f8e0439a2e6da96128cd9d2b8082fe1b4ed2db",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 492,
+      "classification": "D",
+      "actualState": "CLOSED",
+      "head": "6dab89665d04b35b35c81993aad3d40b8571be36",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 493,
+      "classification": "C",
+      "actualState": "CLOSED",
+      "head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 494,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 495,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 496,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 502,
+      "classification": "MERGED",
+      "actualState": "MERGED",
+      "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "BASELINE_UNCONFIRMED",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 508,
+      "classification": "F",
+      "actualState": "CLOSED",
+      "head": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "SAME_BODY_HASH",
+      "qualityNeverInferredFromState": true
+    },
+    {
+      "number": 681,
+      "classification": "MERGED",
+      "actualState": "MERGED",
+      "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+      "allJoinAndMainGitMetadataVerified": true,
+      "bodyStatus": "BASELINE_UNCONFIRMED",
+      "qualityNeverInferredFromState": true
+    }
+  ],
+  "source_hashes": {
+    "final-65-overlay-v2/overlay.json": "75fb6696b080e3988595b2a4a9a5aa4723ffac31abbfe3d6cb43a43cd3939f08",
+    "final-65-overlay-v2/overlay.csv": "cc87b9593e993f03c5466cc57cc66878f50d141667ec89b3f71900333a51c7cf",
+    "final-65-overlay-v2/overlay.md": "af357e13be385855dcbfc8cdf68f35b8c990f378da6c87d82048f04ddc26e3ed",
+    "final-65-overlay-v2/render-receipt.json": "e0839fff7a5ee7faa7f4ef648ded9f99cff9e645f1f914466f253be2a8b23f4c",
+    "final-65-status-snapshot.json": "6652264cb09609e9930f2e9e795411019d3be4b807f6f19667a1cfac8a54783e",
+    "final-65-main-comparison.json": "a885bb25a459595294bfc6d09c9a59564d4ed980c86044d5070c833f8abfa364",
+    "final-65-reconciliation.json": "e7edf525665ea386d4e9bf77d5cc23c067e2d9a415974e951bb5360beea9341c",
+    "final-body-reference-root-semantic-review.json": "6655276a16b84a9825b43db67182f547c5c6b8b4a5aeb8628be39cef8123a379",
+    "final-inventory-preparation/disposition-policy.root-reviewed.final-v2.json": "8ab45b33e720eebdebf7b47ba358b8200db8cbf6383833e9e9e8871581461daf"
+  },
+  "QM_remote_newtests_provider_mutations": 0
+}

@@ -1,0 +1,15 @@
+{
+  "verifiedAt": "2026-12-29T10:01:59.848164+00:00",
+  "tracked": 65,
+  "originalInventory": 64,
+  "additionalPrerequisitePR": 681,
+  "merged": 5,
+  "closedUnmerged": 60,
+  "globalOpen": 0,
+  "unclassified": 0,
+  "uniqueCount": 65,
+  "expectedMain": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "sameHeadClosedJournalsMatched": 60,
+  "branchesOrResearchDeletedByThisTask": 0,
+  "limits": "PR-state reconciliation only; CI/review/deploy/public, research qualification and physical iPhone remain separate evidence."
+}

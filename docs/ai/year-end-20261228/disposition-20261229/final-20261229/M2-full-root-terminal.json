@@ -1,0 +1,65 @@
+{
+  "run": {
+    "id": 52473624266,
+    "head": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+    "workflowId": 344312706,
+    "event": "workflow_dispatch",
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "updatedAt": "2026-12-29T09:40:30Z",
+    "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52473624266"
+  },
+  "main": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "jobs": [
+    {
+      "id": 162330980399,
+      "name": "live-product",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 162330980675,
+      "name": "public-cash-webkit-qm",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 162330980762,
+      "name": "public-cash-qm",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 162330980803,
+      "name": "live-ai-telemetry (standard)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 162330980864,
+      "name": "live-ai-telemetry (pro)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 162330980900,
+      "name": "live-tournament-qm",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 162330980918,
+      "name": "chinese-cash-qm",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 162396332105,
+      "name": "notify-production-qm",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "verificationScope": "Fresh root GitHub connector run/main/job-membership/status GETs; normalized job projection does not expose head_sha. Actual job checkout/log bindings independently checked by QM and executive receipts."
+}

@@ -1,5 +1,7 @@
 # MGX 年内PR対応 — 実行結果 2026-12-29 00:24:04 JST
 
+> **12/29 19:02 JST 最終metadata:** [必要5件を統合・公開、60件を理由付き終了、open0／未分類0の全65件台帳](disposition-20261229/final-20261229/README.md)。現main/public9d6053b0、自身18QA＋配備と同公開full7QA＋notify全8成功を今回run限定で独立受入。部分採用2／代替3／研究保存28／終了27は統合5と排他的に計上。研究・元branch・無関係dirtyの物理削除0、残る実機／Coach／v1全Gateは既存Issueへ保持。以下の各時点記録は履歴。
+
 > **12/29 15:05:49 JST以降の実進捗:** [M1公開full7QA＋notify受入、350の実M2統合と未完Gate](disposition-20261229/M1-full-QA-M2-merge/README.md)。統合5/終了58/open2（差分算定）、M2自身の検証・配備・公開は別工程。以下の過去時点記録は履歴。
 
 > **12/29 12:58 JSTの最新事実報告:** [4統合/4公開identity確認・58終了・open3/未分類0、350の全18CI/限定100hand成立と公開M1 full QA待機](disposition-20261229/milestone-1258/PROGRESS-20261229-1258.md)。本番full QA run52444792584は開始済み・本snapshotで未完。以下の過去時点記録は履歴として保持。

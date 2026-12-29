@@ -1,0 +1,180 @@
+{
+  "at": "2026-12-29T10:18:21.434581+00:00",
+  "scope": "MGX project metadata only; exact reviewed files; existing evidencebranch, no application/main/config change",
+  "filesExcludingThisManifest": [
+    {
+      "path": "FINAL65-OUTPUT-REVIEW.json",
+      "bytes": 21872,
+      "sha256": "9eafd5e6a59b7be5bdc89a8c821794769bfcd0a3d0475108b5286bba1cebada3"
+    },
+    {
+      "path": "FINAL65-OUTPUT-REVIEW.md",
+      "bytes": 2212,
+      "sha256": "552cf7ebb174abeb430284be9ce987c3f2b42919306d8cca77d3b3252aabe4d5"
+    },
+    {
+      "path": "M2-cases.json",
+      "bytes": 9332,
+      "sha256": "3db9a45833c99c0927cd157c36234f05b533a8c4c73baf1e36a0aa13c6d800cf"
+    },
+    {
+      "path": "M2-full-QM.json",
+      "bytes": 3218,
+      "sha256": "e3b01046bc41ce5c92fcb5b7868dfb7eb56103c2a7def1b19d1c2df469090e81"
+    },
+    {
+      "path": "M2-full-QM.md",
+      "bytes": 2682,
+      "sha256": "579705226dfe0ee41ec0eff3a63754e87f3685e6814c0d27eac0e95e16b6aae4"
+    },
+    {
+      "path": "M2-full-root-terminal.json",
+      "bytes": 1733,
+      "sha256": "92a865950801d547704a36bb21f930b894a3df9696e5010962968b56f19e60e8"
+    },
+    {
+      "path": "M2-main-CI.json",
+      "bytes": 968,
+      "sha256": "fe617de6db3bcbd8f36e98e9705224032c7c820fb4aa8127ef68c9b3112fdba6"
+    },
+    {
+      "path": "M2-main-public.json",
+      "bytes": 762,
+      "sha256": "31032000dd03b056a5e614eaa994a0b1800b1b2293eb2d528ab3d558253eb083"
+    },
+    {
+      "path": "M2-notification-effect.json",
+      "bytes": 1060,
+      "sha256": "764044b633072e20e1b803d911aa393308966660ed36491c5ee4f61d5c713495"
+    },
+    {
+      "path": "M2-object-verification.json",
+      "bytes": 1323,
+      "sha256": "3aa39f9ace2470780a4463dceb0b48b1a323522d0687a7bc73306e53fbcd45a0"
+    },
+    {
+      "path": "M2-postfull-public.json",
+      "bytes": 712,
+      "sha256": "38ef145eb10e1f2919cfc9abea91a547aed29d29224d1e9d2c419a6a2cc60ccb"
+    },
+    {
+      "path": "PUBLIC23-SCOPE-AND-BYTES-REVIEW.json",
+      "bytes": 8268,
+      "sha256": "c06973693de397a35a2a35b7b8602461ec1037ff655bcf2d113f6246af01c273"
+    },
+    {
+      "path": "PUBLIC23-SCOPE-AND-BYTES-REVIEW.md",
+      "bytes": 1091,
+      "sha256": "3a910a69f1e2efeeddf42dc60351da2576623828e51bc7ab912f8c0ce55c9744"
+    },
+    {
+      "path": "QM-PUBLIC-REPRESENTATION.json",
+      "bytes": 1377,
+      "sha256": "f7136453ed5888e0d550c8f2237f7ff9476189a7a3a26b3446557ab552571a1a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7497,
+      "sha256": "c1e3351c3146c8cdd46c7b0e9c13f576611d25f19d458d41cfd9b29bac2a39fb"
+    },
+    {
+      "path": "body-reference-root-review.json",
+      "bytes": 3087,
+      "sha256": "6655276a16b84a9825b43db67182f547c5c6b8b4a5aeb8628be39cef8123a379"
+    },
+    {
+      "path": "body-reference-supplement.json",
+      "bytes": 80809,
+      "sha256": "9f6a3ee58cb04e75c055b06c4751a96f3962af6dc27d64f0b82cf9f9783a4004"
+    },
+    {
+      "path": "canonical-local-mgx-identity.json",
+      "bytes": 212,
+      "sha256": "31bfc231bee5308b7b597621bb445d31b71c39b81bf359824665bd94e3cb7ab2"
+    },
+    {
+      "path": "issue-pr-update-receipt.json",
+      "bytes": 3750,
+      "sha256": "d510853114fc2663c3c3459eb2832735b05d9fe92024f1f916de618695c52b61"
+    },
+    {
+      "path": "overlay.csv",
+      "bytes": 769912,
+      "sha256": "62fc124459f8341b8856587ca084242b57995b06da66699480964f5bca69267f"
+    },
+    {
+      "path": "overlay.json",
+      "bytes": 1208430,
+      "sha256": "75fb6696b080e3988595b2a4a9a5aa4723ffac31abbfe3d6cb43a43cd3939f08"
+    },
+    {
+      "path": "overlay.md",
+      "bytes": 872921,
+      "sha256": "af357e13be385855dcbfc8cdf68f35b8c990f378da6c87d82048f04ddc26e3ed"
+    },
+    {
+      "path": "pr-300-close.json",
+      "bytes": 2466,
+      "sha256": "2ca66082ee204c223a0f48cc6d6842dd4e0616660f06911ca4fcc44fa750b91c"
+    },
+    {
+      "path": "pr-304-close.json",
+      "bytes": 2466,
+      "sha256": "e0f0999087724c759357c8d8316d993fb163eb3c34a8c454b17d265aae399d34"
+    },
+    {
+      "path": "pr-main-comparison.json",
+      "bytes": 95526,
+      "sha256": "a885bb25a459595294bfc6d09c9a59564d4ed980c86044d5070c833f8abfa364"
+    },
+    {
+      "path": "pr-state-reconciliation.json",
+      "bytes": 518,
+      "sha256": "e7edf525665ea386d4e9bf77d5cc23c067e2d9a415974e951bb5360beea9341c"
+    },
+    {
+      "path": "pr-status-snapshot.json",
+      "bytes": 32689,
+      "sha256": "6652264cb09609e9930f2e9e795411019d3be4b807f6f19667a1cfac8a54783e"
+    },
+    {
+      "path": "render-source-receipt.json",
+      "bytes": 462,
+      "sha256": "e0839fff7a5ee7faa7f4ef648ded9f99cff9e645f1f914466f253be2a8b23f4c"
+    }
+  ],
+  "fileCountExcludingThisManifest": 28,
+  "additionalProjectFile": {
+    "path": "docs/ai/year-end-20261228/MERGE-PROGRESS-20261228.md",
+    "sha256": "745556d4cad4b5304ddb6f81089b09bddcf1aa382f22deae9fa67d3e2a6d4211",
+    "scope": "One latest dated pointer only; all earlier bytes preserved"
+  },
+  "expectedEvidenceBranchBase": "d0d06e4f0c540598a26fd9cd58dfc6af97eeef43",
+  "main": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "metadataObservedUTC": [
+    "2026-12-29T10:02:15.594516+00:00",
+    "2026-12-29T10:02:24.346727+00:00"
+  ],
+  "exclusivePrimaryCounts": {
+    "MERGED": 5,
+    "A": 0,
+    "B": 2,
+    "C": 3,
+    "D": 28,
+    "E": 0,
+    "F": 27
+  },
+  "actualStateCounts": {
+    "MERGED": 5,
+    "CLOSED": 60,
+    "globalOpen": 0,
+    "unclassified": 0
+  },
+  "representation": "21 initial payloads byte-identical; CSV CRLF toLF only (all65rows fields same); 3selectedQM files are explicitly declared narrow public scope projections, remainingQMJSON byte-identical; reviewed README/scope representations separately documented",
+  "independentReviewReceiptSha256": "e4281cc4370faf731134007cc0305882be9077ebc5b20a3f6d10c7603063acab",
+  "rawProviderAuthFinancePersonalDBTeacherHoldoutWeightsIncluded": false,
+  "researchConsumption": 0,
+  "branchResearchPhysicalDeletion": 0,
+  "formalCorporatePromotion": 0,
+  "delivery": "Commit and fresh remote exacthead verification recorded separately after guarded push"
+}

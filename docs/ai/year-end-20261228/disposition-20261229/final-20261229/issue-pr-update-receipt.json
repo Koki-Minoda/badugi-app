@@ -1,0 +1,85 @@
+{
+  "observed_at_utc": "2026-12-29T10:01:41.362400+00:00",
+  "operations": [
+    {
+      "target": "Issue#299",
+      "request_started_utc": "2026-12-29T09:59:28.840896+00:00",
+      "request_returned_utc": "2026-12-29T09:59:29.995145+00:00",
+      "github_updated_at_utc": "2026-12-29T09:59:29Z",
+      "verified_at_utc": "2026-12-29T09:59:30.428438+00:00",
+      "state": "closed",
+      "state_reason": "completed",
+      "body_sha256": "fc189c91c5c3f441cd842e13607f88b75ed5ebb4c71d51d3dd7f05d9f9336090",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/299"
+    },
+    {
+      "target": "Issue#123",
+      "request_started_utc": "2026-12-29T09:59:31.020378+00:00",
+      "request_returned_utc": "2026-12-29T09:59:32.242839+00:00",
+      "github_updated_at_utc": "2026-12-29T09:59:31Z",
+      "verified_at_utc": "2026-12-29T09:59:32.743404+00:00",
+      "state": "open",
+      "state_reason": null,
+      "body_sha256": "44c08905cf3adb0c2b3340d767ee5381971d2d60077d90665c8a4416a6254c76",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/123"
+    },
+    {
+      "target": "Issue#295",
+      "request_started_utc": "2026-12-29T09:59:33.220599+00:00",
+      "request_returned_utc": "2026-12-29T09:59:34.059374+00:00",
+      "github_updated_at_utc": "2026-12-29T09:59:33Z",
+      "verified_at_utc": "2026-12-29T09:59:34.557448+00:00",
+      "state": "open",
+      "state_reason": null,
+      "body_sha256": "2d930016c75a5e8e12e072f2c7c79148192912149f73657db78b5c3b1ab32761",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/295"
+    },
+    {
+      "target": "Issue#302",
+      "request_started_utc": "2026-12-29T09:59:35.073340+00:00",
+      "request_returned_utc": "2026-12-29T09:59:35.940288+00:00",
+      "github_updated_at_utc": "2026-12-29T09:59:35Z",
+      "verified_at_utc": "2026-12-29T09:59:36.505305+00:00",
+      "state": "open",
+      "state_reason": null,
+      "body_sha256": "80f61ab339ae2d0af251d5488eb00d98a208ae9b57c8dc7f9b58cb0054aad151",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/302"
+    },
+    {
+      "target": "Issue#417",
+      "request_started_utc": "2026-12-29T09:59:36.940218+00:00",
+      "request_returned_utc": "2026-12-29T09:59:37.699678+00:00",
+      "github_updated_at_utc": "2026-12-29T09:59:37Z",
+      "verified_at_utc": "2026-12-29T09:59:38.143812+00:00",
+      "state": "open",
+      "state_reason": null,
+      "body_sha256": "70799c736a4168906fead06b79ddd73472bc7f3a920c1dddc782a83a6f80883e",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/417"
+    },
+    {
+      "target": "PR#350",
+      "request_started_utc": "2026-12-29T10:01:01.326417+00:00",
+      "request_returned_utc": "2026-12-29T10:01:02.465900+00:00",
+      "github_updated_at_utc": "2026-12-29T10:01:01Z",
+      "verified_at_utc": "2026-12-29T10:01:02.987856+00:00",
+      "state": "closed",
+      "merged": true,
+      "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+      "body_sha256": "8a70a6165d6c1db94ca642ae9fb9f7451a91864068d76fabf08096196823efe0",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/350"
+    }
+  ],
+  "PATCH_requests": 6,
+  "automatic_retries": 0,
+  "all_fresh_guarded": true,
+  "all_post_body_exact_match": true,
+  "title_labels_preserved": true,
+  "PR_state_head_base_draft_merge_unchanged": true,
+  "source_main_CI_dispatch_deploy_settings_mutations": 0,
+  "original_issue_history": "issue-finalization-before-20261229.json",
+  "original_PR_body": "pr350-finalization-original-body.md",
+  "evidence": {
+    "issue299_scope_review_sha256": "76a23ddb083298859fb3296b7b48b1847c1710d4cd1d40bbd5b6a036b6877b28",
+    "independent_M2_full_acceptance_sha256": "e3b01046bc41ce5c92fcb5b7868dfb7eb56103c2a7def1b19d1c2df469090e81"
+  }
+}

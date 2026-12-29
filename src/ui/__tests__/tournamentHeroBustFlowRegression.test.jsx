@@ -27,6 +27,13 @@ vi.mock("../state/useAuth.js", () => ({
   }),
 }));
 
+// These state-transition cases do not exercise remote statistics. Keep their
+// existing no-statistics response without starting HTTP work past cleanup.
+vi.mock("../utils/syncManager.js", async (importOriginal) => ({
+  ...(await importOriginal()),
+  fetchSeatStats: vi.fn(async () => null),
+}));
+
 function renderApp() {
   return render(
     <MemoryRouter initialEntries={["/game"]}>

@@ -11,7 +11,7 @@ vi.mock('../../../games/badugi/analysis/featureExtract.js',()=>({extractDecision
 vi.mock('../../personalResults/badugiReplayReview.js',()=>({badugiReplaySpot:vi.fn(()=>null)}));
 vi.mock('../../tools/BadugiEquityCalculator.jsx',()=>({default:({spot})=><div data-testid="manual-equity-check">{spot.handId}</div>}));
 const hand=(labels={variantId:'badugi'})=>({handId:'same-id',startedAt:1,endedAt:3,seats:[{seat:0,isHero:true,initialHand:['AS','2H','3D','4C']}],events:[{type:'HAND_START',timestamp:1},{type:'HAND_END',timestamp:3,totalPot:0}],...labels});
-afterEach(()=>{cleanup();vi.clearAllMocks();setHandHistoryAccessors({readCurrent:()=>null,readBuffer:()=>[],findById:()=>null});delete window.requestIdleCallback;delete window.cancelIdleCallback;});
+afterEach(()=>{cleanup();vi.clearAllMocks();badugiReplaySpot.mockReturnValue(null);setHandHistoryAccessors({readCurrent:()=>null,readBuffer:()=>[],findById:()=>null});delete window.requestIdleCallback;delete window.cancelIdleCallback;});
 for(const labels of [{variantId:'badugi'},{variantId:' D03 '},{gameVariant:'BADUGI'},{gameId:'d03'},{metadata:{variantId:'Badugi'}},{ruleKey:'D03'},{metadata:{ruleKey:'badugi'}},{},{variantId:'unknown'},{variantId:'nlh',ruleKey:'badugi'}]){
  test(`withholds inferred advice for ${JSON.stringify(labels)}`,async()=>{
   const h=hand(labels);setHandHistoryAccessors({readCurrent:()=>h,readBuffer:()=>[h],findById:()=>h});render(<ReplayScreen initialHandSnapshot={h}/>);
@@ -46,7 +46,7 @@ test('explains withheld advice in English while recorded replay controls remain 
 });
 
 test('keeps the explicit manual calculator entry and return path without invoking inferred advice',()=>{
- const h=hand();badugiReplaySpot.mockReturnValueOnce({handId:h.handId,remainingDraws:1});render(<ReplayScreen initialHandSnapshot={h} language="en"/>);
+ const h=hand();badugiReplaySpot.mockReturnValue({handId:h.handId,remainingDraws:1});render(<ReplayScreen initialHandSnapshot={h} language="en"/>);
  fireEvent.click(screen.getByRole('button',{name:'Review this draw in the calculator'}));expect(screen.getByTestId('manual-equity-check').textContent).toBe(h.handId);
  fireEvent.click(screen.getByRole('button',{name:'Back to replay'}));expect(screen.getByTestId('hand-replay-screen')).toBeTruthy();
  expect(buildTrainingIndex).not.toHaveBeenCalled();expect(estimateEvForAction).not.toHaveBeenCalled();

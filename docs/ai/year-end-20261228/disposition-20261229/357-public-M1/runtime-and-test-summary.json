@@ -1,0 +1,85 @@
+{
+  "observed_at_utc": "2026-12-29T03:16:17.228227+00:00",
+  "run_id": 52429373246,
+  "main_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "rows": [
+    {
+      "observedAt": "2026-12-29T03:08:17.246676+00:00",
+      "run_id": 52429373246,
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "job_id": 162184765210,
+      "job_name": "core5-device-qa (android)",
+      "conclusion": "success",
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "actual_npm_versions": [
+        "10.9.9"
+      ],
+      "raw_bytes": 1506822,
+      "raw_sha256": "71ec6ee5ecfff28b77b90350217345ec553954b7ae74c7164841decbfe94d1b7",
+      "curated_sha256": "0176c034761bff718dd80c4e3676bd9084998886ad0c01704b98185335b6d16e",
+      "limit": "Only this job; do not generalize patch or old candidate commit to other jobs.",
+      "test_summary_lines": [
+        "2026-12-29T02:05:41.5778336Z   106 passed (6.0m)",
+        "2026-12-29T03:07:56.3439890Z   35 passed (1.0h)"
+      ]
+    },
+    {
+      "observedAt": "2026-12-29T03:13:11.215341+00:00",
+      "run_id": 52429373246,
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "job_id": 162184765113,
+      "job_name": "core5-device-qa (desktop)",
+      "conclusion": "success",
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "actual_npm_versions": [
+        "10.9.9"
+      ],
+      "raw_bytes": 1572088,
+      "raw_sha256": "2c1d0f72e41143d8331c2a7039f89c1ab645196e5468a10568ef17478a9f1020",
+      "curated_sha256": "9787c0ed297aae9ab98b2324c46ebde041d94adcf8a6905d1d569a8f66abdbd0",
+      "limit": "Only this job; do not generalize patch or old candidate commit to other jobs.",
+      "test_summary_lines": [
+        "2026-12-29T02:04:30.7291026Z   106 passed (4.9m)",
+        "2026-12-29T03:12:36.6740290Z   35 passed (1.1h)"
+      ]
+    },
+    {
+      "observedAt": "2026-12-29T02:02:57.070537+00:00",
+      "run_id": 52429373246,
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "job_id": 162184765132,
+      "job_name": "quality",
+      "conclusion": "success",
+      "actual_node_versions": [
+        "v22.24.0"
+      ],
+      "actual_npm_versions": [
+        "10.9.9"
+      ],
+      "raw_bytes": 606916,
+      "raw_sha256": "9da83d4bd5b4cf4fd00cc5a433a8bd1a2c02c6f2fa1ffc23fcb5ab55d5e18128",
+      "curated_sha256": "73bf39d22eec57eba6236ee95789ae94662f1ca86614ec6c414ac40594a25ba7",
+      "limit": "Only this job; do not generalize patch or old candidate commit to other jobs.",
+      "test_summary_lines": [
+        "2026-12-29T02:01:42.5456995Z  Test Files  396 passed (396)",
+        "2026-12-29T02:01:42.5482818Z       Tests  3020 passed | 1 skipped (3021)",
+        "2026-12-29T02:01:45.3721427Z  Test Files  1 passed (1)",
+        "2026-12-29T02:01:45.3722395Z       Tests  13 passed (13)",
+        "2026-12-29T02:02:11.7405067Z  Test Files  11 passed (11)",
+        "2026-12-29T02:02:11.7405737Z       Tests  176 passed | 1 skipped (177)",
+        "2026-12-29T02:02:36.1844456Z  Test Files  2 passed (2)",
+        "2026-12-29T02:02:36.1845632Z       Tests  65 passed (65)",
+        "2026-12-29T02:02:37.3735149Z  Test Files  2 passed (2)",
+        "2026-12-29T02:02:37.3736045Z       Tests  15 passed (15)"
+      ]
+    }
+  ],
+  "limits": [
+    "Observed actual patch is job-specific; not generalized to all jobs",
+    "Current main run only; no inherited PR or previous-main test outcomes"
+  ]
+}

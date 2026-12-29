@@ -1,5 +1,7 @@
 # MGX 年内PR対応 — 実行結果 2026-12-29 00:24:04 JST
 
+> **12/29 12:15:52 JST公開確認:** [357の実main18QA・配備・独立公開確認](disposition-20261229/357-public-M1/README.md)まで完了し、統合/公開確認4件。open3/closed58、次の350は必要Gate確認中。以下の旧時点記録は履歴として保持。
+
 > **12/29 11:00 JSTの実更新:** 統合4件（新357の公開確認は未完）、不採用等58件close、open3。現在の[10項目報告](disposition-20261229/PROGRESS-20261229-1100.md)と[実操作証拠](disposition-20261229/milestone-1100/DELIVERY-MANIFEST.json)を参照。以下は元00:24時点の履歴。
 
 > **要否整理の最新追補（12/29 09:42 JST）:** 57件をclosed unmergedへ整理、open5。以下は00:24時点の3件統合・配備記録。[細分化・実close記録・次の最小採用計画](disposition-20261229/NEXT-ADOPTION-PLAN.md)を併読する。新候補の全CI/統合・配備は未完。

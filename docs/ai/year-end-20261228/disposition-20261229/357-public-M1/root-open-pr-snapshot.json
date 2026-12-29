@@ -1,0 +1,38 @@
+{
+  "observationWindowUtc": {
+    "start": "2026-12-29T03:16:11Z",
+    "end": "2026-12-29T03:18:34Z"
+  },
+  "source": "Fresh root GitHub connector open collection",
+  "open": 3,
+  "rows": [
+    {
+      "number": 350,
+      "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+      "ref": "codex/badugi-unscored-replay-release",
+      "draft": false,
+      "updated": "2026-12-29T02:49:57Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/350"
+    },
+    {
+      "number": 304,
+      "head": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "ref": "codex/mgx-v1-decision-first-history-20261102",
+      "draft": true,
+      "updated": "2026-12-29T01:00:11Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/304"
+    },
+    {
+      "number": 300,
+      "head": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "ref": "codex/mgx-v1-cash-result-id-20261102",
+      "draft": true,
+      "updated": "2026-12-29T01:00:13Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/300"
+    }
+  ],
+  "cumulativeMerged": 4,
+  "cumulativePublicVerified": 4,
+  "closedUnmergedThisPhase": 58,
+  "unclassified": 0
+}

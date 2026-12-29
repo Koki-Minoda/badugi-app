@@ -1,0 +1,72 @@
+{
+  "createdAt": "2026-12-29T03:20:20.040792+00:00",
+  "main": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "files": [
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/root-ci-verification.json",
+      "sourceSha256": "b91cb0aa4e9e6de6bf3ec0dd3bf44fbe9dc3721067eaac7f6708d0f065ae2bf8",
+      "publishedSha256": "b91cb0aa4e9e6de6bf3ec0dd3bf44fbe9dc3721067eaac7f6708d0f065ae2bf8",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/root-public-verification.json",
+      "sourceSha256": "4359ed353ffd50693eb34f8e20250883dfcf1a3e456e8ca2ec0cda48de803c52",
+      "publishedSha256": "4359ed353ffd50693eb34f8e20250883dfcf1a3e456e8ca2ec0cda48de803c52",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/root-final-receipt.json",
+      "sourceSha256": "92006213c9301fbdbb9fce4c2b8f49945dcb9ef5c4b24b023dda154e7a04f825",
+      "publishedSha256": "92006213c9301fbdbb9fce4c2b8f49945dcb9ef5c4b24b023dda154e7a04f825",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/root-open-pr-snapshot.json",
+      "sourceSha256": "65245d481bdddef21288fe37d93a45a32c891f4a27d4c99330e723d70c0917a8",
+      "publishedSha256": "65245d481bdddef21288fe37d93a45a32c891f4a27d4c99330e723d70c0917a8",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/WATCH-SUMMARY.md",
+      "sourceSha256": "9c6e19c5c376de457f74843c963ac1cee8b7fa7fa1ca9c09ae1816abc75236cb",
+      "publishedSha256": "9c6e19c5c376de457f74843c963ac1cee8b7fa7fa1ca9c09ae1816abc75236cb",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/main-source-identity.json",
+      "sourceSha256": "15210ca72556f74a205ca9d174946084147f43f1ab50108bb6bd35f3128a6e93",
+      "publishedSha256": "15210ca72556f74a205ca9d174946084147f43f1ab50108bb6bd35f3128a6e93",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/deploy-evidence-analysis.json",
+      "sourceSha256": "463ff65a52ee206160719b32a427cf9d71883cef4c160a32a57b5047ad6016fb",
+      "publishedSha256": "463ff65a52ee206160719b32a427cf9d71883cef4c160a32a57b5047ad6016fb",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/quality-success-receipt.json",
+      "sourceSha256": "0779189e270b7051b38a148ee63cf23f266863248f4e52cbe3e5e031d2664e14",
+      "publishedSha256": "0779189e270b7051b38a148ee63cf23f266863248f4e52cbe3e5e031d2664e14",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/runtime-and-test-summary.json",
+      "sourceSha256": "d4814476269acea432972b3d1fdb41ccaf8d6581d28cc0ef7f434cc004e4e3fa",
+      "publishedSha256": "d4814476269acea432972b3d1fdb41ccaf8d6581d28cc0ef7f434cc004e4e3fa",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/stop-summary.json",
+      "sourceSha256": "6ef7a424884a460978bbfe6c20ac8cde33c3662ed873ee6d699cdccffe02a1c4",
+      "publishedSha256": "6ef7a424884a460978bbfe6c20ac8cde33c3662ed873ee6d699cdccffe02a1c4",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/357-public-M1/README.md",
+      "publishedSha256": "9559bd51362a08cb04eab946c965a35d83f555b1540350f52a51ed590ed164be",
+      "representation": "new explanatory record"
+    }
+  ],
+  "privateRawPublished": false
+}

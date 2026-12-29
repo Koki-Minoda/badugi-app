@@ -1,0 +1,45 @@
+{
+  "verifiedAt": "2026-12-29T03:18:34.458003+00:00",
+  "pr": 357,
+  "sourceHead": "24f512877d8365de01f559d955edf7defed9dc52",
+  "sourcePRRun": 52418434722,
+  "sourcePRQA": 18,
+  "main": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "tree": "ae15113b121692f54e70cc45dfd2263d63f13796",
+  "parents": [
+    "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+    "24f512877d8365de01f559d955edf7defed9dc52"
+  ],
+  "mainRun": 52429373246,
+  "mainQA": 18,
+  "deployJob": 162217652928,
+  "deploySuccess": true,
+  "backup": {
+    "createdAt": "2026-12-29T03:13:49.991162+00:00",
+    "sourceCommit": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+    "targetCommit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "alembicRevision": "20261025_01",
+    "frontendFiles": 80,
+    "databaseBytes": 1004552695,
+    "frontendSha256": "5ec1070dc8d95a1a3baa5844f5bfdee511eb8ae361c39cb1dc28073651d29087",
+    "databaseSha256": "232235d9486c634a53449ff11b2d8e58c03bf34a2ef08c0d330fdc16bf373175",
+    "status": "PASS"
+  },
+  "rootIndependentPublicVerification": true,
+  "publicVerifiedAt": "2026-12-29T03:15:52.899923+00:00",
+  "rootCIReceiptSha256": "b91cb0aa4e9e6de6bf3ec0dd3bf44fbe9dc3721067eaac7f6708d0f065ae2bf8",
+  "rootPublicReceiptSha256": "4359ed353ffd50693eb34f8e20250883dfcf1a3e456e8ca2ec0cda48de803c52",
+  "cumulativeMergedThisTask": 4,
+  "cumulativeProductionPublicVerified": 4,
+  "closedUnmergedThisPhase": 58,
+  "openAtFinalCollection": 3,
+  "sourceBranch357Preserved": true,
+  "repoDeleteBranchOnMerge": false,
+  "formalModelAdoptions": 0,
+  "branchesOrResearchDeletedByThisTask": 0,
+  "qualification": "Immediate release identity/health; not complete restore drill, physical iPhone, strategy/Coach/AI-strength/learning certification",
+  "globalOpenFreshCollectionWindowUtc": {
+    "start": "2026-12-29T03:16:11Z",
+    "end": "2026-12-29T03:18:34Z"
+  }
+}

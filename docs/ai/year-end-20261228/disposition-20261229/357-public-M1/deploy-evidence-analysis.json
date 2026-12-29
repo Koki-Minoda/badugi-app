@@ -1,0 +1,39 @@
+{
+  "observed_at_utc": "2026-12-29T03:16:17.166047+00:00",
+  "run_id": 52429373246,
+  "main_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "deploy_job_id": 162217652928,
+  "production_preflight_step_success": true,
+  "backup_step_success": true,
+  "backup_source_sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "backup_target_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "backup_manifests": [
+    {
+      "createdAt": "2026-12-29T03:13:49.991162+00:00",
+      "sourceCommit": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "targetCommit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "alembicRevision": "20261025_01",
+      "frontendFiles": 80,
+      "databaseBytes": 1004552695,
+      "frontendSha256": "5ec1070dc8d95a1a3baa5844f5bfdee511eb8ae361c39cb1dc28073651d29087",
+      "databaseSha256": "232235d9486c634a53449ff11b2d8e58c03bf34a2ef08c0d330fdc16bf373175",
+      "status": "PASS"
+    }
+  ],
+  "release_identity_verified_log_sha": [
+    "b63837e23060b2e42651a873c44a4a01853e9d39"
+  ],
+  "masked_deployment_complete_log_seen": true,
+  "production_health_step_success": true,
+  "public_release_matches": true,
+  "public_html_matches": true,
+  "public_health_ok": true,
+  "literal_prefix_qualification": "Initial exact-literal detection false retained; GitHub masks the prefix, so masked completion text is independently matched here.",
+  "limits": [
+    "Backup integrity is not full restore rehearsal",
+    "No database/backup payload download or restore by monitor",
+    "No physical417, model strength, Coach, learning-effect certification",
+    "Old439 Nightly success is not M1 public-play evidence"
+  ],
+  "watcher_mutations": 0
+}

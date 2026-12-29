@@ -1,0 +1,28 @@
+{
+  "startedAt": "2026-12-29T03:15:52.737930+00:00",
+  "verifiedAt": "2026-12-29T03:15:52.899923+00:00",
+  "expectedMain": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "source": "root independent HTTPS GETs after fresh GitHub CI/deploy/main binding",
+  "scope": "release identity and immediate health only; not physical touch/live gameplay/long stability/complete backup restore",
+  "pass": true,
+  "release": {
+    "status": 200,
+    "body": {
+      "commit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "buildTime": "2026-12-29T03:14:02.364Z",
+      "appVersion": "0.0.0"
+    }
+  },
+  "html": {
+    "status": 200,
+    "mgxRelease": "b63837e23060b2e42651a873c44a4a01853e9d39"
+  },
+  "health": {
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "env": "prod",
+      "db": "ok"
+    }
+  }
+}

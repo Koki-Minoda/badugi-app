@@ -1,0 +1,20 @@
+# MGX Play設計比較の保全・現在の実装との対応（Evidence候補）
+
+B Decision Firstは2026年11月2日のユーザー最終選択に基づく実装方向である。Aという中間回答を採用結果として扱わず、再選択を要求しない。選択は品質/実機/独立初見評価の合格を意味しない。
+
+この資料で扱うDesign ConstitutionはMGXの製品UI規則で、Company OSのConstitutionではない。旧PR298 head d5103943efe2ab5975d225298d23c43f3cbe3071から、比較用HTML/CSS/JS・Constitutionv0.2・iPhone確認sheet・既存UI検査scriptを選択して保全する。研究/モデル/旧PR全体を採用しない。
+
+[Design Constitution](MGX_DESIGN_CONSTITUTION.md)、[3案比較](prototypes/play-comparison.html)、[実機確認sheet](MGX_V1_IPHONE_REVIEW.md) は歴史的な説明デモを含む。固定手札/金額/予約は製品controllerの推奨や正解ではない。公開派生sheetでは旧LAN URL/個人絶対pathを除き「当時の一時接続先、現在無効」と記す。現在のローカル手順はMac内でprototype directoryだけを127.0.0.1:8793へ配信し、同じMacのブラウザーで開くもの。これはiPhoneの接続手順ではなく、物理端末への配信準備/公開範囲は別Gateで扱う。
+
+prototype tokensはCSS変数とConstitutionに記録され、製品側の既存designTokens.js/mobile CSSとは別paletteである。今回統一や配色変更をしていない。現M4のCurrentHandHistory/desktop-mobile layoutsは、1tap履歴・focus復帰・hand切替close・閲覧中autoNext抑止というBの一部を実装する。Constitution全体や全G4の完了とはしない。
+
+旧2026年11月2日の72unique検査は当時のprototype3hashに紐づく歴史記録で、現在のPASSではない。新採録sourceの検査は別SHA/条件/実結果で記録する。この候補の作成時点では新72検査・新画像・独立Implementation受入は未実施。
+
+初見5名・物理iPhone/Android・実指操作・認識時間/成功率・contrast実測は未実施として残す。自動検査はChromium/WebKit＋viewport＋hasTouch flagだけで、isMobile/deviceiPhone指定やiPhone/Safari emulation認定ではない。これらの自動操作は物理端末や実指を代替しない。#293の比較資料と限定QAのDone、#191の人間/実機評価、全G4/v1Releaseの判定を分ける。
+
+この採録先はactualM4を親に持つ独立evidence候補branchであり、main/製品runtimeへA/C比較や旧CLIを追加しない。Constitution本文のG4目標/部品規則/B選択を弱めない。旧の生資料はprivate原本で保持し、公開派生文書は個人接続先/絶対pathを含めない。
+
+新reportには実行時のprocess.versionと各browser.version()を読取metadataとして記録する計画。候補作成時点ではversion未取得/新72未実施で、旧reportの未記録値を補完しない。
+
+
+参照baseはactualM4 `134be68955a0a2981bdf61f33748d69da2e2cb68`（tree `b7055ad87154ca81504bfc017e48a19d0bcfa918`）。この7fileは独立evidence候補の保全差分で、製品runtimeとmainへは追加しません。2026-12-29のmaterialization時点でcommit・新72実行・runtime version取得・公開・独立Implementation受入は未実施です。

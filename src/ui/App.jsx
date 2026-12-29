@@ -14156,7 +14156,12 @@ export default function App() {
     dealerSeatSrc,
     playersSrc?.length ?? NUM_PLAYERS,
   );
-  const recentTableActions = (handHistoryRef.current?.events ?? [])
+  const displayedHandHistory = findCompletedHandHistory({
+    current: handHistoryRef.current,
+    buffer: handHistoryBufferRef.current,
+    handId: handIdRef.current,
+  });
+  const recentTableActions = (displayedHandHistory?.events ?? [])
     .filter(
       (event) =>
         event?.type === "BET_ACTION" ||

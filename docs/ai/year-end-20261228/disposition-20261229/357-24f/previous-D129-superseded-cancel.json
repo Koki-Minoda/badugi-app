@@ -1,0 +1,14 @@
+{
+  "at_utc": "2026-12-29T00:38:16.537777+00:00",
+  "old_run": 52416045196,
+  "old_head": "d1290f8455bdbc5ae5ee9c42865b86eab3d9675b",
+  "new_run": 52418434722,
+  "new_head": "24f512877d8365de01f559d955edf7defed9dc52",
+  "reason": "Legitimate source optimization committed/pushed after preserved D129 real quality failure; cancel only superseded remaining jobs to release unchanged PR concurrency queue. This is not a rerun and the failed QA is not reclassified as PASS.",
+  "old_status": "in_progress",
+  "CI_reruns": 0,
+  "workflow_settings_changed": false,
+  "request_exit": 0,
+  "request_output": "{}",
+  "request_error": ""
+}

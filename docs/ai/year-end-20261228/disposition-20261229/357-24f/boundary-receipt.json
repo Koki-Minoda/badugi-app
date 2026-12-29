@@ -1,0 +1,8 @@
+{
+  "target": "24f512877d8365de01f559d955edf7defed9dc52",
+  "started_utc": "2026-12-29T00:37:15.473189+00:00",
+  "exit": 0,
+  "scope": "existing deterministic175rank assertions rebound; no new simulation/performance/strategy experiment",
+  "probe_sha256": "2b4057a79249ca8d65c9a43c171332ac074772c02c0af444a21a4101ab9753e7",
+  "result_sha256": "ce6825386a36420833ce5fcdc13b67b84e425b400f85792a65b18703c7f2b954"
+}

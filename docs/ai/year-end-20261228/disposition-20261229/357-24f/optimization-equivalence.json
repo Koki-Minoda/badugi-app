@@ -1,0 +1,57 @@
+{
+  "base_head": "d1290f8455bdbc5ae5ee9c42865b86eab3d9675b",
+  "baseline_source_sha256": "1079ffc343f0d646750799c0885db9efdc3c3146e4e9506b4eef4292fd02d5b8",
+  "candidate_source_sha256": "93292bd2471f15d2c40c5cd061181fa4a392cf7da956c939f4272835a4f7aebe",
+  "all_four_card_sets": 270725,
+  "all_input_permutations": 6497400,
+  "cache_key_identity": true,
+  "full_public_fixture_results_identical": true,
+  "trials_reduced": false,
+  "assertions_reduced": false,
+  "timeout_changed": false,
+  "sorting_comparisons": 5,
+  "runs": [
+    {
+      "label": "baseline",
+      "wallMs": 1194.3839169999999,
+      "cpu": {
+        "user": 1314230,
+        "system": 24747
+      },
+      "result_sha256": "428abdf87e627e9789bf98d58092a5b00d02b01ce7d6d8b752c0cc27e05bb9ff"
+    },
+    {
+      "label": "candidate",
+      "wallMs": 762.178167,
+      "cpu": {
+        "user": 816840,
+        "system": 10637
+      },
+      "result_sha256": "428abdf87e627e9789bf98d58092a5b00d02b01ce7d6d8b752c0cc27e05bb9ff"
+    },
+    {
+      "label": "candidate",
+      "wallMs": 761.9347500000003,
+      "cpu": {
+        "user": 792956,
+        "system": 13648
+      },
+      "result_sha256": "428abdf87e627e9789bf98d58092a5b00d02b01ce7d6d8b752c0cc27e05bb9ff"
+    },
+    {
+      "label": "baseline",
+      "wallMs": 1141.958416,
+      "cpu": {
+        "user": 1149871,
+        "system": 14676
+      },
+      "result_sha256": "428abdf87e627e9789bf98d58092a5b00d02b01ce7d6d8b752c0cc27e05bb9ff"
+    }
+  ],
+  "limits": [
+    "Public functional fixture only; no research/evaluation data",
+    "Two order-balanced local pairs, not CI contention reproduction or general speed guarantee",
+    "No PRNG/deal/early-exit/score/pat-policy change",
+    "Actual new-head full CI remains mandatory"
+  ]
+}

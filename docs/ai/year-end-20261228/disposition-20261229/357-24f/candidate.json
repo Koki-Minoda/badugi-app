@@ -1,0 +1,10 @@
+{
+  "head": "24f512877d8365de01f559d955edf7defed9dc52",
+  "base_main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "previous_failed_head": "d1290f8455bdbc5ae5ee9c42865b86eab3d9675b",
+  "worktree": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-pr357-integration-20261229",
+  "remote_push": false,
+  "CI_reruns": 0,
+  "semantic_probe": "optimization/receipt.json",
+  "quality_failure": "../product-review/ci-watch/quality-failure-scope.json"
+}

@@ -1,0 +1,12 @@
+{
+  "head": "24f512877d8365de01f559d955edf7defed9dc52",
+  "base": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "blobs": {
+    "src/ui/personalResults/__tests__/badugiFinalDraw.test.js": "e10022bb17466cccf8f7cdbf08cef0e4c1f3410f",
+    "src/ui/personalResults/badugiFinalDraw.js": "57e06c724d7b7b0381a7611e113a60f6f982ec9d",
+    "src/ui/tools/__tests__/badugiRange.test.js": "a64335defac4561223a776a40e20ba20748f6234",
+    "src/ui/tools/badugiEquity.js": "793508cd906234d46d9247221b3189fb9646e2ee"
+  },
+  "tree": "ae15113b121692f54e70cc45dfd2263d63f13796",
+  "previous_review": "d129 source and failed CI retained separately"
+}

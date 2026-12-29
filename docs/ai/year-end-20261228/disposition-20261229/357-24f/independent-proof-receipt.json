@@ -1,0 +1,18 @@
+{
+  "target": "24f512877d8365de01f559d955edf7defed9dc52",
+  "base": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "observed_at_utc": "2026-12-29T00:41:54.032213+00:00",
+  "key_proof": "5 comparisons sort all four IDs; unchanged base52 fixed-length safe-integer key; original cards/evaluateIds order and first canonical cache insertion order unchanged",
+  "call_sites": {
+    "exactShowdown": "original4 or kept3+1 under counts<=1 exact-path guard",
+    "simulate": "kept length<=4 filled by while to exactly4"
+  },
+  "range_precondition": "prepare/normalizeDiscards valid unique card IDs0..51 and four-card hands",
+  "additional_QA": "authorized existing175boundary probe only; root6497400not rerun byQM",
+  "rendered_bytes": 6032,
+  "rendered_md_sha256": "34b0c902d29f89e139a8682454436c5c94b45d9c8bd3e9a7af43daca3db14bfe",
+  "render_normalization": "original spaces preserved; resultUTF8+LF. Root gzip/normalizedcopy must have separate transform/hash",
+  "head_after": "24f512877d8365de01f559d955edf7defed9dc52",
+  "status_after": "",
+  "source_GH_CI_mutations": 0
+}

@@ -1,0 +1,52 @@
+{
+  "observed_at_utc": "2026-12-29T00:42:51.665116+00:00",
+  "open_count": 5,
+  "closed_this_phase": 57,
+  "rows": [
+    {
+      "baseRefName": "main",
+      "headRefOid": "24f512877d8365de01f559d955edf7defed9dc52",
+      "isDraft": false,
+      "number": 357,
+      "title": "Fix T-high final-draw rank units without changing strategy assumptions",
+      "updatedAt": "2026-12-29T00:38:55Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/357"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+      "isDraft": true,
+      "number": 350,
+      "title": "公開用のBadugi Replayと開始手札の練習を追加",
+      "updatedAt": "2026-11-17T02:26:47Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/350"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "isDraft": true,
+      "number": 304,
+      "title": "Move the current hand line into a shared Decision First history sheet",
+      "updatedAt": "2026-11-17T03:12:26Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/304"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "isDraft": true,
+      "number": 300,
+      "title": "Verify immediate next-hand results by overlay identity and saved history",
+      "updatedAt": "2026-11-02T02:45:40Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/300"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "isDraft": true,
+      "number": 297,
+      "title": "Serialize production deployment and live nightly QA",
+      "updatedAt": "2026-11-02T02:24:31Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/297"
+    }
+  ]
+}

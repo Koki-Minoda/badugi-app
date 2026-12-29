@@ -1,0 +1,6 @@
+{
+  "original_markdown_sha256": "34b0c902d29f89e139a8682454436c5c94b45d9c8bd3e9a7af43daca3db14bfe",
+  "public_normalized_markdown_sha256": "34b0c902d29f89e139a8682454436c5c94b45d9c8bd3e9a7af43daca3db14bfe",
+  "original_gzip": "provider-review.md.original.gz",
+  "change": "Public copy trims trailing whitespace and final blank lines only. Original provider evidence/receipt is unchanged; receipt rendered hash refers gzip-decoded original."
+}

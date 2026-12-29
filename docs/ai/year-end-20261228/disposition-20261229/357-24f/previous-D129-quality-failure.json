@@ -1,0 +1,34 @@
+{
+  "observed_at_utc": "2026-12-29T00:26:17.374644+00:00",
+  "pr": 357,
+  "run_id": 52416045196,
+  "head_sha": "d1290f8455bdbc5ae5ee9c42865b86eab3d9675b",
+  "event": "pull_request",
+  "attempt": 1,
+  "job_id": 162139762531,
+  "actual_node": "v22.24.0",
+  "actual_npm": "10.9.9",
+  "test_file": "src/ui/tools/__tests__/badugiRange.test.js",
+  "test_line": 29,
+  "suite": "weighted opponent ranges",
+  "failed_case": "rolls out all 3 remaining rounds across candidate hands",
+  "timeout_ms": 5000,
+  "test_counts": {
+    "passed": 3018,
+    "failed": 1,
+    "skipped": 1
+  },
+  "file_counts": {
+    "passed": 395,
+    "failed": 1
+  },
+  "raw_log_bytes": 583004,
+  "raw_log_sha256": "ef943370787a2be270a45c6bbc72c533a9c74a4f98d72cfd4fc25d68cf140d75",
+  "curated_sha256": "8eb31299296fc62bdd34f8d9f8198be98a623575bbae1cfe76a53e9a435cdb4f",
+  "cause": "unknown; repeat timeout symptom alone does not prove old pre-existing defect, scheduler fluctuation, or new candidate impact",
+  "core5_actual_node_patch": "unconfirmed: both jobs had not completed at first failure stop",
+  "qa_all_pass": false,
+  "run_status_at_stop": "in_progress",
+  "watcher_stop": "First real QA failure, per root instruction. Other GitHub jobs may continue naturally. No GitHub action taken.",
+  "ci_retry_cancel_settings_mutations": 0
+}

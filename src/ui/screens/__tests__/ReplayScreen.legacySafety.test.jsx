@@ -3,10 +3,13 @@ import {render,screen,fireEvent,cleanup,waitFor} from '@testing-library/react';
 import {test,expect,vi,afterEach} from 'vitest';
 import ReplayScreen from '../ReplayScreen.jsx';
 import {setHandHistoryAccessors} from '../../state/handHistoryStore.js';
+import {badugiReplaySpot} from '../../personalResults/badugiReplayReview.js';
 import {buildTrainingIndex,estimateEvForAction} from '../../../games/badugi/analysis/evEstimator.js';
 import {extractDecisionContext} from '../../../games/badugi/analysis/featureExtract.js';
 vi.mock('../../../games/badugi/analysis/evEstimator.js',()=>({buildTrainingIndex:vi.fn(()=>({metadata:{sampleCount:9,usableHands:1,totalHands:1}})),estimateEvForAction:vi.fn(()=>({ev:99,n:9,confidence:'high'}))}));
 vi.mock('../../../games/badugi/analysis/featureExtract.js',()=>({extractDecisionContext:vi.fn(()=>({signature:'synthetic',phase:'BET'})),generateBetCandidates:()=>[{actionKey:'call',label:'Synthetic recommendation'}],generateDrawCandidates:()=>[]}));
+vi.mock('../../personalResults/badugiReplayReview.js',()=>({badugiReplaySpot:vi.fn(()=>null)}));
+vi.mock('../../tools/BadugiEquityCalculator.jsx',()=>({default:({spot})=><div data-testid="manual-equity-check">{spot.handId}</div>}));
 const hand=(labels={variantId:'badugi'})=>({handId:'same-id',startedAt:1,endedAt:3,seats:[{seat:0,isHero:true,initialHand:['AS','2H','3D','4C']}],events:[{type:'HAND_START',timestamp:1},{type:'HAND_END',timestamp:3,totalPot:0}],...labels});
 afterEach(()=>{cleanup();vi.clearAllMocks();setHandHistoryAccessors({readCurrent:()=>null,readBuffer:()=>[],findById:()=>null});delete window.requestIdleCallback;delete window.cancelIdleCallback;});
 for(const labels of [{variantId:'badugi'},{variantId:' D03 '},{gameVariant:'BADUGI'},{gameId:'d03'},{metadata:{variantId:'Badugi'}},{ruleKey:'D03'},{metadata:{ruleKey:'badugi'}},{},{variantId:'unknown'},{variantId:'nlh',ruleKey:'badugi'}]){
@@ -40,4 +43,11 @@ test('explains withheld advice in English while recorded replay controls remain 
  expect(screen.getByTestId('replay-analysis-held').textContent).toContain('Estimated advice is unavailable for this hand.');
  fireEvent.click(screen.getByTestId('replay-event-row-1'));
  expect(screen.getByTestId('replay-frame-counter').textContent).toContain('Frame 2 / 2');
+});
+
+test('keeps the explicit manual calculator entry and return path without invoking inferred advice',()=>{
+ const h=hand();badugiReplaySpot.mockReturnValueOnce({handId:h.handId,remainingDraws:1});render(<ReplayScreen initialHandSnapshot={h} language="en"/>);
+ fireEvent.click(screen.getByRole('button',{name:'Review this draw in the calculator'}));expect(screen.getByTestId('manual-equity-check').textContent).toBe(h.handId);
+ fireEvent.click(screen.getByRole('button',{name:'Back to replay'}));expect(screen.getByTestId('hand-replay-screen')).toBeTruthy();
+ expect(buildTrainingIndex).not.toHaveBeenCalled();expect(estimateEvForAction).not.toHaveBeenCalled();
 });

@@ -1,0 +1,146 @@
+{
+  "reviewed_at_utc": "2026-12-29T07:57:55.224174+00:00",
+  "verdict": "BASIC_12_ANSWER_CONTENT_SUPPORTED__TWO_CITATION_GRADING_CLARIFICATIONS_PENDING",
+  "sourceMain": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "source_method": "fixed9779 Gitblob bytes via previously independentlyverifiedfulltreeequaltoactualM2; noappanswerfunctionexecution",
+  "source_blobs": {
+    "src/ui/learning/drawRuleQuestions.js": "801e6672bbb679037625352be0e1ec4fd51b189a",
+    "src/ui/learning/quizCatalog.js": "dcd35946128dd44187e0c8a50ff9c64e5806576b",
+    "reports/learning-entry/LEARNING-PROGRESS-QA-QM.md": "93a0e2f9ced97df29885e714c02d6b109a9ea422"
+  },
+  "selected_count": 12,
+  "selected_existing_IDs": [
+    "rules-badugi-cards",
+    "rules-badugi-valid",
+    "badugi-0",
+    "badugi-1",
+    "badugi-2",
+    "badugi-4",
+    "rules-td-draws",
+    "rules-pat",
+    "rules-27-ace",
+    "rules-27-straight",
+    "compare-1-27",
+    "compare-2-27"
+  ],
+  "manual_basic_findings": [
+    {
+      "worksheetID": "B01",
+      "existingQuestionID": "rules-badugi-cards",
+      "answer_checked": "4枚"
+    },
+    {
+      "worksheetID": "B02",
+      "existingQuestionID": "rules-badugi-valid",
+      "answer_checked": "全rank/suit異なる"
+    },
+    {
+      "worksheetID": "B03",
+      "existingQuestionID": "badugi-0",
+      "answer_checked": "最大4枚"
+    },
+    {
+      "worksheetID": "B04",
+      "existingQuestionID": "badugi-1",
+      "answer_checked": "最大1枚;最善AS;有効1枚の例はどの単札でも可能"
+    },
+    {
+      "worksheetID": "B05",
+      "existingQuestionID": "badugi-2",
+      "answer_checked": "最大3枚;AS又はAH+3D4C"
+    },
+    {
+      "worksheetID": "B06",
+      "existingQuestionID": "badugi-4",
+      "answer_checked": "最大2枚;AS2H又はAH2S"
+    },
+    {
+      "worksheetID": "T01",
+      "existingQuestionID": "rules-td-draws",
+      "answer_checked": "最大3draw"
+    },
+    {
+      "worksheetID": "T02",
+      "existingQuestionID": "rules-pat",
+      "answer_checked": "0枚交換/手札保持"
+    },
+    {
+      "worksheetID": "T03",
+      "existingQuestionID": "rules-27-ace",
+      "answer_checked": "Ace high"
+    },
+    {
+      "worksheetID": "T04",
+      "existingQuestionID": "rules-27-straight",
+      "answer_checked": "straightは無視不可"
+    },
+    {
+      "worksheetID": "T05",
+      "existingQuestionID": "compare-1-27",
+      "answer_checked": "右;左3-7straight/右unpaired8high"
+    },
+    {
+      "worksheetID": "T06",
+      "existingQuestionID": "compare-2-27",
+      "answer_checked": "右;8high同士の次rank6<7"
+    }
+  ],
+  "official_references": [
+    {
+      "url": "https://www.pokerstars.com/poker/games/badugi/",
+      "status": "independentWebReadSupported",
+      "scope": "4cards/distinctranks+suits/maxvalidcards/Acelow",
+      "lines": "136-155"
+    },
+    {
+      "url": "https://www.pokerstars.com/poker/games/draw/2-7/",
+      "status": "independentWebReadSupported",
+      "scope": "3draw/standpat0/Acehigh/straightflushcount/handranking",
+      "lines": "135-139,161-181"
+    },
+    {
+      "url": "https://www.pokerstars.com/help/articles/po-game-rules-m/217177/",
+      "status": "PAGE_NOT_FOUND_THIS_READ",
+      "scope": "notusedtosupportanswers",
+      "lines": "68"
+    }
+  ],
+  "required_clarifications": [
+    {
+      "id": "L1",
+      "file": "ANSWER-KEY.md",
+      "issue": "helpURL returned Page notfound; use valid2-7 mainofficialURL forcurrentevidence"
+    },
+    {
+      "id": "L2",
+      "file": "ANSWER-KEY.md",
+      "issue": "B04 asks maxvalidcountandvalidsubset, notbestlowestsubset; anysingleSpade is valid1, bestAS",
+      "required": "key/measurement shouldnotmarkonevalidnonAcecardwrongwhenansweringmaxcount"
+    }
+  ],
+  "limits": [
+    "sameproviderindependentQMagent manualread; nothuman/formalproviderstrategycertification",
+    "original20260913selfreviewcorrectlylabeled",
+    "basicrules/count/handcomparisononly; nobetdrawEV/Coachadoption",
+    "no newquestions/evalteacherholdout/shuffle/researchdata",
+    "actualpersonanswers/time/skillsimprovementUNCONFIRMED",
+    "retakeknownvsunseen separated; doubtsheld; tournamentexternalAIexcluded",
+    "blankworksheetonlypublic; completedpersonalrecordsnotpublicrepo"
+  ],
+  "artifact_sha256": {
+    "ANSWER-KEY.md": "f7417af63c2f7e3b7e14dd4b0409321c70e71c3043331889160b2b4116b988ca",
+    "QUESTIONS.md": "9af8468f2efda299e408e7be24b2cd959b9f42f5c50bc199455a06ffbd5e7355",
+    "MEASUREMENT.md": "7d0188531756c6edf39d20a3201d44e4702e190c744a97271aae05675e4fef9a"
+  },
+  "source_manifest_sha256": "00b16c804bffd7909a3600e5319db36b2e29a793345cf6e7a6ba8625d9f3dab8",
+  "mutations": {
+    "app": 0,
+    "scoring": 0,
+    "dataset": 0,
+    "roles": 0,
+    "newtests": 0,
+    "research": 0,
+    "provider": 0,
+    "GitHub": 0
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "observedAt": "2026-12-29T07:55:41.029059+00:00",
+  "sourceMain": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "files": [
+    {
+      "path": "src/ui/learning/drawRuleQuestions.js",
+      "gitBlobOid": "801e6672bbb679037625352be0e1ec4fd51b189a",
+      "url": "https://github.com/Koki-Minoda/badugi-app/blob/9d6053b04220d2755ed8e3c204c9d9558df94b94/src/ui/learning/drawRuleQuestions.js"
+    },
+    {
+      "path": "src/ui/learning/quizCatalog.js",
+      "gitBlobOid": "dcd35946128dd44187e0c8a50ff9c64e5806576b",
+      "url": "https://github.com/Koki-Minoda/badugi-app/blob/9d6053b04220d2755ed8e3c204c9d9558df94b94/src/ui/learning/quizCatalog.js"
+    },
+    {
+      "path": "reports/learning-entry/LEARNING-PROGRESS-QA-QM.md",
+      "gitBlobOid": "93a0e2f9ced97df29885e714c02d6b109a9ea422",
+      "url": "https://github.com/Koki-Minoda/badugi-app/blob/9d6053b04220d2755ed8e3c204c9d9558df94b94/reports/learning-entry/LEARNING-PROGRESS-QA-QM.md"
+    }
+  ],
+  "selectedExistingQuestionIds": [
+    "rules-badugi-cards",
+    "rules-badugi-valid",
+    "badugi-0",
+    "badugi-1",
+    "badugi-2",
+    "badugi-4",
+    "rules-td-draws",
+    "rules-pat",
+    "rules-27-ace",
+    "rules-27-straight",
+    "compare-1-27",
+    "compare-2-27"
+  ],
+  "selectedCount": 12,
+  "newQuestions": 0,
+  "researchOrHeldoutEvaluationDataUsed": 0,
+  "newExperiments": 0,
+  "actualPersonAnswersOrStudyHours": "UNCONFIRMED",
+  "certifiedCoachDataset": false,
+  "currentIndependentManualReview": "PENDING",
+  "original20260913QA": "Self-review only; not independent strategy certification",
+  "officialRuleReads": [
+    "https://www.pokerstars.com/poker/games/badugi/",
+    "https://www.pokerstars.com/help/articles/po-game-rules-m/217177/"
+  ],
+  "currentOfficialRuleAuthority": [
+    "https://www.pokerstars.com/poker/games/badugi/",
+    "https://www.pokerstars.com/poker/games/draw/2-7/"
+  ],
+  "helpArticleQualification": "Root web cache returned content; independent QM live retrieval saw Oops Page not found. Removed help link from current answer-key authority; direct Triple Draw page independently supports rules.",
+  "manualReviewCorrection": "B04 maximum valid count1 accepts any valid singleton; AS is strongest singleton, not extra grading requirement.",
+  "updatedAt": "2026-12-29T07:57:38.308767+00:00"
+}

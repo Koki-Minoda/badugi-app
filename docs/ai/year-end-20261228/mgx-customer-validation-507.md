@@ -2,7 +2,25 @@
 
 作成2026-12-28、対象 [badugi-app #507](https://github.com/Koki-Minoda/badugi-app/issues/507)。既存調査・文書実行担当が内部資料を作成。CMOはCompany OS台帳では未登録であり、CMO稼働・顧客需要確認・販売開始とは報告しない。旧12/14草案は保全する。最新CEO指示のMGX固有資料はbadugi-appという責務分担を優先し、本文の保管先はMGX、Company OS CANDIDATE/CHIEFにはリンクを置く。#507の過去Done欄にあるOS本文保存指定との差分を報告する。MGXの機能・品質の実装状態はGitHub Issue/PRと同一公開SHAへのリンクで参照する。
 
-## 公開版と証拠の水準
+## 2026-12-29 公開M2への更新（16:37 JST時点）
+
+公開版は **`9d6053b04220d2755ed8e3c204c9d9558df94b94`（M2）**。自身の[main CI18項目・配備](https://github.com/Koki-Minoda/badugi-app/actions/runs/52461532929)と検証済みbackupが成功し、root07:28Z／独立QM07:33Zのrelease.json・HTML・healthは同M2／prod・DB正常を確認した。下記12/28の43959429は当時の履歴で、現在公開の正本に使わない。
+
+M2に固定した[RootApp](https://github.com/Koki-Minoda/badugi-app/blob/9d6053b04220d2755ed8e3c204c9d9558df94b94/src/RootApp.jsx)と[公開種目manifest](https://github.com/Koki-Minoda/badugi-app/blob/9d6053b04220d2755ed8e3c204c9d9558df94b94/src/games/config/variantAvailability.js)を改めて取得し、対局・Cash/MTT・履歴・学習等9経路の存在を静的確認した。入口の存在と、初見ユーザーが自力で完走できることは別である。[M2自身の公開full QA](https://github.com/Koki-Minoda/badugi-app/actions/runs/52473624266)は実行中。7QA＋通知の全8終端結果、通常指入力、初見試用は未完で、前の公開M1成功をM2へ転記しない。
+
+今回採用した範囲と顧客向け説明は以下に限定する。
+
+| 採用 | 説明できる実装範囲 | 説明しない未達範囲 |
+|---|---|---|
+| #681 | 開発依存の安全修正とmenuのhover位置修正 | 全脆弱性・全実機品質の保証 |
+| #430 | MTTの所定CPU待ち時間を180msへ。Cash450ms等は維持 | AI推論の高速化・戦略の強化 |
+| #357 | 練習の仮定モデル／比較toolにあるT/Jランク単位を整合 | Coach正解認定、実対局controllerや対人強度の改善 |
+| #350（#300/#304の必要部分含む） | QAの結果ID・保存履歴照合、canonical履歴参照、未認定Badugi等の自動助言・候補生成の抑制 | Decision Firstの全modal/focus UI、認定教材・未知局面の正答保証、学習ループ完成 |
+| #502 | 未接続のMTT環境契約・warm-start準備4ファイル | 専門モデルの製品接続・正式採用・強度向上 |
+
+原PR300/304の全体採用、物理iPhoneの原症状解消、Coach認定を訴求しない。募集・外部連絡・5名試用は今回0。下記台本・同意／保持案を準備成果として維持し、実施条件が揃った段階で具体的な人間判断を求める。
+
+## 公開版と証拠の水準（12/28取得の履歴）
 
 `https://mgx-poker.com/release.json` を2026-12-28T02:45:57Z（11:45:57 JST）にcurlで取得。commit `43959429993f9d6cc7a1c6369b1b185a37852d55`、buildTime `2026-12-20T18:29:28.193Z`、appVersion `0.0.0`。旧草案の `bb25f6709937b709cc28144ca7098caec06a38d1` は現在公開の正本として使わない。公開トップHTMLを受信し、`/assets/index-Dc8wcIWV.js` 等の配信参照とMGXタイトルを確認した。
 

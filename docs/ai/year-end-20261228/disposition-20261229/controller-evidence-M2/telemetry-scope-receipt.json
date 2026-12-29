@@ -1,0 +1,68 @@
+{
+  "observed_at_utc": "2026-12-29T07:58:38.526464+00:00",
+  "run_id": 52473624266,
+  "source_sha": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "source_spec": "tests/e2e/badugi-value-bet-observation.spec.ts",
+  "source_spec_blob": "9f86d9d6509f2d22924fab2fe394913c991d183a",
+  "workflow_path": ".github/workflows/production-live-nightly.yml",
+  "log_metadata": "telemetry-existing-log-safe-metadata.json",
+  "game_scope": [
+    "Badugi only; not 2-7 Triple Draw or other games"
+  ],
+  "modes": [
+    "Cash",
+    "Tournament fixed Badugi one table / six seats via existing E2E driver"
+  ],
+  "actual_runtime_scope": "Published application CPU decision trace in Chromium badugi-flow, with authenticated QA session and E2E progress helpers; not a direct controller unit test. Exact controller function/file identity is not asserted by this spec.",
+  "row_collection_target": {
+    "cash": 8,
+    "tournament": 6,
+    "collector_deadline_ms": 45000,
+    "enforced_minimum": "Both modes decisions>0 and at least one non-unknown/non-forced attributed source. Targets8/6 are collection targets, not asserted minimums; actual row counts absent from existing logs."
+  },
+  "standard": {
+    "job_id": 162330980803,
+    "tests_passed": 1,
+    "actual_node": "v22.23.5",
+    "workflow_override": "standard",
+    "asserted_observed_trace_contract": [
+      "For each mode policyDecisions>0",
+      "onnx decisions equal all non-forced policyDecisions",
+      "fallback/heuristic/unknown source counts each zero",
+      "exact modelId count model-badugi-standard-controller-v2-20261105 equals policyDecisions"
+    ],
+    "exact_model_id": "model-badugi-standard-controller-v2-20261105",
+    "evidence_limit": "Successful assertions imply this contract for observed traces only. Actual counts/model distribution are not printed in existing logs; artifact payload not retrieved."
+  },
+  "pro": {
+    "job_id": 162330980864,
+    "tests_passed": 1,
+    "actual_node": "v22.23.5",
+    "workflow_override": "pro",
+    "asserted_observed_trace_contract": [
+      "Each Cash/Tournament mode has decisions>0 and some attributed non-unknown/non-forced source",
+      "Overall classification is not unknown"
+    ],
+    "expected_model_lookup_contains_pro": false,
+    "specific_pro_model_id": "unconfirmed",
+    "specific_runtime_source_classification": "unconfirmed from existing logs; assertion permits pro-overlay / onnx / heuristic / fallback",
+    "fallback_zero_asserted": false,
+    "evidence_limit": "Pro is absent from expected-ONNX lookup. Passing1test does not prove pro ONNX use, fallback0, exact model provenance, or all decisions using one controller."
+  },
+  "legal_action_scope": {
+    "collected_but_not_asserted": [
+      "legalActions",
+      "illegalNormalizationRows",
+      "adapterMismatchRows",
+      "normalizationWarnings"
+    ],
+    "proof_limit": "This spec does not assert selected/final action membership in legalActions or illegalNormalizationRows=0; complete legality/controller certification remains unconfirmed."
+  },
+  "strategy_scope": {
+    "pressure_value_bet_summary": "Computed in report, not asserted to achieve a strategic quality threshold; no numeric values available in logs.",
+    "strength_human_learning_gate": "No local comparison, natural-game strength, independent evaluation, human win result, Coach certification, or learning effect established."
+  },
+  "payload_downloads": 0,
+  "new_runs_or_operations": 0,
+  "no_other_games_inference": true
+}

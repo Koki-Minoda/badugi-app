@@ -1,0 +1,35 @@
+{
+  "observed_at_utc": "2026-12-29T07:58:00.184701+00:00",
+  "run_id": 52473624266,
+  "source_sha": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "rows": [
+    {
+      "job_id": 162330980803,
+      "name": "live-ai-telemetry (standard)",
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "test_result_lines": [
+        "2026-12-29T07:33:37.8077850Z   1 passed (16.7s)"
+      ],
+      "actual_model_ids_explicit_in_log": [],
+      "summary_field_names_explicit_in_log": [],
+      "raw_sha256": "59935a4e261411d4d498237e05bda8cd2303c080c032bda6b0a3b5f8f6f42736",
+      "raw_bytes": 49929
+    },
+    {
+      "job_id": 162330980864,
+      "name": "live-ai-telemetry (pro)",
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "test_result_lines": [
+        "2026-12-29T07:33:19.4537079Z   1 passed (14.4s)"
+      ],
+      "actual_model_ids_explicit_in_log": [],
+      "summary_field_names_explicit_in_log": [],
+      "raw_sha256": "8ce00146b7c19b07154ab8670a507f2fbe2a0e2c34e0f1b1eae488259357d6f6",
+      "raw_bytes": 49978
+    }
+  ]
+}

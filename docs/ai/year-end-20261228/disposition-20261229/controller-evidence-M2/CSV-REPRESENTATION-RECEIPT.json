@@ -1,0 +1,13 @@
+{
+  "createdAt": "2026-12-29T08:17:41.095153+00:00",
+  "originalReviewedFile": "controller-evidence-M2.csv",
+  "originalReviewedBytesSha256": "6daf33dfb3e5a4f726ae2646b1d3b53d024d6ba15d980f8e7f5ac6ee5f055d3e",
+  "preservedOriginalGzip": "controller-evidence-M2.csv.original.gz",
+  "preservedGzipSha256": "86eaa9ed627582f1112d5104df64a338130aeddb9693abe5f1d629d25424851d",
+  "publicCSV": "controller-evidence-M2.csv",
+  "publicCSVBytesSha256": "2e6a03fc91fc0b521fc54a2a62d40c6782d01eb008836d59178365a2031a64a9",
+  "conversion": "9 CRLF line endings to LF only; no field or row change; original decompression hash matches independent review",
+  "rows": 8,
+  "allFieldsIdentical": true,
+  "gzipDoesNotContainLogsCardsAccountsOrResearchPayload": true
+}

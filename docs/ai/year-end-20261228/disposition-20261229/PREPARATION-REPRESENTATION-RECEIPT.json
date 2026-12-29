@@ -1,0 +1,17 @@
+{
+  "createdAt": "2026-12-29T08:15:38.786773+00:00",
+  "reviewedMetadataRepresentation": [
+    {
+      "artifact": "learning-baseline/source-manifest.reviewed-bytes.json",
+      "sha256": "00b16c804bffd7909a3600e5319db36b2e29a793345cf6e7a6ba8625d9f3dab8",
+      "method": "Restored exact reviewed bytes by reversing only known later root acceptance-state metadata update; checksum matches QM referenced source manifest. Current root acceptance metadata remains separately retained."
+    },
+    {
+      "artifact": "controller-evidence-M2/README.pre-aggregate-clarification.md",
+      "sha256": "66b39e94c6bd9d9e36113411f72da0306838daa5e35d1c78012a61ac2445d95b",
+      "method": "Restored pre-clarification text by reversing the single documented aggregate-model assertion explanation; checksum matches QM referenced README. Current README adds the QM important_limit and changes no CSV/JSON/test/source."
+    }
+  ],
+  "rawDataPublished": false,
+  "scope": "Project-only public existing questions/blank record forms/finite telemetry metadata/independent bounded reviews. No companywide finance/auth/customer/personal study records."
+}

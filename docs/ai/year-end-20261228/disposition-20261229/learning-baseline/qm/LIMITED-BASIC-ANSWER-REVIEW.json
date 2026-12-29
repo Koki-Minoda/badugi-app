@@ -1,0 +1,34 @@
+{
+  "reviewed_at_utc": "2026-12-29T07:58:32.404936+00:00",
+  "verdict": "ACCEPT_LIMITED_MANUAL_BASIC_12_ANSWERS_ONLY",
+  "prior_findings": {
+    "L1": "RESOLVED: keycurrentauthorityusesindependentlyreadvalidBadugiandTripleDrawURLs; helpcachevsQMpageNotFounddifferencepreservedinmanifest",
+    "L2": "RESOLVED: B04max1acceptsanyvalidsinglecard; bestASseparatecondition/no falsegradingof2S"
+  },
+  "question_and_measurement_bytes_unchanged": true,
+  "source_questions_and_12IDs_blobs_unchanged": true,
+  "manual_findings_reference": "BASIC-ANSWER-PRECHECK.json manual_basic_findings; constraintsunaltered",
+  "selected_count": 12,
+  "manual_checked": "basicdealcount/validsubsetcount/rank+suitconstraints/drawcount/pat/Ace/straight/rankcomparison",
+  "independence": "implementation-authorseparateQMagent; sameprovider; nothuman/thirdproviderstrategycertification",
+  "officialsources": [
+    "https://www.pokerstars.com/poker/games/badugi/",
+    "https://www.pokerstars.com/poker/games/draw/2-7/"
+  ],
+  "not_certified": [
+    "optimalbet/drawEV",
+    "Coach0of4 unchanged",
+    "modelstrength",
+    "actualpersonanswers/studytime/outcomes",
+    "unseenbenchmark/datasetadoption",
+    "tournamentexternalAIuse"
+  ],
+  "privacy": "blankpublicexistingquestionsonly; completedpersonalstudy/opponentdataoutsidepublicrepo",
+  "app_scoring_dataset_roles_research_newtests_or_provider_GH_mutations": 0,
+  "artifact_sha256": {
+    "ANSWER-KEY.md": "f7417af63c2f7e3b7e14dd4b0409321c70e71c3043331889160b2b4116b988ca",
+    "QUESTIONS.md": "9af8468f2efda299e408e7be24b2cd959b9f42f5c50bc199455a06ffbd5e7355",
+    "MEASUREMENT.md": "7d0188531756c6edf39d20a3201d44e4702e190c744a97271aae05675e4fef9a"
+  },
+  "source_manifest_sha256": "00b16c804bffd7909a3600e5319db36b2e29a793345cf6e7a6ba8625d9f3dab8"
+}

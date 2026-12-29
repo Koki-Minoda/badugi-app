@@ -1,0 +1,9 @@
+# M2公開CPU telemetryの確認範囲
+
+run52473624266のstandard/pro各1testは成功（両jobの実Node v22.23.5）。対象はBadugi Cashと固定Badugi1卓6席Tournament、Chromium上の公開アプリCPU traceであり、2-7 TDなど他種目へ拡張しない。既存E2E進行helperを使い、controller関数名・fileの同定自体はassertしていない。
+
+standardは両modeの観測policy行が正数、全policy行がONNX、fallback/heuristic/unknownが0、modelIdがmodel-badugi-standard-controller-v2-20261105に一致するassertを含む。成功はこの有限観測範囲の契約成立を示す。既存logには行数・モデル分布の数値はなく未確認。収集目標Cash8/Tournament6は到達assertではない。
+
+proはexpected-ONNX lookupに定義がなく、両modeの行とsource帰属、全体classificationがunknown以外であることが主なassertである。pro-overlay/ONNX/heuristic/fallbackのどれで通過したか、proのモデルID、fallback0は既存logから未確認。
+
+legalActions・illegalNormalizationRowsなどはreportに集計するが、合法手との一致やillegal0をassertしない。圧力・value betの戦略品質閾値もassertしない。合法手全件、全重点種目のcontroller/model認定、AI強度・Coach・学習効果へ拡張しない。test artifact/カード/account/教師/holdout本文の取得、新test/dispatch0。根拠はtelemetry-scope-receipt.json、実log metadata、source-scopeの固定M2 spec/workflow。

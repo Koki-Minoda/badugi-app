@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "postinstall": "node scripts/ci/braces-depth-patch.mjs",
+    "postinstall": "node scripts/ci/braces-depth-patch.mjs && node scripts/ci/picomatch-extglob-patch.mjs",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
@@ -24,7 +24,7 @@
     "test:deploy:nginx-ws": "tests/scripts/test_ensure_mgx_nginx_websocket_proxy.sh",
     "test:p2p:contract": "vitest run --project=tier1 src/ui/utils/__tests__/roomApi.test.js && python -m pytest backend/tests/test_p2p_manager.py backend/tests/test_p2p_persistence.py",
     "test:p2p:multiprocess": "playwright test tests/e2e/p2p-friend-match-multiprocess.spec.ts --project=badugi-flow --workers=1",
-    "test:history:contract": "vitest run --project=tier1 src/games/badugi/flow/__tests__/handReplay.test.js src/ui/utils/__tests__/handHistory.test.js src/ui/utils/__tests__/persistedHandHistory.test.js",
+    "test:history:contract": "vitest run --project=tier1 src/games/badugi/flow/__tests__/handReplay.test.js src/ui/utils/__tests__/handHistory.test.js src/ui/utils/__tests__/persistedHandHistory.test.js && node --test scripts/quality/next-cash-hand-state.test.mjs",
     "test:core5:pr-e2e": "playwright test tests/e2e/core5-cash-full-lifecycle-gate.spec.ts tests/e2e/core5-tournament-full-lifecycle-gate.spec.ts tests/e2e/core5-tournament-champion-lifecycle.spec.ts --project=badugi-flow",
     "test:cash:all-live": "MGX_ALL_LIVE_CASH_QA=1 playwright test tests/e2e/all-live-core5-cash-production.spec.ts --project=badugi-flow --workers=1",
     "test:qm:public-games": "vitest run --project=tier1 src/games/config/__tests__/variantAvailability.test.js src/games/config/__tests__/core5CashQmSummary.test.js",
@@ -109,7 +109,7 @@
     "qrcode": "^1.5.4",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "react-router-dom": "^7.18.2"
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
@@ -128,12 +128,13 @@
     "jsdom": "^23.0.0",
     "postcss": "^8.5.26",
     "tailwindcss": "3.4",
-    "vite": "^7.3.7",
+    "vite": "^7.3.8",
     "vitest": "^4.1.12"
   },
   "overrides": {
-    "postcss-selector-parser": "7.1.6",
+    "postcss-selector-parser": "7.1.8",
     "source-map-js": "1.2.2",
-    "minimatch": "11.0.1"
+    "minimatch": "11.0.10",
+    "parse5": "8.1.1"
   }
 }

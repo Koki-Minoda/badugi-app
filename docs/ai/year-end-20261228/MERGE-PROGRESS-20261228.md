@@ -1,5 +1,7 @@
 # MGX 年内PR対応 — 実行結果 2026-12-29 00:24:04 JST
 
+> **要否整理の最新追補（12/29 09:42 JST）:** 57件をclosed unmergedへ整理、open5。以下は00:24時点の3件統合・配備記録。[細分化・実close記録・次の最小採用計画](disposition-20261229/NEXT-ADOPTION-PLAN.md)を併読する。新候補の全CI/統合・配備は未完。
+
 この報告の現況を優先する。12月31日の最終棚卸しは将来の工程であり、今日の確認を将来の完了保証へ転記しない。
 
 ## 1. CEO向け総括
@@ -40,7 +42,7 @@ snapshotはhead・GitHub base・Draft/競合・check rollup・現在main比較�
 
 ## 4. AI役員ごとの成果物と未完了
 
-正本で登録activeはAI-001 Chief/AI-002 Research Lab。CTO/CMO/CFO/Legalは未登録であり、以下は既存Developer/QMと調査担当が実施した責務観点。新任命・Worker・routeは作成していない。[担当/成果/期限/状態台帳](EXECUTION-TRACKER.md)で提案、引受、着手、作成、独立確認を区別する。
+正本で登録activeはAI-001 Chief of StaffとAI-002 Chief Information Officer（CIO）。Research LabはMGXの既存研究実行系として別に扱う。CTO/CMO/CFO/Legalは未登録であり、以下は既存Developer/QMと調査担当が実施した責務観点。新任命・Worker・routeは作成していない。[担当/成果/期限/状態台帳](EXECUTION-TRACKER.md)で提案、引受、着手、作成、独立確認を区別する。
 
 | 責務 | 実成果 | 未完了・阻害 |
 |---|---|---|

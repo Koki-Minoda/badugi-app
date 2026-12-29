@@ -1,0 +1,264 @@
+{
+  "at_utc": "2026-12-29T00:34:03.141233+00:00",
+  "scope": [
+    263,
+    265,
+    348,
+    353,
+    408,
+    322,
+    298
+  ],
+  "explicitly_excluded_needed_candidates": [
+    297,
+    300,
+    304,
+    350,
+    357
+  ],
+  "source_hunk_assessment": "NINE-PR-NECESSITY.json",
+  "published_evidence_commit": "88a7756f",
+  "cumulative62_result_reviewed": {
+    "result": "PASS",
+    "count": 62,
+    "entries": 573,
+    "fsck": [
+      {
+        "scope": "previous45",
+        "exit_code": 0,
+        "output_sha256": "995c5670c3ddd4c805b6bac4784149d1073fc65c04a035f595eecab80fd842d2"
+      },
+      {
+        "scope": "additional5",
+        "exit_code": 0,
+        "output_sha256": "06fdaaf225ffe149e75b96496d4a0188c0827120b82d4adb675418e5f554e91e"
+      },
+      {
+        "scope": "newB12",
+        "exit_code": 0,
+        "output_sha256": "06fdaaf225ffe149e75b96496d4a0188c0827120b82d4adb675418e5f554e91e"
+      }
+    ]
+  },
+  "bundle_hash_verified": true,
+  "new_restore_or_fsck_by_QM": false,
+  "source_GH_mutations_or_research_data_body_reads": 0,
+  "rows": [
+    {
+      "pr": 263,
+      "head": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+      "tree": "ae3ca0f67c5dd93eaf05a6ce8107071576a9f7d4",
+      "main_reference": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "disposition": "今回不採用・研究保存",
+      "close_judgment": "CONDITIONAL_CLOSE_SUPPORTED",
+      "reason": "現main adapterには旧既定値があるが、提案のchipUnit/position/street再正規化を現在weightsに適用する来歴/全slot parity未確定。guard/trace/codeは将来F03接続前に再利用できるが現在のlive AI接続として採用しない。",
+      "source_hunks_reviewed": 28,
+      "live_adoption": false,
+      "issues_to_preserve": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "preservation_check": {
+        "pr": 263,
+        "head": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+        "tree": "ae3ca0f67c5dd93eaf05a6ce8107071576a9f7d4",
+        "verified_file_entries": 39,
+        "pass": true
+      },
+      "conditions": [
+        "root checks fresh PR head/state/activeCI before and after close",
+        "retain branch/source/checkpoint/research data/current run, never modify active frozen source",
+        "keep referenced Issues/HOLD open or existing state, no implicit resolution",
+        "record original SHA, preserved bundle/reentry path and non-adoption/alternative rationale in closure receipt",
+        "if PR-open or close-event dependency becomes known, exclude/block/reopen before proceeding"
+      ],
+      "external_dependency_status": "確認範囲外は未確認。open PR必須根拠未発見≠研究不要/停止。"
+    },
+    {
+      "pr": 265,
+      "head": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+      "tree": "7442a3dfe016d8481a1acb7bc80cf0390bb18cfe",
+      "main_reference": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "disposition": "今回不採用・研究保存",
+      "close_judgment": "CONDITIONAL_CLOSE_SUPPORTED",
+      "reason": "context producerはmain未存在/readyForModel=false、strength/equity/Stud合法手等未完。NLH counter追加も未接続producerのためだけでは現在必要性なし。今のモデル接続完了と記録しない。",
+      "source_hunks_reviewed": 6,
+      "live_adoption": false,
+      "issues_to_preserve": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "preservation_check": {
+        "pr": 265,
+        "head": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+        "tree": "7442a3dfe016d8481a1acb7bc80cf0390bb18cfe",
+        "verified_file_entries": 4,
+        "pass": true
+      },
+      "conditions": [
+        "root checks fresh PR head/state/activeCI before and after close",
+        "retain branch/source/checkpoint/research data/current run, never modify active frozen source",
+        "keep referenced Issues/HOLD open or existing state, no implicit resolution",
+        "record original SHA, preserved bundle/reentry path and non-adoption/alternative rationale in closure receipt",
+        "if PR-open or close-event dependency becomes known, exclude/block/reopen before proceeding"
+      ],
+      "external_dependency_status": "確認範囲外は未確認。open PR必須根拠未発見≠研究不要/停止。"
+    },
+    {
+      "pr": 348,
+      "head": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+      "tree": "711c8fe206285bc77ad01b9cc32e85ee6f84ecda",
+      "main_reference": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "disposition": "今回不採用・研究保存",
+      "close_judgment": "CONDITIONAL_CLOSE_SUPPORTED",
+      "reason": "新cell_conservationは新事前固定plan前提。ledger丸め境界修正は将来既存eval品質候補として保存し、新boundと切り分ける。過去評価再採点/現model採用には使わない。",
+      "source_hunks_reviewed": 10,
+      "live_adoption": false,
+      "issues_to_preserve": [
+        343,
+        352
+      ],
+      "preservation_check": {
+        "pr": 348,
+        "head": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+        "tree": "711c8fe206285bc77ad01b9cc32e85ee6f84ecda",
+        "verified_file_entries": 3,
+        "pass": true
+      },
+      "conditions": [
+        "root checks fresh PR head/state/activeCI before and after close",
+        "retain branch/source/checkpoint/research data/current run, never modify active frozen source",
+        "keep referenced Issues/HOLD open or existing state, no implicit resolution",
+        "record original SHA, preserved bundle/reentry path and non-adoption/alternative rationale in closure receipt",
+        "if PR-open or close-event dependency becomes known, exclude/block/reopen before proceeding"
+      ],
+      "external_dependency_status": "確認範囲外は未確認。open PR必須根拠未発見≠研究不要/停止。"
+    },
+    {
+      "pr": 353,
+      "head": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+      "tree": "c6a371f4f1044418fa9cffc4d15c77aca6a6598d",
+      "main_reference": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "disposition": "今回不採用・研究保存",
+      "close_judgment": "CONDITIONAL_CLOSE_SUPPORTED",
+      "reason": "記録済training hand seed走査はmain未採用。将来評価再開前の必要guardとして引継ぎ、PRcloseを研究停止/安全性達成にしない。",
+      "source_hunks_reviewed": 4,
+      "live_adoption": false,
+      "issues_to_preserve": [
+        352,
+        343
+      ],
+      "preservation_check": {
+        "pr": 353,
+        "head": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+        "tree": "c6a371f4f1044418fa9cffc4d15c77aca6a6598d",
+        "verified_file_entries": 2,
+        "pass": true
+      },
+      "conditions": [
+        "root checks fresh PR head/state/activeCI before and after close",
+        "retain branch/source/checkpoint/research data/current run, never modify active frozen source",
+        "keep referenced Issues/HOLD open or existing state, no implicit resolution",
+        "record original SHA, preserved bundle/reentry path and non-adoption/alternative rationale in closure receipt",
+        "if PR-open or close-event dependency becomes known, exclude/block/reopen before proceeding"
+      ],
+      "external_dependency_status": "確認範囲外は未確認。open PR必須根拠未発見≠研究不要/停止。"
+    },
+    {
+      "pr": 408,
+      "head": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+      "tree": "b3ebfef6493e8ca20b25d567273d184f9eee9352",
+      "main_reference": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "disposition": "今回不採用・研究保存",
+      "close_judgment": "CONDITIONAL_CLOSE_SUPPORTED",
+      "reason": "跨handのseed stride alias防止はmain未採用。353とは相補的で過去hand対将来index>0全範囲の独立性を単独証明しない。再利用条件を407へ残す。",
+      "source_hunks_reviewed": 4,
+      "live_adoption": false,
+      "issues_to_preserve": [
+        407
+      ],
+      "preservation_check": {
+        "pr": 408,
+        "head": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+        "tree": "b3ebfef6493e8ca20b25d567273d184f9eee9352",
+        "verified_file_entries": 2,
+        "pass": true
+      },
+      "conditions": [
+        "root checks fresh PR head/state/activeCI before and after close",
+        "retain branch/source/checkpoint/research data/current run, never modify active frozen source",
+        "keep referenced Issues/HOLD open or existing state, no implicit resolution",
+        "record original SHA, preserved bundle/reentry path and non-adoption/alternative rationale in closure receipt",
+        "if PR-open or close-event dependency becomes known, exclude/block/reopen before proceeding"
+      ],
+      "external_dependency_status": "確認範囲外は未確認。open PR必須根拠未発見≠研究不要/停止。"
+    },
+    {
+      "pr": 322,
+      "head": "63b4ea15a369534315bca7315dc324d479fce7f7",
+      "tree": "d31c23d259ec7f8188e0d2b484fc0c4ff1243af4",
+      "main_reference": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "disposition": "別実装により代替済み",
+      "close_judgment": "CONDITIONAL_CLOSE_SUPPORTED",
+      "reason": "cf1のtrial-table-family-unity.spec.tsが500ms enabled/1000ms clickとBET消失/DRAW到達処理を既実装。旧1500ms locator差分を重ねない。物理iPhoneや戦略認定とは別。",
+      "source_hunks_reviewed": 1,
+      "live_adoption": "alternative main QA implementation, not original PR merge",
+      "issues_to_preserve": [
+        323
+      ],
+      "preservation_check": {
+        "pr": 322,
+        "head": "63b4ea15a369534315bca7315dc324d479fce7f7",
+        "tree": "d31c23d259ec7f8188e0d2b484fc0c4ff1243af4",
+        "verified_file_entries": 1,
+        "pass": true
+      },
+      "conditions": [
+        "root checks fresh PR head/state/activeCI before and after close",
+        "retain branch/source/checkpoint/research data/current run, never modify active frozen source",
+        "keep referenced Issues/HOLD open or existing state, no implicit resolution",
+        "record original SHA, preserved bundle/reentry path and non-adoption/alternative rationale in closure receipt",
+        "if PR-open or close-event dependency becomes known, exclude/block/reopen before proceeding"
+      ],
+      "external_dependency_status": "確認範囲外は未確認。open PR必須根拠未発見≠研究不要/停止。"
+    },
+    {
+      "pr": 298,
+      "head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "tree": "c8c280b871738e7817d3c0fffb39fc71038f4b26",
+      "main_reference": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "disposition": "unusedGate/旧prototypeを今回不採用",
+      "close_judgment": "CONDITIONAL_CLOSE_SUPPORTED",
+      "reason": "cf1にcoachQualityGate.js自体が無い。3328は未接続の純契約新規追加で現本番alias欠陥修理ではない。prototype/旧台帳/soak拡張/研究文言は保存し、現在必要な製品修理と扱わない。",
+      "source_hunks_reviewed": 22,
+      "live_adoption": false,
+      "issues_to_preserve": [
+        123,
+        292,
+        293,
+        294,
+        295,
+        301
+      ],
+      "preservation_check": {
+        "pr": 298,
+        "head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+        "tree": "c8c280b871738e7817d3c0fffb39fc71038f4b26",
+        "verified_file_entries": 33,
+        "pass": true
+      },
+      "conditions": [
+        "root checks fresh PR head/state/activeCI before and after close",
+        "retain branch/source/checkpoint/research data/current run, never modify active frozen source",
+        "keep referenced Issues/HOLD open or existing state, no implicit resolution",
+        "record original SHA, preserved bundle/reentry path and non-adoption/alternative rationale in closure receipt",
+        "if PR-open or close-event dependency becomes known, exclude/block/reopen before proceeding"
+      ],
+      "external_dependency_status": "確認範囲外は未確認。open PR必須根拠未発見≠研究不要/停止。"
+    }
+  ]
+}

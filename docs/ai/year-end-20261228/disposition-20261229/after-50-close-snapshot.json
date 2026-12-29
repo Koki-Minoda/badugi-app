@@ -1,0 +1,114 @@
+{
+  "observed_at_utc": "2026-12-29T00:31:59.927563+00:00",
+  "open_count": 12,
+  "rows": [
+    {
+      "baseRefName": "main",
+      "headRefOid": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+      "isDraft": true,
+      "number": 408,
+      "title": "D03: reject aliased deck seeds before frozen evaluation",
+      "updatedAt": "2026-11-18T08:36:19Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/408"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "d1290f8455bdbc5ae5ee9c42865b86eab3d9675b",
+      "isDraft": false,
+      "number": 357,
+      "title": "Fix T-high final-draw rank units without changing strategy assumptions",
+      "updatedAt": "2026-12-29T00:21:49Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/357"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+      "isDraft": true,
+      "number": 353,
+      "title": "Iron evaluation: scan recorded training hand seeds",
+      "updatedAt": "2026-11-17T03:02:27Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/353"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "d153c6c7466e49230da6d242ce8c0f96f53699f3",
+      "isDraft": true,
+      "number": 350,
+      "title": "公開用のBadugi Replayと開始手札の練習を追加",
+      "updatedAt": "2026-11-17T02:26:47Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/350"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+      "isDraft": true,
+      "number": 348,
+      "title": "Iron gate: add precommitted per-cell conservation bounds",
+      "updatedAt": "2026-11-17T03:49:29Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/348"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "63b4ea15a369534315bca7315dc324d479fce7f7",
+      "isDraft": true,
+      "number": 322,
+      "title": "Stabilize draw-phase browser QA across BET to DRAW transition",
+      "updatedAt": "2026-11-08T16:22:54Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/322"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "a34aade7195867656aad1149815625fbcb7d78f0",
+      "isDraft": true,
+      "number": 304,
+      "title": "Move the current hand line into a shared Decision First history sheet",
+      "updatedAt": "2026-11-17T03:12:26Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/304"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+      "isDraft": true,
+      "number": 300,
+      "title": "Verify immediate next-hand results by overlay identity and saved history",
+      "updatedAt": "2026-11-02T02:45:40Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/300"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+      "isDraft": true,
+      "number": 298,
+      "title": "Establish MGX v1 Core gates, Play comparisons and scoped Coach qualification",
+      "updatedAt": "2026-11-02T04:13:01Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/298"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "isDraft": true,
+      "number": 297,
+      "title": "Serialize production deployment and live nightly QA",
+      "updatedAt": "2026-11-02T02:24:31Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/297"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+      "isDraft": true,
+      "number": 265,
+      "title": "Derive partial live 10-Game board and Stud betting context",
+      "updatedAt": "2026-10-29T00:08:08Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/265"
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+      "isDraft": true,
+      "number": 263,
+      "title": "Audit 10-Game Beginner and Standard model usage",
+      "updatedAt": "2026-10-28T01:19:24Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/263"
+    }
+  ]
+}

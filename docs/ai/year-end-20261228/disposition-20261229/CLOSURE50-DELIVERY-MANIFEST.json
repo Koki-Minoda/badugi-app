@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "path": "B7-INDEPENDENT-CLOSE-REVIEW.json",
+      "bytes": 12110,
+      "sha256": "703d828f99de03c5a72d2dd4673674c089a84153da5686ed760642d5b8708e44"
+    },
+    {
+      "path": "B7-INDEPENDENT-CLOSE-REVIEW.md",
+      "bytes": 3065,
+      "sha256": "5729f04049e8ae3deeb2cab8363b11642b36dfe7366d98cf4ed977146a0ece8b"
+    },
+    {
+      "path": "after-50-close-snapshot.json",
+      "bytes": 4156,
+      "sha256": "0996aebbd558d90679777e89217e6a8ef2a1b6224edfd456e8d8075d0212fa0f"
+    },
+    {
+      "path": "archive-close-journal.json",
+      "bytes": 45022,
+      "sha256": "2e8f74a5033b897696089d8b2d8655422d64630e1623dda762b656a6e709b9e1"
+    }
+  ],
+  "qualification": "Actual closed receipts are not merged/quality PASS. Original snapshots/provider/source evidence remain immutable."
+}

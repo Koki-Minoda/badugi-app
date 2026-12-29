@@ -1,0 +1,195 @@
+{
+  "observed_at_utc": "2026-12-29T06:03:39.313227+00:00",
+  "run_id": 52444792584,
+  "source_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "rows": [
+    {
+      "job_id": 162236349210,
+      "name": "live-tournament-qm",
+      "conclusion": "success",
+      "started_at": "2026-12-29T03:56:16Z",
+      "completed_at": "2026-12-29T03:59:31Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T03:58:11.0127045Z",
+          "count": 2,
+          "result": "passed",
+          "step": "Complete Store and Local tournaments on production"
+        },
+        {
+          "timestamp": "2026-12-29T03:58:38.5838714Z",
+          "count": 2,
+          "result": "passed",
+          "step": "Complete NLH Store and Local tournaments on production desktop"
+        },
+        {
+          "timestamp": "2026-12-29T03:59:28.4924797Z",
+          "count": 2,
+          "result": "passed",
+          "step": "Complete NLH Store and Local tournaments on production WebKit"
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "raw_bytes": 175427,
+      "raw_sha256": "5cd2c6d0a9879d08349781c4b0bfff677b111bc2a684f0c70a5507dd12d7b171"
+    },
+    {
+      "job_id": 162236349615,
+      "name": "live-ai-telemetry (pro)",
+      "conclusion": "success",
+      "started_at": "2026-12-29T03:56:17Z",
+      "completed_at": "2026-12-29T03:57:34Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T03:57:29.4424795Z",
+          "count": 1,
+          "result": "passed",
+          "step": "Validate live Badugi decision telemetry"
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "raw_bytes": 50402,
+      "raw_sha256": "7a0e7834fa2146c3830669fe234d80937a9fd6cf701588ff393741a2cb35c9eb"
+    },
+    {
+      "job_id": 162236349666,
+      "name": "live-product",
+      "conclusion": "success",
+      "started_at": "2026-12-29T03:56:16Z",
+      "completed_at": "2026-12-29T03:58:57Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T03:57:53.2021643Z",
+          "count": 6,
+          "result": "passed",
+          "step": "Opponent portraits on desktop and iPhone WebKit"
+        },
+        {
+          "timestamp": "2026-12-29T03:58:39.8385872Z",
+          "count": 5,
+          "result": "passed",
+          "step": "Core5 cash and tournament production smoke"
+        },
+        {
+          "timestamp": "2026-12-29T03:58:54.6880205Z",
+          "count": 1,
+          "result": "passed",
+          "step": "P2P production create-to-cleanup smoke"
+        }
+      ],
+      "release_audit_metadata": [
+        {
+          "status": "PASS",
+          "publishedCommit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+          "sourceCommit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+          "requests": 43,
+          "portraits": 20
+        }
+      ],
+      "explicit_test_retry_markers": 0,
+      "raw_bytes": 211626,
+      "raw_sha256": "51a1db365346762195c4b9ccf69dbb17d99e0877f8a88ea70f847bf04099a81d"
+    },
+    {
+      "job_id": 162236349692,
+      "name": "public-cash-qm",
+      "conclusion": "success",
+      "started_at": "2026-12-29T03:56:17Z",
+      "completed_at": "2026-12-29T06:01:11Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T06:01:07.1927949Z",
+          "count": 70,
+          "result": "passed",
+          "step": "Play every public cash game for ten hands on desktop and Android"
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "raw_bytes": 52968,
+      "raw_sha256": "7ed84dff980634a4e7880e81cbfae92e23dfc2038509bf3e806f3b522267a9e5"
+    },
+    {
+      "job_id": 162236349731,
+      "name": "chinese-cash-qm",
+      "conclusion": "success",
+      "started_at": "2026-12-29T03:56:17Z",
+      "completed_at": "2026-12-29T03:59:43Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T03:59:38.6577686Z",
+          "count": 12,
+          "result": "passed",
+          "step": "Verify Classic and Open-Face Chinese Poker on all production device engines"
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "raw_bytes": 171641,
+      "raw_sha256": "8e4d2e00158eea449cc185a3b24a5a65c8037fdedc1cccaa01b79de37af26246"
+    },
+    {
+      "job_id": 162236349757,
+      "name": "public-cash-webkit-qm",
+      "conclusion": "success",
+      "started_at": "2026-12-29T03:56:17Z",
+      "completed_at": "2026-12-29T05:04:56Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T05:04:26.1825350Z",
+          "count": 35,
+          "result": "passed",
+          "step": "Play every public cash game for ten hands on iPhone WebKit"
+        },
+        {
+          "timestamp": "2026-12-29T05:04:52.4798629Z",
+          "count": 3,
+          "result": "passed",
+          "step": "Verify three cold WebKit sessions use the published CPU model"
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "raw_bytes": 163465,
+      "raw_sha256": "0e54191283ac8d6dc8721eafc6d16dd7ce27db5497f32ce4a3846de568601bb7"
+    },
+    {
+      "job_id": 162236349799,
+      "name": "live-ai-telemetry (standard)",
+      "conclusion": "success",
+      "started_at": "2026-12-29T03:56:16Z",
+      "completed_at": "2026-12-29T03:57:03Z",
+      "test_summary_by_step": [
+        {
+          "timestamp": "2026-12-29T03:57:01.5877870Z",
+          "count": 1,
+          "result": "passed",
+          "step": "Validate live Badugi decision telemetry"
+        }
+      ],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "raw_bytes": 49923,
+      "raw_sha256": "46714f7a66fa630cc344227237ac65b6235c9ce5b3830545668f844427e3f213"
+    },
+    {
+      "job_id": 162289319110,
+      "name": "notify-production-qm",
+      "conclusion": "success",
+      "started_at": "2026-12-29T06:01:17Z",
+      "completed_at": "2026-12-29T06:01:23Z",
+      "test_summary_by_step": [],
+      "release_audit_metadata": [],
+      "explicit_test_retry_markers": 0,
+      "raw_bytes": 6247,
+      "raw_sha256": "68bfd2766e5a9b637dfacd6b115508b96fa4c33cd063b8d6d94844576c672060"
+    }
+  ],
+  "limits": [
+    "Per-step counts are not a sum of unique tests: some prechecks repeat",
+    "No per-hand/card/account/DB body copied",
+    "Absence of explicit test retry markers does not establish absence of internal helper polling/retries"
+  ]
+}

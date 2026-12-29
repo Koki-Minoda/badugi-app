@@ -1,0 +1,38 @@
+{
+  "reviewed_at_utc": "2026-12-29T06:42:42.945594+00:00",
+  "verdict": "ACCEPT_PUBLICATION_SCOPE_FOR_EXPLICIT_11_FILE_PACKET_ONLY",
+  "prior_findings": {
+    "Q1": "resolved:299limitedDone remains future M2Gate-conditioned",
+    "Q2": "resolved: counts dated65snapshot+merge delta; finalfresh65notclaimed",
+    "Q3": "resolved: internal originalhash evidence notbundled/renamed receipt mapping explicitly noted"
+  },
+  "source9_original_bytes_preserved": true,
+  "changes_from_preliminary": [
+    "README.md",
+    "DELIVERY-MANIFEST.json"
+  ],
+  "all11_actual_allowlist_exact": true,
+  "all10_manifest_hashes_match": true,
+  "readonly_scope": true,
+  "actual_markdown_links_verified_in_preliminary": true,
+  "classification_and_counts": "dated12:57:54JST65snapshot+350merge06:05:49Zdelta only; not freshfinalcollection",
+  "M1_full_8_success_accepted": true,
+  "M2tree_source_identity_only": true,
+  "M2ownCI_deploy_public_fullnightly_unfinished": true,
+  "private_payload_included": false,
+  "evidence_sha256": {
+    "DELIVERY-MANIFEST.json": "9337c355affe7c784a16b2cd0ff56e0b095ce4570a38196b03f017bfea61f86f",
+    "M2-main-identity.json": "ef08e6a1b9b5b94aa695707ee6b604458d7c278ef95b614368046a2de243cf5b",
+    "FINAL-LIMITED-ACCEPTANCE.json": "45531d406d598bec7eb8e3aec7b20a09e957002ef77d4e27f69f6aa08ca64824",
+    "M2-SOURCE-AND-DONE-BOUNDARY.md": "3249fa8e93131e92d908f0ce52f21da2d7a7aa8e63736d956acb2d1be1f92637",
+    "FINAL-LIMITED-ACCEPTANCE.md": "97152a7061434eda62bcda044285c20be823c44701647a0ac82fd1e8bb36e1ae",
+    "case-counts-and-source-metadata.json": "80d225ca15333e63aaabfb934fa60f6191df6e04bdef135a62c96d577136a03a",
+    "README.md": "381be506da3a7b8e378f11b6ceaf2cef5b0cebb8c93432c966420b34c23890e7",
+    "final-source-public-check.json": "4bf643883aa25833b5366b71bb5328adbc7d085b08d031df183f7395b3cfe393",
+    "M1-WATCH-SUMMARY.md": "4165a2013ceba80aafb6ed0045f41c15c7136e806f6f34fb35c1e2558b582b37",
+    "M2-SOURCE-IDENTITY-RECEIPT.json": "b9d5ee313153788f563e8011386851e3cad0130b88bcb185f441245608cf4b87",
+    "291-recovery-notification-effect.json": "e2c6c54d87195e097150353b49b64282aae927c0b347b04911d9457d83c00d43"
+  },
+  "new_tests_provider_source_or_GitHub_mutations": 0,
+  "limits": "This review does not certify future CI/deploy/public state. Original dated source records and private raw remain unchanged."
+}

@@ -1,0 +1,52 @@
+{
+  "reviewed_at_utc": "2026-12-29T06:04:17.889414+00:00",
+  "verdict": "ACCEPT_M1_FULL_PRODUCTION_NIGHTLY_THIS_RUN_ONLY",
+  "run_id": 52444792584,
+  "run_attempt": 1,
+  "source": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "main_at_fresh_get": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "total_terminal_jobs": 8,
+  "success_jobs": 8,
+  "actual_qa_success": 7,
+  "notifier_success": 1,
+  "ring70_real_log_pass": 70,
+  "ring70_skip": 0,
+  "ring70_actual_node": "22.23.5",
+  "ring70_actual_npm": "10.9.9",
+  "notifier_checkout_or_node_not_claimed": true,
+  "issue291": {
+    "state": "closed",
+    "state_reason": "completed",
+    "closed_at": "2026-12-29T06:01:21Z",
+    "updated_at": "2026-12-29T06:01:21Z",
+    "html_url": "https://github.com/Koki-Minoda/badugi-app/issues/291"
+  },
+  "recovery_comment_urls": [
+    "https://github.com/Koki-Minoda/badugi-app/issues/291#issuecomment-8176155271"
+  ],
+  "fresh_public_observations": [
+    "2026-12-29T06:03:18.770405+00:00",
+    "2026-12-29T06:03:18.855854+00:00",
+    "2026-12-29T06:03:18.911104+00:00",
+    "2026-12-29T06:03:28.659091+00:00"
+  ],
+  "release_html_health_match": true,
+  "old_run_52434230698_preserved_failure": true,
+  "old_502_root_cause_resolved": false,
+  "old_post_persistence_confirmed": false,
+  "next_step": "Root may now perform separate fresh premerge checks for expected9779; no blanket authorization or automatic future-head PASS from this receipt",
+  "m2_ci_deploy_public_nightly_still_required": true,
+  "new_test_provider_or_github_mutations": 0,
+  "physical_iphone_strategy_coach_certified": false,
+  "evidence_sha256": {
+    "PRELIMINARY-REVIEW.md": "ae8c004bc96beedddcc31e46c7d35e422d805d7190487a3464720158ff557577",
+    "PRELIMINARY-REVIEW.json": "2503009582a685a451cae010351e303a648b804428932d0ca336226ff50f1d6b",
+    "completed6-log-receipts.json": "19ab247269310e98812c7b997e584b28253c6773dc74243ba1a1a5f522ba9743",
+    "expected-public-matrix.json": "cd05cfae1cd89509a630ef999870ed87ee4425842d8ee5a50a1ac34f824cfbe8",
+    "final-native-metadata.json": "984786412f7fced6fb7972a6f0739debc165253311e23c8eb054db1b9e7e8b4b",
+    "final-two-log-receipts.json": "ff3546bce99e8e20c0e0a3ee33dbb51bb360d2dea1174cf473f57da787af075f",
+    "final-public-identity.json": "2411588a986750c15bcfa1a32f3d48a4897deadcfb520cf6c052d45628a49c61",
+    "final-html-meta-supplement.json": "e47d5b8ca4b9494291c90a802cfe11c0496e1149dc7cb4bd9301905e0db710fa",
+    "final-ring70-case-count-excerpt.log": "37cb0614797266424551434782a80eecf5d83c985a2a25515aa776381b944f65"
+  }
+}

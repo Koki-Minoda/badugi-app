@@ -1,0 +1,56 @@
+{
+  "observed_at_utc": "2026-12-29T06:03:39.303978+00:00",
+  "expected_run_source": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "actual_main_ref_after_terminal": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "public_checks": [
+    {
+      "url": "https://mgx-poker.com/release.json",
+      "status": 200,
+      "observed_at_utc": "2026-12-29T06:03:39.254621+00:00",
+      "Date": "Tue, 29 Dec 2026 06:03:39 GMT",
+      "ETag": "\"6b332584-72\"",
+      "bytes": 114,
+      "sha256": "a7e5bfeee0a6949290d6cee367e753813e65abb1c6c60d1f4d4ebe1af2a4e182",
+      "json": {
+        "commit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+        "buildTime": "2026-12-29T03:14:02.364Z",
+        "appVersion": "0.0.0"
+      }
+    },
+    {
+      "url": "https://mgx-poker.com/",
+      "status": 200,
+      "observed_at_utc": "2026-12-29T06:03:39.245122+00:00",
+      "Date": "Tue, 29 Dec 2026 06:03:39 GMT",
+      "ETag": "\"6b332584-610\"",
+      "bytes": 1552,
+      "sha256": "b4081bf26f8c3e81fa6dbac969dc4d5351b242a977d681829fe2ce70017d416d",
+      "release_meta": [
+        {
+          "name": "mgx-release",
+          "content": "b63837e23060b2e42651a873c44a4a01853e9d39"
+        }
+      ]
+    },
+    {
+      "url": "https://mgx-poker.com/api/health",
+      "status": 200,
+      "observed_at_utc": "2026-12-29T06:03:39.250114+00:00",
+      "Date": "Tue, 29 Dec 2026 06:03:39 GMT",
+      "ETag": null,
+      "bytes": 38,
+      "sha256": "15f8730adf944038bc93146292fe2ce77ee04aaba670235a45ff63329a7091ba",
+      "json": {
+        "status": "ok",
+        "env": "prod",
+        "db": "ok"
+      }
+    }
+  ],
+  "public_release_html_health_match": true,
+  "all_observed_run_source_public_points_match": true,
+  "observation_count": 208,
+  "first_observation_at": "2026-12-29T03:58:21.599130+00:00",
+  "last_observation_at": "2026-12-29T06:01:33.118859+00:00",
+  "qualification": "Post-terminal root may advance main; actual main ref is recorded separately from fixed run source and observed cohort. No historical success copied."
+}

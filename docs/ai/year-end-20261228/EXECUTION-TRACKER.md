@@ -1,5 +1,7 @@
 # 年内実行台帳・Decision Packet — 2026-12-28
 
+> **12/29 15:05:49 JST以降の実進捗:** [M1公開full7QA＋notify受入、350の実M2統合と未完Gate](disposition-20261229/M1-full-QA-M2-merge/README.md)。統合5/終了58/open2（差分算定）、M2自身の検証・配備・公開は別工程。以下の過去時点記録は履歴。
+
 > **12/29 12:58 JSTの最新事実報告:** [4統合/4公開identity確認・58終了・open3/未分類0、350の全18CI/限定100hand成立と公開M1 full QA待機](disposition-20261229/milestone-1258/PROGRESS-20261229-1258.md)。本番full QA run52444792584は開始済み・本snapshotで未完。以下の過去時点記録は履歴として保持。
 
 > **現況は12/29の証拠を優先:** [全10項目報告](disposition-20261229/PROGRESS-20261229-1100.md) / [350の最小7file・独立レビュー](disposition-20261229/350-final-9779/README.md) / [実装状態の正本#678](https://github.com/Koki-Minoda/badugi-app/issues/678)。旧493/456の承認待ち・681未合格・未統合の記述は下記各取得時点の履歴。通常merge/既存自動配備とPR整理は委任済み。

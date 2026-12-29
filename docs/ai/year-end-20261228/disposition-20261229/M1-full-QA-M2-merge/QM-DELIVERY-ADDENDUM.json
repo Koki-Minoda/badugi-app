@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-29T06:44:10.673744+00:00",
+  "reviewedOriginalManifestSha256": "9337c355affe7c784a16b2cd0ff56e0b095ce4570a38196b03f017bfea61f86f",
+  "files": [
+    {
+      "path": "QM-FINAL-PUBLICATION-RECEIPT.json",
+      "sha256": "07de86821cf4028df8f9b55f9d3ffcf8fad3e1366788c6e72fe7556241fc65f1",
+      "representation": "identical independent review bytes"
+    },
+    {
+      "path": "QM-FINAL-PUBLICATION-REVIEW.md",
+      "sha256": "778fc2c1db5b28aef3b564a3bf8134d411f6757eaaddf76a1f529d1c4c9c764a",
+      "representation": "identical independent review bytes"
+    }
+  ],
+  "originalManifestUnchanged": true
+}

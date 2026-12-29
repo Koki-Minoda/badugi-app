@@ -1,0 +1,79 @@
+{
+  "createdAt": "2026-12-29T06:40:49.531222+00:00",
+  "expectedActualMain": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+  "M1AcceptedFullQA": 52444792584,
+  "M2OwnCI": 52461532929,
+  "M2PublicState": "NOT_YET_CONFIRMED",
+  "files": [
+    {
+      "path": "M1-WATCH-SUMMARY.md",
+      "sourceRelativeToArtifacts": "recovery-M1-public-nightly/native-monitor/WATCH-SUMMARY.md",
+      "sourceSha256": "4165a2013ceba80aafb6ed0045f41c15c7136e806f6f34fb35c1e2558b582b37",
+      "deliveredSha256": "4165a2013ceba80aafb6ed0045f41c15c7136e806f6f34fb35c1e2558b582b37",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "case-counts-and-source-metadata.json",
+      "sourceRelativeToArtifacts": "recovery-M1-public-nightly/native-monitor/case-counts-and-source-metadata.json",
+      "sourceSha256": "80d225ca15333e63aaabfb934fa60f6191df6e04bdef135a62c96d577136a03a",
+      "deliveredSha256": "80d225ca15333e63aaabfb934fa60f6191df6e04bdef135a62c96d577136a03a",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "final-source-public-check.json",
+      "sourceRelativeToArtifacts": "recovery-M1-public-nightly/native-monitor/final-source-public-check.json",
+      "sourceSha256": "4bf643883aa25833b5366b71bb5328adbc7d085b08d031df183f7395b3cfe393",
+      "deliveredSha256": "4bf643883aa25833b5366b71bb5328adbc7d085b08d031df183f7395b3cfe393",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "291-recovery-notification-effect.json",
+      "sourceRelativeToArtifacts": "recovery-M1-public-nightly/native-monitor/291-recovery-notification-effect.json",
+      "sourceSha256": "e2c6c54d87195e097150353b49b64282aae927c0b347b04911d9457d83c00d43",
+      "deliveredSha256": "e2c6c54d87195e097150353b49b64282aae927c0b347b04911d9457d83c00d43",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "FINAL-LIMITED-ACCEPTANCE.md",
+      "sourceRelativeToArtifacts": "recovery-M1-public-nightly/qm-precheck/FINAL-LIMITED-ACCEPTANCE.md",
+      "sourceSha256": "97152a7061434eda62bcda044285c20be823c44701647a0ac82fd1e8bb36e1ae",
+      "deliveredSha256": "97152a7061434eda62bcda044285c20be823c44701647a0ac82fd1e8bb36e1ae",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "FINAL-LIMITED-ACCEPTANCE.json",
+      "sourceRelativeToArtifacts": "recovery-M1-public-nightly/qm-precheck/FINAL-LIMITED-ACCEPTANCE.json",
+      "sourceSha256": "45531d406d598bec7eb8e3aec7b20a09e957002ef77d4e27f69f6aa08ca64824",
+      "deliveredSha256": "45531d406d598bec7eb8e3aec7b20a09e957002ef77d4e27f69f6aa08ca64824",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "M2-main-identity.json",
+      "sourceRelativeToArtifacts": "350-integration-final/root-main-M2-identity.json",
+      "sourceSha256": "ef08e6a1b9b5b94aa695707ee6b604458d7c278ef95b614368046a2de243cf5b",
+      "deliveredSha256": "ef08e6a1b9b5b94aa695707ee6b604458d7c278ef95b614368046a2de243cf5b",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "M2-SOURCE-AND-DONE-BOUNDARY.md",
+      "sourceRelativeToArtifacts": "350-integration-final/merged-9d6053b0/qm-source-review/SOURCE-AND-DONE-BOUNDARY.md",
+      "sourceSha256": "3249fa8e93131e92d908f0ce52f21da2d7a7aa8e63736d956acb2d1be1f92637",
+      "deliveredSha256": "3249fa8e93131e92d908f0ce52f21da2d7a7aa8e63736d956acb2d1be1f92637",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "M2-SOURCE-IDENTITY-RECEIPT.json",
+      "sourceRelativeToArtifacts": "350-integration-final/merged-9d6053b0/qm-source-review/SOURCE-IDENTITY-RECEIPT.json",
+      "sourceSha256": "b9d5ee313153788f563e8011386851e3cad0130b88bcb185f441245608cf4b87",
+      "deliveredSha256": "b9d5ee313153788f563e8011386851e3cad0130b88bcb185f441245608cf4b87",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "README.md",
+      "deliveredSha256": "381be506da3a7b8e378f11b6ceaf2cef5b0cebb8c93432c966420b34c23890e7",
+      "representation": "new dated project execution summary"
+    }
+  ],
+  "privatePayloadPublished": false,
+  "originalEvidenceOverwritten": false
+}

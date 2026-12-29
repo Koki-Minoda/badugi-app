@@ -8,11 +8,14 @@ const read = (name) => load(readFileSync(new URL(`../../.github/workflows/${name
 const deploy = read('deploy-mgx-prod-01.yml');
 const nightly = read('production-live-nightly.yml');
 const lock = { group: 'mgx-production-live', 'cancel-in-progress': false };
+const lockIdentity = (policy = {}) => ({
+  group: policy.group, 'cancel-in-progress': policy['cancel-in-progress'],
+});
 const predicate = "success() && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')";
 
 test('actual deploy job and whole live nightly share the non-canceling production lock', () => {
-  assert.deepEqual(deploy.jobs.deploy.concurrency, lock);
-  assert.deepEqual(nightly.concurrency, lock);
+  assert.deepEqual(lockIdentity(deploy.jobs.deploy.concurrency), lock);
+  assert.deepEqual(lockIdentity(nightly.concurrency), lock);
 });
 
 test('successful main push and dispatch can deploy; PR, other refs and failed QA cannot', () => {
@@ -67,7 +70,7 @@ test('push, PR, dispatch and nightly schedule entry paths remain intact', () => 
 });
 
 test('production preflight, backup, deployment and health remain inside locked job', () => {
-  assert.deepEqual(deploy.jobs.deploy.concurrency, lock);
+  assert.deepEqual(lockIdentity(deploy.jobs.deploy.concurrency), lock);
   const names = deploy.jobs.deploy.steps.map((step) => step.name).filter(Boolean);
   for (const name of [
     'Production preflight', 'Back up and verify the current production release',
@@ -75,4 +78,12 @@ test('production preflight, backup, deployment and health remain inside locked j
   ]) assert.ok(names.includes(name), name);
   assert.equal(deploy.jobs.deploy.env.DEPLOY_BRANCH, 'main');
   assert.equal(deploy.jobs.deploy.env.DEPLOY_COMMIT, '${{ github.sha }}');
+});
+
+// The default single pending slot allows a newly queued nightly to replace a
+// waiting deploy. Preserve pending work on both sides of the shared group.
+test('shared production lock explicitly retains up to 100 pending jobs or workflows', () => {
+  for (const policy of [deploy.jobs.deploy.concurrency, nightly.concurrency]) {
+    assert.deepEqual(policy, { ...lock, queue: 'max' });
+  }
 });

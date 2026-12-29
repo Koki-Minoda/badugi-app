@@ -567,6 +567,7 @@ jobs:
     concurrency:
       group: mgx-production-live
       cancel-in-progress: false
+      queue: max
     needs:
       - quality
       - learning-qa

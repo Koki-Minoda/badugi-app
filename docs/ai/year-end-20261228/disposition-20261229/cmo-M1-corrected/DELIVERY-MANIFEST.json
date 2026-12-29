@@ -1,0 +1,38 @@
+{
+  "createdAt": "2026-12-29T03:44:42.504779+00:00",
+  "files": [
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/cmo-M1-corrected/507-M1-PUBLIC-ADDENDUM.md",
+      "sourceSha256": "46df42148d9430ee34fb1cc28ce6fc908eb732cf4e54dd0258b773b3351ae1e0",
+      "publishedSha256": "46df42148d9430ee34fb1cc28ce6fc908eb732cf4e54dd0258b773b3351ae1e0",
+      "representation": "identical corrected-source bytes; old published receipt retained"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/cmo-M1-corrected/CF1-CLAIMS-RECEIPT-SCOPE-CORRECTED.json",
+      "sourceSha256": "b61890fc6e4f80690bbd9b9900e954ddcb4c5d82dda812d40fd5de6b2257e525",
+      "publishedSha256": "b61890fc6e4f80690bbd9b9900e954ddcb4c5d82dda812d40fd5de6b2257e525",
+      "representation": "identical corrected-source bytes; old published receipt retained"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/cmo-M1-corrected/M1-CLAIM-SCOPE-CORRECTION.json",
+      "sourceSha256": "9157385f23bc4a3e0ff7645ec72316ad239a576e2e17cca1db0e28a7cdc91d77",
+      "publishedSha256": "9157385f23bc4a3e0ff7645ec72316ad239a576e2e17cca1db0e28a7cdc91d77",
+      "representation": "identical corrected-source bytes; old published receipt retained"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/cmo-M1-corrected/SOURCE-SCOPE-VERIFICATION.json",
+      "sourceSha256": "3f93a1822214767f7d0f5946239da73c1dff1a1444cec166fd6aca4f178b20af",
+      "publishedSha256": "3f93a1822214767f7d0f5946239da73c1dff1a1444cec166fd6aca4f178b20af",
+      "representation": "identical corrected-source bytes; old published receipt retained"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/cmo-M1-corrected/README.md",
+      "publishedSha256": "e9e799411fe54b6e0cc267e7c78bb9731fd40523499f84afe5699e660264527e",
+      "representation": "root publication-history qualification and scope correction"
+    }
+  ],
+  "previousPublishedReceiptSha256": "24b682777ebb4f4048ce9e85a68d7d725fea9c07851fc3132a10563420b8f243",
+  "oldPublishedReceiptChanged": false,
+  "newProductClaim": false,
+  "privateRawPublished": false
+}

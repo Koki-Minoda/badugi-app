@@ -1,0 +1,38 @@
+{
+  "verified_at_utc": "2026-12-29T03:20:03.877048+00:00",
+  "base_sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "source_head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+  "source_tree": "ae15113b121692f54e70cc45dfd2263d63f13796",
+  "public_main_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "public_main_tree": "ae15113b121692f54e70cc45dfd2263d63f13796",
+  "head_tree_equals_M1": true,
+  "git_diff_command": "git diff CF1 24f -- <fixed four paths>",
+  "local_M1_object_unavailable": true,
+  "qualification": "Direct local M1 diff returned bad object; read-only diff used exact-tree-identical merged source24f. No fetch/source mutation performed.",
+  "files": [
+    {
+      "path": "src/ui/personalResults/__tests__/badugiFinalDraw.test.js",
+      "base_entry": "100644 blob 467b4b0bbc881bec7ee3e6168eb929e2429833fd\tsrc/ui/personalResults/__tests__/badugiFinalDraw.test.js",
+      "head_entry": "100644 blob e10022bb17466cccf8f7cdbf08cef0e4c1f3410f\tsrc/ui/personalResults/__tests__/badugiFinalDraw.test.js"
+    },
+    {
+      "path": "src/ui/personalResults/badugiFinalDraw.js",
+      "base_entry": "100644 blob c1f1a862bedf4fa7938dee3598c4bc25e62a54b6\tsrc/ui/personalResults/badugiFinalDraw.js",
+      "head_entry": "100644 blob 57e06c724d7b7b0381a7611e113a60f6f982ec9d\tsrc/ui/personalResults/badugiFinalDraw.js"
+    },
+    {
+      "path": "src/ui/tools/__tests__/badugiRange.test.js",
+      "base_entry": "100644 blob 150b3e40da19be0c5eef784ca6ad4f2b6f9f2764\tsrc/ui/tools/__tests__/badugiRange.test.js",
+      "head_entry": "100644 blob a64335defac4561223a776a40e20ba20748f6234\tsrc/ui/tools/__tests__/badugiRange.test.js"
+    },
+    {
+      "path": "src/ui/tools/badugiEquity.js",
+      "base_entry": "100644 blob a73268bf84691a834e23e68f4da10d366411ada2\tsrc/ui/tools/badugiEquity.js",
+      "head_entry": "100644 blob 793508cd906234d46d9247221b3189fb9646e2ee\tsrc/ui/tools/badugiEquity.js"
+    }
+  ],
+  "diff_sha256": "9d57f476c5728a9ab2ced74880363ff25b344d1a823a43979d064ecc2102f522",
+  "changed_live_controller_files": [],
+  "new_tests_or_research": 0,
+  "source_or_GH_mutations": 0
+}

@@ -1,0 +1,24 @@
+{
+  "corrected_at_utc": "2026-12-29T03:20:03.877048+00:00",
+  "status": "CORRECTED_UNPUBLISHED_DRAFT",
+  "incorrect_scope": "Badugi live controller correction",
+  "correct_scope": "Practice hypothetical model and comparison-tool rank units/cache-key optimization, plus2 regression files",
+  "changes": [
+    {
+      "file": "507-M1-PUBLIC-ADDENDUM.md",
+      "previous_copy": "previous-unpublished/507-M1-PUBLIC-ADDENDUM.md",
+      "old_sha256": "e712fa142b61883edd018fd7653ffe7d433e3e0a3d6673ebc35acafab73fe9e1",
+      "corrected_sha256": "46df42148d9430ee34fb1cc28ce6fc908eb732cf4e54dd0258b773b3351ae1e0"
+    },
+    {
+      "file": "CURRENT-CLAIMS-RECEIPT.json",
+      "previous_copy": "previous-unpublished/CURRENT-CLAIMS-RECEIPT.json",
+      "old_sha256": "24b682777ebb4f4048ce9e85a68d7d725fea9c07851fc3132a10563420b8f243",
+      "corrected_sha256": "b61890fc6e4f80690bbd9b9900e954ddcb4c5d82dda812d40fd5de6b2257e525"
+    }
+  ],
+  "reason": "Fixed four-file diff does not modify live game controller or adopt a model. Prior description generalized beyond source evidence.",
+  "public_M1_identity_evidence_changed": false,
+  "source_verification": "SOURCE-SCOPE-VERIFICATION.json",
+  "new_play_research_price_contact": 0
+}

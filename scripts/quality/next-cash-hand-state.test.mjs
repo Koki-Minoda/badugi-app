@@ -3,11 +3,13 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import {transformSync} from 'esbuild';
+import {formatHandIdentifier} from '../../src/ui/app/historySupport.js';
 import {classifyCashNextHand} from '../../tests/e2e/helpers/nextCashHandState.js';
 const spec=fs.readFileSync(new URL('../../tests/e2e/all-live-core5-cash-production.spec.ts',import.meta.url),'utf8');
 const app=fs.readFileSync(new URL('../../src/ui/App.jsx',import.meta.url),'utf8');
 const overlaySource=fs.readFileSync(new URL('../../src/ui/components/HandResultOverlay.jsx',import.meta.url),'utf8');
-const previous='deuce_to_seven_triple_draw-h40', next='deuce_to_seven_triple_draw-h41';
+const previous=formatHandIdentifier({tableId:'deuce_to_seven_triple_draw',handNumber:40,dealerSeat:1,timestamp:1760000000000});
+const next=formatHandIdentifier({tableId:'deuce_to_seven_triple_draw',handNumber:41,dealerSeat:2,timestamp:1760000001000});
 const done=id=>({handId:id,events:[{type:'HAND_END'}]});
 const state={overlayVisible:true,previousResultHandId:previous,resultHandId:next,historyRecords:[done(previous),done(next)]};
 test('new completed overlay settles without requiring the legacy engine ID to change',()=>assert.equal(classifyCashNextHand(state),'settled'));
@@ -38,6 +40,9 @@ test('actual call preserves ordinary active path',async()=>assert.equal(await re
 test('app uses canonical result/history ID namespace while debug remains diagnostic',()=>{
  assert.match(overlaySource,/data-hand-id=\{reviewHandId \?\? summary.handId/);
  assert.match(app,/reviewHandId: guestTrial \? null : handIdRef.current/);
+ const debugStart=app.indexOf('getNextHandDebug: () => {'),debugEnd=app.indexOf('forceDealNewHandNow:',debugStart);
+ assert.ok(debugStart>=0&&debugEnd>debugStart);
+ assert.match(app.slice(debugStart,debugEnd),/handId: handIdRef.current/);
  assert.match(app,/handIdRef.current = newHandId/);
  assert.match(app,/beginCanonicalHandHistory\(\{\s*handId: newHandId/);
  assert.match(app,/const snapshot = cloneHandHistory\(handHistoryRef.current\)/);

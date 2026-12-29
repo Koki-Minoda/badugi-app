@@ -1,0 +1,129 @@
+2026-12-29T02:09:00.1426698Z
+2026-12-29T02:09:00.1426921Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-29T02:09:00.1427198Z
+2026-12-29T02:09:00.1427589Z HEAD is now at 14fa7f2 Merge 977959822a8effe935ad4ec64a3ea28f5d718bdd into b63837e23060b2e42651a873c44a4a01853e9d39
+2026-12-29T02:09:00.1446074Z ##[endgroup]
+2026-12-29T02:09:00.1488148Z [command]/usr/bin/git log -1 --format=%H
+2026-12-29T02:09:00.1510035Z 14fa7f2aef22b2f110f391518a26008aef2cc40f
+2026-12-29T02:09:04.7794292Z node: v22.23.5
+2026-12-29T02:09:04.7794650Z npm: 10.9.9
+
+2026-12-29T02:09:28.0251127Z ##[group]Run npm run test:history:contract
+2026-12-29T02:09:28.0251495Z npm run test:history:contract
+2026-12-29T02:09:28.0280190Z shell: /usr/bin/bash -e {0}
+2026-12-29T02:09:28.0280589Z env:
+2026-12-29T02:09:28.0280917Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-29T02:09:28.0281359Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-29T02:09:28.0281731Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-29T02:09:28.0282109Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-29T02:09:28.0282457Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-29T02:09:28.0282959Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-29T02:09:28.0283307Z ##[endgroup]
+2026-12-29T02:09:28.1009833Z
+2026-12-29T02:09:28.1010469Z > badugi-app@0.0.0 test:history:contract
+2026-12-29T02:09:28.1012000Z > vitest run --project=tier1 src/games/badugi/flow/__tests__/handReplay.test.js src/ui/utils/__tests__/handHistory.test.js src/ui/utils/__tests__/persistedHandHistory.test.js && node --test scripts/quality/next-cash-hand-state.test.mjs
+2026-12-29T02:09:28.1012835Z
+2026-12-29T02:09:28.6510205Z
+2026-12-29T02:09:28.6511455Z  RUN  v4.1.12 /home/runner/work/badugi-app/badugi-app
+2026-12-29T02:09:28.6512276Z
+2026-12-29T02:09:29.3638659Z ································
+2026-12-29T02:09:29.3641293Z
+2026-12-29T02:09:29.3662076Z  Test Files  3 passed (3)
+2026-12-29T02:09:29.3706778Z       Tests  32 passed (32)
+2026-12-29T02:09:29.3712651Z    Start at  02:09:28
+2026-12-29T02:09:29.3722140Z    Duration  678ms (transform 221ms, setup 0ms, import 306ms, tests 41ms, environment 1.21s)
+2026-12-29T02:09:29.3722815Z
+2026-12-29T02:09:29.4219403Z TAP version 13
+2026-12-29T02:09:29.5257168Z # Subtest: new completed overlay settles without requiring the legacy engine ID to change
+2026-12-29T02:09:29.5277228Z ok 1 - new completed overlay settles without requiring the legacy engine ID to change
+2026-12-29T02:09:29.5277960Z   ---
+2026-12-29T02:09:29.5278446Z   duration_ms: 0.710976
+2026-12-29T02:09:29.5278794Z   type: 'test'
+2026-12-29T02:09:29.5279136Z   ...
+2026-12-29T02:09:29.5279600Z # Subtest: stale overlay is rejected even when a different hand has completed
+2026-12-29T02:09:29.5280152Z ok 2 - stale overlay is rejected even when a different hand has completed
+2026-12-29T02:09:29.5280485Z   ---
+2026-12-29T02:09:29.5280722Z   duration_ms: 0.084431
+2026-12-29T02:09:29.5280991Z   type: 'test'
+2026-12-29T02:09:29.5281255Z   ...
+2026-12-29T02:09:29.5281606Z # Subtest: new overlay without its own saved history remains transitioning
+2026-12-29T02:09:29.5282117Z ok 3 - new overlay without its own saved history remains transitioning
+2026-12-29T02:09:29.5282517Z   ---
+2026-12-29T02:09:29.5282814Z   duration_ms: 0.069989
+2026-12-29T02:09:29.5283119Z   type: 'test'
+2026-12-29T02:09:29.5283413Z   ...
+2026-12-29T02:09:29.5283770Z # Subtest: missing overlay ID is rejected
+2026-12-29T02:09:29.5284198Z ok 4 - missing overlay ID is rejected
+2026-12-29T02:09:29.5284587Z   ---
+2026-12-29T02:09:29.5284857Z   duration_ms: 0.084122
+2026-12-29T02:09:29.5285202Z   type: 'test'
+2026-12-29T02:09:29.5285711Z   ...
+2026-12-29T02:09:29.5286589Z # Subtest: normal active table does not require controller ID progression
+2026-12-29T02:09:29.5287219Z ok 5 - normal active table does not require controller ID progression
+2026-12-29T02:09:29.5287658Z   ---
+2026-12-29T02:09:29.5288092Z   duration_ms: 0.067539
+2026-12-29T02:09:29.5288517Z   type: 'test'
+2026-12-29T02:09:29.5288804Z   ...
+2026-12-29T02:09:29.5289713Z # Subtest: matching history without HAND_END is not settled
+2026-12-29T02:09:29.5290160Z ok 6 - matching history without HAND_END is not settled
+2026-12-29T02:09:29.5290434Z   ---
+2026-12-29T02:09:29.5290731Z   duration_ms: 0.065084
+2026-12-29T02:09:29.5291015Z   type: 'test'
+2026-12-29T02:09:29.5291326Z   ...
+2026-12-29T02:09:29.5292136Z # Subtest: actual polling call cannot accept stale rendered overlay via unrelated progressed engine history
+2026-12-29T02:09:29.5293325Z ok 7 - actual polling call cannot accept stale rendered overlay via unrelated progressed engine history
+2026-12-29T02:09:29.5293807Z   ---
+2026-12-29T02:09:29.5294126Z   duration_ms: 39.419225
+2026-12-29T02:09:29.5294434Z   type: 'test'
+2026-12-29T02:09:29.5294745Z   ...
+2026-12-29T02:09:29.5295661Z # Subtest: actual polling call cannot accept stale overlay through legacy/debug HAND_END exception
+2026-12-29T02:09:29.5296466Z ok 8 - actual polling call cannot accept stale overlay through legacy/debug HAND_END exception
+2026-12-29T02:09:29.5296975Z   ---
+2026-12-29T02:09:29.5297239Z   duration_ms: 3.184116
+2026-12-29T02:09:29.5297595Z   type: 'test'
+2026-12-29T02:09:29.5297870Z   ...
+2026-12-29T02:09:29.5298419Z # Subtest: actual call accepts rendered canonical history namespace distinct from engine namespace
+2026-12-29T02:09:29.5299199Z ok 9 - actual call accepts rendered canonical history namespace distinct from engine namespace
+2026-12-29T02:09:29.5299775Z   ---
+2026-12-29T02:09:29.5300056Z   duration_ms: 3.244624
+2026-12-29T02:09:29.5300387Z   type: 'test'
+2026-12-29T02:09:29.5300660Z   ...
+2026-12-29T02:09:29.5301116Z # Subtest: actual call retains HAND_END requirement for any new result
+2026-12-29T02:09:29.5301729Z ok 10 - actual call retains HAND_END requirement for any new result
+2026-12-29T02:09:29.5302206Z   ---
+2026-12-29T02:09:29.5302466Z   duration_ms: 2.616137
+2026-12-29T02:09:29.5302755Z   type: 'test'
+2026-12-29T02:09:29.5303091Z   ...
+2026-12-29T02:09:29.5303560Z # Subtest: actual call preserves ordinary active path
+2026-12-29T02:09:29.5304086Z ok 11 - actual call preserves ordinary active path
+2026-12-29T02:09:29.5304444Z   ---
+2026-12-29T02:09:29.5304799Z   duration_ms: 2.122322
+2026-12-29T02:09:29.5305154Z   type: 'test'
+2026-12-29T02:09:29.5305982Z   ...
+2026-12-29T02:09:29.5306476Z # Subtest: app uses canonical result/history ID namespace while debug remains diagnostic
+2026-12-29T02:09:29.5307211Z ok 12 - app uses canonical result/history ID namespace while debug remains diagnostic
+2026-12-29T02:09:29.5307661Z   ---
+2026-12-29T02:09:29.5307951Z   duration_ms: 1.016734
+2026-12-29T02:09:29.5308239Z   type: 'test'
+2026-12-29T02:09:29.5308504Z   ...
+2026-12-29T02:09:29.5309166Z # Subtest: actual canonical append and displayed current-hand line include a real-shaped NLH bet when legacy record is empty
+2026-12-29T02:09:29.5310118Z ok 13 - actual canonical append and displayed current-hand line include a real-shaped NLH bet when legacy record is empty
+2026-12-29T02:09:29.5310692Z   ---
+2026-12-29T02:09:29.5310953Z   duration_ms: 1.127507
+2026-12-29T02:09:29.5311266Z   type: 'test'
+2026-12-29T02:09:29.5311560Z   ...
+2026-12-29T02:09:29.5312048Z # Subtest: current line follows canonical new-hand events rather than a stale legacy hand
+2026-12-29T02:09:29.5312798Z ok 14 - current line follows canonical new-hand events rather than a stale legacy hand
+2026-12-29T02:09:29.5313345Z   ---
+2026-12-29T02:09:29.5313660Z   duration_ms: 0.750845
+2026-12-29T02:09:29.5313971Z   type: 'test'
+2026-12-29T02:09:29.5314237Z   ...
+2026-12-29T02:09:29.5352210Z 1..14
+2026-12-29T02:09:29.5352502Z # tests 14
+2026-12-29T02:09:29.5352910Z # suites 0
+2026-12-29T02:09:29.5353133Z # pass 14
+2026-12-29T02:09:29.5353559Z # fail 0
+2026-12-29T02:09:29.5355858Z # cancelled 0
+2026-12-29T02:09:29.5367983Z # skipped 0
+2026-12-29T02:09:29.5368319Z # todo 0
+2026-12-29T02:09:29.5368750Z # duration_ms 122.268746

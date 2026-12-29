@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-29T02:17:53.855997+00:00",
+  "files": [
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/prci/history-entry-verified-receipt.json",
+      "sourceSha256": "b2b80aa6ee91a63ec4e6f91a2b3202bc2bcdeb0c7af94c084d729c3cfdc947ee",
+      "publishedSha256": "b2b80aa6ee91a63ec4e6f91a2b3202bc2bcdeb0c7af94c084d729c3cfdc947ee",
+      "representation": "identical bytes; curated log published with txt suffix"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/prci/history-entry-verified-curated.txt",
+      "sourceSha256": "60e53b5e477f39fd5ae76f42c325b66dce74d75700e18284ce655611cd30ada8",
+      "publishedSha256": "4e3fa51995e01279d84b301697117bc51780147d00dc8b5bf40498f82af139db",
+      "representation": "trailing SPACE/TAB stripped for display; original bytes preserved separately in gzip"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/CURRENT-ENTRY-EVIDENCE.md",
+      "publishedSha256": "ef6126af2c10daf5da5003109954e5b51b60622aa54ea0755c073c65a66b61fa",
+      "representation": "new explicit correction record; original receipt unchanged"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/350-final-9779/prci/history-entry-verified-curated.original.log.gz",
+      "sourceSha256": "60e53b5e477f39fd5ae76f42c325b66dce74d75700e18284ce655611cd30ada8",
+      "publishedSha256": "d7cc8072de0bd61fbf9bbc1dc8bb6c3b37cbf8553bc4b7f057a34c0e56c70424",
+      "representation": "original curated log gzip; decompressed identity verified"
+    }
+  ],
+  "testReexecutions": 0,
+  "originalReceiptChanged": false,
+  "initialPublicationWhitespaceCheck": "FAIL trailing timestamp spaces in original curated log; normalized display and exact gzip added, original receipt/raw unchanged"
+}

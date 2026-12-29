@@ -1,0 +1,45 @@
+{
+  "pr": 297,
+  "primaryDisposition": "F",
+  "recommendation": "conditional unmerged close: original implementation not adopted; needed Issue296 stays open",
+  "observedAt": "2026-12-29T01:51:41Z",
+  "head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+  "recordedBase": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+  "currentMain": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "oldHeadCI": [
+    {
+      "id": 41377087627,
+      "head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "updatedAt": "2026-11-02T03:38:20Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/41377087627"
+    }
+  ],
+  "activeOldHeadCI": 0,
+  "issue296": "OPEN / existing Owner Codex / P1, unresolved",
+  "candidate2e5": "code/design separate-provider blocking0; not adopted; actionlint FAIL retained; native/CI/production approval incomplete",
+  "probe2aec": "local QA evidence commit retained; separate-provider timeout240 and authorized resume timeout120; execution approval absent; native route blocked",
+  "rootOnlyMutation": true,
+  "closureConditions": [
+    "fresh samehead/state/activeCI/dependency read",
+    "preserve original branch/source/B12 bundle, candidates2e5/2aec and evidence",
+    "comment/journal existing closure protocol",
+    "Issue296 remains open with owner/next step/unmet Gates",
+    "exclude if OPEN-required external effects found; reconcile/reopen when needed"
+  ],
+  "nextOwner": "existing Issue296 Codex / CTO; QM independent gate; Chief tracking",
+  "nextStatusDeadline": "2026-12-31 user deadline; scheduling adoption date unconfirmed",
+  "qaGateWaiverRequested": false,
+  "intermediateHumanDebugRequested": false,
+  "providerCalls": 0,
+  "sourceEdits": 0,
+  "githubMutations": 0,
+  "artifacts": {
+    "DISPOSITION.md": "274a25a28dee913c607e8953a592f11b43e15b5b334fb7cd1acb84c4480e07aa",
+    "fresh-github-snapshot.json": "268d75119a391d41ef98ea6305b7b8215ecdae4b5bd72c8f1562539ef01c45e2",
+    "preservation-check.json": "870495503476e1f680584e547881213276319c344dd7f484db65ee990829a40f"
+  },
+  "createdAt": "2026-12-29T01:53:59.965262+00:00"
+}

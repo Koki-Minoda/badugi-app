@@ -1,0 +1,26 @@
+{
+  "oldPR297": {
+    "pr": 297,
+    "head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+    "tree": "3abc96bb7a9fee28caab4f647b39c4b7f13bcbd5",
+    "verified_file_entries": 3,
+    "pass": true
+  },
+  "oldHead": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+  "oldTree": "3abc96bb7a9fee28caab4f647b39c4b7f13bcbd5",
+  "CUMULATIVE62Source": "archive-review/B12-preservation/CUMULATIVE62-VERIFICATION.json",
+  "priorFsckAndRestore": "existing preservation owner evidence, not reexecuted by QM",
+  "bundle": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/archive-review/B12-preservation/B12-relative-to-initial-main.bundle",
+  "bundleSha256": "d1e59528d93d2a1a8d3759a170f7c30a9bbc9b0462be91517f6be0a60a47bc84",
+  "bundleHashIndependentlyMatched": true,
+  "newCandidateHeadsReadOnlyVerified": {
+    "mgx-production-lock-review-20261229": "2e5f34bbbdb275e2bb5b2272bbbc41c36382ff74",
+    "mgx-production-lock-contract-qa-20261229": "2aec96cf6b55e338cf5ebc6ed3433df1c3d9fa52"
+  },
+  "newCandidateTrackedClean": true,
+  "sourceEdits": 0,
+  "githubMutations": 0,
+  "providerCalls": 0,
+  "protectedPayloadBodyReads": 0,
+  "at": "2026-12-29T01:53:03.406725+00:00"
+}

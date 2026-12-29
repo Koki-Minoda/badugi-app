@@ -1,0 +1,110 @@
+{
+  "schema": "mgx-lock-execution-review-v1",
+  "decision": "BLOCK_PROVIDER_REVIEW_INCOMPLETE",
+  "qaCommit": "2aec96cf6b55e338cf5ebc6ed3433df1c3d9fa52",
+  "bindings": {
+    "repository": "Koki-Minoda/badugi-app",
+    "branch": "qa/mgx-lock-contract-20261229-ba07abd7aaa1",
+    "group": "mgx-lock-contract-qa-20261229-ba07abd7aaa1",
+    "sourceCommit": "2e5f34bbbdb275e2bb5b2272bbbc41c36382ff74",
+    "observerSha256": "f55a952e02aeb391e92debd12d099698d3ada37df0784e23d17acd42d46fbfc6",
+    "materializerSha256": "84272e7208dc6866fc93e84609a38e65bd7dcf6cb1a1d98a0297755484fac621",
+    "designSha256": "b44cd819334837efd643b5dae80ee57f302d3f7782712e4657f6374f8d249943",
+    "manifestSha256": "a376a3a5b479eee300793763b3166c82d5c53241e52f48335b7f373913ab0006",
+    "fixtureSha256": {
+      "deploy-mgx-prod-01.yml": "c5932a6815a241559fb231945a626bbfe11b7684452247f564810a703589c3bc",
+      "production-live-nightly.yml": "21c0b2dd4fa304f0bcef0834004f3f0e0167f8453f2b18db3801438622bbd3f2"
+    },
+    "defaultWorkflowBlobs": {
+      ".github/workflows/deploy-mgx-prod-01.yml": "36df96557016f0c2ec9779ac0bf6621725f72a1e",
+      ".github/workflows/production-live-nightly.yml": "cf8aa8f1bbd02bcaedc49d1e7c04ba4077b29cfb",
+      ".github/workflows/core5-weekly-long-soak.yml": "99eb0d185e4af1ba2b36b8ff51e6aac4a9c2c36d",
+      ".github/workflows/tournament-mobile-nightly.yml": "30c545d5f2f2ec9be71022e052657f4805154a8a"
+    },
+    "workflowIdentities": {
+      "deploy-mgx-prod-01.yml": {
+        "id": 213946834,
+        "path": ".github/workflows/deploy-mgx-prod-01.yml",
+        "state": "active"
+      },
+      "production-live-nightly.yml": {
+        "id": 344312706,
+        "path": ".github/workflows/production-live-nightly.yml",
+        "state": "active"
+      }
+    },
+    "plan": [
+      {
+        "probe": "A",
+        "workflow": "deploy-mgx-prod-01.yml",
+        "holdSecs": 60
+      },
+      {
+        "probe": "B",
+        "workflow": "production-live-nightly.yml",
+        "holdSecs": 10
+      },
+      {
+        "probe": "C",
+        "workflow": "deploy-mgx-prod-01.yml",
+        "holdSecs": 10
+      },
+      {
+        "probe": "F",
+        "workflow": "deploy-mgx-prod-01.yml",
+        "holdSecs": 30
+      },
+      {
+        "probe": "D",
+        "workflow": "production-live-nightly.yml",
+        "holdSecs": 10
+      }
+    ],
+    "qaCommit": "2aec96cf6b55e338cf5ebc6ed3433df1c3d9fa52",
+    "materializationReceiptSha256": "d892b2cd79b2d900bd7fcf75437f4042ee335c32a54f200e720800e46d0d3ea7"
+  },
+  "gates": {
+    "design": "QM_CHECKED_PROVIDER_PENDING",
+    "implementation": "QM_CHECKED_PROVIDER_PENDING",
+    "independentProvider": "PENDING_TIMEOUT_AFTER_AUTHORIZED_RESUME"
+  },
+  "authenticationConfirmed": true,
+  "minimalDiagnosticPassed": true,
+  "authorizedResumeUsed": 1,
+  "furtherCallsPermitted": false,
+  "executionApprovalIssued": false,
+  "sourceEdits": 0,
+  "githubCalls": 0,
+  "actualNonceStateCreated": false,
+  "evidence": {
+    "RESUME-RESULT.md": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/production-lock-contract-qa/qm-round2/resume-once/RESUME-RESULT.md",
+      "sha256": "04405678e95fb3420315592bf48fee3d6e7a92e8dfd5f8cc492284a156d00e00"
+    },
+    "auth-status-receipt.json": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/production-lock-contract-qa/qm-round2/resume-once/auth-status-receipt.json",
+      "sha256": "f960cd6846fe5f185534d2778374e8f54c21dd1dc408197538c4768c698f6cd0"
+    },
+    "diagnostic-receipt.json": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/production-lock-contract-qa/qm-round2/resume-once/diagnostic-receipt.json",
+      "sha256": "47710dc795b70b2301656bd2545b6e4e0ed3d3d84c0aab53bf203feda199e28b"
+    },
+    "provider-receipt.json": {
+      "path": "/Users/koki/Documents/Codex/Artifacts/mgx-pr-disposition-20261229/production-lock-contract-qa/qm-round2/resume-once/provider-receipt.json",
+      "sha256": "063449c8683aaa8a87c4c5bdb5fcd6c784db470561744f4f44a2151869275026"
+    }
+  },
+  "privatePartialOutput": {
+    "provider-timeout-stdout-private.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published": false
+    },
+    "provider-timeout-stderr-private.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published": false
+    }
+  },
+  "at": "2026-12-29T01:47:42.222507+00:00"
+}

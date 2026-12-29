@@ -1,0 +1,39 @@
+{
+  "observedAt": "2026-12-29T01:51:41Z",
+  "source": "GitHub connector GET only",
+  "pr": {
+    "number": 297,
+    "url": "https://github.com/Koki-Minoda/badugi-app/pull/297",
+    "state": "open",
+    "draft": true,
+    "head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+    "headRef": "codex/mgx-v1-completion-20261102",
+    "base": "9ee9609bad95f4b555e2697fff3996cf889956ab",
+    "baseRef": "main",
+    "updatedAt": "2026-11-02T02:24:31Z",
+    "body": "Production live QA can currently observe a deployment mid-transition: #291 recorded a source/public SHA mismatch before deployment and an API 502 seconds after it. The 502's cause is still unproven.\n\nUse one non-canceling concurrency group for production workflow dispatch and live nightly QA. PR/push quality checks keep their existing separate groups, and only dispatch can deploy. This preserves all QA checks and prevents future deploy/nightly overlap; it does not retroactively change running workflows or close #291.\n\nValidation: concurrency regression 2/2, existing deploy static safety including nine admin tests and three release-identity tests passed. Known gameplay regression, RL safety, tier1 and build checks were also run in the v1 workspace; no game or model code is in this PR. Exact-head CI and independent review remain pending.\n\nCloses #296. Related #291, #123.\n\nQueue retention: both workflows also use `queue: max`, so pending production work is retained instead of the default replacement behavior. This follows [GitHub's concurrency documentation](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency). The original PR CI was canceled to prioritize the exact-main production dispatch; current-head CI still requires a full successful run before merge.\n"
+  },
+  "issue": {
+    "number": 296,
+    "url": "https://github.com/Koki-Minoda/badugi-app/issues/296",
+    "state": "open",
+    "updatedAt": "2026-11-02T01:57:32Z",
+    "body": "Status: running\nTask ID: MGX-V1-001-CONCURRENCY\nPriority: P1\nOwner: Codex\nParent: #123 / #291\n\n## Objective\n公開QAが配備の切替途中を検査しないようにする。\n\n## Scope\nworkflow_dispatchの本番配備とProduction live nightlyに同じconcurrency groupを設定し、cancel-in-progress=falseで進行中の配備・QAを中断しない。PR/pushの品質検査は独立した既存groupを維持する。検査をskipしたり502を無視したりしない。\n\n## Done Conditions\n- [ ] deploy dispatchとproduction nightlyが同じ排他groupを利用する。\n- [ ] PRとpushの品質検査は本番lockを占有しない。\n- [ ] cancel-in-progressがfalseで両者とも進行中の処理を中断しない。\n- [ ] 回帰検査、既存deploy static検査、現head CIを保存する。\n\n## Evidence\n#291では配備前のSHA不一致と配備直後の502が記録されている。時間的重なりは確認済みだが502の原因は未確定。本変更はその原因を断定するものではなく、監査対象の一貫性を保証する。\n\n## Dependencies\n既存 #291、PR #290の公開確認。変更前の配備runは継続し、新しいlockが過去runへ遡及すると扱わない。"
+  },
+  "main": {
+    "sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+    "url": "https://github.com/Koki-Minoda/badugi-app/commit/cf1b822ec985794ba0956112f27ca3a0518b8af1"
+  },
+  "oldHeadRuns": [
+    {
+      "id": 41377087627,
+      "head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "updatedAt": "2026-11-02T03:38:20Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/41377087627"
+    }
+  ],
+  "activeOldHeadRuns": 0
+}

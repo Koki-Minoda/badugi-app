@@ -1,0 +1,51 @@
+{
+  "createdAt": "2026-12-29T01:55:08.099177+00:00",
+  "purpose": "Reviewable #297 unadopted closure packet before operation",
+  "files": [
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/297-not-adopted/DISPOSITION.md",
+      "sourceSha256": "274a25a28dee913c607e8953a592f11b43e15b5b334fb7cd1acb84c4480e07aa",
+      "publishedSha256": "274a25a28dee913c607e8953a592f11b43e15b5b334fb7cd1acb84c4480e07aa",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/297-not-adopted/disposition.json",
+      "sourceSha256": "0aa5beeaa45830786cbead260eed5f4b612b3b593b32b40dc49871843a0d9a5a",
+      "publishedSha256": "0aa5beeaa45830786cbead260eed5f4b612b3b593b32b40dc49871843a0d9a5a",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/297-not-adopted/fresh-github-snapshot.json",
+      "sourceSha256": "268d75119a391d41ef98ea6305b7b8215ecdae4b5bd72c8f1562539ef01c45e2",
+      "publishedSha256": "268d75119a391d41ef98ea6305b7b8215ecdae4b5bd72c8f1562539ef01c45e2",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/297-not-adopted/preservation-check.json",
+      "sourceSha256": "870495503476e1f680584e547881213276319c344dd7f484db65ee990829a40f",
+      "publishedSha256": "870495503476e1f680584e547881213276319c344dd7f484db65ee990829a40f",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/297-not-adopted/RESUME-RESULT.md",
+      "sourceSha256": "04405678e95fb3420315592bf48fee3d6e7a92e8dfd5f8cc492284a156d00e00",
+      "publishedSha256": "04405678e95fb3420315592bf48fee3d6e7a92e8dfd5f8cc492284a156d00e00",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/297-not-adopted/resume-block-receipt.json",
+      "sourceSha256": "ad71838094db4c63c57d60fcf3aa526474f7b561f842af079c326751ac8e35a0",
+      "publishedSha256": "ad71838094db4c63c57d60fcf3aa526474f7b561f842af079c326751ac8e35a0",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/297-not-adopted/README.md",
+      "publishedSha256": "58ba8cf2d26c191c57e0dae7ff3a7268d764a1e4583daa7ce0c546657a3e027a",
+      "representation": "new explanatory note"
+    }
+  ],
+  "sourceOrResearchDeleted": false,
+  "qaPushes": 0,
+  "qaDispatches": 0,
+  "closureExecuted": false
+}

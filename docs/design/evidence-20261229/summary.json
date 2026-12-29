@@ -1,0 +1,871 @@
+{
+  "schema": "mgx-design-evidence-safe-summary-v1",
+  "acquiredAt": "2026-12-29T19:15:21.963820+00:00",
+  "issue": 293,
+  "historicalSource": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+  "base": "134be68955a0a2981bdf61f33748d69da2e2cb68",
+  "head": "cd55b706d781b958660ecfd06bf8f03610834785",
+  "tree": "41fd4386e6d347395a020a4307261acf50e167f9",
+  "sourceFileHashes": {
+    "docs/design/MGX_DESIGN_CONSTITUTION.md": "a87ffc04e13e733699a4fbdd1266c7cb245f94a8bf50b0e24657b3c3aa5e49b3",
+    "docs/design/MGX_V1_DESIGN_PRESERVATION.md": "540a4c9ce42f660f9aa67e5f6104ebc53e2de0f800cf6a2b48a139470bdae19d",
+    "docs/design/MGX_V1_IPHONE_REVIEW.md": "9bcb1f4d192738474b2961687cf73bac0f4b42a9132fb18a317dc9b92b7bbbbc",
+    "docs/design/prototypes/play-comparison.css": "70f3e8a4900e7a9cce59fdaae1994e6e1ad7d73597d4d2c599c5b5ad17a6cf52",
+    "docs/design/prototypes/play-comparison.html": "7e080b68e5da997edfc80a9904a2ba362fb6838d99201f65fc03cdfaeab3241c",
+    "docs/design/prototypes/play-comparison.js": "36a37ecd293863524564012e96b0b69a2b68d13cfac707ee592a70888ade677d",
+    "scripts/quality/check-play-prototype.mjs": "b46a799a6feb6681c1d59ce54c70dfea19b55559539048d222a05bb3fb4dbd1f"
+  },
+  "sourceFileBlobs": {
+    "docs/design/MGX_DESIGN_CONSTITUTION.md": "361438be8d2e3a6740126b7463901ee09020530a",
+    "docs/design/MGX_V1_DESIGN_PRESERVATION.md": "055616d97e2083e050a861ab12f5781d8fc4eb6a",
+    "docs/design/MGX_V1_IPHONE_REVIEW.md": "77fb8e1a07cc087084b9f88acd881de01e11480a",
+    "docs/design/prototypes/play-comparison.css": "b5016a74e83268f926f451884ddcfca5572657a3",
+    "docs/design/prototypes/play-comparison.html": "5a0af54d7fc04e515943ea325eb04f49903d5650",
+    "docs/design/prototypes/play-comparison.js": "43745a195c8284f523c57cc0b415082708ddc2e5",
+    "scripts/quality/check-play-prototype.mjs": "2e4a106d6cb43b4eaeebcf03b1711fb5d60129ec"
+  },
+  "sourceFiles": 7,
+  "independentEvidenceBranch": "codex/mgx-design-preservation-evidence-20261229",
+  "productRuntimeDiff": 0,
+  "attempt": 1,
+  "retry": 0,
+  "wallLimitSeconds": 180,
+  "startedAt": "2026-12-29T19:15:06.430398+00:00",
+  "endedAt": "2026-12-29T19:15:21.963820+00:00",
+  "durationSeconds": 15.533422,
+  "exitCode": 0,
+  "versions": {
+    "node": "v22.24.0",
+    "browsers": {
+      "chromium": "141.0.7390.37",
+      "webkit": "26.0"
+    }
+  },
+  "grid": {
+    "engines": [
+      "chromium",
+      "webkit"
+    ],
+    "viewports": [
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        320,
+        568
+      ],
+      [
+        1280,
+        900
+      ]
+    ],
+    "designs": [
+      "a",
+      "b",
+      "c"
+    ],
+    "games": [
+      "nlh",
+      "stud8",
+      "draw"
+    ],
+    "uniqueRows": 72,
+    "passed": 72,
+    "failed": 0,
+    "hasTouch": "width < 600 or height < 500",
+    "isMobile": "not specified",
+    "deviceDescriptor": "none"
+  },
+  "rows": [
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "design": "a",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "design": "a",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "design": "a",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "design": "b",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "design": "b",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "design": "b",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "design": "c",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "design": "c",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "design": "c",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "design": "a",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "design": "a",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "design": "a",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "design": "b",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "design": "b",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "design": "b",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "design": "c",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "design": "c",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "design": "c",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 568,
+      "design": "a",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 568,
+      "design": "a",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 568,
+      "design": "a",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 568,
+      "design": "b",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 568,
+      "design": "b",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 568,
+      "design": "b",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 568,
+      "design": "c",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 568,
+      "design": "c",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 568,
+      "design": "c",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 1280,
+      "height": 900,
+      "design": "a",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 1280,
+      "height": 900,
+      "design": "a",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 1280,
+      "height": 900,
+      "design": "a",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 1280,
+      "height": 900,
+      "design": "b",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 1280,
+      "height": 900,
+      "design": "b",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 1280,
+      "height": 900,
+      "design": "b",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 1280,
+      "height": 900,
+      "design": "c",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 1280,
+      "height": 900,
+      "design": "c",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "chromium",
+      "width": 1280,
+      "height": 900,
+      "design": "c",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 844,
+      "design": "a",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 844,
+      "design": "a",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 844,
+      "design": "a",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 844,
+      "design": "b",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 844,
+      "design": "b",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 844,
+      "design": "b",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 844,
+      "design": "c",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 844,
+      "design": "c",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 844,
+      "design": "c",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "design": "a",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "design": "a",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "design": "a",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "design": "b",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "design": "b",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "design": "b",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "design": "c",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "design": "c",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "design": "c",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 568,
+      "design": "a",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 568,
+      "design": "a",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 568,
+      "design": "a",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 568,
+      "design": "b",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 568,
+      "design": "b",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 568,
+      "design": "b",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 568,
+      "design": "c",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 568,
+      "design": "c",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 568,
+      "design": "c",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 1280,
+      "height": 900,
+      "design": "a",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 1280,
+      "height": 900,
+      "design": "a",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 1280,
+      "height": 900,
+      "design": "a",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 1280,
+      "height": 900,
+      "design": "b",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 1280,
+      "height": 900,
+      "design": "b",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 1280,
+      "height": 900,
+      "design": "b",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 1280,
+      "height": 900,
+      "design": "c",
+      "game": "nlh",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 1280,
+      "height": 900,
+      "design": "c",
+      "game": "stud8",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    },
+    {
+      "engine": "webkit",
+      "width": 1280,
+      "height": 900,
+      "design": "c",
+      "game": "draw",
+      "status": "PASS",
+      "scope": "prototype geometry, 44px targets, touch and keyboard interactions"
+    }
+  ],
+  "reportSha256": "9221cf167c10f198e454a31012b54bcf7d4cb153cf6ade4e1619f5825b42add5",
+  "cleanup": {
+    "ownedObservedRemaining": 0,
+    "staticServiceReleased": true,
+    "postSourceHeadTreeHashesEqual": true,
+    "postTrackedClean": true
+  },
+  "releaseGatePassed": false,
+  "limitations": [
+    "Static prototype only; product main runtime not changed",
+    "No physical iPhone or iPhone Safari emulation certification",
+    "First-time testers and actual finger operation not performed",
+    "Contrast and complete G4/release certification remain unconfirmed",
+    "Historical72 did not record runtime versions and is not reassigned these versions",
+    "Independent Implementation review remains separate",
+    "PNG names identify requested viewport conditions; actual PNG dimensions are element-crop dimensions and can differ from viewport dimensions.",
+    "Screenshots are locator(.device) element crops, not full-page or whole-viewport captures. Playwright locator actions and screenshot capture may auto-scroll.",
+    "The checker tests horizontal overflow and scoped overlap/target interactions; it does not certify vertical fit, a no-scroll layout, or all content visible simultaneously.",
+    "These synthetic prototype captures do not certify physical iPhone, actual finger operation, product controller, strategy, model strength, Coach quality, or v1/G4 completion."
+  ],
+  "publicationProjection": {
+    "preparedAt": "2026-12-29T19:41:30.875315+00:00",
+    "kind": "EVIDENCE_ONLY_DERIVATIVE_OF_EXISTING_ONE_ATTEMPT_NO_NEW_QA",
+    "originalSafeSummarySHA256": "d133f21556d4384d5ef8086756967b8af9d2ed5c1865dcddcd5782e46404adcd",
+    "originalAllScreenshotsExcluded": true,
+    "narrowImageExclusionOverride": {
+      "scope": [
+        "b-stud8-390x844.png",
+        "b-stud8-844x390.png",
+        "b-stud8-320x568.png",
+        "b-stud8-1280x900.png"
+      ],
+      "byteIdenticalCopiesOnly": true,
+      "condition": "Independent privacy/scope acceptance is required before root publishes these four images; no other private screenshot or raw artifact is allowed.",
+      "independentPrivacyReviewAtPreparation": "PENDING"
+    },
+    "remainingOriginalPrivateExclusionsUnchanged": true,
+    "plannedBranch": "codex/mgx-design-preservation-evidence-20261229",
+    "plannedEvidenceCommit": null,
+    "testedSourceCommit": "cd55b706d781b958660ecfd06bf8f03610834785",
+    "testedSourceFilesRemainImmutable": 7,
+    "publicationCommitSeparateFromTestedSource": true,
+    "scope": "Second metadata-only evidence commit on the same design evidence branch; no main PR or runtime change.",
+    "newQA": 0,
+    "newModelCalls": 0,
+    "newSourceEdits": 0,
+    "GitHubMutationByProjection": 0
+  },
+  "measurementState": {
+    "asOf": "2026-12-29T19:15:21.963820+00:00",
+    "noPushPrMain": true,
+    "meaning": "Dated measurement/preparation state only; not a claim about later source or evidence publication.",
+    "testedSourceCommit": "cd55b706d781b958660ecfd06bf8f03610834785",
+    "testedSourceTree": "41fd4386e6d347395a020a4307261acf50e167f9"
+  },
+  "screenshots": [
+    {
+      "file": "b-stud8-390x844.png",
+      "sha256": "9ac8268d5e667ad489f549fb80c02f1a871cd3657afabcd42e3768509dbbd554",
+      "bytes": 51548,
+      "requestedViewport": {
+        "width": 390,
+        "height": 844
+      },
+      "actualPngSize": {
+        "width": 358,
+        "height": 612
+      },
+      "engine": "webkit",
+      "design": "b",
+      "game": "stud8",
+      "capture": "locator .device element crop; not whole viewport",
+      "locatorAutoScrollMayOccur": true,
+      "verticalNoScrollCertified": false,
+      "physicalDevice": false
+    },
+    {
+      "file": "b-stud8-844x390.png",
+      "sha256": "8821a25c16b48da8c6f0565bc3a1e63620b2d302c78a4e3f4d13f26a9bf871ae",
+      "bytes": 55811,
+      "requestedViewport": {
+        "width": 844,
+        "height": 390
+      },
+      "actualPngSize": {
+        "width": 788,
+        "height": 371
+      },
+      "engine": "webkit",
+      "design": "b",
+      "game": "stud8",
+      "capture": "locator .device element crop; not whole viewport",
+      "locatorAutoScrollMayOccur": true,
+      "verticalNoScrollCertified": false,
+      "physicalDevice": false
+    },
+    {
+      "file": "b-stud8-320x568.png",
+      "sha256": "12922eb20df1a5551da868e484316a7e920e8ddb1fada3fd8b69136c0c3780be",
+      "bytes": 48105,
+      "requestedViewport": {
+        "width": 320,
+        "height": 568
+      },
+      "actualPngSize": {
+        "width": 304,
+        "height": 589
+      },
+      "engine": "webkit",
+      "design": "b",
+      "game": "stud8",
+      "capture": "locator .device element crop; not whole viewport",
+      "locatorAutoScrollMayOccur": true,
+      "verticalNoScrollCertified": false,
+      "physicalDevice": false
+    },
+    {
+      "file": "b-stud8-1280x900.png",
+      "sha256": "3dc0cadc74f4f3cb914b76319667ec7b20d2ae7f5fd2722bab37a03ec92d5b2b",
+      "bytes": 66620,
+      "requestedViewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "actualPngSize": {
+        "width": 780,
+        "height": 658
+      },
+      "engine": "webkit",
+      "design": "b",
+      "game": "stud8",
+      "capture": "locator .device element crop; not whole viewport",
+      "locatorAutoScrollMayOccur": true,
+      "verticalNoScrollCertified": false,
+      "physicalDevice": false
+    }
+  ]
+}

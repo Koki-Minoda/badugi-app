@@ -1,0 +1,12 @@
+{
+  "recorded_at_utc": "2026-12-29T00:10:03.174103+00:00",
+  "human": "Koki Minoda (Human CEO)",
+  "instruction": "では要否の観点も含めて細分化して\n細分化して取り込みが必要なものだけ取り込んで、不要な物は削除\n採用できないものも削除かな\n必要な部分だけ取り出しは行って",
+  "interpretation": "PR necessity assessment, narrowly scoped extraction, verified integration under existing merge/deployment delegation, and close unnecessary/unadopted proposals with evidence preserved.",
+  "limits": [
+    "No research-data/checkpoint/Evidence deletion",
+    "No branch deletion or unrelated dirty checkout modification",
+    "No changes to active research runs, budgets, service settings or formal model qualification",
+    "Close can be reversed by reopening; immutable branches and bundles retained"
+  ]
+}

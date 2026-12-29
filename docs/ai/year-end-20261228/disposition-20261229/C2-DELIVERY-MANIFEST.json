@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "path": "C493-C456-INDEPENDENT-CLOSE-REVIEW.json",
+      "bytes": 4029,
+      "sha256": "193020a337ce2f634b786fa80cda3ad0bc9d8e121a1a4041e87217ef013bb590"
+    },
+    {
+      "path": "C493-C456-INDEPENDENT-CLOSE-REVIEW.md",
+      "bytes": 1310,
+      "sha256": "943d56628e836c6a0cfec50ff9e4adbea9d7535da8cdbf6ff0f1583d742e6e92"
+    },
+    {
+      "path": "C493-C456-closure-receipts.json",
+      "bytes": 16189,
+      "sha256": "ec86808f5391245d2330a8b1680bfc5ef1288bcb16645e694b62c87aaccf2022"
+    },
+    {
+      "path": "DESIGN-REVIEW.md",
+      "bytes": 708,
+      "sha256": "28c6e1a4f05865ca2ebd0091815a0492fecc704897effd519eb5175bb7c53c43"
+    },
+    {
+      "path": "EXECUTION-DESIGN.md",
+      "bytes": 3656,
+      "sha256": "2b6b9914e2ceb4e1b0d525b6d78fbb5f7f178fb41717e914d556eb42ca8cfcdc"
+    },
+    {
+      "path": "PRESERVATION-SUMMARY.json",
+      "bytes": 2105,
+      "sha256": "065131be8e54c7ca842e4f088b5ed5e45cf80403e84ca1099764ac0c561fe463"
+    },
+    {
+      "path": "cleanup-delegation-receipt.json",
+      "bytes": 875,
+      "sha256": "0653dad7c28f5aea859cf77f1135c6a8a4b88efa2573e00a6c397f4095be8c2f"
+    }
+  ],
+  "qualification": "Immutable C2 close authority/design/independent review/preservation copies; actual close receipts follow separately."
+}

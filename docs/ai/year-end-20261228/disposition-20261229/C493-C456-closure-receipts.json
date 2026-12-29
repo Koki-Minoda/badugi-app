@@ -1,0 +1,320 @@
+{
+  "created_at_utc": "2026-12-29T00:12:17.504062+00:00",
+  "status": "INDEPENDENT_QM_REVIEW_REQUIRED",
+  "rows": [
+    {
+      "number": 493,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/493",
+      "head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+      "main_sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fetched_snapshot_at": "2026-12-29T00:07:04.415931+00:00",
+      "purpose": "test: keep hand-review result open during save E2E",
+      "files": [
+        {
+          "path": "tests/e2e/hand-review.spec.ts",
+          "head_entry": "100644 blob 4663ac841ac6771332e527b7bdb8673b81f16164\ttests/e2e/hand-review.spec.ts",
+          "main_entry": "100644 blob 4663ac841ac6771332e527b7bdb8673b81f16164\ttests/e2e/hand-review.spec.ts",
+          "identical_to_main": true
+        }
+      ],
+      "equal_paths": [
+        "tests/e2e/hand-review.spec.ts"
+      ],
+      "classification": "1 採用済み重複",
+      "decision": "close候補。branch/commit/evidenceは保持、Issue417はopen維持",
+      "rationale": "唯一の差分fileがcurrent mainと同blob。再統合は重複。",
+      "preservation": {
+        "pr": 493,
+        "head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+        "tree": "5d1a56a9a5bc43a5f52cbfab78f0b90bc86ac8b8",
+        "head_tree_match": true,
+        "snapshot_file_entries": [
+          {
+            "path": "tests/e2e/hand-review.spec.ts",
+            "entry_sha256": "cf33e713fffa9e5a411888604d03ff5f46edf2d5470df32b88adb5887919589b",
+            "identical": true
+          }
+        ],
+        "bundle_coverage": "C493-E4-relative-to-current-main.bundle"
+      },
+      "archive_reference": "C493-E4-relative-to-current-main.bundle",
+      "closure_impact": "PRキューからの除外のみ。branch/run/研究Issue/原本削除はしない。必要時reopen/保存headから別差分採用可。",
+      "qa_limit": "blob一致/restoreは機能の実機品質を証明しない。"
+    },
+    {
+      "number": 456,
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/456",
+      "head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+      "main_sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "fetched_snapshot_at": "2026-12-29T00:07:04.415931+00:00",
+      "purpose": "Bound browser diagnostics and measure repeated mobile switching",
+      "files": [
+        {
+          "path": "playwright.mobile-performance.config.js",
+          "head_entry": "100644 blob 1d6e9d1e3333950b06686cad334e7d421d121954\tplaywright.mobile-performance.config.js",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/README.md",
+          "head_entry": "100644 blob 86a302f344a24405483aaa643a1bf4047f791eb4\treports/mobile-performance/evidence-20261121/README.md",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/local-before-pressure-v2--android-chromium.jsonl.gz",
+          "head_entry": "100644 blob a6caa26e799d110d36314ef97626427bf6b21cda\treports/mobile-performance/evidence-20261121/local-before-pressure-v2--android-chromium.jsonl.gz",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/local-before-pressure-v2-summary.json",
+          "head_entry": "100644 blob 9fa186dc1357d1472cee7aa125a602b5ca7cf652\treports/mobile-performance/evidence-20261121/local-before-pressure-v2-summary.json",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/local-fixed-pressure--android-chromium.jsonl.gz",
+          "head_entry": "100644 blob f880a5b731c54cf57370b2f4813ac4b535966716\treports/mobile-performance/evidence-20261121/local-fixed-pressure--android-chromium.jsonl.gz",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/local-fixed-pressure-summary.json",
+          "head_entry": "100644 blob 0c3d58243f59aa9c032b8e3796bab50b58d767a7\treports/mobile-performance/evidence-20261121/local-fixed-pressure-summary.json",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/manifest.json",
+          "head_entry": "100644 blob 3d1f15c812bf48f7536c8f3fca30783376bc3210\treports/mobile-performance/evidence-20261121/manifest.json",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/physical-production-scripted--iphone-16-safari.jsonl.gz",
+          "head_entry": "100644 blob 0a90db26246ecf47f3b37b1119e9e23edc3bfb77\treports/mobile-performance/evidence-20261121/physical-production-scripted--iphone-16-safari.jsonl.gz",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/physical-production-scripted-summary.json",
+          "head_entry": "100644 blob 8c7e0b2bbed00fc061c673419d11ceb7237ddf95\treports/mobile-performance/evidence-20261121/physical-production-scripted-summary.json",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/production-baseline--android-chromium.jsonl.gz",
+          "head_entry": "100644 blob b9a1a2fc30791141a15b10b05f7f59cdda9e41d2\treports/mobile-performance/evidence-20261121/production-baseline--android-chromium.jsonl.gz",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/production-baseline--iphone-webkit.jsonl.gz",
+          "head_entry": "100644 blob 23bdae377014a6915a9f17e71ab7017c53790d48\treports/mobile-performance/evidence-20261121/production-baseline--iphone-webkit.jsonl.gz",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "reports/mobile-performance/evidence-20261121/production-baseline-summary.json",
+          "head_entry": "100644 blob 71ffc5dcfc38058aec3089d32bdf3c6c889346fc\treports/mobile-performance/evidence-20261121/production-baseline-summary.json",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "scripts/qa/create-physical-safari-session.mjs",
+          "head_entry": "100644 blob 5b47ab598336dfd1183b76cd789f76ff8d847bb9\tscripts/qa/create-physical-safari-session.mjs",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "scripts/qa/measure-physical-iphone.mjs",
+          "head_entry": "100644 blob 73be9b9617b457dfc68cec826e2e57a8820f9cdb\tscripts/qa/measure-physical-iphone.mjs",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "scripts/qa/summarize-mobile-performance.mjs",
+          "head_entry": "100644 blob 37d955223af9d77892d4241d55a258e690b86ec0\tscripts/qa/summarize-mobile-performance.mjs",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "src/ai/__tests__/cpuDecisionTraceRetention.test.js",
+          "head_entry": "100644 blob b1736a38d8f8d2414c0f76f6583f75189ab9539d\tsrc/ai/__tests__/cpuDecisionTraceRetention.test.js",
+          "main_entry": "100644 blob b1736a38d8f8d2414c0f76f6583f75189ab9539d\tsrc/ai/__tests__/cpuDecisionTraceRetention.test.js",
+          "identical_to_main": true
+        },
+        {
+          "path": "src/ai/qa/cpuDecisionTraceCore.js",
+          "head_entry": "100644 blob 96cda8c5b8c9c4f0cfb8719735626f39fb3f7934\tsrc/ai/qa/cpuDecisionTraceCore.js",
+          "main_entry": "100644 blob 96cda8c5b8c9c4f0cfb8719735626f39fb3f7934\tsrc/ai/qa/cpuDecisionTraceCore.js",
+          "identical_to_main": true
+        },
+        {
+          "path": "src/ui/App.jsx",
+          "head_entry": "100644 blob ec6d835bcb57e241fc49e05df563b99b576428e8\tsrc/ui/App.jsx",
+          "main_entry": "100644 blob 585b791075567e5d2380d5d596d33b9f4072fa1a\tsrc/ui/App.jsx",
+          "identical_to_main": false
+        },
+        {
+          "path": "src/ui/utils/__tests__/boundedDiagnosticBuffer.test.js",
+          "head_entry": "100644 blob 2ce3ff93f03993ae9249aad3175f5d6fa234253a\tsrc/ui/utils/__tests__/boundedDiagnosticBuffer.test.js",
+          "main_entry": "100644 blob 2ce3ff93f03993ae9249aad3175f5d6fa234253a\tsrc/ui/utils/__tests__/boundedDiagnosticBuffer.test.js",
+          "identical_to_main": true
+        },
+        {
+          "path": "src/ui/utils/boundedDiagnosticBuffer.js",
+          "head_entry": "100644 blob 25cdc6a3df53b2f7a15f1276e7bdcf4a435b84d6\tsrc/ui/utils/boundedDiagnosticBuffer.js",
+          "main_entry": "100644 blob 25cdc6a3df53b2f7a15f1276e7bdcf4a435b84d6\tsrc/ui/utils/boundedDiagnosticBuffer.js",
+          "identical_to_main": true
+        },
+        {
+          "path": "tests/e2e/helpers/mobilePerformanceProbe.ts",
+          "head_entry": "100644 blob 11e54f88cc4f542a7251e12da49a8ca93a0f5f47\ttests/e2e/helpers/mobilePerformanceProbe.ts",
+          "main_entry": "",
+          "identical_to_main": false
+        },
+        {
+          "path": "tests/e2e/mobile-switch-performance.spec.ts",
+          "head_entry": "100644 blob 097239f8eb0162a1c18257aa49d3b86b7f4822bb\ttests/e2e/mobile-switch-performance.spec.ts",
+          "main_entry": "",
+          "identical_to_main": false
+        }
+      ],
+      "equal_paths": [
+        "src/ai/__tests__/cpuDecisionTraceRetention.test.js",
+        "src/ai/qa/cpuDecisionTraceCore.js",
+        "src/ui/utils/__tests__/boundedDiagnosticBuffer.test.js",
+        "src/ui/utils/boundedDiagnosticBuffer.js"
+      ],
+      "classification": "1 採用済み重複",
+      "decision": "close候補。branch/commit/evidenceは保持、Issue417はopen維持",
+      "rationale": "制御4fileが#509経由でcurrent mainと同blob。残18fileは診断研究の記録/runnerであり本番freeze解消証拠ではない。研究保全後PRをcloseできる。",
+      "preservation": {
+        "pr": 456,
+        "head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+        "tree": "e748ffff64f7b6b618b573323adfcf8ffda80537",
+        "head_tree_match": true,
+        "snapshot_file_entries": [
+          {
+            "path": "playwright.mobile-performance.config.js",
+            "entry_sha256": "707cf02bfb79f151a78bc306fe4c5ad86635b912b088cc932762283af7158b11",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/README.md",
+            "entry_sha256": "43dd85845fc103d4cc0777612938594bd94d209fcd3937030a08ebdeb668b520",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/local-before-pressure-v2--android-chromium.jsonl.gz",
+            "entry_sha256": "d177ee3ccbf5da8d1530a51b86eb0b5873532f712e6c36e2b4afca7579a18141",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/local-before-pressure-v2-summary.json",
+            "entry_sha256": "fca0f0dda00e873160523f6da5a00c5a613ea75917b0391db82d9f43ba0d05c2",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/local-fixed-pressure--android-chromium.jsonl.gz",
+            "entry_sha256": "433c0ed1239bcecd053601f976cc2fc4b9e4ba0c4ee53051b2b33aa25a481a75",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/local-fixed-pressure-summary.json",
+            "entry_sha256": "15575e32d85151dc0ff9d04b0f93d877ffdecd02807ba3c890fd8bef8e400261",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/manifest.json",
+            "entry_sha256": "ae17a4dc6d57486cea8217c9ace67b5e444f430adbce6ac441ec8187c52275ea",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/physical-production-scripted--iphone-16-safari.jsonl.gz",
+            "entry_sha256": "db22e9c75cb456e62c2756792c0f8819ea4ec3ed955fce13fdaf734da3997964",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/physical-production-scripted-summary.json",
+            "entry_sha256": "c82581ec9fe8d946b97f0063dd4c833eea1a8175a2fb121c99db1ba494723f64",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/production-baseline--android-chromium.jsonl.gz",
+            "entry_sha256": "50b9efa6a7d640068cc9f81aa4f785de18bb686a594d8b3f95ed22407507d159",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/production-baseline--iphone-webkit.jsonl.gz",
+            "entry_sha256": "4f37c3cc6ccd934adb2000eb64ab1d09741f0eaa606b8a1cba26381f8d9f9858",
+            "identical": true
+          },
+          {
+            "path": "reports/mobile-performance/evidence-20261121/production-baseline-summary.json",
+            "entry_sha256": "47a199c6acf42dc59cd55bc81846f23dc54b6072e58209d66e365eff872f3e4b",
+            "identical": true
+          },
+          {
+            "path": "scripts/qa/create-physical-safari-session.mjs",
+            "entry_sha256": "7c8df9d28a33a7b55b9dcf0881d7db78a775078b5197d5a9e747a3d8983b9909",
+            "identical": true
+          },
+          {
+            "path": "scripts/qa/measure-physical-iphone.mjs",
+            "entry_sha256": "d56d698980ca030fb0270a39778b26fadc4dd309df16c7989ed0068265c9a464",
+            "identical": true
+          },
+          {
+            "path": "scripts/qa/summarize-mobile-performance.mjs",
+            "entry_sha256": "66cbeb50c448b871632411b438091888a17edb33d2c73756b77076317ac7fe60",
+            "identical": true
+          },
+          {
+            "path": "src/ai/__tests__/cpuDecisionTraceRetention.test.js",
+            "entry_sha256": "628f4c0ef2e611e3115af6a8f24bdf0ab93022f2e0aab183be7f744729ea3125",
+            "identical": true
+          },
+          {
+            "path": "src/ai/qa/cpuDecisionTraceCore.js",
+            "entry_sha256": "8d7cf7d13d41aa7d0ccac5ee2e4456fa2775419064e105f82cf8cecdf1a358bf",
+            "identical": true
+          },
+          {
+            "path": "src/ui/App.jsx",
+            "entry_sha256": "a98ff00a44990ca35d9e9b830a942bb6db4caf580c5dbcf33391ec4e9a93cfb2",
+            "identical": true
+          },
+          {
+            "path": "src/ui/utils/__tests__/boundedDiagnosticBuffer.test.js",
+            "entry_sha256": "26bd792ffd016d3264897362310adba6c8b554feba78fd0c1f6022b5a8e5646d",
+            "identical": true
+          },
+          {
+            "path": "src/ui/utils/boundedDiagnosticBuffer.js",
+            "entry_sha256": "742edefdfc5686afa06632da5ab5d19b4cc12e8dbba710bb5e931f966127337b",
+            "identical": true
+          },
+          {
+            "path": "tests/e2e/helpers/mobilePerformanceProbe.ts",
+            "entry_sha256": "f919d6dc2d986c456820aef510f9963e3e63c3411bc8c9eb8cb3013675537b98",
+            "identical": true
+          },
+          {
+            "path": "tests/e2e/mobile-switch-performance.spec.ts",
+            "entry_sha256": "40081d2cd951d824933633bd6005129720b60e64b7804e305fa8de37315674b5",
+            "identical": true
+          }
+        ],
+        "bundle_coverage": "additional-bundle"
+      },
+      "archive_reference": "既存additional-D10-C456-relative-to-main-and-pr508.bundle",
+      "closure_impact": "PRキューからの除外のみ。branch/run/研究Issue/原本削除はしない。必要時reopen/保存headから別差分採用可。",
+      "qa_limit": "blob一致/restoreは機能の実機品質を証明しない。"
+    }
+  ],
+  "preservation": "preservation-verification.json",
+  "mutations": 0
+}

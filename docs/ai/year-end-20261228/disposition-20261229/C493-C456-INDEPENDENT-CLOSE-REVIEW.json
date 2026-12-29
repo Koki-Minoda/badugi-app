@@ -1,0 +1,98 @@
+{
+  "at_utc": "2026-12-29T00:15:06.533774+00:00",
+  "rows": [
+    {
+      "number": 493,
+      "head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "code_blob_checks": [
+        {
+          "path": "tests/e2e/hand-review.spec.ts",
+          "head_blob": "4663ac841ac6771332e527b7bdb8673b81f16164",
+          "main_blob": "4663ac841ac6771332e527b7bdb8673b81f16164",
+          "match": true
+        }
+      ],
+      "decision": "close supported after fresh head/dependency/closure receipt checks; preserve original evidence/branches, keep #417 open"
+    },
+    {
+      "number": 456,
+      "head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+      "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+      "code_blob_checks": [
+        {
+          "path": "src/ai/__tests__/cpuDecisionTraceRetention.test.js",
+          "head_blob": "b1736a38d8f8d2414c0f76f6583f75189ab9539d",
+          "main_blob": "b1736a38d8f8d2414c0f76f6583f75189ab9539d",
+          "match": true
+        },
+        {
+          "path": "src/ai/qa/cpuDecisionTraceCore.js",
+          "head_blob": "96cda8c5b8c9c4f0cfb8719735626f39fb3f7934",
+          "main_blob": "96cda8c5b8c9c4f0cfb8719735626f39fb3f7934",
+          "match": true
+        },
+        {
+          "path": "src/ui/utils/__tests__/boundedDiagnosticBuffer.test.js",
+          "head_blob": "2ce3ff93f03993ae9249aad3175f5d6fa234253a",
+          "main_blob": "2ce3ff93f03993ae9249aad3175f5d6fa234253a",
+          "match": true
+        },
+        {
+          "path": "src/ui/utils/boundedDiagnosticBuffer.js",
+          "head_blob": "25cdc6a3df53b2f7a15f1276e7bdcf4a435b84d6",
+          "main_blob": "25cdc6a3df53b2f7a15f1276e7bdcf4a435b84d6",
+          "match": true
+        }
+      ],
+      "decision": "close supported only for already-adopted runtime hunks plus preserved diagnostic runners/evidence; Issue417 remains open; root fresh head/dependencies before close"
+    }
+  ],
+  "additional_bundle_hash_verified": true,
+  "restoration_evidence_reviewed": {
+    "heads": 50,
+    "trees": 50,
+    "fsck": [
+      {
+        "scope": "all50-existing45-import",
+        "exit_code": 0,
+        "output_sha256": "995c5670c3ddd4c805b6bac4784149d1073fc65c04a035f595eecab80fd842d2"
+      },
+      {
+        "scope": "additional5-independent",
+        "exit_code": 0,
+        "output_sha256": "06fdaaf225ffe149e75b96496d4a0188c0827120b82d4adb675418e5f554e91e"
+      }
+    ],
+    "first_pass_observation": "restoration checks/fsck succeeded; final before-after source hash assertion failed while independent agents were active; no source-mutating commands were executed",
+    "second_pass_readonly_unchanged": true
+  },
+  "limits": [
+    "Existing ignored/uncommitted research assets and external datasets are not backed up",
+    "Bundle restoration does not certify current product quality",
+    "Old bundle baseline prerequisite is preserved current-main ancestry; no original source refs mutated",
+    "No network fetch and no evaluation/training run"
+  ],
+  "new_restore_or_fsck_by_QM": false,
+  "research_payload_read": false,
+  "mutation": 0,
+  "C456_App_hunks": [
+    {
+      "header": "@@ -31,6 +31,7 @@ import {",
+      "added_lines": [
+        "import { appendBoundedDiagnosticLog } from \"./utils/boundedDiagnosticBuffer.js\";"
+      ],
+      "all_added_lines_in_main": true
+    },
+    {
+      "header": "@@ -2957,15 +2958,15 @@ export default function App() {",
+      "added_lines": [
+        "      appendBoundedDiagnosticLog(consoleLogBuffer.current, formatConsoleEntry(\"LOG\", args));",
+        "      appendBoundedDiagnosticLog(consoleLogBuffer.current, formatConsoleEntry(\"WARN\", args));",
+        "      appendBoundedDiagnosticLog(consoleLogBuffer.current, formatConsoleEntry(\"ERROR\", args));"
+      ],
+      "all_added_lines_in_main": true
+    }
+  ],
+  "C456_App_limit": "App whole blob differs, but every proposed bounded-buffer import/call line is present in fixed main. No unadopted app product fix in those hunks."
+}

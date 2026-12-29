@@ -1,0 +1,52 @@
+{
+  "completed_at_utc": "2026-12-29T00:11:33.830466+00:00",
+  "scope": "50 committed PR heads/code history only; no checkpoint/teacher/holdout/score payload opened; blob identities verified via Git trees/fsck without reading payload",
+  "common_main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "heads_matched": 50,
+  "trees_matched": 50,
+  "additional_bundle": {
+    "file": "C493-E4-relative-to-current-main.bundle",
+    "bytes": 25068,
+    "sha256": "6aede6e4ad045d0cc04a4d0205c16d3997cc4b9be47a9a388c944ab7d6a9e9be",
+    "prs": [
+      493,
+      266,
+      281,
+      283,
+      284
+    ]
+  },
+  "old45_bundles": [
+    {
+      "file": "reused-pr508-relative-to-main.bundle",
+      "bytes": 218362,
+      "sha256": "fe9643dba1779fc38f904e27d8f169f2542483269e4cb99385a48e8ac00acdd4"
+    },
+    {
+      "file": "additional-D10-C456-relative-to-main-and-pr508.bundle",
+      "bytes": 362040,
+      "sha256": "a06ad3c8d133bb39af8802c9022dbae2f9d18296eed3bbedddf3d81be4cfb032"
+    }
+  ],
+  "fsck": [
+    {
+      "scope": "all50-existing45-import",
+      "exit_code": 0,
+      "output_sha256": "995c5670c3ddd4c805b6bac4784149d1073fc65c04a035f595eecab80fd842d2"
+    },
+    {
+      "scope": "additional5-independent",
+      "exit_code": 0,
+      "output_sha256": "06fdaaf225ffe149e75b96496d4a0188c0827120b82d4adb675418e5f554e91e"
+    }
+  ],
+  "first_pass_observation": "restoration checks/fsck succeeded; final before-after source hash assertion failed while independent agents were active; no source-mutating commands were executed",
+  "source_unchanged_second_pass": true,
+  "limits": [
+    "Existing ignored/uncommitted research assets and external datasets are not backed up",
+    "Bundle restoration does not certify current product quality",
+    "Old bundle baseline prerequisite is preserved current-main ancestry; no original source refs mutated",
+    "No network fetch and no evaluation/training run"
+  ],
+  "qualification": "Private raw bundles/restore directories stay in authorized Artifacts; immutable original PR branches/commits remain on GitHub. No source/branch/research-data deletion."
+}

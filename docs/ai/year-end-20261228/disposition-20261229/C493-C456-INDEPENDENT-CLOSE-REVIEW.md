@@ -1,0 +1,7 @@
+# C493/C456 独立close査定
+
+固定main cf1。493唯一のhand-review.spec blob一致を独立確認。456制御4files blob一致に加え、App whole blob非一致を理由に除外せず原2hunksを読んだ。bounded buffer importとLOG/WARN/ERRORのpush置換3行すべて現main35/2963/2967/2971行に存在し、Appの提案されたruntime修正も既採用。残りはmobile測定runner/config/probe/歴史的診断記録で新たな製品修理ではなく保存対象。
+
+復元担当receiptの50heads/trees一致、二つのisolated repo/fsck exit0、追加bundle hashを照合。QM自身の再restore/fsckではない。初回source before/after assertionは並行担当活動で不一致、readonly第二pass unchangedという原留保を消さない。ignored/uncommitted/external研究assetsをbackup済みとはしない。
+
+close技術根拠を支持。ただしrootがfreshhead不変・依存/後継・保存参照・理由commentを実行前後で照合する条件。branch/証拠削除0、Issue417は未解決でopen維持。physical scriptedという歴史ファイル名は実指QAやfreeze解消を認定しない。将来実機再現に必要なrunnerは保存head288dから再利用可能と417へリンクする。closeをモデル採用/QA PASS/統合件数へ計上しない。

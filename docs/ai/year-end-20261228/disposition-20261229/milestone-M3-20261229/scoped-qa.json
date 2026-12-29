@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "sourceSHA": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+  "sourceTree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455",
+  "public302": {
+    "observedUTC": "2026-12-29T17:01:32.066846+00:00",
+    "scope": "normal public M3 UI, same SHA",
+    "caseMatrix": {
+      "syntheticReadonlyTournamentMttDisplay": {
+        "cases": 15,
+        "variants": [
+          "NLH",
+          "Stud8",
+          "2-7 TD"
+        ],
+        "deviceLayoutProfiles": 5,
+        "actualMode": "tournament-mtt set by existing fixture",
+        "actualMTTRouteControllerStrategyProven": false
+      },
+      "cashNLHLiveRecordedHistory": {
+        "cases": 1
+      },
+      "cashNLHForcedSettlementAutoNext": {
+        "cases": 2
+      }
+    },
+    "result": {
+      "passed": 18,
+      "skip": 0,
+      "flaky": 0,
+      "unexpected": 0,
+      "retry": 0
+    },
+    "identityBeforeUTC": "2026-12-29T16:59:17.653Z",
+    "identityAfterUTC": "2026-12-29T17:00:13.352Z",
+    "releaseAndHTMLBothSHA": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+    "normalOwnQADeletionAndStaleToken401": 18,
+    "qmProofSHA256": "e4550ee1228619b5b94da92985afc7c8c2cc0e796573aeab844c2764d2d873f2"
+  },
+  "issue302FourDoneEvidence": [
+    {
+      "done": 1,
+      "scope": "desktop/mobile open-close, long/empty history",
+      "evidence": "same-tree component/source review plus M3 quality CI; public18 checks one-tap geometry/focus. Long/empty component regression is distinct from public long-scroll gesture.",
+      "proofs": [
+        "84c0af4885b82e586d8ceeab3a04feace97c69149ad715a3facb1ca499d76fc8",
+        "e54b87dc840c34ee3f9b054d672088f00d7e6f09359fbc192fb706d7faf63e33",
+        "e4550ee1228619b5b94da92985afc7c8c2cc0e796573aeab844c2764d2d873f2"
+      ]
+    },
+    {
+      "done": 2,
+      "scope": "Escape/focus trap/focus return and no extra action dispatch",
+      "evidence": "same-source component/layout contracts and public focus/escape/auto-next guard cases; readonly display is not live turn-change strategy.",
+      "proofs": [
+        "84c0af4885b82e586d8ceeab3a04feace97c69149ad715a3facb1ca499d76fc8",
+        "e4550ee1228619b5b94da92985afc7c8c2cc0e796573aeab844c2764d2d873f2"
+      ]
+    },
+    {
+      "done": 3,
+      "scope": "hand identity isolation and preserving action/amount dispatch",
+      "evidence": "reviewed tree58c, current component/layout identity guards, current history32 Vitest plus16 Node contract tests and public cash/auto-next observations.",
+      "proofs": [
+        "e5ba15327993835e934a8b455f53dc4f2b31f4b55297c3d497c7797db90bdce8",
+        "e54b87dc840c34ee3f9b054d672088f00d7e6f09359fbc192fb706d7faf63e33",
+        "e4550ee1228619b5b94da92985afc7c8c2cc0e796573aeab844c2764d2d873f2"
+      ]
+    },
+    {
+      "done": 4,
+      "scope": "component/layout/safety/lint/build/browser evidence attached to PR",
+      "evidence": "M3 CI17 independent QA plus aggregate plus deploy, release audit and scoped public18 independent acceptance.",
+      "proofs": [
+        "b54fc17585df483a35404c5b533bdd43f1ecc297682788f8f36113edd76319a2",
+        "b6249ad985c6eba653a2412fa41a60541f7906fa1e44a6a1036a4529f29bea46",
+        "e4550ee1228619b5b94da92985afc7c8c2cc0e796573aeab844c2764d2d873f2"
+      ]
+    }
+  ],
+  "local303": {
+    "observedUTC": "2026-12-29T16:54:56.506765+00:00",
+    "scope": "four separate isolated local natural-bust and rejoin regressions on M3, not public or continuous100",
+    "cases": [
+      {
+        "game": "PLO",
+        "deviceScope": "desktop Chromium",
+        "settledHandsBeforeBust": 23,
+        "buyIn": 500,
+        "settledStack": 0,
+        "cashOutNet": -500,
+        "newTableHandCount": 1,
+        "newTableStackRecorded": 500,
+        "newTableHeroActions": 4,
+        "result": "PASS_LIMITED_LOCAL_BANKROLL_REGRESSION"
+      },
+      {
+        "game": "2-7 SD",
+        "deviceScope": "Android-equivalent Chromium",
+        "settledHandsBeforeBust": 20,
+        "buyIn": 500,
+        "settledStack": 0,
+        "cashOutNet": -500,
+        "newTableHandCount": 1,
+        "newTableStackRecorded": 495,
+        "newTableHeroActions": 4,
+        "result": "PASS_LIMITED_LOCAL_BANKROLL_REGRESSION"
+      },
+      {
+        "game": "2-7 SD",
+        "deviceScope": "iPhone-equivalent WebKit",
+        "settledHandsBeforeBust": 20,
+        "buyIn": 500,
+        "settledStack": 0,
+        "cashOutNet": -500,
+        "newTableHandCount": 1,
+        "newTableStackRecorded": 495,
+        "newTableHeroActions": 4,
+        "result": "PASS_LIMITED_LOCAL_BANKROLL_REGRESSION"
+      },
+      {
+        "game": "2-7 SD",
+        "deviceScope": "desktop Chromium, different public unit seed",
+        "settledHandsBeforeBust": 17,
+        "buyIn": 500,
+        "settledStack": 0,
+        "cashOutNet": -500,
+        "newTableHandCount": 1,
+        "newTableStackRecorded": 495,
+        "newTableHeroActions": 4,
+        "result": "PASS_LIMITED_LOCAL_BANKROLL_REGRESSION"
+      }
+    ],
+    "newTableStackMeaning": "S01 recorded495 is after forced blinds from500; do not normalize all new-table observations to500",
+    "isolatedDBChecks": {
+      "databases": 4,
+      "tablesPerDatabase": 15,
+      "allRowsZero": true,
+      "integrity": "ok"
+    },
+    "qmObservedUTC": "2026-12-29T17:00:25.254622+00:00",
+    "qmResult": "ACCEPT_FOUR_SEPARATE_LOCAL_BANKROLL_REGRESSIONS_THIS_M3_ONLY",
+    "qmProofSHA256": "c8d3752210500477feb36213d5927e6bcb447f7c71200f57bdb2e930c494e726",
+    "resultProofSHA256": "0c1f658c283693f0820670b4ebb95298de78f951b2342687109c0d42e2345b30"
+  },
+  "coverageConsumerNegativeControls": {
+    "observedUTC": "2026-12-29T17:01:50.017Z",
+    "syntheticReports": 70,
+    "newGameRuns": 0,
+    "scope": "report-consumer validation only, not70 game passes",
+    "validSyntheticBaselineAndRestore": "PASS",
+    "expectedRejections": [
+      {
+        "input": "100hand report with43 Hero actions",
+        "result": "FAIL as expected",
+        "reason": "insufficient Hero action coverage"
+      },
+      {
+        "input": "actual short rejoin report relabeled continuous100",
+        "result": "FAIL as expected",
+        "reason": "coverage/continuity does not follow filename"
+      }
+    ],
+    "proofSHA256": "767ecf76fd2bd91415110eb4ea13ee7a3eb0c46b66fa9a6fe86d1b1e5bb47e53",
+    "independentFinalAcceptance": "pending_at17:06snapshot"
+  },
+  "offlineFailureContract13": {
+    "observedUTC": "2026-12-29T16:46:06.682511+00:00",
+    "assertionsPassed": 13,
+    "observedLifecycleOutcomes": {
+      "blocked": 9,
+      "incomplete": 1,
+      "PASS_SCOPED": 3
+    },
+    "scope": "offline fake transport/failure boundary verification only",
+    "realPublicFaultInjection": false,
+    "actualPostCrashAccountCleanupProven": false,
+    "hostPowerLossDurabilityProven": false,
+    "proofSHA256": "8cb4bbd104e6955f52466e4bfbf99a9726f52d69208afd0d2e4591f0bd721f8e",
+    "outcomeMeaning": "PASS_SCOPED3 includes DELETE response-loss or confirmation-GET transport cases that later succeed; not three necessarily fault-free normal paths."
+  },
+  "local302CleanupSeparateMetric": {
+    "scope": "earlier isolated local18 validation, not production DB audit",
+    "accountsDeletedAndMe401": 18,
+    "tablesObserved": 15,
+    "allRowsZero": true,
+    "integrity": "ok",
+    "immediateBackendPortFree": false,
+    "laterBothLocalPortsFreeUTC": "2026-12-29T16:28:41.201393+00:00",
+    "laterBothLocalPortsFree": true,
+    "originalFalsePreserved": true,
+    "sqliteCheckProofSHA256": "5b430f84ad8df5427a870606cf7e9cf22edb87c3510a4c11e7125921e00cdf79",
+    "laterCleanupProofSHA256": "85e982f50330c35ceda2284cbf6e2ae4a797eef396657ef25131c7651e951cd6"
+  },
+  "notCertified": [
+    "physical iPhone original freeze resolution",
+    "first-time testers",
+    "all-Core continuous100/long run",
+    "full visual redesign",
+    "Coach0of4/model strength/learning effect",
+    "parent v1 completion"
+  ]
+}

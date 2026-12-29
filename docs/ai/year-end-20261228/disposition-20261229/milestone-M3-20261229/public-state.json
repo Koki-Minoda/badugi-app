@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "milestone": "M3-20261229",
+  "source": {
+    "sha": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+    "tree": "58c72bd3470ce3e9af40cf4ea4e9781f4e758455"
+  },
+  "observations": {
+    "mainCI": {
+      "observedUTC": "2026-12-29T16:58:57.324074+00:00",
+      "event": "push",
+      "attempt": 1,
+      "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52552630944",
+      "terminalJobs": 19,
+      "independentQA": 17,
+      "aggregate": 1,
+      "deploy": 1,
+      "allTerminalSuccess": true,
+      "qmResult": "ACCEPT_THIS_M3_MAIN_CI_AND_DEPLOY_ONLY",
+      "qmProofSHA256": "b54fc17585df483a35404c5b533bdd43f1ecc297682788f8f36113edd76319a2",
+      "qualitySuiteObserved": {
+        "passed": 3048,
+        "knownSkip": 1,
+        "scope": "quality job only; not a sum across suites"
+      }
+    },
+    "backup": {
+      "observedUTC": "2026-12-29T16:51:20.638257+00:00",
+      "sourceSHA": "9d6053b04220d2755ed8e3c204c9d9558df94b94",
+      "targetSHA": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "result": "PASS",
+      "scope": "backup verification; no new restore test claim"
+    },
+    "releaseAudit": {
+      "observedUTC": "2026-12-29T16:56:21.077Z",
+      "publishedSHA": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "HTTPRequests": 43,
+      "imageAssets": 20,
+      "result": "PASS",
+      "health": {
+        "status": "ok",
+        "db": "ok"
+      },
+      "proofSHA256": "b6249ad985c6eba653a2412fa41a60541f7906fa1e44a6a1036a4529f29bea46"
+    },
+    "publicUI": {
+      "startedUTC": "2026-12-29T16:59:16.907554+00:00",
+      "endedUTC": "2026-12-29T17:00:13.462896+00:00",
+      "passed": 18,
+      "skip": 0,
+      "flaky": 0,
+      "unexpected": 0,
+      "testRetry": 0,
+      "ownQAAccountsDeletionAndMe401": 18,
+      "serversStarted": 0,
+      "sourceSHA": "e78fc3fb0c2dab01dc848ca5aa00c90fa0fb1040",
+      "qmObservedUTC": "2026-12-29T17:01:32.066846+00:00",
+      "qmResult": "ACCEPT_302_PUBLIC18_THIS_M3_NORMAL_PATH_RUN_ONLY",
+      "qmProofSHA256": "e4550ee1228619b5b94da92985afc7c8c2cc0e796573aeab844c2764d2d873f2"
+    }
+  },
+  "PRCohorts": {
+    "observedUTC": "2026-12-29T17:07:34Z",
+    "precision": "second",
+    "originalCohort": {
+      "total": 65,
+      "merged": 6,
+      "closedUnmerged": 59,
+      "unclassified": 0
+    },
+    "newNecessaryWork": {
+      "PR": 682,
+      "open": 1,
+      "candidateSHA": "0a8448e0ad746e0c7560f6b1e0829d5d308523e8",
+      "candidateTree": "b7055ad87154ca81504bfc017e48a19d0bcfa918",
+      "state": "HOLD",
+      "CI": "incomplete_at_snapshot",
+      "targetedReplay4": "not_run",
+      "designReview": "new_material_review_pending",
+      "url": "https://github.com/Koki-Minoda/badugi-app/pull/682",
+      "ciURL": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52557618856",
+      "snapshotScope": "Status as of17:07:34UTC only; later CI and validation outcomes are not included."
+    },
+    "cohortRowsCovered": 65,
+    "cohortRowsMissing": 0,
+    "snapshotProofSHA256": "d49dd6c50e8f80f0d36a8d3ed8ff89edc5d74c4fda55e897afbeb7a724a9e932",
+    "qualification": "PR base fields are PR records, not an independent current-main reference. M3 main/public identity is evidenced separately."
+  },
+  "issueStates": {
+    "302": {
+      "state": "closed_completed",
+      "fourDoneChecked": true,
+      "reportedUTC": "2026-12-29 around17:06 UTC",
+      "observationKind": "execution-owner report, no new API retrieval for projection",
+      "sourceCommentURL": "https://github.com/Koki-Minoda/badugi-app/pull/304#issuecomment-8193330016"
+    },
+    "303": {
+      "state": "open",
+      "asOf": "execution-owner17:06report",
+      "remaining": "independent coverage-consumer review and separate close decision",
+      "laterUpdate": {
+        "reportedUTC": "2026-12-29T17:16:23Z",
+        "state": "closed_completed",
+        "threeDoneChecked": true,
+        "status": "done",
+        "freshGETMatched": "execution-owner report",
+        "scope": "limited303 child scope complete; parent294 long QA incomplete",
+        "historical17_06OpenRetained": true
+      }
+    },
+    "123": {
+      "state": "incomplete",
+      "scope": "parent v1 Gates remain"
+    },
+    "417": {
+      "state": "unverified",
+      "scope": "physical finger/original freeze"
+    },
+    "295": {
+      "formalCoachCertifiedCandidates": 0,
+      "candidateCount": 4
+    }
+  },
+  "limits": [
+    "Normal-path M3 public UI evidence only; synthetic MTT display is not live MTT gameplay",
+    "Device emulation is not physical finger verification",
+    "No all-Core long-run, Coach certification, model adoption, learning-effect or v1 GO claim",
+    "No future scheduled-run guarantee"
+  ]
+}

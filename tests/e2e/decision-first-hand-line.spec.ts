@@ -91,9 +91,12 @@ for (const mobile of [false, true]) test(`open hand line blocks auto-next on ${m
   await page.getByTestId('current-hand-history-open').click();
   const sheet = page.getByTestId('current-hand-history');
   await expect(sheet).toBeVisible();
+  await expect(sheet.locator('li')).not.toHaveCount(0);
+  const firstRecordedAction = await sheet.locator('li').first().innerText();
   await invokeE2E(page, 'resolveHandNow');
   const result = page.getByTestId('hand-result-overlay');
   await expect(result).toBeVisible();
+  await expect(sheet.locator('li').first()).toHaveText(firstRecordedAction);
   const handId = await result.getAttribute('data-hand-id');
   expect(handId).toBeTruthy();
   const autoNext = page.getByTestId('hand-result-auto-next');

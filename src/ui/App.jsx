@@ -14163,7 +14163,6 @@ export default function App() {
         event?.type === "DRAW_ACTION" ||
         event?.type === "PHASE_TRANSITION",
     )
-    .slice(-5)
     .map((event) => {
       if (event.type === "PHASE_TRANSITION") {
         return {
@@ -14196,6 +14195,7 @@ export default function App() {
       };
     });
   const actionPanelInfo = {
+    handId: handIdRef.current,
     currentBet: Math.max(0, Number(controlsCurrentBet) || 0),
     heroBet: heroBetThisRound,
     toCall: heroToCall,

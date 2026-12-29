@@ -14,6 +14,13 @@ function sampleStdev(values = []) {
   return Math.sqrt(variance);
 }
 
+function observedStackAmount(value) {
+  if (typeof value !== "number" && typeof value !== "string") return null;
+  if (typeof value === "string" && !value.trim()) return null;
+  const amount = Number(value);
+  return Number.isFinite(amount) ? amount : null;
+}
+
 function buildOutcomeMap(handHistory) {
   const legacySeats = handHistory?.legacyRecord?.seats;
   const canonicalSeats = handHistory?.seats;
@@ -22,11 +29,12 @@ function buildOutcomeMap(handHistory) {
   if (!Array.isArray(sourceSeats)) return map;
   sourceSeats.forEach((seatEntry, idx) => {
     const seat = Number.isInteger(seatEntry?.seat) ? seatEntry.seat : idx;
-    const startStack = Number(
-      seatEntry?.startStack ?? seatEntry?.initialStack ?? seatEntry?.stack ?? null,
+    // A single snapshot does not establish both endpoints of an observed delta.
+    const startStack = observedStackAmount(
+      seatEntry?.startStack ?? seatEntry?.initialStack,
     );
-    const endStack = Number(
-      seatEntry?.endStack ?? seatEntry?.finalStack ?? seatEntry?.stack ?? null,
+    const endStack = observedStackAmount(
+      seatEntry?.endStack ?? seatEntry?.finalStack,
     );
     if (Number.isFinite(startStack) && Number.isFinite(endStack)) {
       map.set(seat, endStack - startStack);

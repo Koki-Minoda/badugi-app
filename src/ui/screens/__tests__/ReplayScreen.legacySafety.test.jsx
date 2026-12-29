@@ -115,6 +115,22 @@ test('reads the fresh buffer with the same target when an idle build begins',()=
  buffer=[n,d,alias];act(()=>callbacks.at(-1)());
  expect(buildTrainingIndex.mock.calls.at(-1)[0]).toEqual([n,alias]);
 });
+test('withholds missing observed endpoints without using foreign outcomes in a real replay',async()=>{
+ await connectRealEstimator();
+ const n=observedHand('nlh','missing-observed-end','call',90),p=observedHand('plo','foreign-outcome','raise',150);
+ n.seats.forEach(seat=>{delete seat.finalStack;});
+ setHandHistoryAccessors({readCurrent:()=>n,readBuffer:()=>[n,p],findById:()=>n});
+ render(<ReplayScreen initialHandSnapshot={n}/>);
+ await waitFor(()=>expect(buildTrainingIndex).toHaveBeenCalled());
+ fireEvent.click(screen.getByTestId('replay-event-row-1'));
+ fireEvent.click(screen.getByRole('button',{name:'Show Analysis'}));
+ expect(await screen.findByText('Insufficient confidence.')).toBeTruthy();
+ expect(buildTrainingIndex.mock.results.at(-1).value.metadata).toMatchObject({totalHands:1,usableHands:0,sampleCount:0});
+ expect(estimateEvForAction.mock.results.length).toBeGreaterThan(0);
+ expect(estimateEvForAction.mock.results.every(result=>result.value.ev===null&&result.value.n===0)).toBe(true);
+ expect(screen.queryByText(/^EV [+-]/)).toBeNull();
+ expect(screen.getByTestId('hand-replay-screen')).toBeTruthy();
+});
 test('reuses the target cache when only a foreign history changes before refresh',()=>{
  const callbacks=[];window.requestIdleCallback=vi.fn(fn=>{callbacks.push(fn);return callbacks.length});window.cancelIdleCallback=vi.fn();
  const n=hand({variantId:'nlh',handId:'n'});let buffer=[n,hand({variantId:'plo',handId:'p-before'})];

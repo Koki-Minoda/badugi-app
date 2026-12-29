@@ -1,0 +1,85 @@
+{
+  "files": [
+    {
+      "path": "production-lock-max/VALIDATION-PATH-REVIEW.md",
+      "bytes": 3351,
+      "sha256": "dd5d407c498cb06e4befaec76dd8ccf2be1f7867acbad250f067311313e78ad5"
+    },
+    {
+      "path": "production-lock-max/QM-REVIEW.md",
+      "bytes": 7066,
+      "sha256": "b84dd54a565d9733eda5ada1f708c04c7041d22ba0a04e9637f1ea6d18daa4c9"
+    },
+    {
+      "path": "production-lock-max/candidate.json",
+      "bytes": 1713,
+      "sha256": "a1d0d9b09e262f0df64aeb85433272d3dfe7336e277189b6e4218eff98573495"
+    },
+    {
+      "path": "production-lock-max/blob-map.json",
+      "bytes": 564,
+      "sha256": "c9c502433a3719c6ab02262fd03be0b301b34a20719040b8a8131b23afc9b0de"
+    },
+    {
+      "path": "production-lock-max/provider-review.md",
+      "bytes": 6680,
+      "sha256": "8fc92e793b7b2040ea797e9996ddf3ef0460668ae8a30c39dc039bc02842b7df"
+    },
+    {
+      "path": "production-lock-max/local-checks.json",
+      "bytes": 7796,
+      "sha256": "33c99dc4ad4df40a543a84ad6e240c05aae5a1714817764d6353051e2d36a1ad"
+    },
+    {
+      "path": "production-lock-max/ROOT-PUBLICATION-REPRESENTATIONS.json",
+      "bytes": 182,
+      "sha256": "f14e9bb8d27c2646386ec9bf5b2239f6f6166b2e8a07cde316cea17a5300c989"
+    },
+    {
+      "path": "production-lock-max/provider-receipt.json",
+      "bytes": 936,
+      "sha256": "f082f1ed13dcb1fa19b9485477dd8f4720594c4d15d29f119f0d4eda664422f5"
+    },
+    {
+      "path": "production-lock-max/publication-hashes.json",
+      "bytes": 601,
+      "sha256": "dac6006ff92782100e357ff68b4e3af036b1b8899a15773eefa0d5ddfb36c4e2"
+    },
+    {
+      "path": "production-lock-max/LOCAL-REPORT.md",
+      "bytes": 5842,
+      "sha256": "bf7d44c0bf095c0e39773faef7f6bb53d7b826419575a009c4c7bc8ed3c213eb"
+    },
+    {
+      "path": "review-only-source-publication.json",
+      "bytes": 1101,
+      "sha256": "4c39229f88484df022ab0acbaf02f64c5c3f66f38120e11dcfc6ae2a4a6c48c4"
+    },
+    {
+      "path": "HISTORY-REPLAY-DESIGN-REVIEW.md",
+      "bytes": 3515,
+      "sha256": "f3002bc96aefe0f63c5d92c9b1c8952241fddc7353832fc489e8c772ea75d4b2"
+    },
+    {
+      "path": "NEXT-ADOPTION-PLAN.md",
+      "bytes": 2816,
+      "sha256": "dbb5e1044f5b444ee46758ad18a7f53b724250cf97f04ef9ac008b173e630fdd"
+    },
+    {
+      "path": "cmo-cf1/DELIVERY-MANIFEST.json",
+      "bytes": 427,
+      "sha256": "c1aee0f52a7e59a9092f3f98486b1204e94fb7f996cf2a31edde51db2fce8e68"
+    },
+    {
+      "path": "cmo-cf1/CURRENT-CLAIMS-RECEIPT.json",
+      "bytes": 3076,
+      "sha256": "24b682777ebb4f4048ce9e85a68d7d725fea9c07851fc3132a10563420b8f243"
+    },
+    {
+      "path": "cmo-cf1/507-CF1-CLAIM-ADDENDUM.md",
+      "bytes": 3278,
+      "sha256": "cb4df53a0deed6fd39a270660ce7e737865dc604faced3c39c4ef1f87cdada21"
+    }
+  ],
+  "qualification": "Candidate/evidence only. Does not claim remote CI, deployment or production settings approval."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "worktree": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-history-consistency-20261229",
+    "branch": "codex/mgx-history-consistency-20261229",
+    "head": "46d662015e57eb8a4611919bdddcc2f2066cf60c",
+    "remote_verified": true,
+    "review_only": true,
+    "PR_created": false,
+    "main_merged": false,
+    "production_settings_changed": false
+  },
+  {
+    "worktree": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-replay-safety-20261229",
+    "branch": "codex/mgx-replay-safety-20261229",
+    "head": "c6fa0091450772c74137acc80ae8206a54a63ad7",
+    "remote_verified": true,
+    "review_only": true,
+    "PR_created": false,
+    "main_merged": false,
+    "production_settings_changed": false
+  },
+  {
+    "worktree": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-production-lock-review-20261229",
+    "branch": "codex/mgx-production-lock-review-20261229",
+    "head": "2e5f34bbbdb275e2bb5b2272bbbc41c36382ff74",
+    "remote_verified": true,
+    "review_only": true,
+    "PR_created": false,
+    "main_merged": false,
+    "production_settings_changed": false
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-12-29T00:52:11.987210+00:00",
+  "files": {
+    "CURRENT-CLAIMS-RECEIPT.json": {
+      "bytes": 3076,
+      "sha256": "24b682777ebb4f4048ce9e85a68d7d725fea9c07851fc3132a10563420b8f243"
+    },
+    "507-CF1-CLAIM-ADDENDUM.md": {
+      "bytes": 3278,
+      "sha256": "cb4df53a0deed6fd39a270660ce7e737865dc604faced3c39c4ef1f87cdada21"
+    }
+  },
+  "source_document_changed": false,
+  "gh_mutations": 0
+}

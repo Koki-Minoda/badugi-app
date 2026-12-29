@@ -1,0 +1,16 @@
+{
+  "head": "2e5f34bbbdb275e2bb5b2272bbbc41c36382ff74",
+  "original": {
+    "file": "provider-review.md",
+    "bytes": 6680,
+    "sha256": "8fc92e793b7b2040ea797e9996ddf3ef0460668ae8a30c39dc039bc02842b7df",
+    "transform": "raw result UTF8 plus one LF; trailing spaces retained"
+  },
+  "normalized": {
+    "file": "provider-review.normalized.md",
+    "bytes": 6680,
+    "sha256": "8fc92e793b7b2040ea797e9996ddf3ef0460668ae8a30c39dc039bc02842b7df",
+    "transform": "original UTF8 splitlines; remove trailing SPACE/TAB from eachline; join LF and append one LF"
+  },
+  "raw_private_published": false
+}

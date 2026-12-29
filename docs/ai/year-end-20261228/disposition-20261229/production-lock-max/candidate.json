@@ -1,0 +1,40 @@
+{
+  "recordedAt": "2026-12-29T00:50:31.003151+00:00",
+  "head": "2e5f34bbbdb275e2bb5b2272bbbc41c36382ff74",
+  "base": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "parent": "132940cb34f022e8b404b1f8234fc5f85c1c9803",
+  "tree": "62e8d182e06714e99ba87f12b9c8a7913bad80db",
+  "worktree": "/Users/koki/Documents/Codex/Worktrees/badugi-app/mgx-production-lock-review-20261229",
+  "trackedStatus": "",
+  "files": [
+    {
+      "path": ".github/workflows/deploy-mgx-prod-01.yml",
+      "blob": "071a3d36b3ba2e66ec19776ae90ca6d8f73b3970",
+      "sha256": "089f33d19b9b849585659ff07166db6846eda20ba8297b47fe4911e058ccd5f5"
+    },
+    {
+      "path": ".github/workflows/production-live-nightly.yml",
+      "blob": "9225b93d8b6ef749b6e7f9b72bd78d28723b168e",
+      "sha256": "c5c29eb3887f44156c16230a5a9ee68218437b875671aeeda528b951c355bb2b"
+    },
+    {
+      "path": "scripts/deploy/production-concurrency.test.mjs",
+      "blob": "d735f748ee6279ad6bbe04de643588c878477392",
+      "sha256": "45a05bf878a618b37d61cc51ed3e9ac709de5351ddfa1e9cfbe9ee3c2371d9e2"
+    },
+    {
+      "path": "scripts/deploy/test-mgx-prod-01-static.sh",
+      "blob": "ed9f1589f18e7999b78276ef6aea729be28cd23f",
+      "sha256": "510517d709b5ae8a9b990a632ab26a777821769808d63f98e71529377da1e23c"
+    }
+  ],
+  "baselineTestsSameBlob": {
+    "priorSnapshotSHA256": "45a05bf878a618b37d61cc51ed3e9ac709de5351ddfa1e9cfbe9ee3c2371d9e2",
+    "currentSHA256": "45a05bf878a618b37d61cc51ed3e9ac709de5351ddfa1e9cfbe9ee3c2371d9e2",
+    "same": true
+  },
+  "remoteMutations": 0,
+  "productionOperations": 0,
+  "newValidatorOrIgnoreChanges": 0,
+  "status": "local candidate; actionlint diagnostic FAIL retained; actualGitHubsyntax and full18 remain pending"
+}

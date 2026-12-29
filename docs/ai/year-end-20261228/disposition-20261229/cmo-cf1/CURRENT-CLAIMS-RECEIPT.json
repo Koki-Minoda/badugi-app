@@ -1,0 +1,80 @@
+{
+  "observed_at_utc": "2026-12-29T00:52:11.986780+00:00",
+  "public_url": "https://mgx-poker.com/release.json",
+  "public_release": {
+    "commit": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+    "buildTime": "2026-12-28T15:22:32.043Z",
+    "appVersion": "0.0.0"
+  },
+  "public_headers": {
+    "Date": "Tue, 29 Dec 2026 00:52:11 GMT",
+    "ETag": "\"6b327ec1-72\"",
+    "Last-Modified": "Mon, 28 Dec 2026 15:22:41 GMT",
+    "Content-Type": "application/json"
+  },
+  "response_sha256": "77292bdda5dec0d895f22ec2314d4d4d2f9455dd3de1718277ca4cc1a93e5177",
+  "source_document": "mgx-customer-validation-507.md",
+  "source_document_sha256": "2b922a12606eda09aa485599f175d223158968333111a20b291988e0940a5e02",
+  "baseline_public_sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+  "current_public_sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "claims": [
+    {
+      "pr": 681,
+      "category": "公開SHA内実装＋公開identity確認",
+      "scope": "dev parser dependency maintenance; mode button hover geometry fix",
+      "customer_claim": "モード選択ボタンのhoverによる幾何変形を除いた修正を含む公開版",
+      "limits": "タッチ全般や物理iPhone417解消の認定ではない。全依存安全性も保証しない。"
+    },
+    {
+      "pr": 430,
+      "category": "公開SHA内実装＋公開identity確認",
+      "scope": "MTT CPU wait180ms; Cash450ms/board380ms unchanged",
+      "customer_claim": "ローカルMTTのCPU自動操作待機設定を180msへ短縮",
+      "limits": "画面応答全体や端末上の所要時間/可読性/学習効果は未測定。"
+    },
+    {
+      "pr": 502,
+      "category": "研究/統合準備sourceのみ・runtime未接続",
+      "scope": "four Python files isolated MTT contract scaffold",
+      "customer_claim": "顧客向けAI強度・正式MTT専門モデル機能の追加claimには使わない",
+      "limits": "正式モデル採用0、producer/controller/強度未認定。"
+    }
+  ],
+  "unpublished_candidates": [
+    {
+      "head": "24f",
+      "scope": "PR357 rank optimization/controller correction",
+      "state": "candidate PR CI/review pending; publiccf1へ計上しない"
+    },
+    {
+      "head": "46d",
+      "scope": "history candidate",
+      "state": "unpublished, full SHA/採用後公開状態は再確認"
+    },
+    {
+      "head": "c6fa",
+      "scope": "replay candidate",
+      "state": "unpublished, full SHA/採用後公開状態は再確認"
+    }
+  ],
+  "prohibited_claims": [
+    "physical iPhone417 resolved",
+    "stronger AI",
+    "certified Coach",
+    "proven learning gain",
+    "sales/revenue evidence"
+  ],
+  "actions_performed": [
+    "existing507 document read and hashed",
+    "current publicrelease GET",
+    "current publicsource static timing/mode-button diff checked",
+    "limited claim/test-observation addendum created"
+  ],
+  "actions_not_performed": [
+    "customer contact/test",
+    "price decision",
+    "new research/evaluation data use",
+    "screenshots/browser automated play",
+    "GitHub/source mutation"
+  ]
+}

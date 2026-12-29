@@ -123,10 +123,11 @@ function legacyReplayVariant(hand) {
   const variants = labels.map(value => normalizeAppVariantId(value, null));
   return variants.length && variants.every(value => value && value === variants[0]) ? variants[0] : null;
 }
-function legacyIndexHands(buffer) {
+function legacyIndexHands(buffer, targetVariant) {
+  if (!targetVariant || targetVariant === "badugi") return [];
   return (Array.isArray(buffer) ? buffer : []).filter(hand => {
     const variant = legacyReplayVariant(hand);
-    return variant && variant !== "badugi";
+    return variant === targetVariant;
   });
 }
 
@@ -511,7 +512,7 @@ export default function ReplayScreen({
       return undefined;
     }
     let cancelled = false;
-    const buffer = legacyIndexHands(getHandHistoryBufferSnapshot());
+    const buffer = legacyIndexHands(getHandHistoryBufferSnapshot(), legacyVariant);
     const bufferKey = `${legacyVariant}:${buildBufferKey(buffer)}`;
     const cached = trainingCacheRef.current;
     if (cached.key === bufferKey && cached.index) {
@@ -521,7 +522,7 @@ export default function ReplayScreen({
     setTrainingState((prev) => ({ ...prev, status: "building" }));
     const runBuild = () => {
       if (cancelled) return;
-      const snapshot = legacyIndexHands(getHandHistoryBufferSnapshot());
+      const snapshot = legacyIndexHands(getHandHistoryBufferSnapshot(), legacyVariant);
       const key = `${legacyVariant}:${buildBufferKey(snapshot)}`;
       const built = buildTrainingIndex(snapshot);
       if (cancelled) return;

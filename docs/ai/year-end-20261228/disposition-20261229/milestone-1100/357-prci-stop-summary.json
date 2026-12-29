@@ -1,0 +1,2168 @@
+{
+  "observedAt": "2026-12-29T01:57:13.423691+00:00",
+  "run": {
+    "id": 52418434722,
+    "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 1,
+    "path": ".github/workflows/deploy-mgx-prod-01.yml",
+    "created_at": "2026-12-29T00:37:49Z",
+    "updated_at": "2026-12-29T01:56:50Z",
+    "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722"
+  },
+  "expectedHead": "24f512877d8365de01f559d955edf7defed9dc52",
+  "expectedEvent": "pull_request",
+  "expectedQaCount": 18,
+  "expectedDeployCount": 1,
+  "expectedPrDeploy": "skipped",
+  "qaCounts": {
+    "success": 18
+  },
+  "qaSeen": 18,
+  "qaAllSuccessful": true,
+  "deploy": [
+    {
+      "id": 162183944947,
+      "name": "deploy",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "skipped",
+      "started_at": "2026-12-29T01:56:50Z",
+      "completed_at": "2026-12-29T01:56:49Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162183944947",
+      "steps": []
+    }
+  ],
+  "missingExpectedQaNames": [],
+  "jobs": [
+    {
+      "id": 162148345848,
+      "name": "tournament-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:48Z",
+      "completed_at": "2026-12-29T01:03:36Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148345848",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:50Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:52Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:52Z",
+          "completed_at": "2026-12-29T00:38:54Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:54Z",
+          "completed_at": "2026-12-29T00:38:56Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:38:56Z",
+          "completed_at": "2026-12-29T00:39:00Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:39:00Z",
+          "completed_at": "2026-12-29T00:39:12Z"
+        },
+        {
+          "name": "Run npm run test:tournament:resume",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:12Z",
+          "completed_at": "2026-12-29T00:39:13Z"
+        },
+        {
+          "name": "Run npm run test:tournament:review",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:39:13Z",
+          "completed_at": "2026-12-29T00:39:16Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:39:16Z",
+          "completed_at": "2026-12-29T00:39:39Z"
+        },
+        {
+          "name": "Run bash scripts/ci/run-with-backend.sh npm run test:tournament:pr-e2e",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-29T00:39:39Z",
+          "completed_at": "2026-12-29T01:03:32Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v7",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-29T01:03:32Z",
+          "completed_at": "2026-12-29T01:03:33Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-29T01:03:33Z",
+          "completed_at": "2026-12-29T01:03:34Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-29T01:03:34Z",
+          "completed_at": "2026-12-29T01:03:34Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-29T01:03:34Z",
+          "completed_at": "2026-12-29T01:03:34Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-29T01:03:34Z",
+          "completed_at": "2026-12-29T01:03:34Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346170,
+      "name": "history-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:49Z",
+      "completed_at": "2026-12-29T00:42:12Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346170",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:52Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:52Z",
+          "completed_at": "2026-12-29T00:38:56Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:56Z",
+          "completed_at": "2026-12-29T00:39:02Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:39:02Z",
+          "completed_at": "2026-12-29T00:39:07Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:39:07Z",
+          "completed_at": "2026-12-29T00:39:11Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:39:11Z",
+          "completed_at": "2026-12-29T00:39:22Z"
+        },
+        {
+          "name": "Run npm run test:history:contract",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:22Z",
+          "completed_at": "2026-12-29T00:39:23Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:39:23Z",
+          "completed_at": "2026-12-29T00:39:53Z"
+        },
+        {
+          "name": "Exact cash and cross-variant history replay",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:39:53Z",
+          "completed_at": "2026-12-29T00:42:08Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-29T00:42:08Z",
+          "completed_at": "2026-12-29T00:42:08Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-29T00:42:08Z",
+          "completed_at": "2026-12-29T00:42:08Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-29T00:42:08Z",
+          "completed_at": "2026-12-29T00:42:08Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-29T00:42:08Z",
+          "completed_at": "2026-12-29T00:42:08Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346172,
+      "name": "dramaha-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:49Z",
+      "completed_at": "2026-12-29T01:16:50Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346172",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:50Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:52Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:52Z",
+          "completed_at": "2026-12-29T00:38:53Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:53Z",
+          "completed_at": "2026-12-29T00:38:55Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:38:55Z",
+          "completed_at": "2026-12-29T00:38:58Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:38:58Z",
+          "completed_at": "2026-12-29T00:39:10Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:10Z",
+          "completed_at": "2026-12-29T00:39:54Z"
+        },
+        {
+          "name": "Run bash scripts/ci/run-with-backend.sh npm run test:qm:dramaha-release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:39:54Z",
+          "completed_at": "2026-12-29T01:16:47Z"
+        },
+        {
+          "name": "Upload Dramaha release evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T01:16:47Z",
+          "completed_at": "2026-12-29T01:16:48Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-29T01:16:48Z",
+          "completed_at": "2026-12-29T01:16:48Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-29T01:16:48Z",
+          "completed_at": "2026-12-29T01:16:48Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-29T01:16:48Z",
+          "completed_at": "2026-12-29T01:16:48Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-29T01:16:48Z",
+          "completed_at": "2026-12-29T01:16:48Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346197,
+      "name": "learning-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:49Z",
+      "completed_at": "2026-12-29T00:51:29Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346197",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:51Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:51Z",
+          "completed_at": "2026-12-29T00:38:56Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:56Z",
+          "completed_at": "2026-12-29T00:39:01Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps --no-audit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:39:01Z",
+          "completed_at": "2026-12-29T00:39:04Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:39:04Z",
+          "completed_at": "2026-12-29T00:39:47Z"
+        },
+        {
+          "name": "Build learning QA with explicit evaluation logging",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:39:47Z",
+          "completed_at": "2026-12-29T00:39:53Z"
+        },
+        {
+          "name": "Run npx playwright test --config playwright.learning.config.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:53Z",
+          "completed_at": "2026-12-29T00:51:23Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v7",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:51:23Z",
+          "completed_at": "2026-12-29T00:51:26Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-29T00:51:26Z",
+          "completed_at": "2026-12-29T00:51:26Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-29T00:51:26Z",
+          "completed_at": "2026-12-29T00:51:26Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-29T00:51:26Z",
+          "completed_at": "2026-12-29T00:51:26Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346205,
+      "name": "chinese-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:48Z",
+      "completed_at": "2026-12-29T00:41:42Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346205",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:50Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:52Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:52Z",
+          "completed_at": "2026-12-29T00:38:53Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:53Z",
+          "completed_at": "2026-12-29T00:38:55Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:38:55Z",
+          "completed_at": "2026-12-29T00:38:57Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:38:57Z",
+          "completed_at": "2026-12-29T00:39:05Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:05Z",
+          "completed_at": "2026-12-29T00:39:51Z"
+        },
+        {
+          "name": "Run bash scripts/ci/run-with-backend.sh npm run test:qm:chinese-release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:39:51Z",
+          "completed_at": "2026-12-29T00:41:38Z"
+        },
+        {
+          "name": "Upload Classic Chinese Poker release evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:41:38Z",
+          "completed_at": "2026-12-29T00:41:39Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-29T00:41:39Z",
+          "completed_at": "2026-12-29T00:41:39Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-29T00:41:39Z",
+          "completed_at": "2026-12-29T00:41:39Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-29T00:41:39Z",
+          "completed_at": "2026-12-29T00:41:39Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-29T00:41:39Z",
+          "completed_at": "2026-12-29T00:41:39Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346217,
+      "name": "core5-device-qa (desktop)",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:48Z",
+      "completed_at": "2026-12-29T01:56:29Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346217",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:50Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:52Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:52Z",
+          "completed_at": "2026-12-29T00:38:53Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:53Z",
+          "completed_at": "2026-12-29T00:38:54Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:38:54Z",
+          "completed_at": "2026-12-29T00:38:59Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:38:59Z",
+          "completed_at": "2026-12-29T00:39:11Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:11Z",
+          "completed_at": "2026-12-29T00:39:35Z"
+        },
+        {
+          "name": "Run bash scripts/ci/run-with-backend.sh npm run test:core5:pr-e2e",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:39:35Z",
+          "completed_at": "2026-12-29T00:45:47Z"
+        },
+        {
+          "name": "All public cash games - 10 hands on desktop",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:45:47Z",
+          "completed_at": "2026-12-29T01:56:25Z"
+        },
+        {
+          "name": "Upload public cash QM evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-29T01:56:25Z",
+          "completed_at": "2026-12-29T01:56:26Z"
+        },
+        {
+          "name": "Upload lifecycle and browser debug evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-29T01:56:26Z",
+          "completed_at": "2026-12-29T01:56:27Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-29T01:56:27Z",
+          "completed_at": "2026-12-29T01:56:27Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-29T01:56:27Z",
+          "completed_at": "2026-12-29T01:56:27Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-29T01:56:27Z",
+          "completed_at": "2026-12-29T01:56:27Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-29T01:56:27Z",
+          "completed_at": "2026-12-29T01:56:27Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346218,
+      "name": "backend",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:52Z",
+      "completed_at": "2026-12-29T00:39:39Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346218",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:53Z",
+          "completed_at": "2026-12-29T00:38:54Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:54Z",
+          "completed_at": "2026-12-29T00:38:56Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:56Z",
+          "completed_at": "2026-12-29T00:38:59Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:59Z",
+          "completed_at": "2026-12-29T00:39:09Z"
+        },
+        {
+          "name": "Verify Alembic clean install and backend contracts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:39:09Z",
+          "completed_at": "2026-12-29T00:39:37Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:39:37Z",
+          "completed_at": "2026-12-29T00:39:37Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-29T00:39:37Z",
+          "completed_at": "2026-12-29T00:39:37Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-29T00:39:37Z",
+          "completed_at": "2026-12-29T00:39:37Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346250,
+      "name": "core5-device-qa (android)",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:49Z",
+      "completed_at": "2026-12-29T01:43:58Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346250",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:50Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:52Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:52Z",
+          "completed_at": "2026-12-29T00:38:54Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:54Z",
+          "completed_at": "2026-12-29T00:38:57Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:38:57Z",
+          "completed_at": "2026-12-29T00:38:59Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:38:59Z",
+          "completed_at": "2026-12-29T00:39:06Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:06Z",
+          "completed_at": "2026-12-29T00:39:21Z"
+        },
+        {
+          "name": "Run bash scripts/ci/run-with-backend.sh npm run test:core5:pr-e2e",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:39:21Z",
+          "completed_at": "2026-12-29T00:43:16Z"
+        },
+        {
+          "name": "All public cash games - 10 hands on android",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:43:16Z",
+          "completed_at": "2026-12-29T01:43:52Z"
+        },
+        {
+          "name": "Upload public cash QM evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-29T01:43:52Z",
+          "completed_at": "2026-12-29T01:43:54Z"
+        },
+        {
+          "name": "Upload lifecycle and browser debug evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-29T01:43:54Z",
+          "completed_at": "2026-12-29T01:43:54Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-29T01:43:54Z",
+          "completed_at": "2026-12-29T01:43:54Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-29T01:43:54Z",
+          "completed_at": "2026-12-29T01:43:54Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-29T01:43:54Z",
+          "completed_at": "2026-12-29T01:43:55Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-29T01:43:55Z",
+          "completed_at": "2026-12-29T01:43:55Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346277,
+      "name": "omaha-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:49Z",
+      "completed_at": "2026-12-29T01:03:34Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346277",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:52Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:52Z",
+          "completed_at": "2026-12-29T00:38:57Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:57Z",
+          "completed_at": "2026-12-29T00:39:03Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:39:03Z",
+          "completed_at": "2026-12-29T00:39:08Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:39:08Z",
+          "completed_at": "2026-12-29T00:39:12Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:39:12Z",
+          "completed_at": "2026-12-29T00:39:22Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:22Z",
+          "completed_at": "2026-12-29T00:40:11Z"
+        },
+        {
+          "name": "Run bash scripts/ci/run-with-backend.sh npm run test:qm:omaha-release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:40:11Z",
+          "completed_at": "2026-12-29T01:03:28Z"
+        },
+        {
+          "name": "Upload Omaha release evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T01:03:28Z",
+          "completed_at": "2026-12-29T01:03:30Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-29T01:03:30Z",
+          "completed_at": "2026-12-29T01:03:30Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-29T01:03:30Z",
+          "completed_at": "2026-12-29T01:03:30Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-29T01:03:30Z",
+          "completed_at": "2026-12-29T01:03:30Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-29T01:03:30Z",
+          "completed_at": "2026-12-29T01:03:30Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346285,
+      "name": "stud-razz-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:48Z",
+      "completed_at": "2026-12-29T00:55:08Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346285",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:49Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:51Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:51Z",
+          "completed_at": "2026-12-29T00:38:53Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:53Z",
+          "completed_at": "2026-12-29T00:38:55Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:38:55Z",
+          "completed_at": "2026-12-29T00:39:32Z"
+        },
+        {
+          "name": "Run npm run test:qm:stud-razz-devices",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:39:32Z",
+          "completed_at": "2026-12-29T00:55:05Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-29T00:55:05Z",
+          "completed_at": "2026-12-29T00:55:05Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-29T00:55:05Z",
+          "completed_at": "2026-12-29T00:55:05Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-29T00:55:05Z",
+          "completed_at": "2026-12-29T00:55:05Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346290,
+      "name": "mobile-webkit-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:48Z",
+      "completed_at": "2026-12-29T00:57:31Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346290",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:50Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:52Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:52Z",
+          "completed_at": "2026-12-29T00:38:54Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:54Z",
+          "completed_at": "2026-12-29T00:38:55Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:38:55Z",
+          "completed_at": "2026-12-29T00:38:59Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:38:59Z",
+          "completed_at": "2026-12-29T00:39:08Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:08Z",
+          "completed_at": "2026-12-29T00:39:58Z"
+        },
+        {
+          "name": "Mobile tournament, portraits and Cash/MTT transitions",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:39:58Z",
+          "completed_at": "2026-12-29T00:57:28Z"
+        },
+        {
+          "name": "Upload opponent portrait evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:57:28Z",
+          "completed_at": "2026-12-29T00:57:29Z"
+        },
+        {
+          "name": "Upload WebKit failure evidence",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-29T00:57:29Z",
+          "completed_at": "2026-12-29T00:57:29Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-29T00:57:29Z",
+          "completed_at": "2026-12-29T00:57:29Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-29T00:57:29Z",
+          "completed_at": "2026-12-29T00:57:29Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-29T00:57:29Z",
+          "completed_at": "2026-12-29T00:57:29Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-29T00:57:29Z",
+          "completed_at": "2026-12-29T00:57:30Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346315,
+      "name": "release-candidate-browser-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:49Z",
+      "completed_at": "2026-12-29T01:04:20Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346315",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:51Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:51Z",
+          "completed_at": "2026-12-29T00:38:57Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:57Z",
+          "completed_at": "2026-12-29T00:38:59Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:59Z",
+          "completed_at": "2026-12-29T00:39:02Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:39:02Z",
+          "completed_at": "2026-12-29T00:39:06Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:39:06Z",
+          "completed_at": "2026-12-29T00:39:16Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:16Z",
+          "completed_at": "2026-12-29T00:40:00Z"
+        },
+        {
+          "name": "Run npm run build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:40:00Z",
+          "completed_at": "2026-12-29T00:40:07Z"
+        },
+        {
+          "name": "Badugi Beginner normal selection, model use, and timeout fallback",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:40:07Z",
+          "completed_at": "2026-12-29T00:45:18Z"
+        },
+        {
+          "name": "Upload Badugi Beginner browser evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-29T00:45:18Z",
+          "completed_at": "2026-12-29T00:45:20Z"
+        },
+        {
+          "name": "Badugi Pro real cash and tournament model use, legal actions, chips, and timeout fallback",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-29T00:45:20Z",
+          "completed_at": "2026-12-29T00:50:38Z"
+        },
+        {
+          "name": "Upload Badugi Pro browser evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-29T00:50:38Z",
+          "completed_at": "2026-12-29T00:50:40Z"
+        },
+        {
+          "name": "Candidate MIX rotation and BET/DRAW mobile layout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-29T00:50:40Z",
+          "completed_at": "2026-12-29T01:04:11Z"
+        },
+        {
+          "name": "Upload candidate browser evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-29T01:04:11Z",
+          "completed_at": "2026-12-29T01:04:16Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-29T01:04:16Z",
+          "completed_at": "2026-12-29T01:04:16Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2026-12-29T01:04:16Z",
+          "completed_at": "2026-12-29T01:04:17Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 28,
+          "started_at": "2026-12-29T01:04:17Z",
+          "completed_at": "2026-12-29T01:04:17Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 29,
+          "started_at": "2026-12-29T01:04:17Z",
+          "completed_at": "2026-12-29T01:04:17Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346317,
+      "name": "dependency-security",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:52Z",
+      "completed_at": "2026-12-29T00:39:28Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346317",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:53Z",
+          "completed_at": "2026-12-29T00:38:54Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:54Z",
+          "completed_at": "2026-12-29T00:38:56Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:56Z",
+          "completed_at": "2026-12-29T00:38:58Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:58Z",
+          "completed_at": "2026-12-29T00:39:01Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps --no-audit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:39:01Z",
+          "completed_at": "2026-12-29T00:39:06Z"
+        },
+        {
+          "name": "Audit production and development npm dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:39:06Z",
+          "completed_at": "2026-12-29T00:39:09Z"
+        },
+        {
+          "name": "Audit resolved backend dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:09Z",
+          "completed_at": "2026-12-29T00:39:25Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-29T00:39:25Z",
+          "completed_at": "2026-12-29T00:39:25Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-29T00:39:25Z",
+          "completed_at": "2026-12-29T00:39:25Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-29T00:39:25Z",
+          "completed_at": "2026-12-29T00:39:25Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-29T00:39:25Z",
+          "completed_at": "2026-12-29T00:39:25Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346324,
+      "name": "cash-playability-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:48Z",
+      "completed_at": "2026-12-29T00:45:07Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346324",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:50Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:52Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:52Z",
+          "completed_at": "2026-12-29T00:38:53Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:53Z",
+          "completed_at": "2026-12-29T00:38:54Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:38:54Z",
+          "completed_at": "2026-12-29T00:38:58Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:38:58Z",
+          "completed_at": "2026-12-29T00:39:08Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:08Z",
+          "completed_at": "2026-12-29T00:39:33Z"
+        },
+        {
+          "name": "Real-button cash playability and fixed-limit opening bets",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:39:33Z",
+          "completed_at": "2026-12-29T00:45:04Z"
+        },
+        {
+          "name": "Upload Badugi cash playability evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:45:04Z",
+          "completed_at": "2026-12-29T00:45:05Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-29T00:45:05Z",
+          "completed_at": "2026-12-29T00:45:05Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-29T00:45:05Z",
+          "completed_at": "2026-12-29T00:45:05Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-29T00:45:05Z",
+          "completed_at": "2026-12-29T00:45:06Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-29T00:45:06Z",
+          "completed_at": "2026-12-29T00:45:06Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346378,
+      "name": "nlh-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:49Z",
+      "completed_at": "2026-12-29T00:46:42Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346378",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:50Z",
+          "completed_at": "2026-12-29T00:38:51Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:51Z",
+          "completed_at": "2026-12-29T00:38:56Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:56Z",
+          "completed_at": "2026-12-29T00:38:59Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:59Z",
+          "completed_at": "2026-12-29T00:39:02Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:39:02Z",
+          "completed_at": "2026-12-29T00:39:07Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:39:07Z",
+          "completed_at": "2026-12-29T00:39:18Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:18Z",
+          "completed_at": "2026-12-29T00:40:11Z"
+        },
+        {
+          "name": "Run bash scripts/ci/run-with-backend.sh npm run test:qm:nlh-release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:40:11Z",
+          "completed_at": "2026-12-29T00:46:37Z"
+        },
+        {
+          "name": "Upload NLH release evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:46:37Z",
+          "completed_at": "2026-12-29T00:46:38Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-29T00:46:38Z",
+          "completed_at": "2026-12-29T00:46:38Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-29T00:46:38Z",
+          "completed_at": "2026-12-29T00:46:38Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-29T00:46:38Z",
+          "completed_at": "2026-12-29T00:46:39Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-29T00:46:39Z",
+          "completed_at": "2026-12-29T00:46:39Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346389,
+      "name": "p2p-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:48Z",
+      "completed_at": "2026-12-29T00:40:19Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346389",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:49Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:49Z",
+          "completed_at": "2026-12-29T00:38:51Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:51Z",
+          "completed_at": "2026-12-29T00:38:53Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:53Z",
+          "completed_at": "2026-12-29T00:38:55Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:38:55Z",
+          "completed_at": "2026-12-29T00:38:57Z"
+        },
+        {
+          "name": "Run python -m pip install -e './backend[test]'",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:38:57Z",
+          "completed_at": "2026-12-29T00:39:04Z"
+        },
+        {
+          "name": "Run npm run test:p2p:contract",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:04Z",
+          "completed_at": "2026-12-29T00:39:07Z"
+        },
+        {
+          "name": "Run npx playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:39:07Z",
+          "completed_at": "2026-12-29T00:39:22Z"
+        },
+        {
+          "name": "Run bash scripts/ci/run-with-backend.sh npm run test:p2p",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:39:22Z",
+          "completed_at": "2026-12-29T00:39:51Z"
+        },
+        {
+          "name": "Run npm run test:p2p:multiprocess",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-29T00:39:51Z",
+          "completed_at": "2026-12-29T00:40:17Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v7",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-29T00:40:17Z",
+          "completed_at": "2026-12-29T00:40:17Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-29T00:40:17Z",
+          "completed_at": "2026-12-29T00:40:17Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-29T00:40:17Z",
+          "completed_at": "2026-12-29T00:40:17Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-29T00:40:17Z",
+          "completed_at": "2026-12-29T00:40:17Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-29T00:40:17Z",
+          "completed_at": "2026-12-29T00:40:17Z"
+        }
+      ]
+    },
+    {
+      "id": 162148346436,
+      "name": "quality",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T00:38:52Z",
+      "completed_at": "2026-12-29T00:42:38Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162148346436",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T00:38:53Z",
+          "completed_at": "2026-12-29T00:38:53Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T00:38:53Z",
+          "completed_at": "2026-12-29T00:38:55Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T00:38:55Z",
+          "completed_at": "2026-12-29T00:38:56Z"
+        },
+        {
+          "name": "Run npm ci --legacy-peer-deps --no-audit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T00:38:56Z",
+          "completed_at": "2026-12-29T00:38:59Z"
+        },
+        {
+          "name": "Run npm run lint",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T00:38:59Z",
+          "completed_at": "2026-12-29T00:39:07Z"
+        },
+        {
+          "name": "Run npm run build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T00:39:07Z",
+          "completed_at": "2026-12-29T00:39:13Z"
+        },
+        {
+          "name": "Run npm run test:build:onnx",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T00:39:13Z",
+          "completed_at": "2026-12-29T00:39:13Z"
+        },
+        {
+          "name": "Run npm run test:tier1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-29T00:39:13Z",
+          "completed_at": "2026-12-29T00:41:42Z"
+        },
+        {
+          "name": "Audit isolated D03 Phase 1 evaluation contracts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-29T00:41:42Z",
+          "completed_at": "2026-12-29T00:41:44Z"
+        },
+        {
+          "name": "Run npm run test:game:progress",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-29T00:41:44Z",
+          "completed_at": "2026-12-29T00:42:10Z"
+        },
+        {
+          "name": "Run npm run test:game:ev",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-29T00:42:10Z",
+          "completed_at": "2026-12-29T00:42:34Z"
+        },
+        {
+          "name": "Run npm run test:qm:public-games",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-29T00:42:34Z",
+          "completed_at": "2026-12-29T00:42:36Z"
+        },
+        {
+          "name": "Run npm run test:deploy:static",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-29T00:42:36Z",
+          "completed_at": "2026-12-29T00:42:36Z"
+        },
+        {
+          "name": "Run node --test scripts/deploy/public-release-audit.test.mjs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-29T00:42:36Z",
+          "completed_at": "2026-12-29T00:42:36Z"
+        },
+        {
+          "name": "Run node --test scripts/deploy/public-cash-gate.test.mjs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-29T00:42:36Z",
+          "completed_at": "2026-12-29T00:42:36Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 29,
+          "started_at": "2026-12-29T00:42:36Z",
+          "completed_at": "2026-12-29T00:42:36Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 30,
+          "started_at": "2026-12-29T00:42:36Z",
+          "completed_at": "2026-12-29T00:42:37Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-29T00:42:37Z",
+          "completed_at": "2026-12-29T00:42:37Z"
+        }
+      ]
+    },
+    {
+      "id": 162183808719,
+      "name": "core5-qa",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T01:56:36Z",
+      "completed_at": "2026-12-29T01:56:49Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162183808719",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-29T01:56:37Z",
+          "completed_at": "2026-12-29T01:56:39Z"
+        },
+        {
+          "name": "Require every device shard",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-29T01:56:39Z",
+          "completed_at": "2026-12-29T01:56:39Z"
+        },
+        {
+          "name": "Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-29T01:56:39Z",
+          "completed_at": "2026-12-29T01:56:41Z"
+        },
+        {
+          "name": "Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-29T01:56:41Z",
+          "completed_at": "2026-12-29T01:56:44Z"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-29T01:56:44Z",
+          "completed_at": "2026-12-29T01:56:46Z"
+        },
+        {
+          "name": "Enforce complete public-game QM evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-29T01:56:46Z",
+          "completed_at": "2026-12-29T01:56:46Z"
+        },
+        {
+          "name": "Upload aggregate public cash QM evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-29T01:56:46Z",
+          "completed_at": "2026-12-29T01:56:47Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-29T01:56:47Z",
+          "completed_at": "2026-12-29T01:56:47Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-29T01:56:47Z",
+          "completed_at": "2026-12-29T01:56:47Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-29T01:56:47Z",
+          "completed_at": "2026-12-29T01:56:47Z"
+        }
+      ]
+    },
+    {
+      "id": 162183944947,
+      "name": "deploy",
+      "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+      "status": "completed",
+      "conclusion": "skipped",
+      "started_at": "2026-12-29T01:56:50Z",
+      "completed_at": "2026-12-29T01:56:49Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52418434722/job/162183944947",
+      "steps": []
+    }
+  ],
+  "watcherMutations": 0,
+  "oldRunResultsInherited": false,
+  "stopObservation": "RUN_COMPLETED",
+  "failureJobs": []
+}

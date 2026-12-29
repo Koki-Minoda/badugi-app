@@ -1,0 +1,19 @@
+{
+  "pr": 297,
+  "expected_head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+  "main": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "stage": "closed_verified",
+  "reason": "Old implementation unadopted; needed Issue296 remains OPEN",
+  "evidenceCommit": "0a5ad4534bca6d829f074602b1e2e9d358b389ce",
+  "active_pr_ci": 0,
+  "branchesDeleted": false,
+  "researchEvidenceDeleted": false,
+  "comment_id": 8171058629,
+  "at_utc": "2026-12-29T01:56:25.910757+00:00",
+  "post_head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+  "closed_at": "2026-12-29T01:56:34Z",
+  "merged": false,
+  "issue296": "open",
+  "branchHeadPreserved": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+  "verifiedAt": "2026-12-29T01:56:51.842675+00:00"
+}

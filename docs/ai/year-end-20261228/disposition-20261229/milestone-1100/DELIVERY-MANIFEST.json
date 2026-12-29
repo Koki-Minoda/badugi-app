@@ -1,0 +1,117 @@
+{
+  "createdAt": "2026-12-29T02:03:03.776321+00:00",
+  "milestone": "11:00 JST historical state,4merged/58closed/3open,only prior3 public verified",
+  "files": [
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/PROGRESS-20261229-1100.md",
+      "sha256": "6643082b8d033b7beb969265c8d5e373cde883c811c2794e022b7e884c7741a7",
+      "bytes": 10019,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/HISTORY-REPLAY-CI-DESIGN-ADDENDUM.md",
+      "sha256": "e6977deeadc64e1dca11d095609476a4c4da3d4474558fb09a4b91b1db97deb3",
+      "bytes": 3394,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/297-close-journal.json",
+      "sha256": "c745ff91d70130bf2e2c83846c3dfe76d6b842cab37e9f1a90588f7ef1c39121",
+      "bytes": 722,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/open-after-357-merge.json",
+      "sha256": "70fcb2f76dd744c4cd2fcbcaafe893cd42746c3fa8e9219400e86a29fa223741",
+      "bytes": 1144,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/after-58-close-snapshot.json",
+      "sha256": "134fc8ea45fa2f0eccc3047a233188e24c5b4f8f28ea8e3579db3c2af937eef6",
+      "bytes": 1088,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/research-issue-status-20261229T0200Z.json",
+      "sha256": "d1c4d1aa1825a19cb13c1fee95305a9c33c0c77d8774943e3fadfa56df56f251",
+      "bytes": 3207,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/chief-progress-update-1100.json",
+      "sha256": "a2fd10e52ccd069d3ab72e4dcd707c9ed00f9ee626ea80d86880909e2ef998b4",
+      "bytes": 342,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-premerge-receipt.json",
+      "sha256": "f6e486e9150be996f91b3d78cff088d79638ec034a87e8166f64e842b4087b7e",
+      "bytes": 1098,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-merge-receipt.json",
+      "sha256": "f6d4018e8e2ecd8b853de3833efe01d09e931c5f2b842c03b0ce7057dbc844d4",
+      "bytes": 123,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-main-identity.json",
+      "sha256": "d261d949379d268b4864e739ff4f312d7fe6cd9af22e4a0c604a9833e0be0e63",
+      "bytes": 429,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-protection-before-merge.json",
+      "sha256": "c938634a3488235668e157147c07b5330c199cdad34d6ef7e1a7f0ddf9d78cc5",
+      "bytes": 2424,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-nightly-before-merge.json",
+      "sha256": "13def29096deedc5b85f08d3f36dd7efe6009aa5ecabe0bc00ce6e7a71c41f53",
+      "bytes": 1661,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-prci-WATCH-SUMMARY.md",
+      "sha256": "375e2553b601d2dcd05364d7d5940ca25cade6cc4ce3c9b300a2bb1a2796c4bb",
+      "bytes": 2063,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-prci-stop-summary.json",
+      "sha256": "70f9b8809e21b2a71b8880fe4ec4371f66758a02cae6416ae0272720ca30711a",
+      "bytes": 71367,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-prci-checkout-source-binding.json",
+      "sha256": "6846cbc7545c08cd4b8ec728c161a144d231b7233bc4c724ee0d19012fb7fa2e",
+      "bytes": 827,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-prci-runtime-and-test-summary.json",
+      "sha256": "6cf27da480638e640f3df1487386588603f32f888f1c7b2ce24f9e53e52a6e41",
+      "bytes": 2736,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-prci-android-completed-scope-receipt.json",
+      "sha256": "649ce3df8e83dc88f7b1e0a20060b566d096c83dcdfe4f5375cb42671f601d4a",
+      "bytes": 1842,
+      "representation": "identical source bytes"
+    },
+    {
+      "path": "docs/ai/year-end-20261228/disposition-20261229/milestone-1100/357-prci-android-completed-scope-curated.txt",
+      "sha256": "06a0ef3ca4555625142124e87eb5adb2479a4e201f232d79640be43f978f5b3d",
+      "bytes": 1422,
+      "representation": "identical .log bytes published with .txt filename; original local log preserved"
+    }
+  ],
+  "privateRawCopied": false,
+  "mainDeploymentAtMilestone": "PENDING",
+  "publicationCheckCorrection": "Initial git add rejected ignored .log; no force or ignore change. Resume publishes identical curated text with .txt filename."
+}

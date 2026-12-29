@@ -1,0 +1,17 @@
+2026-12-29T00:38:51.0289826Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +4f50900b6f00be837c9eb9b2c11b4ce028cac5ce:refs/remotes/pull/357/merge
+2026-12-29T00:38:52.6639238Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/357/merge
+2026-12-29T00:38:52.8869119Z Note: switching to 'refs/remotes/pull/357/merge'.
+2026-12-29T00:38:52.8873872Z HEAD is now at 4f50900 Merge 24f512877d8365de01f559d955edf7defed9dc52 into cf1b822ec985794ba0956112f27ca3a0518b8af1
+2026-12-29T00:38:53.2922805Z node: v22.23.5
+2026-12-29T00:38:53.2923051Z npm: 10.9.9
+2026-12-29T00:39:21.4320029Z ##[group]Run bash scripts/ci/run-with-backend.sh npm run test:core5:pr-e2e
+2026-12-29T00:39:21.4320645Z bash scripts/ci/run-with-backend.sh npm run test:core5:pr-e2e
+2026-12-29T00:39:23.9247513Z Running 106 tests using 1 worker
+2026-12-29T00:43:15.8636784Z   106 passed (3.9m)
+2026-12-29T00:43:16.0384725Z   tests/e2e/all-live-core5-cash-production.spec.ts \
+2026-12-29T00:43:16.0421013Z   MGX_ALL_LIVE_CASH_QA: 1
+2026-12-29T00:43:16.0421146Z   MGX_ALL_LIVE_CASH_HANDS: 10
+2026-12-29T00:43:16.0421284Z   MGX_ALL_LIVE_CASH_DEVICES: android
+2026-12-29T00:43:18.2378167Z Running 35 tests using 1 worker
+2026-12-29T01:43:52.2913347Z   Slow test file: [badugi-flow] › tests/e2e/all-live-core5-cash-production.spec.ts (1.0h)
+2026-12-29T01:43:52.2914477Z   35 passed (1.0h)

@@ -1,0 +1,20 @@
+{
+  "observed_at_utc": "2026-12-29T01:58:33.547113+00:00",
+  "run_id": 52418434722,
+  "pr": 357,
+  "run_head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+  "actual_checkout_ref": "refs/pull/357/merge",
+  "actual_checkout_sha": "4f50900b6f00be837c9eb9b2c11b4ce028cac5ce",
+  "checkout_parents": [
+    "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+    "24f512877d8365de01f559d955edf7defed9dc52"
+  ],
+  "head_tree": "ae15113b121692f54e70cc45dfd2263d63f13796",
+  "checkout_tree": "ae15113b121692f54e70cc45dfd2263d63f13796",
+  "tree_identical": true,
+  "limits": [
+    "PR head, merge checkout, future main merge, production release are distinct commits",
+    "Source tree identity is not deployment/physical-device/model strength certification",
+    "Old D129 failure and cancelled-job aggregates remain separate evidence"
+  ]
+}

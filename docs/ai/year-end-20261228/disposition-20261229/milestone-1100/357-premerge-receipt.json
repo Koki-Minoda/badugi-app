@@ -1,0 +1,25 @@
+{
+  "stage": "premerge_verified",
+  "at": "2026-12-29T01:58:31.798787+00:00",
+  "pr": 357,
+  "head": "24f512877d8365de01f559d955edf7defed9dc52",
+  "mainBefore": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "qaCount": 18,
+  "prRun": 52418434722,
+  "prDeploy": "skipped",
+  "threadsUnresolved": 0,
+  "githubFormalReviews": 0,
+  "localIndependentQM": true,
+  "separateProviderReceipt": {
+    "sha256": "06d21ef9a25811a2a99f259ea8e92726a541b19bc7d720762ced060c0a843276",
+    "codeDocstringBlocking": 0,
+    "processGates": "PR CI now completed; new main CI/deploy/public not yet performed"
+  },
+  "qmSummarySha256": "39bf6d799034878751a68a0184b1dadb3b8494ce108d64b122a1742bc16ca2a2",
+  "protection": "strict10checks/admin enforced/conversation resolution; no force/deletion; all18 success",
+  "nightly": "latest5completed; no active observed; latest historical439, no currentmain success inherited",
+  "postmergeMainQA": "PENDING",
+  "postmergeDeploy": "PENDING",
+  "postmergePublic": "PENDING",
+  "authority": "Human existing normal merge and existing auto deployment delegation; no policy waiver"
+}

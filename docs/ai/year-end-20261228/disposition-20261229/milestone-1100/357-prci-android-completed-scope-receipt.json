@@ -1,0 +1,48 @@
+{
+  "observed_at_utc": "2026-12-29T01:53:47.875810+00:00",
+  "run_id": 52418434722,
+  "job_id": 162148346250,
+  "name": "core5-device-qa (android)",
+  "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+  "actual_checkout_sha": "4f50900b6f00be837c9eb9b2c11b4ce028cac5ce",
+  "checkout_ref": "refs/pull/357/merge",
+  "base_sha": "cf1b822ec985794ba0956112f27ca3a0518b8af1",
+  "actual_node": "v22.23.5",
+  "actual_npm": "10.9.9",
+  "execution_summary": [
+    {
+      "scope": "test:core5:pr-e2e",
+      "running": 106,
+      "workers": 1,
+      "passed": 106,
+      "reported_duration": "3.9m"
+    },
+    {
+      "scope": "all-live-core5-cash-production.spec.ts, Android",
+      "running": 35,
+      "workers": 1,
+      "passed": 35,
+      "reported_duration": "1.0h",
+      "hands_per_case_env": 10
+    }
+  ],
+  "target_scope": "Existing core5 PR regression106 plus all-public-cash production spec35 cases on Android Chromium emulation. Detailed game names are not individually listed in this job log.",
+  "variant_names_in_log": [],
+  "skip_retry_evidence": {
+    "running_equals_passed_each_scope": true,
+    "skipped_or_flaky_summary_lines": [],
+    "explicit_test_retry_markers": [],
+    "qualification": "No skipped/flaky/retry summary observed. Does not certify absence of every internal helper retry from logs alone."
+  },
+  "raw_bytes": 1547791,
+  "raw_sha256": "a9547b4e85d8b04262a77981513160fa376460d8fb9bf3d5c92fb4a882db7cf8",
+  "curated_sha256": "06a0ef3ca4555625142124e87eb5adb2479a4e201f232d79640be43f978f5b3d",
+  "limits": [
+    "Existing completed CI job evidence only; no new execution",
+    "Browser emulation is not physical Android/iPhone or real touch",
+    "Node patch observed only for this job",
+    "Current desktop prolonged runtime cause remains unconfirmed"
+  ],
+  "new_test_executions": 0,
+  "gh_mutations": 0
+}

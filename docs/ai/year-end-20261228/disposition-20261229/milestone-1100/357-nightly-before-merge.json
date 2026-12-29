@@ -1,0 +1,50 @@
+{
+  "observedAt": "2026-12-29T01:57:54.195032+00:00",
+  "runs": [
+    {
+      "id": 52186482329,
+      "head_sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T23:13:28Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52186482329"
+    },
+    {
+      "id": 52021606388,
+      "head_sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-26T22:59:01Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52021606388"
+    },
+    {
+      "id": 51864699631,
+      "head_sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-25T23:32:02Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/51864699631"
+    },
+    {
+      "id": 51688512353,
+      "head_sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-24T23:44:56Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/51688512353"
+    },
+    {
+      "id": 51467240705,
+      "head_sha": "43959429993f9d6cc7a1c6369b1b185a37852d55",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-23T23:50:26Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/51467240705"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-29T02:00:46.525006+00:00",
+  "files": [
+    "CANDIDATE/CHIEF/year-end-next-20261228/pr-cleanup-progress-20261229.json",
+    "CANDIDATE/CHIEF/2026-12-29-pr-necessity-cleanup-handoff.md"
+  ],
+  "status": "local CANDIDATE handoff only, no unrelated commit",
+  "closed": 58,
+  "merged": 4,
+  "publicVerified": 3,
+  "open": 3
+}

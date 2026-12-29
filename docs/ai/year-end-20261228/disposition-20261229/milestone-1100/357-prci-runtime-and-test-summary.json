@@ -1,0 +1,74 @@
+{
+  "observed_at_utc": "2026-12-29T01:58:33.655381+00:00",
+  "run_id": 52418434722,
+  "head_sha": "24f512877d8365de01f559d955edf7defed9dc52",
+  "rows": [
+    {
+      "job_id": 162148346436,
+      "job_name": "quality",
+      "actual_node_versions": [
+        "v22.24.0"
+      ],
+      "actual_npm_versions": [
+        "10.9.9"
+      ],
+      "passed_summary_lines": [
+        "2026-12-29T00:41:41.9300253Z  Test Files  396 passed (396)",
+        "2026-12-29T00:41:41.9328140Z       Tests  3020 passed | 1 skipped (3021)",
+        "2026-12-29T00:41:44.7425129Z  Test Files  1 passed (1)",
+        "2026-12-29T00:41:44.7426115Z       Tests  13 passed (13)",
+        "2026-12-29T00:42:10.9490029Z  Test Files  11 passed (11)",
+        "2026-12-29T00:42:10.9490628Z       Tests  176 passed | 1 skipped (177)",
+        "2026-12-29T00:42:34.8861894Z  Test Files  2 passed (2)",
+        "2026-12-29T00:42:34.8862573Z       Tests  65 passed (65)",
+        "2026-12-29T00:42:36.0855580Z  Test Files  2 passed (2)",
+        "2026-12-29T00:42:36.0856275Z       Tests  15 passed (15)"
+      ],
+      "explicit_test_retry_markers": [],
+      "skipped_flaky_summary_lines": [
+        "2026-12-29T00:41:41.9328140Z       Tests  3020 passed | 1 skipped (3021)",
+        "2026-12-29T00:42:10.9490628Z       Tests  176 passed | 1 skipped (177)"
+      ],
+      "raw_sha256": "b33dae5cd99f0a1cffef27b8a6b6ea32b6d21fd1afb41848f45959685d1fddcd"
+    },
+    {
+      "job_id": 162148346217,
+      "job_name": "core5-device-qa (desktop)",
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "actual_npm_versions": [
+        "10.9.9"
+      ],
+      "passed_summary_lines": [
+        "2026-12-29T00:45:47.6889290Z   106 passed (6.2m)",
+        "2026-12-29T01:56:25.2377771Z   35 passed (1.2h)"
+      ],
+      "explicit_test_retry_markers": [],
+      "skipped_flaky_summary_lines": [],
+      "raw_sha256": "ea2ee75c5ef1b58b648651ec03615acece4021aff96059adb2de012fc4f7884a"
+    },
+    {
+      "job_id": 162148346250,
+      "job_name": "core5-device-qa (android)",
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "actual_npm_versions": [
+        "10.9.9"
+      ],
+      "passed_summary_lines": [
+        "2026-12-29T00:43:15.8636784Z   106 passed (3.9m)",
+        "2026-12-29T01:43:52.2914477Z   35 passed (1.0h)"
+      ],
+      "explicit_test_retry_markers": [],
+      "skipped_flaky_summary_lines": [],
+      "raw_sha256": "a9547b4e85d8b04262a77981513160fa376460d8fb9bf3d5c92fb4a882db7cf8"
+    }
+  ],
+  "limits": [
+    "This is existing completed-job evidence, not a new execution",
+    "No per-game name list was emitted by Android log",
+    "No explicit retry markers is not proof that all internal helper polling is absent"
+  ]
+}

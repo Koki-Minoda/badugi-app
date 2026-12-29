@@ -1,0 +1,89 @@
+{
+  "observedAt": "2026-12-29T01:59:57Z",
+  "source": "GitHub connector issue GETs read-only",
+  "issues": [
+    {
+      "number": 515,
+      "title": "[MGX Research Lab] Badugi実controllerの固定50局面を抽出・再生検証",
+      "state": "open",
+      "updated": "2026-12-23T07:02:19Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/515",
+      "statusLines": [
+        "Task ID MGX-LAB-BADUGI-REPLAY-50",
+        "Priority P1",
+        "Owner Codex"
+      ]
+    },
+    {
+      "number": 517,
+      "title": "[MGX Research Lab] 用途別の配札利用台帳とCASH派生シードの重複拒否",
+      "state": "open",
+      "updated": "2026-12-25T22:59:53Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/517",
+      "statusLines": [
+        "Task ID MGX-LAB-COHORT-REGISTRY",
+        "Priority P1",
+        "Owner Codex",
+        "Dependencies: #491 #510 #513。"
+      ]
+    },
+    {
+      "number": 518,
+      "title": "[MGX Research Lab] 実controllerの新規開発配札100ペアによる再生・計算コスト検証",
+      "state": "open",
+      "updated": "2026-12-25T23:07:15Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/518",
+      "statusLines": [
+        "Task ID MGX-LAB-DEV-100-PAIRS",
+        "Priority P1",
+        "Owner Codex",
+        "Dependencies: #510 #515 #517"
+      ]
+    },
+    {
+      "number": 619,
+      "title": "[MGX Research Lab] 来歴未検証のソルバー検算結果が教師候補の採否へ届く経路を監査する",
+      "state": "open",
+      "updated": "2026-12-26T22:55:53Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/619",
+      "statusLines": []
+    },
+    {
+      "number": 620,
+      "title": "[MGX Research Lab] ソルバーの検算PASSを学習品質ゲートの合格と誤認しない回帰検査を追加する",
+      "state": "open",
+      "updated": "2026-12-26T22:57:38Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/620",
+      "statusLines": []
+    },
+    {
+      "number": 621,
+      "title": "[MGX Research Lab] 未接続の教師候補受入を既存品質ゲートへ接続するPhase 2設計を具体化する",
+      "state": "open",
+      "updated": "2026-12-26T23:01:51Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/621",
+      "statusLines": []
+    },
+    {
+      "number": 622,
+      "title": "[MGX Research Lab] 合成教師7行の出典・用途を既存reader前段で照合する開発用preflightを追加する",
+      "state": "open",
+      "updated": "2026-12-26T23:07:29Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/622",
+      "statusLines": []
+    },
+    {
+      "number": 680,
+      "title": "[MGX Research Lab] 有料プリドロー1局面の教師候補から隔離学習まで一括判定する",
+      "state": "open",
+      "updated": "2026-12-28T09:28:30Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/680",
+      "statusLines": []
+    }
+  ],
+  "newExperiments": 0,
+  "newSeeds": 0,
+  "newTraining": 0,
+  "unusedIndependentDataConsumed": 0,
+  "note": "Research issue review/block status is distinct from product PR close or main adoption."
+}

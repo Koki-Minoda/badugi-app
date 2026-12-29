@@ -1,3 +1,4 @@
+import { classifyCashNextHand } from "./helpers/nextCashHandState.js";
 import {clickHeroAction} from './helpers/clickHeroAction';
 import { visibleHeroActions } from "./helpers/visibleHeroActions";
 import fs from "node:fs";
@@ -641,32 +642,16 @@ async function runVariant(browser: Browser, variant: (typeof CORE5_VARIANTS)[num
         await next.click({ timeout: 5_000 });
         try {
           const readNextHandState = async () => {
-            const progress = await getProgressState(page);
-            if (!(await page.getByTestId("hand-result-overlay").isVisible())) return "active";
-            // The legacy Badugi snapshot can retain the previous hand ID
-            // after the overlay has closed, so only require a new ID while
-            // deciding whether a still-visible result belongs to a new hand.
-            if (!progress.handId || progress.handId === before.handId) {
-              // When a short stack is all-in from the new hand's blinds, that
-              // hand can settle before the legacy controller snapshot updates.
-              // Only accept it after its distinct HAND_END was persisted.
-              const nextHandId = await page.evaluate(() =>
-                (window as any).__BADUGI_E2E__?.getNextHandDebug?.()?.handId ?? null
-              );
-              if (nextHandId && nextHandId !== before.handId &&
-                  (await historyRecords(page)).some((record: any) =>
-                    record.handId === nextHandId &&
-                    record.events?.some((event: any) => event.type === "HAND_END"))) {
-                return "settled";
-              }
-              return "previous";
-            }
-            // A blind all-in or walk can settle the new hand before the old
-            // result overlay disappears. Require its own history record so a
-            // stale overlay cannot be mistaken for the next hand's result.
-            return (await historyRecords(page)).some((record: any) => record.handId === progress.handId)
-              ? "settled"
-              : "transitioning";
+            const overlay = page.getByTestId("hand-result-overlay");
+            const overlayVisible = await overlay.isVisible();
+            return classifyCashNextHand({
+              overlayVisible,
+              previousResultHandId: finalizedHandId,
+              resultHandId: overlayVisible ? await overlay.getAttribute("data-hand-id") : null,
+              // Canonical result/history IDs can differ from the engine ID.
+              // A matching record must still contain HAND_END, including a blind all-in.
+              historyRecords: overlayVisible ? await historyRecords(page) : [],
+            });
           };
           await expect.poll(readNextHandState, { timeout: 15_000 }).toMatch(/^(active|settled)$/);
           if ((await readNextHandState()) === "active") {

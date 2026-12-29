@@ -38,6 +38,24 @@ describe('weighted opponent ranges', () => {
 });
 
 describe('final betting EV', () => {
+  it('preserves betting values for every ordering of the same four cards', () => {
+    const permutations = cards => cards.length === 0 ? [[]] : cards.flatMap((card, index) =>
+      permutations(cards.filter((_, other) => other !== index)).map(rest => [card, ...rest]));
+    const hero = ['AS', '2H', '3D', '4C'];
+    const opponent = ['5S', '6H', '7D', '10C'];
+    const value = hands => compareBadugiFinalBet({
+      hands, remainingDraws: 0, settings: { pot: 20, bet: 10, lead: 10, call: 10 },
+    }).actions[0];
+    const expected = value([hero, opponent]);
+    for (const orderedHero of permutations(hero)) {
+      for (const orderedOpponent of permutations(opponent)) {
+        const actual = value([orderedHero, orderedOpponent]);
+        expect(actual.ev).toBe(expected.ev);
+        expect(actual.terminal).toEqual(expected.terminal);
+      }
+    }
+  });
+
   it('includes T-high but excludes J-high at the displayed rank limit 10', () => {
     const value = (highest, lead, call) => compareBadugiFinalBet({
       hands: [['AS', '2H', '3D', '4C'], ['5S', '6H', '7D', highest + 'C']],

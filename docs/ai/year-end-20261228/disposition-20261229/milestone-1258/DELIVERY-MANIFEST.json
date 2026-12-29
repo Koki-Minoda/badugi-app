@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-29T03:59:53.238339+00:00",
+  "main": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "files": [
+    {
+      "path": "browser100-FINAL-REPORT.md",
+      "sourceRelativeToArtifacts": "350-integration-final/browser-100-attempt2/FINAL-REPORT.md",
+      "sourceSha256": "e6190192240966109cac79e7798ee550c3b7bd5686dc243495b3df11d75da183",
+      "publishedSha256": "e6190192240966109cac79e7798ee550c3b7bd5686dc243495b3df11d75da183",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "browser100-FINAL-SUMMARY.json",
+      "sourceRelativeToArtifacts": "350-integration-final/browser-100-attempt2/FINAL-SUMMARY.json",
+      "sourceSha256": "9332a2359de7609115a8fd0724458ce3e8aad29ee46339a62aba2afb8b1baae6",
+      "publishedSha256": "9332a2359de7609115a8fd0724458ce3e8aad29ee46339a62aba2afb8b1baae6",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "browser100-QM-LIMITED-ACCEPTANCE.json",
+      "sourceRelativeToArtifacts": "pr350-final-review/qm/browser100-diagnosis/ATTEMPT2-LIMITED-ACCEPTANCE.json",
+      "sourceSha256": "988c38e9b69d18b9e374d4dd4ac89ccb3c8187faa5b95d21e62958932818bbd4",
+      "publishedSha256": "988c38e9b69d18b9e374d4dd4ac89ccb3c8187faa5b95d21e62958932818bbd4",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "350-PR-CI18-receipt.json",
+      "sourceRelativeToArtifacts": "350-integration-final/ci-watch/final-ci-receipt.json",
+      "sourceSha256": "64feb86111642b439094f1dd54a8754ac2bddccb33ead0b2fe4f43f3b944f6a0",
+      "publishedSha256": "64feb86111642b439094f1dd54a8754ac2bddccb33ead0b2fe4f43f3b944f6a0",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "OPERATIONAL-REVIEW.md",
+      "sourceRelativeToArtifacts": "production-nightly-M1-20261229/qm-ops-review/OPERATIONAL-REVIEW.md",
+      "sourceSha256": "50e98575d599be1a41d2cce849287500b1773471afdf858829eca669f0aebe45",
+      "publishedSha256": "50e98575d599be1a41d2cce849287500b1773471afdf858829eca669f0aebe45",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "OPERATIONAL-REVIEW-receipt.json",
+      "sourceRelativeToArtifacts": "production-nightly-M1-20261229/qm-ops-review/operational-review-receipt.json",
+      "sourceSha256": "b63b32d91d24feb8a9d4e1f2da2ecf67859db678ddde8a3eb1219476a203dd65",
+      "publishedSha256": "b63b32d91d24feb8a9d4e1f2da2ecf67859db678ddde8a3eb1219476a203dd65",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "M1-fullQA-execution-plan.json",
+      "sourceRelativeToArtifacts": "recovery-M1-public-nightly/execution-plan.json",
+      "sourceSha256": "ce4f1a4d1cc4a1e2d9ebbf23db0f277ea80f91684ce736dac711c6916142a787",
+      "publishedSha256": "ce4f1a4d1cc4a1e2d9ebbf23db0f277ea80f91684ce736dac711c6916142a787",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "M1-fullQA-start-binding.json",
+      "sourceRelativeToArtifacts": "recovery-M1-public-nightly/run-binding.json",
+      "sourceSha256": "e36d72e36a091b88893c1101733c38309e4b98987e165ac33bf131f45af75f67",
+      "publishedSha256": "e36d72e36a091b88893c1101733c38309e4b98987e165ac33bf131f45af75f67",
+      "representation": "identical bytes"
+    },
+    {
+      "path": "old-Nightly-failure-projection.json",
+      "sourceRelativeToArtifacts": "production-nightly-M1-20261229/terminal-summary.json",
+      "sourceSha256": "85f5612bcbf5bff99678883a8da7616a0232b93c3f9c193a01d5baef89f010c2",
+      "publishedSha256": "4895e249aa17ca08958100da12c7a5f57678e88900a45573592920d24511df33",
+      "representation": "explicit metadata projection: job steps omitted"
+    },
+    {
+      "path": "PROGRESS-20261229-1258.md",
+      "publishedSha256": "5cd7c958895141283b26467968ae5cd4da89e37ca422cb84f0eba9effa23da8d",
+      "representation": "new dated report"
+    },
+    {
+      "path": "pr-status-snapshot.json",
+      "publishedSha256": "b1b711d834486dcd8e113825e57662fc16902999580ad32d90434921ad2a779a",
+      "representation": "fresh narrow GitHub metadata query"
+    }
+  ],
+  "privatePayloadPublished": false,
+  "oldImmutableFilesOverwritten": false
+}

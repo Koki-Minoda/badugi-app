@@ -1,0 +1,102 @@
+{
+  "observedAt": "2026-12-29T03:42:59.817467+00:00",
+  "run": {
+    "id": 52434230698,
+    "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "failure",
+    "run_attempt": 1,
+    "created_at": "2026-12-29T02:35:20Z",
+    "run_started_at": "2026-12-29T02:35:20Z",
+    "updated_at": "2026-12-29T03:42:43Z",
+    "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52434230698"
+  },
+  "jobs": [
+    {
+      "id": 162201129104,
+      "name": "live-product",
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-29T02:35:24Z",
+      "completed_at": "2026-12-29T02:35:41Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52434230698/job/162201129104"
+    },
+    {
+      "id": 162201129413,
+      "name": "live-ai-telemetry (pro)",
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T02:35:23Z",
+      "completed_at": "2026-12-29T02:36:41Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52434230698/job/162201129413"
+    },
+    {
+      "id": 162201129577,
+      "name": "live-tournament-qm",
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T02:35:24Z",
+      "completed_at": "2026-12-29T02:39:05Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52434230698/job/162201129577"
+    },
+    {
+      "id": 162201129580,
+      "name": "public-cash-qm",
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-29T02:35:24Z",
+      "completed_at": "2026-12-29T03:15:41Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52434230698/job/162201129580"
+    },
+    {
+      "id": 162201129651,
+      "name": "live-ai-telemetry (standard)",
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T02:35:23Z",
+      "completed_at": "2026-12-29T02:36:36Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52434230698/job/162201129651"
+    },
+    {
+      "id": 162201129730,
+      "name": "chinese-cash-qm",
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T02:35:23Z",
+      "completed_at": "2026-12-29T02:38:40Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52434230698/job/162201129730"
+    },
+    {
+      "id": 162201129825,
+      "name": "public-cash-webkit-qm",
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-29T02:35:24Z",
+      "completed_at": "2026-12-29T03:42:31Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52434230698/job/162201129825"
+    },
+    {
+      "id": 162230549886,
+      "name": "notify-production-qm",
+      "head_sha": "b63837e23060b2e42651a873c44a4a01853e9d39",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-29T03:42:37Z",
+      "completed_at": "2026-12-29T03:42:42Z",
+      "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52434230698/job/162230549886"
+    }
+  ],
+  "counts": {
+    "failure": 3,
+    "success": 5
+  },
+  "limits": "Mixed sourceM1/publicCF1 run crossed M1 deployment; not a clean publicM1 qualification. Notifier intentional failure is distinct from 2 failed QA jobs."
+}

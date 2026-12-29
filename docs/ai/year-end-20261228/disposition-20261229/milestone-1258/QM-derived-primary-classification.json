@@ -1,0 +1,457 @@
+[
+  {
+    "pr": 18,
+    "state": "CLOSED",
+    "head": "f1ea656d575c5c3168688f021d9746e2e0e310e0",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 263,
+    "state": "CLOSED",
+    "head": "5ccbba0cd7bb29cf12f34bbb119799d6bd80ce23",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 265,
+    "state": "CLOSED",
+    "head": "9d4e6431ddd7978c37b810f4637d6bc6680b0115",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 266,
+    "state": "CLOSED",
+    "head": "578daa15cf6882ead917b13c184e60710f3cf227",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 281,
+    "state": "CLOSED",
+    "head": "94f620690736818a8e5313b3887cbce963b9550a",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 283,
+    "state": "CLOSED",
+    "head": "9c69707ac5fd2946431b98c88bb450ea8c97671d",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 284,
+    "state": "CLOSED",
+    "head": "467d7cb33440c3c16f9a9fc4fe5a69f41cde88d0",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 297,
+    "state": "CLOSED",
+    "head": "e3dc15d17dcca1135be0ec0b129349452c498cdd",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 298,
+    "state": "CLOSED",
+    "head": "d5103943efe2ab5975d225298d23c43f3cbe3071",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 300,
+    "state": "OPEN",
+    "head": "5e2a379ac6cf48a518e1acc7e058d3833f403ad2",
+    "primary": "B",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 304,
+    "state": "OPEN",
+    "head": "a34aade7195867656aad1149815625fbcb7d78f0",
+    "primary": "B",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 322,
+    "state": "CLOSED",
+    "head": "63b4ea15a369534315bca7315dc324d479fce7f7",
+    "primary": "C",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 331,
+    "state": "CLOSED",
+    "head": "912ff79388e9587a0a5b8ffde3d15eeff97eb889",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 341,
+    "state": "CLOSED",
+    "head": "53f1e99c1fd141d12547d0897e5f40138cf41045",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 344,
+    "state": "CLOSED",
+    "head": "c5512cb93acb0e5140f359adbe92c948c4367b62",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 346,
+    "state": "CLOSED",
+    "head": "5be0d6ceab941faebf013b2fa79844f1a3cec08e",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 347,
+    "state": "CLOSED",
+    "head": "476143ded45ce9b4249450ab2777c86eab0b5d48",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 348,
+    "state": "CLOSED",
+    "head": "bd6392aa4af8f98021e8cf3191c23d8a27b4277f",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 350,
+    "state": "OPEN",
+    "head": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "primary": "B",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 351,
+    "state": "CLOSED",
+    "head": "cd5e9042dca310f9a9e3024370540a7dbe6a9163",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 353,
+    "state": "CLOSED",
+    "head": "3a3b345648e473e098d9f333c1cb2425b88ad6ab",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 357,
+    "state": "MERGED",
+    "head": "24f512877d8365de01f559d955edf7defed9dc52",
+    "primary": "\u7d71\u5408\u6e08\u307f",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 358,
+    "state": "CLOSED",
+    "head": "e2d4039bd104507f3c615add1565aca5cab5a75a",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 359,
+    "state": "CLOSED",
+    "head": "5b3c6edf4407988134520d4604e3b5c6b5d735ec",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 360,
+    "state": "CLOSED",
+    "head": "7c281b4750e6929264cfc9ed476ca39afb9e1715",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 361,
+    "state": "CLOSED",
+    "head": "a22722dc79d59717750da1e65e8f242d72602c35",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 386,
+    "state": "CLOSED",
+    "head": "14a6eb7df56110b1f95f55a90b232e67ba914769",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 387,
+    "state": "CLOSED",
+    "head": "94420bc4210114ecd98d389a4c64f87d20ddf2fa",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 390,
+    "state": "CLOSED",
+    "head": "ede13dd375d2e0b18a126656d3e8f414df07f7d7",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 391,
+    "state": "CLOSED",
+    "head": "e60903ed802ba4852544f50aaabde1e25d3ac829",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 392,
+    "state": "CLOSED",
+    "head": "9217041d6187fe31054e43d4e0694d8829a75e14",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 394,
+    "state": "CLOSED",
+    "head": "c740d6e2942b3e94d2741cf3fdb6049733a5f32e",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 395,
+    "state": "CLOSED",
+    "head": "1ac951789c9b8c5ed8ef3172db83ee747928eaf7",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 397,
+    "state": "CLOSED",
+    "head": "ac0985cbe88d7a30f94a8bedac67f4a554b8daae",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 398,
+    "state": "CLOSED",
+    "head": "f545cd182b8bfce177a026ae7ecab85e50443369",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 399,
+    "state": "CLOSED",
+    "head": "349075ae3e1b5e0ec65687e6a3daf46c8d08b49d",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 401,
+    "state": "CLOSED",
+    "head": "e724cce97b85194e867f7f3057ae41ea8a3abbcd",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 403,
+    "state": "CLOSED",
+    "head": "2aa9e28d64e60c3b4cc7efda26ab4cc347155576",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 406,
+    "state": "CLOSED",
+    "head": "f343ecc3df11efa2999a6766ef9b9df5397309ec",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 408,
+    "state": "CLOSED",
+    "head": "3624ee8abb73880f4408f7523da5fd4665bf4a18",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 412,
+    "state": "CLOSED",
+    "head": "2cb3bea0114f5f5ae2f7c7f9d5203930607b1208",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 413,
+    "state": "CLOSED",
+    "head": "b6f01cbdaac5c4a1697bd3adc1f1a4beb7676444",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 430,
+    "state": "MERGED",
+    "head": "71f93c17c9d45d313fbd7fe952aa47ea2e1a51c0",
+    "primary": "\u7d71\u5408\u6e08\u307f",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 456,
+    "state": "CLOSED",
+    "head": "288d3baa1ef36a00a3fa4a1217ad06ed7a137e9f",
+    "primary": "C",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 460,
+    "state": "CLOSED",
+    "head": "e334f28aec72060eb8ebd52f94ce3cd703c45c6e",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 475,
+    "state": "CLOSED",
+    "head": "f876595b6e9c78670ea4ab1bf30830495d258e2e",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 477,
+    "state": "CLOSED",
+    "head": "af058a525e8e87f63266346cc5a51f6d4ffef4c3",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 480,
+    "state": "CLOSED",
+    "head": "6e3f249f5c70037378f86e2c403bfac11855b68a",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 481,
+    "state": "CLOSED",
+    "head": "0434de04a9b655a7fdb7f9da2ad94a3cf429e9ab",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 482,
+    "state": "CLOSED",
+    "head": "97b1ad02fb10eac81f9bdf87a57d599b2f40ceee",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 484,
+    "state": "CLOSED",
+    "head": "17f337c1c9206758ad96c0233deaa4619483c896",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 485,
+    "state": "CLOSED",
+    "head": "16b83081f4724e1c30e5f5ad71c6cb1f0123bbe4",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 486,
+    "state": "CLOSED",
+    "head": "66fe16564bcd3e7a9edb54092234ca36aa01cc87",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 487,
+    "state": "CLOSED",
+    "head": "8eeda5ef253846946f941418869f490f8179eee6",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 488,
+    "state": "CLOSED",
+    "head": "67e725fb16bfafb8cf9f356a9b639a3df43957d5",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 489,
+    "state": "CLOSED",
+    "head": "1cc74989ccffb7a8323459888c6bb13727a250d1",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 490,
+    "state": "CLOSED",
+    "head": "a2f8e0439a2e6da96128cd9d2b8082fe1b4ed2db",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 492,
+    "state": "CLOSED",
+    "head": "6dab89665d04b35b35c81993aad3d40b8571be36",
+    "primary": "D",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 493,
+    "state": "CLOSED",
+    "head": "fd589275ffdb9ad26b206c8a4696c603b112dc0d",
+    "primary": "C",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 494,
+    "state": "CLOSED",
+    "head": "5c6718a188d3cbeee86877438a17372f7c50b8eb",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 495,
+    "state": "CLOSED",
+    "head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 496,
+    "state": "CLOSED",
+    "head": "cce8f7ed7eba36bc9132b5b421efa37ab1c8c22b",
+    "primary": "F",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 502,
+    "state": "MERGED",
+    "head": "ea4ae2da48a12d6882232f22cb61b535c53baa11",
+    "primary": "\u7d71\u5408\u6e08\u307f",
+    "researchPreservedSecondary": false
+  },
+  {
+    "pr": 508,
+    "state": "CLOSED",
+    "head": "34fc767b9fd454e5c13ebe0cefc58c1bbd107756",
+    "primary": "F",
+    "researchPreservedSecondary": true
+  },
+  {
+    "pr": 681,
+    "state": "MERGED",
+    "head": "5cefb5e0205063f6ad04119f22d1be9cc7054de2",
+    "primary": "\u7d71\u5408\u6e08\u307f",
+    "researchPreservedSecondary": false
+  }
+]

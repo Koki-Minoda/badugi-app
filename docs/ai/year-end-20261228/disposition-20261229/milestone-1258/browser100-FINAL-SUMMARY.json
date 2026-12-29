@@ -1,0 +1,93 @@
+{
+  "recordedAt": "2026-12-29T03:23:13.847255+00:00",
+  "sourceCommit": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "approvedPlanSHA256": "c97d4ad830f1d64422d33b9a41198f139ae32d7149faf2c99bf9c2f4fbab1f7e",
+  "correctiveAttempt": 2,
+  "startedAt": "2026-12-29T02:49:15.423033+00:00",
+  "finishedAt": "2026-12-29T03:20:45.510819+00:00",
+  "correctiveCaseCount": 3,
+  "correctivePassed": 3,
+  "correctiveFailed": 0,
+  "initialFrameworkFailuresPreserved": 1,
+  "executedCaseAttemptsTotal": 4,
+  "successfulCorrectiveHands": 300,
+  "successfulCorrectiveHistoryRecords": 300,
+  "successfulCorrectiveManualNextButtonClicksByAutomation": 297,
+  "caseResults": [
+    {
+      "case": "badugi-desktop-100",
+      "browserEngine": "chromium",
+      "profile": "desktop",
+      "framework": "PASS",
+      "exitCode": 0,
+      "seconds": 1087.57,
+      "handsCompleted": 100,
+      "manualNextButtonClicksByAutomation": 99,
+      "heroButtonClicksByAutomation": 315,
+      "historyRecordCount": 100,
+      "replayAndCashOut": true,
+      "sourceCommit": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+      "servedCommit": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+      "seed": 120261102
+    },
+    {
+      "case": "d01-android-100",
+      "browserEngine": "chromium",
+      "profile": "android",
+      "framework": "PASS",
+      "exitCode": 0,
+      "seconds": 395.56,
+      "handsCompleted": 100,
+      "manualNextButtonClicksByAutomation": 99,
+      "heroButtonClicksByAutomation": 75,
+      "historyRecordCount": 100,
+      "replayAndCashOut": true,
+      "sourceCommit": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+      "servedCommit": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+      "seed": 120261102
+    },
+    {
+      "case": "d01-iphone-webkit-100",
+      "browserEngine": "webkit",
+      "profile": "iphone",
+      "framework": "PASS",
+      "exitCode": 0,
+      "seconds": 405.78,
+      "handsCompleted": 100,
+      "manualNextButtonClicksByAutomation": 99,
+      "heroButtonClicksByAutomation": 75,
+      "historyRecordCount": 100,
+      "replayAndCashOut": true,
+      "sourceCommit": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+      "servedCommit": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+      "seed": 120261102
+    }
+  ],
+  "perCaseRetries": 0,
+  "sameCorrectiveAttemptRerun": false,
+  "scope": "local Playwright automation, Badugi desktop and D01 Android/iPhone profiles, not physical devices or general Core/strategy certification",
+  "constraints": {
+    "specTimeoutSeconds": 1200,
+    "projectTimeoutSeconds": 30,
+    "batchCapSeconds": 3900,
+    "workers": 1,
+    "seedLedgerTeacherHoldoutUse": false,
+    "sourceEditsDuringQA": 0,
+    "newInstalls": 0,
+    "productionActions": 0
+  },
+  "cleanup": {
+    "allOwnedServicePortsFree": true,
+    "sourceUnchangedAtCleanup": true,
+    "unexpectedNonlocalRequests": 0
+  },
+  "privateIntegrityManifestSHA256": "ae2c4ba61118b7c3abb67573d6203287cc317005430b5c560ef78e0daa61b524",
+  "claimsNotMade": [
+    "unique trace root cause",
+    "physical iPhone #417 resolved",
+    "all Core #294 complete",
+    "full modal #302 delivered",
+    "Coach/strategy certified",
+    "CEO study or AI strength improved"
+  ]
+}

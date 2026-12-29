@@ -1,0 +1,99 @@
+{
+  "observedAt": "2026-12-29T03:20:50.604628+00:00",
+  "run": {
+    "id": 52430747292,
+    "head_sha": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 1,
+    "path": ".github/workflows/deploy-mgx-prod-01.yml",
+    "created_at": "2026-12-29T02:08:49Z",
+    "updated_at": "2026-12-29T03:20:17Z",
+    "html_url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52430747292"
+  },
+  "pr": 350,
+  "prHead": "977959822a8effe935ad4ec64a3ea28f5d718bdd",
+  "expectedBase": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "qaTotal": 18,
+  "qaSuccess": 18,
+  "prDeployConclusion": "skipped",
+  "failures": 0,
+  "qaJobIds": {
+    "p2p-qa": 162189311185,
+    "dramaha-qa": 162189311443,
+    "omaha-qa": 162189311466,
+    "core5-device-qa (desktop)": 162189311470,
+    "mobile-webkit-qa": 162189311506,
+    "dependency-security": 162189311566,
+    "learning-qa": 162189311576,
+    "core5-device-qa (android)": 162189311579,
+    "cash-playability-qa": 162189311585,
+    "quality": 162189311590,
+    "release-candidate-browser-qa": 162189311608,
+    "tournament-qa": 162189311628,
+    "stud-razz-qa": 162189311652,
+    "backend": 162189311657,
+    "history-qa": 162189311660,
+    "nlh-qa": 162189311673,
+    "chinese-qa": 162189311726,
+    "core5-qa": 162220686713
+  },
+  "historyEntryEvidence": {
+    "receipt": "history-entry-verified-receipt.json",
+    "sha256": "b2b80aa6ee91a63ec4e6f91a2b3202bc2bcdeb0c7af94c084d729c3cfdc947ee",
+    "actualCheckout": "14fa7f2aef22b2f110f391518a26008aef2cc40f",
+    "treeMatchesReviewedHead": true,
+    "vitest": 32,
+    "nodeTest": 14,
+    "nodeTestFailed": 0,
+    "nodeVersions": [
+      "v22.23.5"
+    ],
+    "npmVersions": [
+      "10.9.9"
+    ]
+  },
+  "actualRuntimeByObservedJobsOnly": [
+    {
+      "job_id": 162189311590,
+      "job_name": "quality",
+      "actual_node_versions": [
+        "v22.24.0"
+      ],
+      "actual_npm_versions": [
+        "10.9.9"
+      ]
+    },
+    {
+      "job_id": 162189311470,
+      "job_name": "core5-device-qa (desktop)",
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "actual_npm_versions": [
+        "10.9.9"
+      ]
+    },
+    {
+      "job_id": 162189311579,
+      "job_name": "core5-device-qa (android)",
+      "actual_node_versions": [
+        "v22.23.5"
+      ],
+      "actual_npm_versions": [
+        "10.9.9"
+      ]
+    }
+  ],
+  "watcherMutations": 0,
+  "oldResultsInherited": false,
+  "local100HandGate": "separate; initialFAIL retained; corrective3cases not yet independently verified",
+  "releaseOrPhysicalOrCoachAcceptance": false,
+  "evidenceHashes": {
+    "stop-summary.json": "35dbd4f24991ecc71070bb78a5dfaee4375cab64bef5e2d9e4fb4ad6776eea65",
+    "stop-artifact-metadata.json": "47f318cd055fa26d384a5b02930c2abef70182715880f60e3338fedaad0a68c6",
+    "history-checkout-source-proof.json": "ae09c18f383091bf6a8c994dea8ee0b49e79b5cf67daf376b0d1343524239f54",
+    "history-entry-verified-receipt.json": "b2b80aa6ee91a63ec4e6f91a2b3202bc2bcdeb0c7af94c084d729c3cfdc947ee"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-29T04:06:37.096436+00:00",
+  "decision": "NO_PUBLICATION_BLOCKERS_FOR_FIXED_REPORT_WITH_EXPLICIT_ALLOWLIST",
+  "reportSha256": "5cd7c958895141283b26467968ae5cd4da89e37ca422cb84f0eba9effa23da8d",
+  "snapshotSha256": "b1b711d834486dcd8e113825e57662fc16902999580ad32d90434921ad2a779a",
+  "snapshotObservedAt": "2026-12-29T03:57:54.786647+00:00",
+  "trackedUnique": 65,
+  "states": {
+    "CLOSED": 58,
+    "OPEN": 3,
+    "MERGED": 4
+  },
+  "primaryCounts": {
+    "F": 27,
+    "D": 28,
+    "B": 3,
+    "C": 3,
+    "\u7d71\u5408\u6e08\u307f": 4
+  },
+  "unclassified": 0,
+  "closed58SameHeadUnmergedJournalMatched": true,
+  "original64Plus681SetMatched": true,
+  "immutableFiles88aBytesMatched": [
+    "NECESSITY-REGISTER.json",
+    "CUMULATIVE62-VERIFICATION.json",
+    "NECESSITY-DELIVERY-MANIFEST.json"
+  ],
+  "allowlist": [
+    "browser100-FINAL-REPORT.md",
+    "browser100-FINAL-SUMMARY.json",
+    "browser100-QM-LIMITED-ACCEPTANCE.json",
+    "350-PR-CI18-receipt.json",
+    "OPERATIONAL-REVIEW.md",
+    "OPERATIONAL-REVIEW-receipt.json",
+    "M1-fullQA-execution-plan.json",
+    "M1-fullQA-start-binding.json",
+    "old-Nightly-failure-projection.json",
+    "PROGRESS-20261229-1258.md",
+    "pr-status-snapshot.json",
+    "DELIVERY-MANIFEST.json"
+  ],
+  "excludedUnreviewedExtras": [
+    "previous-Chief-progress.json",
+    "previous-Chief-handoff.md"
+  ],
+  "deliveryManifestSha256": "3149c9ef741750fa14604d02f7881c5b1c7a5fad03a763d316669498abc5a6ea",
+  "delivery11BytesVerified": true,
+  "newPublicM1FullRun": "STARTED_NOT_ACCEPTED",
+  "fullExecutivePrivateRawReaudited": false,
+  "sourceEdits": 0,
+  "newTests": 0,
+  "providerCalls": 0,
+  "githubMutations": 0,
+  "reviewSha256": "6e847764ca1066e47dc89d3e9b97be3219a73f9fcaae296ae714bf67b890b51e"
+}

@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-29T04:07:55.305001+00:00",
+  "reviewedManifestSha256": "3149c9ef741750fa14604d02f7881c5b1c7a5fad03a763d316669498abc5a6ea",
+  "files": [
+    {
+      "path": "QM-FACT-AND-SCOPE-REVIEW.md",
+      "sourceSha256": "6e847764ca1066e47dc89d3e9b97be3219a73f9fcaae296ae714bf67b890b51e",
+      "publishedSha256": "6e847764ca1066e47dc89d3e9b97be3219a73f9fcaae296ae714bf67b890b51e",
+      "representation": "identical independent review bytes"
+    },
+    {
+      "path": "QM-publication-review-receipt.json",
+      "sourceSha256": "3966f66327bb9afe041257c3084ec40d9885e5cbd7b86de5d14f7703247d2924",
+      "publishedSha256": "3966f66327bb9afe041257c3084ec40d9885e5cbd7b86de5d14f7703247d2924",
+      "representation": "identical independent review bytes"
+    },
+    {
+      "path": "QM-derived-primary-classification.json",
+      "sourceSha256": "5f70eba0c38734e38d2534496c98069da7b82bd3a59fd9d310667c63a6ecf4b2",
+      "publishedSha256": "5f70eba0c38734e38d2534496c98069da7b82bd3a59fd9d310667c63a6ecf4b2",
+      "representation": "identical independent review bytes"
+    }
+  ],
+  "originalManifestUnchanged": true,
+  "privateChiefBackupsPublished": false
+}

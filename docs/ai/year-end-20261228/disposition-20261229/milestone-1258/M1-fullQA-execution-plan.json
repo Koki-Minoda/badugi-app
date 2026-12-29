@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-29T03:56:11.101638+00:00",
+  "source": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "published": "b63837e23060b2e42651a873c44a4a01853e9d39",
+  "workflowId": 344312706,
+  "workflowPath": ".github/workflows/production-live-nightly.yml",
+  "ref": "main",
+  "baselineRunIds": [],
+  "active": {
+    "344312706/queued": [],
+    "344312706/in_progress": [],
+    "344312706/waiting": [],
+    "344312706/pending": [],
+    "344312706/requested": [],
+    "deploy-mgx-prod-01.yml/queued": [],
+    "deploy-mgx-prod-01.yml/in_progress": [],
+    "deploy-mgx-prod-01.yml/waiting": [],
+    "deploy-mgx-prod-01.yml/pending": [],
+    "deploy-mgx-prod-01.yml/requested": []
+  },
+  "scope": "unchanged full seven QA jobs plus existing notifier; standard post-deployment verification",
+  "effects": "existing temporary QA accounts and cleanup; existing incident issue notification",
+  "authority": "existing Human delegation of implementation, verification, normal merge and automatic production deployment; independent operational review",
+  "operationalReviewSha256": "50e98575d599be1a41d2cce849287500b1773471afdf858829eca669f0aebe45",
+  "budget": "one dispatch POST; no automatic retries; reconcile ambiguous response",
+  "stop": "hold main and additional production dispatch while running; failure or identity mismatch blocks M2; no old partial PASS reused",
+  "productionSettingsChanges": 0,
+  "researchDataUsed": 0,
+  "newModelAdoption": 0,
+  "release": {
+    "commit": "b63837e23060b2e42651a873c44a4a01853e9d39",
+    "buildTime": "2026-12-29T03:14:02.364Z",
+    "appVersion": "0.0.0"
+  },
+  "health": {
+    "status": "ok",
+    "env": "prod",
+    "db": "ok"
+  }
+}

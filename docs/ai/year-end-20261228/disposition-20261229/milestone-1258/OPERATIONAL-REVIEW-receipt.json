@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-29T03:46:35.612539+00:00",
+  "decision": "BLOCK_M2_AUTODEPLOY_WHILE_EXISTING_PUBLIC_INCIDENT_GATE_UNMET",
+  "new9779CodeRegression": "not proven by M1/CF1 mixed failure",
+  "currentNightlyRun": 52434230698,
+  "currentQA": {
+    "success": 5,
+    "failure": 2,
+    "total": 7
+  },
+  "currentTotalJobs": {
+    "success": 5,
+    "failure": 3,
+    "total": 8
+  },
+  "supportedNextStep": "existing full7 post-M1 Nightly once at fresh published M1; then ordinary M2 merge/deploy only after gate clear and freshchecks; full7 post-M2 once at newpublicSHA",
+  "newApproval": "no extra routineQA approval inferred necessary; no existing qualitygate waiver or new settings authority",
+  "unresolved": [
+    "individual502eventtimestamps",
+    "POST batch persistence",
+    "rootcause",
+    "QA data cleanup/impactmetadata",
+    "current fullpublicsameSHA gate"
+  ],
+  "metadataEvidenceHashes": {
+    "hidugi-progress-safe-metadata.json": "80b606d0fcddff7f97dc162a535c83cf310fee8db03b07344ef2d11aa00658f0",
+    "hidugi-safe-failure-correlation.json": "ee0f3a8517c4716126cc308b3857b7e9d071e49ca75d15bcbb831afc3426fcdb",
+    "HIDUGI-CORRELATION.md": "e5508428e8e4b8703d30bd5e5724c5367f549fa5ecf2e04f18f024ce23082c3a",
+    "limited-artifact-download-receipt.json": "67412ceab8d291d892cddc9a6c1820a3ddb37ea3148dd50ed5776775681869a3",
+    "terminal-summary.json": "85f5612bcbf5bff99678883a8da7616a0232b93c3f9c193a01d5baef89f010c2",
+    "notify-failure-safe-metadata.json": "e00d343f656aff49cad00686e44e0f398881dca2c54886f0e4d349a643e531c4"
+  },
+  "sourceRuleBlob": "41a8c48bf943c04baae8ded7c169cf8131ae6c22",
+  "reviewSha256": "50e98575d599be1a41d2cce849287500b1773471afdf858829eca669f0aebe45",
+  "sourceEdits": 0,
+  "newTests": 0,
+  "providerCalls": 0,
+  "githubMutations": 0
+}

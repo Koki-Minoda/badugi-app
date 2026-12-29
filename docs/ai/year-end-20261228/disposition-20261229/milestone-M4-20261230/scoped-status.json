@@ -1,0 +1,112 @@
+{
+  "preparedAt": "2026-12-29T20:11:25.393059+00:00",
+  "sourceMain": "134be68955a0a2981bdf61f33748d69da2e2cb68",
+  "sourceTree": "b7055ad87154ca81504bfc017e48a19d0bcfa918",
+  "githubObservedAt": "2026-12-29T20:00:43.436736+00:00",
+  "publicIdentity": {
+    "commit": "134be68955a0a2981bdf61f33748d69da2e2cb68",
+    "observedAt": "2026-12-29T19:41:05Z",
+    "releaseHTTP": 200,
+    "health": "prod/db ok",
+    "htmlIdentitySource": "2026-12-29T19:26 release audit, not a new19:41 HTML read"
+  },
+  "ownMainCI": {
+    "run": 52573852754,
+    "event": "push",
+    "attempt": 2,
+    "latestJobs": 19,
+    "success": 19,
+    "carriedForwardSuccessJobs": 17,
+    "newActualExecutedJobs": [
+      "mobile-webkit-qa",
+      "deploy"
+    ],
+    "firstAttempt": "WebKit environment dependency download exceeded90minutes before product tests",
+    "recovery": "one official same-source job retry; no timeout/schedule/skip or native cancel change",
+    "receiptLimitation": "intent saved before POST but fsync after POST; pre-durable condition unfulfilled; no host-power-loss effectively-once guarantee"
+  },
+  "releaseAudit": {
+    "http200": 43,
+    "portraits": 20,
+    "assets": 10,
+    "issues": 0,
+    "restorePerformed": false,
+    "verifiedAt": "2026-12-29T19:26:33.253Z"
+  },
+  "pending": {
+    "scheduledNightlyM4": "No M4 schedule run observed by root live API as of2026-12-29T20:09:54Z; reason unconfirmed; no duplicate dispatch; monitor transport stop is not CI failure",
+    "nightlyFull8Accepted": false,
+    "separateM4PublicReplay4": {
+      "run": 0,
+      "accepted": false
+    },
+    "nextMainMerge": 0,
+    "684FutureMainPublicTyped2": {
+      "run": 0,
+      "accepted": false
+    }
+  },
+  "candidates": [
+    {
+      "number": 684,
+      "head": "c102692e725f8125252dbba2ff728b3a68eb5a35",
+      "tree": "1f1ec162fc0bb96a97165b765441a59bc2f1aa73",
+      "ci": 52584924027,
+      "qaSuccess": 17,
+      "aggregateSuccess": 1,
+      "deploy": "skipped",
+      "codeReviewBlocking": 0,
+      "designReviewBlocking": 0,
+      "adoptionOrder": 1,
+      "scope": "two product/test files; unknown effective stack withholds derived advice, preserves source history and manual Replay",
+      "remaining": "M4 scheduled full8 then separate public4; fresh main/head/checks; normal merge; actual newmain ownCI/backup/deploy/audit/publictyped2"
+    },
+    {
+      "number": 683,
+      "head": "05f151fdc294ec6e293a68a60d96f996889a835d",
+      "tree": "6ffb6a817960ee1bba3c1ec50da6c76f64ae7c39",
+      "ci": 52577097987,
+      "qaSuccess": 17,
+      "aggregateSuccess": 1,
+      "deploy": "skipped",
+      "codeReviewBlocking": 0,
+      "designReviewBlocking": 0,
+      "adoptionOrder": 2,
+      "scope": "two QA files to forward requested seats/seed; not an engine/controller/model change",
+      "remaining": "normal merge actual nextmain, adopt existing60-seat testvector only; newhead local/independentReview/CI; merge after preceding main public acceptance; old CLI research results preserved separately"
+    }
+  ],
+  "limitedCompletedIssues": [
+    {
+      "number": 292,
+      "closedAt": "2026-12-29T18:16:19Z",
+      "scope": "dated320row inventory=316notverified/4partial/PASS0; not allv1 quality"
+    },
+    {
+      "number": 293,
+      "closedAt": "2026-12-29T19:49:33Z",
+      "sourceHead": "cd55b706d781b958660ecfd06bf8f03610834785",
+      "evidenceHead": "7a24ae5346fbe831a2a2560c908fe67b425ea956",
+      "scope": "7source design artifacts +72prototype tests +5safe records; device-element crop, no vertical-no-scroll/physical/firsttime/contrast/fullG4"
+    },
+    {
+      "number": 507,
+      "closedAt": "2026-12-29T19:58:09Z",
+      "scope": "internal preparation brief and reuse existing5tester5stage plan only; no actual outreach/testing/demand/learning/revenue proof"
+    }
+  ],
+  "otherGates": {
+    "physical417": "online0/offline1 readonly inventory2026-12-29T19:22:49Z, actual finger0, original symptom/cause unresolved",
+    "formalCoach": "0 of4 candidate games certified",
+    "wholeV1": "not accepted",
+    "501": "M4 source-bound producerDesign preparation only; no model connection/training/evaluation-data use",
+    "296": "native serialization source/public contract not accepted; latest official actionlintv1.7.12, queue supportPR654 open at2026-12-29T19:51Z; no repeated failed check"
+  },
+  "newBranchOrResearchDeleted": 0,
+  "additionalCEODecisionRequestsNow": 0,
+  "limits": [
+    "Counts classify eachPR once; original necessity/hunk evidence remain linked, Git ancestry alone is not full adoption",
+    "PR CI, ownmain CI, public identity, target QA, physical input, strategy and human Final Acceptance are separate",
+    "Financial raw data, accounts, credentials, billing records, private CompanyOS artifacts and research evaluation payloads excluded"
+  ]
+}

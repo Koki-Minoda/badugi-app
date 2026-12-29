@@ -73,7 +73,18 @@ function assumeDiscards(hand, count) {
 }
 
 function rankHand(cards, cache) {
-  const [a, b, c, d] = [...cards].sort((left, right) => left - right);
+  // Every caller supplies four cards. Keep the same canonical cache key
+  // without allocating and sorting an array on every simulation cache hit.
+  let a = cards[0];
+  let b = cards[1];
+  let c = cards[2];
+  let d = cards[3];
+  let swap;
+  if (a > b) { swap = a; a = b; b = swap; }
+  if (c > d) { swap = c; c = d; d = swap; }
+  if (a > c) { swap = a; a = c; c = swap; }
+  if (b > d) { swap = b; b = d; d = swap; }
+  if (b > c) { swap = b; b = c; c = swap; }
   const key = ((a * 52 + b) * 52 + c) * 52 + d;
   let hand = cache.get(key);
   if (!hand) {
@@ -81,7 +92,7 @@ function rankHand(cards, cache) {
     // Smaller scores win: compare hand size, then highest ranks first.
     const score = evaluation.ranks.reduceRight((value, rank) => value * 16 + rank, 0)
       + (4 - evaluation.count) * 65_536;
-    hand = { key, score, size: evaluation.count, high: evaluation.kicker, keep: evaluation.activeCards.map(card => deck.get(card)) };
+    hand = { key, score, size: evaluation.count, high: evaluation.kicker + 1, keep: evaluation.activeCards.map(card => deck.get(card)) };
     cache.set(key, hand);
   }
   return hand;

@@ -644,8 +644,14 @@ async function runVariant(browser: Browser, variant: (typeof CORE5_VARIANTS)[num
           const readNextHandState = async () => {
             const overlay = page.getByTestId("hand-result-overlay");
             const overlayVisible = await overlay.isVisible();
+            const current = await getProgressState(page);
             return classifyCashNextHand({
               overlayVisible,
+              // These fields share one app-owned canonical snapshot, not a legacy engine ID.
+              canonicalHandId: current.handId,
+              previousHandCount: before.state?.handCount,
+              handCount: current.state?.handCount,
+              phase: current.phase,
               previousResultHandId: finalizedHandId,
               resultHandId: overlayVisible ? await overlay.getAttribute("data-hand-id") : null,
               // Canonical result/history IDs can differ from the engine ID.

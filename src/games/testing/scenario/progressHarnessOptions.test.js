@@ -30,7 +30,7 @@ function dealFingerprint(snapshot) {
 
 const CORE_VARIANTS = ["B01", "B05", "B09", "ST1", "ST2", "ST3", "D01", "D02", "D03", "S01"];
 const SEED = "two-seats"; // Existing public unit fixture, not a research/holdout seed.
-const CASES = CORE_VARIANTS.flatMap((variant) => [2, 3, 6].map((seats) => [variant, seats]));
+const CASES = CORE_VARIANTS.flatMap((variant) => [2, 3, 4, 5, 6].map((seats) => [variant, seats]));
 
 beforeEach(() => {
   observed.samples.length = 0;

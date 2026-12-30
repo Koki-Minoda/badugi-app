@@ -8348,18 +8348,22 @@ export default function App() {
         }
         completeTournamentBreak();
       }
-      // React's phase effect runs after this callback. Close the old result
-      // synchronously so a second click cannot queue against the new hand.
-      phaseRef.current = "BET";
-      setShowNextButton(false);
-      setHandResultVisible(false);
-      setHandResultSummary(null);
-      updateShowdownRef.current({
-        phase: "BET",
-        handResultVisible: false,
-        handResultSummary: null,
-        showNextButton: false,
-      });
+      const cashStart = mode === "cash";
+      const closePreviousResult = () => {
+        // Keep the synchronous guard before dealing, after cash preflight accepts.
+        phaseRef.current = "BET";
+        setShowNextButton(false);
+        setHandResultVisible(false);
+        setHandResultSummary(null);
+        updateShowdownRef.current({
+          phase: "BET",
+          handResultVisible: false,
+          handResultSummary: null,
+          showNextButton: false,
+        });
+      };
+      // Preserve the existing tournament presentation order.
+      if (!cashStart) closePreviousResult();
       if (mode === "tournament-mtt" && tournamentStateRef.current?.isFinished) {
         return false;
       }
@@ -8397,27 +8401,34 @@ export default function App() {
               "[HAND] cash table recovered with rebuy stacks for next hand.",
             );
             snapshot = recoveredSnapshot;
-            setPlayers(recoveredSnapshot);
-            playersRef.current = recoveredSnapshot;
+            if (!cashStart) {
+              setPlayers(recoveredSnapshot);
+              playersRef.current = recoveredSnapshot;
+            }
           }
         }
         if (!canContinueGame(snapshot)) {
           console.warn(
             "[HAND] Unable to continue – not enough active players.",
           );
-          setPhase("TABLE_FINISHED");
-          setShowNextButton(false);
-          setHandResultVisible(false);
+          if (!cashStart) {
+            setPhase("TABLE_FINISHED");
+            setShowNextButton(false);
+            setHandResultVisible(false);
+          }
           return false;
         }
       }
-      if (!handSavedRef.current) {
-        trySaveHandOnceRef.current({
-          playersSnap: playersRef.current ?? players,
-          dealerIdx,
-          pots: potsRef.current ?? pots,
-        });
-      }
+      const savePreviousHand = () => {
+        if (!handSavedRef.current) {
+          trySaveHandOnceRef.current({
+            playersSnap: playersRef.current ?? players,
+            dealerIdx,
+            pots: potsRef.current ?? pots,
+          });
+        }
+      };
+      if (!cashStart) savePreviousHand();
       let targetDealerIdx =
         typeof dealerOverride === "number" ? dealerOverride : dealerIdx;
       if (handCountRef.current === 0 && typeof dealerOverride !== "number") {
@@ -8442,11 +8453,15 @@ export default function App() {
           console.warn(
             "[HAND] No eligible players remain to assign the button.",
           );
-          setShowNextButton(false);
-          setHandResultVisible(false);
+          if (!cashStart) {
+            setShowNextButton(false);
+            setHandResultVisible(false);
+          }
           return false;
         }
       }
+      // No cash presentation, roster, or persistence writes before every preflight passes.
+      if (cashStart) savePreviousHand();
       if (mode !== "tournament-mtt" && cashMixActiveRef.current && handCountRef.current > 0) {
         const completed = mixedGameRef.current?.handleHandCompletion(handIdRef.current);
         if (completed?.nextGameId) {
@@ -8467,6 +8482,7 @@ export default function App() {
         playersRef.current = snapshot;
         setPlayers(snapshot);
       }
+      if (cashStart) closePreviousResult();
       const success = dealNewHandRef.current(
         targetDealerIdx,
         snapshot,

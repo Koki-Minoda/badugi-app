@@ -1,0 +1,217 @@
+{
+  "preparedAt": "2026-12-30T09:03:06.969873+00:00",
+  "sourceMain": "90571543ebe898708af8427ef53cefc45a9e59c5",
+  "sourceTree": "120e6fd6a698b75f549e70dbfcf9ecc60c85d3cf",
+  "sourceParents": [
+    "5b399bebde15a944ea784a3e0476881ab95078f5",
+    "68130a6758463a822249fdc2bdb51c3626af7649"
+  ],
+  "mainMetadataObservedStartedUTC": "2026-12-30T08:58:12.535174+00:00",
+  "mainMetadataObservedCompletedUTC": "2026-12-30T08:58:21.051042+00:00",
+  "publicIdentity": {
+    "commit": "90571543ebe898708af8427ef53cefc45a9e59c5",
+    "auditObservedUTC": "2026-12-30T08:53:23.569Z",
+    "independentObservedUTC": "2026-12-30T08:53:41.593458+00:00",
+    "releaseHTMLMainMatch": true,
+    "health": "statusok/prod/dbok",
+    "identityProofSHA256": "5b9edb6dee0333accf3715a80725c30af5269ef5094035ae042eb070ffc71a95"
+  },
+  "ownMainCI": {
+    "run": 52704502182,
+    "url": "https://github.com/Koki-Minoda/badugi-app/actions/runs/52704502182",
+    "event": "push",
+    "attempt": 1,
+    "createdAtUTC": "2026-12-30T07:37:20Z",
+    "source": "90571543ebe898708af8427ef53cefc45a9e59c5",
+    "actualTerminalJobs": 19,
+    "independentQA": 17,
+    "aggregate": 1,
+    "deploy": 1,
+    "success": 19,
+    "allJobsOneAttempt": true,
+    "proofSHA256": "5b9edb6dee0333accf3715a80725c30af5269ef5094035ae042eb070ffc71a95"
+  },
+  "verifiedBackup": {
+    "fromActualPublished": "5b399bebde15a944ea784a3e0476881ab95078f5",
+    "to": "90571543ebe898708af8427ef53cefc45a9e59c5",
+    "status": "PASS",
+    "createdAt": "2026-12-30T08:52:13.833605+00:00",
+    "frontendSHA256": "d6bf30e6655da627b717d0ce519beda999cd7c21e9de8ab33689d9a45acd7450",
+    "preflightDeployHealthConfirmed": true,
+    "restoreRehearsalPerformed": false
+  },
+  "releaseAudit": {
+    "status": "PASS",
+    "verifiedAtUTC": "2026-12-30T08:53:23.569Z",
+    "httpRequests": 43,
+    "pngAssets": 20,
+    "javascriptCssAssets": 10,
+    "issues": 0,
+    "proofSHA256": "d3e6870750cdd77f48197d8fb0432f1280ef1697bcecb1f0bd123187a595679b"
+  },
+  "integrationLineage": [
+    {
+      "pr": 684,
+      "reviewedHead": "c102692e725f8125252dbba2ff728b3a68eb5a35",
+      "PRCI": 52584924027,
+      "actualMain": "02ac316e67b4f691ecae67b2201f76891ae86141",
+      "ownCI": 52668501212,
+      "ownSecurityFailureRetained": true,
+      "published": false,
+      "meaning": "M5 was blocked before deployment; PR green not transferred to main security qualification."
+    },
+    {
+      "pr": 685,
+      "originalHead": "0dc810c31a540a89d90c96b669ddb1a1865435d7",
+      "originalCI": 52672160418,
+      "originalAndroidPrimaryFailure": {
+        "game": "A-5 TD",
+        "loopHand": 10,
+        "passed": 11,
+        "failed": 1,
+        "notRun": 23,
+        "causeFlagsOrDependencyAttribution": "unconfirmed"
+      },
+      "reviewedCorrectedHead": "36014e7b789a68b69a64998d7ed887413bfd84ae",
+      "correctedPRCI": 52681589864,
+      "actualMain": "5b399bebde15a944ea784a3e0476881ab95078f5",
+      "ownMainCI": 52691743228,
+      "actualPublishedAccepted": true,
+      "backupFromActualM4NotUnpublishedGitParentM5": true,
+      "correctionScope": "security3 plus cash-result/QA-identity5 files; no funding/engine/MTT/timeout policy change"
+    },
+    {
+      "pr": 683,
+      "reviewedHead": "68130a6758463a822249fdc2bdb51c3626af7649",
+      "PRCI": 52693686006,
+      "actualMain": "90571543ebe898708af8427ef53cefc45a9e59c5",
+      "ownMainCI": 52704502182,
+      "scope": "two QA files only vs M6; all other tracked paths and App17 unchanged"
+    }
+  ],
+  "functionalProofSeparation": {
+    "M4ScheduledNightly": {
+      "run": 52650215381,
+      "source": "134be68955a0a2981bdf61f33748d69da2e2cb68",
+      "event": "schedule",
+      "attempt": 1,
+      "successTerminalJobs": 8,
+      "QA": 7,
+      "notifier": 1,
+      "observedAcceptedUTC": "2026-12-30T03:04:30.979362+00:00",
+      "expectedToCreatedDelaySeconds": 19005,
+      "createdToFirstQAJobSeconds": 2,
+      "providerInternalCause": "unconfirmed",
+      "guaranteedPunctualityOrPermanentFix": false,
+      "recoveryDispatchOrSettingsChangesForThisDelay": 0
+    },
+    "M4TargetedReplay4": {
+      "source": "134be68955a0a2981bdf61f33748d69da2e2cb68",
+      "startedAt": "2026-12-30T03:05:02.607Z",
+      "passed": 4,
+      "skipFlakyRetry": 0,
+      "acceptedUTC": "2026-12-30T03:08:10.981612+00:00",
+      "proofSHA256": "c51b2cb300335f04e59f504408ecaaa49d012ee24d7d3b721d74899aac706e3a"
+    },
+    "M6TypedPublic2": {
+      "source": "5b399bebde15a944ea784a3e0476881ab95078f5",
+      "startedAt": "2026-12-30T07:27:33.482Z",
+      "durationMs": 17266.674,
+      "passed": 2,
+      "skipFlakyRetry": 0,
+      "normalCleanupConfirmed": true,
+      "identityObservations": 4,
+      "proofSHA256": "1d6f98a83bc4f297a05d17b6673e6418bc9a50daac290413df47dc23a1caab35",
+      "executedOnM7": false
+    },
+    "M7ApplicationSourceEquivalence": {
+      "onlyTwoQaFilesChanged": true,
+      "allOtherTrackedEqualM6": true,
+      "App17AndImportClosureUnchanged": true,
+      "proofSHA256": "46b3ac4b42ca992d2fe7f402f21874877065c3c237c59e45d61c9e35ae467cdf",
+      "acceptedPlanSHA256": "38322054cbe20e626af5f9f6d99d9eeaf781d5ed8074f82db809a117d49bb343",
+      "newFunctionalPublicRun": 0,
+      "newProductionNightlyRun": 0,
+      "acceptedChangeScopedRequirement": "own CI, backup/deploy/health, full release audit and independent source/public identity; prior functional executions remain tied to their original sources"
+    }
+  },
+  "retainedFailureAndWarnLimits": [
+    "Original M5 securityFAIL, original PR685 AndroidFAIL/cancellation and pre-semantic loader failure retained",
+    "Semantic v2 before19PASS14FAIL to after33PASS, bounded A5 and PLO rejoin proof are scoped; not original null-seed/flags causal reproduction",
+    "First local cleanupBLOCK retained; later cleanup verification is separate, no re-test or extra kill used to erase it",
+    "CodeGate blocking0 does not mean WARN/INFO0; mode/ref, generic rollback/staleasync and generalJSON/cache limits retained",
+    "PLO23hand separate-bankroll rejoin is not continuous10/100 or A5Hand10 reproduction",
+    "Selected Node patches apply only to observed logs, not uninspected jobs"
+  ],
+  "issueMetadata": [
+    {
+      "number": 123,
+      "state": "OPEN",
+      "updatedAt": "2026-12-30T07:32:31Z",
+      "closedAt": null,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/123",
+      "metadataObservedAt": "2026-12-30T08:58:21.051042+00:00"
+    },
+    {
+      "number": 294,
+      "state": "OPEN",
+      "updatedAt": "2026-12-29T17:53:55Z",
+      "closedAt": null,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/294",
+      "metadataObservedAt": "2026-12-30T08:58:21.051042+00:00"
+    },
+    {
+      "number": 295,
+      "state": "OPEN",
+      "updatedAt": "2026-12-29T19:42:00Z",
+      "closedAt": null,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/295",
+      "metadataObservedAt": "2026-12-30T08:58:21.051042+00:00"
+    },
+    {
+      "number": 303,
+      "state": "CLOSED",
+      "updatedAt": "2026-12-30T07:33:25Z",
+      "closedAt": "2026-12-30T07:32:29Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/303",
+      "metadataObservedAt": "2026-12-30T08:58:21.051042+00:00"
+    },
+    {
+      "number": 417,
+      "state": "OPEN",
+      "updatedAt": "2026-12-29T19:43:54Z",
+      "closedAt": null,
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/417",
+      "metadataObservedAt": "2026-12-30T08:58:21.051042+00:00"
+    },
+    {
+      "number": 503,
+      "state": "CLOSED",
+      "updatedAt": "2026-12-30T07:33:24Z",
+      "closedAt": "2026-12-30T07:32:28Z",
+      "url": "https://github.com/Koki-Minoda/badugi-app/issues/503",
+      "metadataObservedAt": "2026-12-30T08:58:21.051042+00:00"
+    }
+  ],
+  "remainingGates": {
+    "physical417": {
+      "observedUTC": "2026-12-30T07:53:00.125337Z",
+      "operationalConnectedDevices": 0,
+      "physicalTestsOrTouchPerformed": 0,
+      "freezeCauseOrResolution": "unconfirmed"
+    },
+    "formalCoach": "0/4 candidates certified; not four evidence conditions",
+    "wholeV1OrFriendAlphaGO": false,
+    "full294": "long continuous/allCore independent winner and supported MTT quality remain separate",
+    "501": "formal producer/model adoption and independent strength unverified",
+    "296": "queue/actionlint2errors, prior Native/provider timeouts/source-ahead and permanent configuration remain unaccepted"
+  },
+  "branchResearchOrUnusedDataDeleted": 0,
+  "additionalCEODecisionRequestsNow": 0,
+  "limits": [
+    "Publication scope: public MGX project metadata, fixed source identity, limited results and remaining Gates.",
+    "PR base record and actual currentmain stay distinct",
+    "No new model/research/teacher/holdout consumption in this final inventory operation",
+    "PRclosure or maintenance release is not v1/physical/Coach/HumanFinalAcceptance"
+  ]
+}

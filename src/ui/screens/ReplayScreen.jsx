@@ -123,11 +123,22 @@ function legacyReplayVariant(hand) {
   const variants = labels.map(value => normalizeAppVariantId(value, null));
   return variants.length && variants.every(value => value && value === variants[0]) ? variants[0] : null;
 }
+// Feature extraction reads initialStack first; outcome endpoints have a separate contract.
+function hasFiniteLegacyFeatureStacks(hand) {
+  const seats = hand?.seats;
+  if (!Array.isArray(seats) || !seats.length) return false;
+  return seats.every(seat => {
+    const value = seat?.initialStack ?? seat?.startStack ?? seat?.stack;
+    if (typeof value !== "number" && typeof value !== "string") return false;
+    if (typeof value === "string" && !value.trim()) return false;
+    return Number.isFinite(Number(value));
+  });
+}
 function legacyIndexHands(buffer, targetVariant) {
   if (!targetVariant || targetVariant === "badugi") return [];
   return (Array.isArray(buffer) ? buffer : []).filter(hand => {
     const variant = legacyReplayVariant(hand);
-    return variant === targetVariant;
+    return variant === targetVariant && hasFiniteLegacyFeatureStacks(hand);
   });
 }
 
@@ -431,7 +442,8 @@ export default function ReplayScreen({
   const legacyVariant = legacyReplayVariant(handSnapshot);
   const pendingSnapshot = (initialHandSnapshot && initialHandSnapshot !== handSnapshot)
     || (handId && handSnapshot?.handId !== handId);
-  const legacyAnalysisAllowed = !pendingSnapshot && Boolean(legacyVariant) && legacyVariant !== "badugi";
+  const legacyAnalysisAllowed = !pendingSnapshot && Boolean(legacyVariant) && legacyVariant !== "badugi"
+    && hasFiniteLegacyFeatureStacks(handSnapshot);
   const analysis = useMemo(
     () => legacyAnalysisAllowed ? deriveAnalysis(currentFrame, handSnapshot) : null,
     [currentFrame, handSnapshot, legacyAnalysisAllowed],

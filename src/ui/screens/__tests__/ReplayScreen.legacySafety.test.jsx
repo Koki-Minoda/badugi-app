@@ -3,6 +3,8 @@ import {render,screen,fireEvent,cleanup,waitFor,act} from '@testing-library/reac
 import {test,expect,vi,afterEach} from 'vitest';
 import ReplayScreen from '../ReplayScreen.jsx';
 import {setHandHistoryAccessors} from '../../state/handHistoryStore.js';
+import {getHands} from '../../../utils/history.js';
+import {readPersistedHandHistory,findPersistedHandHistoryById} from '../../utils/persistedHandHistory.js';
 import {badugiReplaySpot} from '../../personalResults/badugiReplayReview.js';
 import {buildTrainingIndex,estimateEvForAction} from '../../../games/badugi/analysis/evEstimator.js';
 import {extractDecisionContext,generateBetCandidates,generateDrawCandidates} from '../../../games/badugi/analysis/featureExtract.js';
@@ -10,7 +12,7 @@ vi.mock('../../../games/badugi/analysis/evEstimator.js',()=>({buildTrainingIndex
 vi.mock('../../../games/badugi/analysis/featureExtract.js',()=>({extractDecisionContext:vi.fn(()=>({signature:'synthetic',phase:'BET'})),generateBetCandidates:vi.fn(()=>[{actionKey:'call',label:'Synthetic recommendation'}]),generateDrawCandidates:vi.fn(()=>[])}));
 vi.mock('../../personalResults/badugiReplayReview.js',()=>({badugiReplaySpot:vi.fn(()=>null)}));
 vi.mock('../../tools/BadugiEquityCalculator.jsx',()=>({default:({spot})=><div data-testid="manual-equity-check">{spot.handId}</div>}));
-const hand=(labels={variantId:'badugi'})=>({handId:'same-id',startedAt:1,endedAt:3,seats:[{seat:0,isHero:true,initialHand:['AS','2H','3D','4C']}],events:[{type:'HAND_START',timestamp:1},{type:'HAND_END',timestamp:3,totalPot:0}],...labels});
+const hand=(labels={variantId:'badugi'})=>({handId:'same-id',startedAt:1,endedAt:3,seats:[{seat:0,isHero:true,initialStack:100,initialHand:['AS','2H','3D','4C']}],events:[{type:'HAND_START',timestamp:1},{type:'HAND_END',timestamp:3,totalPot:0}],...labels});
 // Public synthetic bankroll deltas exercise attribution, not strategic optimality.
 const observedHand=(variantId,handId,action,finalStack)=>hand({variantId,handId,buttonSeat:0,seats:[{seat:0,isHero:true,initialStack:100,finalStack,initialHand:['AS','2H','3D','4C']},{seat:1,initialStack:100,finalStack:200-finalStack,initialHand:['KS','QH','JD','10C']}],events:[{type:'HAND_START',timestamp:1},{type:'BET_ACTION',timestamp:2,seat:0,action,amount:action==='raise'?20:10,pot:50,toCall:10,betRound:0,drawRound:0},{type:'HAND_END',timestamp:3,totalPot:50}]});
 async function connectRealEstimator(){
@@ -171,4 +173,122 @@ test('keeps the explicit manual calculator entry and return path without invokin
  fireEvent.click(screen.getByRole('button',{name:'Review this draw in the calculator'}));expect(screen.getByTestId('manual-equity-check').textContent).toBe(h.handId);
  fireEvent.click(screen.getByRole('button',{name:'Back to replay'}));expect(screen.getByTestId('hand-replay-screen')).toBeTruthy();
  expect(buildTrainingIndex).not.toHaveBeenCalled();expect(estimateEvForAction).not.toHaveBeenCalled();
+});
+
+
+// Finite UI boundary regressions use synthetic storage and real feature/EV helpers.
+const TYPED_CASH_KEY='badugi.history.hands';
+const TYPED_TOURNEY_KEY='badugi.history.tournamentHands';
+afterEach(()=>{localStorage.removeItem(TYPED_CASH_KEY);localStorage.removeItem(TYPED_TOURNEY_KEY);});
+function typedStorage(records,targetId=records[0].handId){
+ let raw;
+ const replace=next=>{raw=JSON.stringify(next);localStorage.setItem(TYPED_CASH_KEY,raw);localStorage.setItem(TYPED_TOURNEY_KEY,'[]');};
+ replace(records);
+ setHandHistoryAccessors({readCurrent:()=>findPersistedHandHistoryById(targetId),readBuffer:()=>readPersistedHandHistory(),findById:id=>findPersistedHandHistoryById(id)});
+ return{targetId,replace,read:()=>findPersistedHandHistoryById(targetId),unchanged:()=>expect(localStorage.getItem(TYPED_CASH_KEY)).toBe(raw)};
+}
+function typedIdle(){
+ const callbacks=[];
+ window.requestIdleCallback=vi.fn(callback=>{callbacks.push(callback);return callbacks.length;});
+ window.cancelIdleCallback=vi.fn();
+ return{callbacks,run:()=>act(()=>callbacks.at(-1)())};
+}
+class TypedFailureCapture extends React.Component{
+ state={failed:false};
+ static getDerivedStateFromError(){return{failed:true};}
+ componentDidCatch(error){this.props.errors.push(error);}
+ render(){return this.state.failed?<div data-testid="typed-test-only-error">Observed unprotected component error</div>:this.props.children;}
+}
+function typedReplay(props){
+ const errors=[];const view=render(<TypedFailureCapture errors={errors}><ReplayScreen {...props}/></TypedFailureCapture>);
+ return{errors,view};
+}
+function typedMalformed(field,id){
+ const h=observedHand('nlh',id,'call',90);
+ if(field!=='initialStack')delete h.seats[0].initialStack;
+ if(field==='stack')delete h.seats[0].startStack;
+ h.seats[0][field]={valueOf:null,toString:null};
+ // Initial-first feature extraction must not silently use a valid lower alias.
+ if(field==='initialStack')h.seats[0].startStack=100;
+ if(field==='startStack')h.seats[0].stack=100;
+ return h;
+}
+function typedHeld(errors){
+ expect(errors).toHaveLength(0);
+ expect(screen.getByTestId('replay-analysis-held')).toBeTruthy();
+ expect(screen.queryByRole('button',{name:'Show Analysis'})).toBeNull();
+ expect(screen.queryByText(/^EV [+-]/)).toBeNull();
+ expect(screen.getByTestId('hand-replay-screen')).toBeTruthy();
+}
+for(const field of ['initialStack','startStack','stack'])test(`typed feature boundary holds stored malformed effective ${field} before selected extraction`,async()=>{
+ await connectRealEstimator();typedIdle();const f=typedStorage([typedMalformed(field,'typed-'+field)]);
+ expect(getHands()[0].seats[0][field]).toEqual({valueOf:null,toString:null});
+ expect(f.read().seats[0][field]).toEqual({valueOf:null,toString:null});
+ const {errors}=typedReplay({handId:f.targetId});
+ fireEvent.click(screen.getByTestId('replay-event-row-1'));
+ typedHeld(errors);expect(extractDecisionContext).not.toHaveBeenCalled();expect(buildTrainingIndex).not.toHaveBeenCalled();
+ expect(screen.getByTestId('replay-frame-counter').textContent).toContain('Frame 2 / 3');f.unchanged();
+});
+test('typed feature boundary excludes a malformed partial-known stored hand before background extraction',async()=>{
+ await connectRealEstimator();const idle=typedIdle();const f=typedStorage([typedMalformed('initialStack','typed-buffer-only')]);
+ const query=observedHand('nlh','typed-valid-query','call',90);const {errors}=typedReplay({initialHandSnapshot:query});
+ expect(idle.callbacks.length).toBeGreaterThan(0);expect(buildTrainingIndex).not.toHaveBeenCalled();
+ expect(()=>idle.run()).not.toThrow();expect(errors).toHaveLength(0);
+ expect(buildTrainingIndex.mock.calls.at(-1)[0]).toEqual([]);
+ expect(buildTrainingIndex.mock.results.at(-1).value.metadata.sampleCount).toBe(0);
+ fireEvent.click(screen.getByTestId('replay-event-row-1'));fireEvent.click(screen.getByRole('button',{name:'Show Analysis'}));
+ expect(screen.getByText('Insufficient confidence.')).toBeTruthy();
+ expect(estimateEvForAction.mock.results.length).toBeGreaterThan(0);
+ expect(estimateEvForAction.mock.results.every(result=>result.value.ev===null&&result.value.n===0)).toBe(true);
+ expect(screen.queryByText(/^EV [+-]/)).toBeNull();f.unchanged();
+});
+test('typed feature boundary changes the existing ID key when a same-ID stored sample becomes ineligible',async()=>{
+ await connectRealEstimator();const idle=typedIdle();const sample=observedHand('nlh','typed-same-stored-id','call',90);const f=typedStorage([sample]);
+ const query=observedHand('nlh','typed-separate-query','call',90);const {errors}=typedReplay({initialHandSnapshot:query});
+ idle.run();fireEvent.click(screen.getByTestId('replay-event-row-1'));fireEvent.click(screen.getByRole('button',{name:'Show Analysis'}));
+ expect(screen.getByText('Recommended action').parentElement.textContent).toContain('Call');
+ expect(estimateEvForAction.mock.results.some(result=>result.value.ev===-10&&result.value.n===1)).toBe(true);
+ const scheduled=idle.callbacks.length;f.replace([typedMalformed('initialStack',sample.handId)]);
+ fireEvent.click(screen.getByRole('button',{name:'Refresh'}));
+ expect(idle.callbacks.length).toBeGreaterThan(scheduled);expect(()=>idle.run()).not.toThrow();
+ expect(buildTrainingIndex.mock.calls.at(-1)[0]).toEqual([]);expect(errors).toHaveLength(0);
+ expect(screen.getByText('Insufficient confidence.')).toBeTruthy();expect(screen.queryByText(/^EV [+-]/)).toBeNull();f.unchanged();
+});
+test('typed feature boundary filters the actual stored buffer again when an idle callback starts',async()=>{
+ await connectRealEstimator();const idle=typedIdle();const sample=observedHand('nlh','typed-deferred','call',90);const f=typedStorage([sample]);
+ const query=observedHand('nlh','typed-deferred-query','call',90);const {errors}=typedReplay({initialHandSnapshot:query});
+ expect(idle.callbacks.length).toBeGreaterThan(0);expect(buildTrainingIndex).not.toHaveBeenCalled();
+ f.replace([typedMalformed('initialStack',sample.handId)]);
+ expect(()=>idle.run()).not.toThrow();expect(buildTrainingIndex.mock.calls.at(-1)[0]).toEqual([]);expect(errors).toHaveLength(0);f.unchanged();
+});
+test('typed feature boundary keeps cancelled idle callbacks inert after unmount',async()=>{
+ await connectRealEstimator();const idle=typedIdle();const f=typedStorage([observedHand('nlh','typed-cancelled','call',90)]);
+ const {view}=typedReplay({handId:f.targetId});expect(idle.callbacks.length).toBeGreaterThan(0);const pending=idle.callbacks.at(-1);
+ view.unmount();expect(window.cancelIdleCallback).toHaveBeenCalled();expect(()=>act(()=>pending())).not.toThrow();expect(buildTrainingIndex).not.toHaveBeenCalled();f.unchanged();
+});
+test('typed feature boundary distinguishes missing outcomes from explicitly missing effective feature stacks',async()=>{
+ await connectRealEstimator();let idle=typedIdle();const h=observedHand('nlh','typed-missing-outcome','call',90);h.seats.forEach(seat=>{delete seat.finalStack;});
+ let f=typedStorage([h]);let shown=typedReplay({handId:f.targetId});idle.run();
+ fireEvent.click(screen.getByTestId('replay-event-row-1'));fireEvent.click(screen.getByRole('button',{name:'Show Analysis'}));
+ expect(screen.getByText('Insufficient confidence.')).toBeTruthy();expect(estimateEvForAction.mock.results.every(result=>result.value.ev===null&&result.value.n===0)).toBe(true);f.unchanged();shown.view.unmount();
+ extractDecisionContext.mockClear();buildTrainingIndex.mockClear();idle=typedIdle();
+ const missing=observedHand('nlh','typed-missing-feature','call',90);delete missing.seats[0].initialStack;
+ f=typedStorage([missing]);shown=typedReplay({handId:f.targetId});fireEvent.click(screen.getByTestId('replay-event-row-1'));
+ typedHeld(shown.errors);expect(extractDecisionContext).not.toHaveBeenCalled();expect(buildTrainingIndex).not.toHaveBeenCalled();f.unchanged();
+});
+test('typed feature boundary retains actual numeric-string and zero controls without inventing outcomes',async()=>{
+ await connectRealEstimator();
+ for(const initial of [' 100 ',0]){
+  const idle=typedIdle();const h=observedHand('nlh','typed-control-'+String(initial),'call',initial===0?0:90);h.seats[0].initialStack=initial;
+  const f=typedStorage([h]);const {errors,view}=typedReplay({handId:f.targetId});idle.run();
+  fireEvent.click(screen.getByTestId('replay-event-row-1'));fireEvent.click(screen.getByRole('button',{name:'Show Analysis'}));
+  expect(errors).toHaveLength(0);expect(screen.queryByTestId('replay-analysis-held')).toBeNull();
+  expect(estimateEvForAction.mock.results.some(result=>result.value.ev===(initial===0?0:-10)&&result.value.n===1)).toBe(true);f.unchanged();view.unmount();
+  extractDecisionContext.mockClear();buildTrainingIndex.mockClear();estimateEvForAction.mockClear();
+ }
+});
+test('typed feature boundary separately holds a non-JSON Symbol in-memory hand',async()=>{
+ await connectRealEstimator();typedIdle();const h=observedHand('nlh','typed-non-json-only','call',90);h.seats[0].initialStack=Symbol('synthetic-unknown-stack');
+ setHandHistoryAccessors({readCurrent:()=>h,readBuffer:()=>[h],findById:()=>h});const {errors}=typedReplay({initialHandSnapshot:h});
+ fireEvent.click(screen.getByTestId('replay-event-row-1'));typedHeld(errors);expect(extractDecisionContext).not.toHaveBeenCalled();expect(buildTrainingIndex).not.toHaveBeenCalled();
 });

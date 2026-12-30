@@ -134,7 +134,7 @@
   "overrides": {
     "postcss-selector-parser": "7.1.8",
     "source-map-js": "1.2.2",
-    "minimatch": "11.0.10",
+    "minimatch": "11.0.25",
     "parse5": "8.1.1"
   }
 }

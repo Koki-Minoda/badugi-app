@@ -56,3 +56,12 @@ test('semver handles long range prefixes without blocking and preserves range me
     assert.equal(semver.satisfies('2.0.0', '>= 1.2.3 < 2.0.0'), false);
   `], { timeout: 5000, stdio: 'pipe' })
 })
+
+// Preserve the ordinary brace/glob behavior used by the repository's ESLint files filter.
+test('minimatch preserves ordinary JavaScript and JSX file glob compatibility', () => {
+  const pattern = '**/*.{js,jsx}'
+  assert.equal(minimatch('src/games/testing/scenario/runProgressScenario.js', pattern), true)
+  assert.equal(minimatch('src/ui/App.jsx', pattern), true)
+  assert.equal(minimatch('src/rl/training/badugi_mtt_policy_contract.py', pattern), false)
+  assert.equal(minimatch('src/ui/.hidden.jsx', pattern), false)
+})

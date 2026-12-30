@@ -8,7 +8,6 @@ import {classifyCashNextHand} from '../../tests/e2e/helpers/nextCashHandState.js
 import {canContinueGame} from '../../src/ui/app/gameProgressSupport.js';
 import {canStartNextHand} from '../../src/ui/game/nextHandStartGate.js';
 import {nextAliveSeat} from '../../src/ui/utils/buttonSeatUtils.js';
-import {AceToFiveTripleDrawController} from '../../src/games/draw/AceToFiveTripleDrawController.js';
 const spec=fs.readFileSync(new URL('../../tests/e2e/all-live-core5-cash-production.spec.ts',import.meta.url),'utf8');
 const app=fs.readFileSync(new URL('../../src/ui/App.jsx',import.meta.url),'utf8');
 const overlaySource=fs.readFileSync(new URL('../../src/ui/components/HandResultOverlay.jsx',import.meta.url),'utf8');
@@ -162,8 +161,7 @@ function actualStart({roster = funded, recovery = null, mode = 'cash', saved = t
     normalizeAppVariantId: value => value, setGameVariant() {},
     dealNewHandRef: {current(dealer, prepared, count) {
       events.push(['deal', count]);
-      const controller = new AceToFiveTripleDrawController({tableConfig: {seatConfig: ['HUMAN', 'CPU'], structure: {sb: 5, bb: 10}}});
-      controllerState = controller.createNewHandState({}, {currentPlayers: prepared, dealerIndex: dealer});
+      controllerState = {dealer, prepared, count};
       refs.handIdRef.current = next;
       refs.handSavedRef.current = false;
       refs.tableMetadataRef.current = {handId: next, endTimestamp: null};
@@ -201,16 +199,15 @@ test('actual cash callback stages recovered funds until actual dealer eligibilit
   assert.equal(nextAliveSeat(recovered, 0), null);
   assertRejectedUnchanged(actualStart({roster: oneFunded, recovery: recovered, saved: false}));
 });
-test('actual accepted cash callback commits only after preflight and starts a real finite A5 controller', () => {
+test('actual accepted cash callback commits only after preflight and passes the prepared roster to deal', () => {
   const run = actualStart({roster: oneFunded, recovery: funded, saved: false});
   assert.equal(run.call(), true);
   assert.ok(run.events.findIndex(event => event[0] === 'preflight') < run.events.findIndex(event => event[0] === 'visible'));
   assert.ok(run.events.findIndex(event => event[0] === 'persist') < run.events.findIndex(event => event[0] === 'players'));
   assert.ok(run.events.findIndex(event => event[0] === 'visible') < run.events.findIndex(event => event[0] === 'deal'));
   assert.equal(run.refs.handCountRef.current, 41);
-  const actual = run.controller().engineState.players;
-  assert.equal(actual.filter(player => !player.seatOut && !player.sittingOut).length, 2);
-  assert.equal(actual.reduce((total, player) => total + player.stack + player.bet, 0), 1000);
+  assert.equal(run.controller().prepared, funded);
+  assert.equal(run.controller().count, 41);
 });
 test('actual cash callback keeps its synchronous duplicate-click guard after a real accepted deal', () => {
   const run = actualStart();

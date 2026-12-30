@@ -1,4 +1,6 @@
 import { describe, expect, it } from "vitest";
+import { AceToFiveTripleDrawController } from "../AceToFiveTripleDrawController.js";
+import { AceToFiveTripleDrawEngine } from "../AceToFiveTripleDrawEngine.js";
 import { DeuceToSevenTripleDrawController } from "../DeuceToSevenTripleDrawController.js";
 import { DeuceToSevenTripleDrawEngine } from "../DeuceToSevenTripleDrawEngine.js";
 
@@ -779,4 +781,27 @@ describe("DeuceToSevenTripleDrawController", () => {
       }),
     ]);
   });
+});
+
+
+it("starts a finite A5 hand from the accepted two-funded-seat roster without changing the input bankroll", () => {
+  const controller = new AceToFiveTripleDrawController({
+    engine: new AceToFiveTripleDrawEngine({
+      deckManager: new FakeDeckManager([
+        "AS", "2S", "3S", "4S", "5S", "AH", "2H", "3H", "4H", "6H",
+      ]),
+    }),
+    tableConfig: { seatConfig: ["HUMAN", "CPU"], structure: { sb: 5, bb: 10 } },
+  });
+  const prepared = [
+    { id: "hero", seatType: "HUMAN", stack: 500, seatOut: false, isBusted: false },
+    { id: "cpu", seatType: "CPU", stack: 500, seatOut: false, isBusted: false },
+  ];
+  const original = JSON.stringify(prepared);
+  const result = controller.createNewHandState({}, { currentPlayers: prepared, dealerIndex: 0 });
+  const actual = result.engineState.players;
+  expect(actual.filter((player) => !player.seatOut && !player.sittingOut)).toHaveLength(2);
+  expect(actual.reduce((total, player) => total + player.stack + player.bet, 0)).toBe(1000);
+  expect(controller.getUiSnapshot(result).players).toHaveLength(2);
+  expect(JSON.stringify(prepared)).toBe(original);
 });

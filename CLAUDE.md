@@ -301,3 +301,7 @@ When applying AI-generated code to this repository:
 4. **Actor-resolution code (`actorSourceOfTruth.js`, `nextActorUtils.js`, `actorEligibility.js`) must be reviewed line by line** — AI models frequently "simplify" the eligibility predicates in ways that silently break all-in or folded-player handling.
 5. **New console.log / console.warn calls added by AI generation should be removed** unless they are behind an existing debug flag (`debugFlags.js`) or tagged with an explicit structured prefix (`[DECK]`, `[BET]`, etc.) consistent with the soak telemetry retention policy.
 6. **UI and engine changes generated together must be split** — apply them in separate commits and run the full game-progression test suite between them.
+
+## Development reflection pilot
+
+Before relevant development work, read [the development reflection pilot](docs/ai/MGX_DEVELOPMENT_REFLECTION_PILOT.md) and the relevant existing evidence and documentation. At the end of the work, follow the pilot's reflection steps. Treat unverified findings as unverified, and keep private Company OS information, conversation logs, personal data, and secrets out of this public repository.
